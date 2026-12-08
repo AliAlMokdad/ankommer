@@ -1,0 +1,22 @@
+# ANKOMMER counter (free Cloudflare Workers plan).
+# Set up once:  npx wrangler d1 execute ankommer-counter --remote --file=schema.sql
+# Deploy:       npx wrangler deploy
+name = "ankommer-counter"
+main = "counter.js"
+compatibility_date = "2025-05-01"
+workers_dev = true
+
+[[d1_databases]]
+binding = "DB"
+database_name = "ankommer-counter"
+database_id = "4ef5cd42-5211-41f3-8b07-9015fdd970a8"
+
+# At most 20 counted hits a minute from one network address. The address is
+# used for this check only and is never stored.
+[[ratelimits]]
+name = "HIT_LIMITER"
+namespace_id = "2245"
+
+  [ratelimits.simple]
+  limit = 20
+  period = 60

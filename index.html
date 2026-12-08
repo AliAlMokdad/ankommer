@@ -33,13 +33,13 @@
          onclick="..." attributes. Acceptable trade for now; tighten
          with nonces/hashes later.
        - connect-src lists every API the site actually calls today:
-         Open-Meteo (weather), exchange-rate, counterapi.dev (visitor
-         counter), and the Cloudflare Worker that proxies Bjørn.
+         Open-Meteo (weather), exchange-rate, the site's own visitor
+         counter, and the Cloudflare Worker that proxies Bjørn.
        - frame-ancestors 'none' is in here for completeness but browsers
          ignore it when set via meta — it must be an HTTP header to
          work. Listed for reference.
   ─────────────────────────────────────────────────────────────────── -->
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self' https://api.open-meteo.com https://archive-api.open-meteo.com https://open.er-api.com https://api.counterapi.dev https://api.dataforsyningen.dk https://api.allorigins.win https://ankommer-bjorn-proxy.ankommer.workers.dev; base-uri 'self'; form-action 'self'; object-src 'none';" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self' https://api.open-meteo.com https://archive-api.open-meteo.com https://open.er-api.com https://ankommer-counter.ankommer.workers.dev https://api.dataforsyningen.dk https://api.allorigins.win https://ankommer-bjorn-proxy.ankommer.workers.dev; base-uri 'self'; form-action 'self'; object-src 'none';" />
   <meta name="referrer" content="strict-origin-when-cross-origin" />
   <meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=(), payment=(), usb=(), magnetometer=(), accelerometer=(), gyroscope=()" />
   <title>Moving to Denmark in 2026 — The Complete Guide | ANKOMMER</title>
@@ -486,7 +486,7 @@
         onclick="event.stopPropagation(); window.openChapterRail?.();"
         data-i18n="hero_cta_browse">📚 Browse all 16 chapters</button>
     </div>
-    <!-- Live stats bar. The visitor and Bjorn figures are the last counts the counter service recorded before it was retired. They stay fixed until a new counter is connected. -->
+    <!-- Live stats bar. The visitor and Bjorn figures are a snapshot of the site's own counter. The live totals replace them on load. -->
     <div class="hero-stats" id="hero-stats">
       <div class="hero-stat"><span class="hero-stat-num" id="stat-visitors">2245</span><span data-i18n="stat_users">newcomers helped</span></div>
       <div class="hero-stat-divider"></div>
@@ -1194,7 +1194,7 @@
 <script defer src="js/bjorn.js?v=58"></script>
 <script defer src="js/calculators.js?v=40"></script>
 <script defer src="js/apis.js?v=34"></script>
-<script defer src="js/app.js?v=83"></script>
+<script defer src="js/app.js?v=84"></script>
 <!-- Shared backdrop for mobile modals (lang dropdown, Bjørn panel) -->
 <div id="mobile-overlay" class="mobile-overlay" aria-hidden="true"></div>
 </body>

@@ -7,13 +7,13 @@
  *   - Cross-origin APIs:     pass through, never cache (live data only)
  */
 
-const CACHE_NAME = 'ankommer-v139';
+const CACHE_NAME = 'ankommer-v140';
 
 const PRECACHE_URLS = [
   '/',
   '/index.html',
   '/css/main.css?v=85',
-  '/js/app.js?v=83',
+  '/js/app.js?v=84',
   '/js/data.js?v=46',
   '/js/data-chapters.js?v=36',
   '/js/data-chapters-meta.js?v=31',

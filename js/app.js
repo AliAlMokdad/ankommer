@@ -2452,17 +2452,15 @@ window.renderChaptersPreview = renderChaptersPreview;
    localStorage fallback when offline.
 ══════════════════════════════════════════════════════ */
 const StatsTracker = (() => {
-  // counterapi.dev — free, no signup required
-  // NOTE: only the /up (increment) endpoint has CORS headers.
-  // Strategy: hit /up once per session for visitors; cache last
-  // known value in localStorage so returning visitors see real numbers.
-  const NS  = 'ankommer-dk';
-  const API = 'https://api.counterapi.dev/v1';
-  /* Off: counterapi.dev v1 was retired and answers 410, so every visit and
-     every Bjørn answer only logged a console error. With the flag off,
-     apiHit fails fast and the fallback (HTML snapshot or this browser's
-     cached count) shows. A new backend sets API and NS and turns it on. */
-  const LIVE_COUNTER = false;
+  /* The site's own counter (cloudflare-worker/counter): two totals and no
+     personal data. One hit per browser session for visitors, one per
+     answered Bjørn question. Every answer carries both totals; they are
+     cached in localStorage so the last known numbers show at once on the
+     next visit. Only the live site counts: local copies and previews show
+     the snapshot shipped in the HTML. */
+  const API  = 'https://ankommer-counter.ankommer.workers.dev';
+  const KEYS = ['visitors', 'bjorn-questions'];
+  const LIVE_COUNTER = /^(www\.)?ankommer\.org$/.test(location.hostname);
 
   /* Smooth count-up animation — but the COUNTER MUST BE CORRECT even if
      rAF never fires. Browsers throttle rAF in backgrounded tabs (and in
@@ -2519,7 +2517,7 @@ const StatsTracker = (() => {
   const localGet  = (key) => parseInt(safeGetItem(`ankommer_cnt_${key}`)) || 0;
 
   /* The HTML ships a real snapshot of each counter; never show less.
-     When the API fails (counterapi v1 answers 410 since it was retired),
+     When the counter cannot be reached,
      falling back to this browser's own tally showed first-time visitors
      "1 newcomers helped". Read once in init(), before anything animates. */
   const snapshot = {};
@@ -2529,16 +2527,19 @@ const StatsTracker = (() => {
   };
   const bestKnown = (key) => Math.max(localGet(key), snapshot[key] || 0);
 
-  /* Hit /up to increment the counter and return the live backend count
-     (or the cached value if that is higher). Caches the result. */
+  /* Add one to a counter and return its live total (or the cached value
+     if that is higher). Caches every total the answer carries. */
   const apiHit = async (key) => {
     if (!LIVE_COUNTER) throw new Error('counter off');
-    const r = await fetch(`${API}/${NS}/${key}/up`, { cache: 'no-store' });
+    const r = await fetch(`${API}/hit/${key}`, { method: 'POST', cache: 'no-store' });
     if (!r.ok) throw new Error(r.status);
     const d = await r.json();
-    const safe = Math.max(parseInt(d.count) || 0, localGet(key));
-    safeSetItem(`ankommer_cnt_${key}`, safe);
-    return safe;
+    const counts = d.counts || { [key]: d.count };
+    for (const k of KEYS) {
+      const n = parseInt(counts[k]) || 0;
+      if (n > localGet(k)) safeSetItem(`ankommer_cnt_${k}`, n);
+    }
+    return bestKnown(key);
   };
 
   /* Show a cached count instantly if we have one, then the live API call
@@ -2563,6 +2564,8 @@ const StatsTracker = (() => {
     try {
       const count = await apiHit('visitors');
       animateTo(el, count);
+      // The same answer carries the Bjørn total.
+      showCached('stat-bjorn', 'bjorn-questions');
     } catch (_) {
       animateTo(el, bestKnown('visitors'));
     }
@@ -2580,12 +2583,11 @@ const StatsTracker = (() => {
   };
 
   const init = () => {
-    // Show the cached visitor count instantly while the live count loads.
-    // The Bjorn stat is a real static snapshot in the HTML; we do NOT
-    // overwrite it on load. It updates live only if a question is asked.
+    // Show the last known totals instantly while the live ones load.
     readSnapshot('stat-visitors', 'visitors');
     readSnapshot('stat-bjorn',    'bjorn-questions');
     showCached('stat-visitors',  'visitors');
+    showCached('stat-bjorn',     'bjorn-questions');
     // Then fire live updates
     trackVisitor();
     window.addEventListener('bjornMessageSent', trackBjornQuestion);
