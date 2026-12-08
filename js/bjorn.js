@@ -1378,9 +1378,13 @@ I'm currently in offline / fallback mode (no internet, the AI service is unreach
   /* ── OPEN / CLOSE ────────────────────────────────────── */
   let _focusTrap = null;
   let _escHandler = null;
+  let _closeTimer = null;
 
   const open = () => {
     const widget = document.getElementById('bjorn-widget');
+    clearTimeout(_closeTimer);
+    _closeTimer = null;
+    widget?.classList.remove('closing');
     // Already open (e.g. an "Ask Bjørn" button pressed mid-session): just make
     // sure it is visible and scrolled, without stacking a second ESC handler or
     // focus trap on top of the existing ones.
@@ -1390,6 +1394,7 @@ I'm currently in offline / fallback mode (no internet, the AI service is unreach
       if (m) m.scrollTop = m.scrollHeight;
       return;
     }
+    const trigger = document.activeElement;
     if (widget) widget.classList.remove('closed');
     isOpen = true;
     // Escape behaviour: when full screen, the first Escape shrinks back to the
@@ -1414,34 +1419,31 @@ I'm currently in offline / fallback mode (no internet, the AI service is unreach
     };
     document.addEventListener('keydown', _escHandler);
 
-    // On mobile: show backdrop + lock body scroll so page doesn't scroll behind panel
-    if (window.matchMedia('(max-width: 600px)').matches) {
-      document.getElementById('mobile-overlay')?.classList.add('visible');
-      document.body.style.overflow = 'hidden';
-    }
-
     // Reflect open state on toggle button for screen readers
     const toggleBtn = document.getElementById('bjorn-toggle');
     if (toggleBtn) toggleBtn.setAttribute('aria-expanded', 'true');
 
     // Focus trap on the panel — Escape closes, Tab cycles inside
     const panel = document.getElementById('bjorn-panel') || widget;
+    if (panel && window.Layer) {
+      window.Layer.open('bjorn', { el: panel, close, reopen: open });
+    }
     if (panel && window.FocusTrap) {
       _focusTrap = window.FocusTrap(panel, { onEscape: escapeOrShrink });
-      _focusTrap.activate(toggleBtn);
+      _focusTrap.activate(trigger);
       // Auto-focus the input so desktop users can type right away — but NOT on
       // touch / small screens. Focusing a text field there pops the soft keyboard
       // the instant the panel opens, which fires the Visual Viewport resize
       // handler below and reflows the panel + page: it reads as a jarring
       // "refresh" on open. On touch the keyboard should appear only when the user
       // taps the input. (Same reasoning the fullscreen-collapse path already uses.)
-      const _skipAutoFocus = window.matchMedia('(max-width: 600px)').matches
+      const _skipAutoFocus = window.isSheetLayout?.()
                           || window.matchMedia('(pointer: coarse)').matches;
-      if (!_skipAutoFocus) {
-        requestAnimationFrame(() => {
-          document.getElementById('bjorn-input')?.focus({ preventScroll: true });
-        });
-      }
+      requestAnimationFrame(() => {
+        // On touch the keyboard must not open by itself, so focus goes to the close button there.
+        const target = _skipAutoFocus ? document.getElementById('bjorn-close') : document.getElementById('bjorn-input');
+        target?.focus({ preventScroll: true });
+      });
     }
 
     const msgs = document.getElementById('bjorn-messages');
@@ -1478,7 +1480,8 @@ I'm currently in offline / fallback mode (no internet, the AI service is unreach
 
   const close = () => {
     const widget = document.getElementById('bjorn-widget');
-    if (!widget) return;
+    if (!widget || !isOpen) return;
+    isOpen = false;
     // Abort any in-flight request and free the UI so reopening is never stuck
     // behind a request the user already gave up on.
     _genId++;                     // discard any reply still in flight
@@ -1489,7 +1492,8 @@ I'm currently in offline / fallback mode (no internet, the AI service is unreach
     // can't leave the transform-pin disabled after the panel is hidden.
     clearTimeout(widget._fsAnimTimer);
     widget.classList.remove('fs-animating');
-    // Tear down focus trap and restore focus to the toggle button
+    window.Layer?.closed('bjorn');
+    // Tear down focus trap and restore focus to the opener
     _focusTrap?.deactivate();
     _focusTrap = null;
     // Remove document-scope ESC handler
@@ -1502,17 +1506,15 @@ I'm currently in offline / fallback mode (no internet, the AI service is unreach
     // Reset any keyboard-adjusted inline styles (Visual Viewport API)
     const panelEl = document.getElementById('bjorn-panel');
     if (panelEl) { panelEl.style.bottom = ''; panelEl.style.maxHeight = ''; panelEl.style.height = ''; }
-    // Remove mobile backdrop + scroll lock
-    document.getElementById('mobile-overlay')?.classList.remove('visible');
-    document.body.style.overflow = '';
+    widget.classList.remove('kb-open');
     // Animate panel out before hiding it
     widget.classList.add('closing');
-    setTimeout(() => {
+    _closeTimer = setTimeout(() => {
+      _closeTimer = null;
       widget.classList.remove('closing');
       widget.classList.remove('fullscreen');
       document.getElementById('bjorn-fullscreen')?.setAttribute('aria-pressed', 'false');
       widget.classList.add('closed');
-      isOpen = false;
     }, 200);
   };
 
@@ -1706,15 +1708,16 @@ I'm currently in offline / fallback mode (no internet, the AI service is unreach
         // Align with the rest of the mobile logic (600px / coarse pointer), not
         // 480px — large phones and landscape phones were being skipped, leaving
         // the composer under the keyboard.
-        const isMobile = window.matchMedia('(max-width: 600px)').matches
+        const isMobile = window.isSheetLayout?.()
                       || window.matchMedia('(pointer: coarse)').matches;
         if (!panel || !isMobile) return;
         const vv = window.visualViewport;
         // keyboardH > 0 when the soft keyboard is open (layout viewport minus visual)
-        const keyboardH = Math.max(0, window.innerHeight - vv.height);
+        const keyboardH = Math.max(0, window.innerHeight - vv.height - vv.offsetTop);
         const w = document.getElementById('bjorn-widget');
         const isFull = !!(w && w.classList.contains('fullscreen'));
         if (keyboardH > 50) {
+          w?.classList.add('kb-open');
           if (isFull) {
             // Full screen pins height to the whole viewport; drive it from the
             // visible area instead so the composer stays above the keyboard.
@@ -1723,11 +1726,11 @@ I'm currently in offline / fallback mode (no internet, the AI service is unreach
             panel.style.maxHeight = vv.height + 'px';
           } else {
             // Float panel above keyboard — add a small 8px gap
-            panel.style.bottom = (keyboardH + 8) + 'px';
-            // Limit panel height to the remaining visible area (minus ~56px for status bar)
-            panel.style.maxHeight = Math.max(200, vv.height - 56) + 'px';
+            panel.style.bottom = keyboardH + 'px';
+            panel.style.maxHeight = Math.max(200, vv.height - 8) + 'px';
           }
         } else {
+          w?.classList.remove('kb-open');
           // Keyboard dismissed — let CSS handle positioning
           panel.style.bottom = '';
           panel.style.maxHeight = '';

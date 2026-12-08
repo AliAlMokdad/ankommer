@@ -4,6 +4,11 @@
 ═══════════════════════════════════════════════════════ */
 
 /* ── GLOBAL LANG ───────────────────────────────────── */
+const MQ_SHELL = 'all';
+const MQ_DRAWER = 'all';
+window.isSheetLayout = () => window.matchMedia(MQ_SHELL).matches;
+window.isDrawerRail = () => window.matchMedia(MQ_DRAWER).matches;
+
 // Auto-detect from browser locale on first visit; fall back to English.
 // localStorage is wrapped in try/catch — Safari private mode and some
 // privacy-locked browsers throw `SecurityError` on any access, which
@@ -107,7 +112,7 @@ const AnkommerDownloadHelper = (() => {
 
   const isTouchDevice = () => {
     try {
-      return window.matchMedia('(pointer: coarse)').matches || window.matchMedia('(max-width: 600px)').matches;
+      return window.matchMedia('(pointer: coarse)').matches || window.isSheetLayout?.();
     } catch (_) {
       return navigator.maxTouchPoints > 0;
     }
@@ -479,17 +484,17 @@ const FocusTrap = (container, { onEscape } = {}) => {
   const FOCUSABLE = 'a[href], button:not([disabled]), input:not([disabled]), select:not([disabled]), textarea:not([disabled]), [tabindex]:not([tabindex="-1"])';
   let lastFocused = null;
   let keyHandler = null;
+  let focusHandler = null;
 
-  const getFocusable = () =>
-    [...container.querySelectorAll(FOCUSABLE)].filter(el =>
-      !el.hasAttribute('hidden') && el.offsetParent !== null
-    );
+  const isVisible = el => !el.closest('[hidden], .hidden') &&
+    (el.checkVisibility ? el.checkVisibility() : el.getClientRects().length > 0);
+  const getFocusable = () => [...container.querySelectorAll(FOCUSABLE)].filter(isVisible);
 
   return {
     activate: (triggerEl) => {
       lastFocused = triggerEl || document.activeElement;
       keyHandler = (e) => {
-        if (e.key === 'Escape' && onEscape) {
+        if (e.key === 'Escape' && onEscape && !e.defaultPrevented) {
           e.preventDefault();
           onEscape(e);
           return;
@@ -499,19 +504,33 @@ const FocusTrap = (container, { onEscape } = {}) => {
         if (!items.length) return;
         const first = items[0];
         const last  = items[items.length - 1];
-        if (e.shiftKey && document.activeElement === first) {
+        const outside = !container.contains(document.activeElement) || document.activeElement === container;
+        if (outside) {
+          e.preventDefault();
+          (e.shiftKey ? last : first).focus();
+        } else if (e.shiftKey && document.activeElement === first) {
           e.preventDefault(); last.focus();
         } else if (!e.shiftKey && document.activeElement === last) {
           e.preventDefault(); first.focus();
         }
       };
-      container.addEventListener('keydown', keyHandler);
+      focusHandler = e => {
+        if (!container.contains(e.target) && !e.target.closest('#toast-container')) {
+          getFocusable()[0]?.focus({ preventScroll: true });
+        }
+      };
+      document.addEventListener('keydown', keyHandler, true);
+      document.addEventListener('focusin', focusHandler, true);
     },
     deactivate: () => {
-      if (keyHandler) container.removeEventListener('keydown', keyHandler);
+      if (keyHandler) document.removeEventListener('keydown', keyHandler, true);
+      if (focusHandler) document.removeEventListener('focusin', focusHandler, true);
       keyHandler = null;
+      focusHandler = null;
       // Restore focus to whatever opened us
-      try { lastFocused?.focus({ preventScroll: true }); } catch (_) {}
+      try {
+        if (lastFocused?.isConnected && !lastFocused.closest('[inert]')) lastFocused.focus({ preventScroll: true });
+      } catch (_) {}
       lastFocused = null;
     }
   };
@@ -519,6 +538,171 @@ const FocusTrap = (container, { onEscape } = {}) => {
 
 // Expose so bjorn.js (separate file) can use it
 window.FocusTrap = FocusTrap;
+
+const ScrollLock = (() => {
+  const owners = new Set();
+  let y = 0;
+  const clearStyles = () => {
+    document.body.style.position = '';
+    document.body.style.top = '';
+    document.body.style.insetInline = '';
+    document.body.style.width = '';
+  };
+  return {
+    lock: owner => {
+      if (owners.has(owner)) return;
+      if (!owners.size) {
+        y = window.scrollY || document.documentElement.scrollTop || 0;
+        document.body.style.position = 'fixed';
+        document.body.style.top = `${-y}px`;
+        document.body.style.insetInline = '0';
+        document.body.style.width = '100%';
+      }
+      owners.add(owner);
+    },
+    unlock: owner => {
+      owners.delete(owner);
+      if (!owners.size) {
+        clearStyles();
+        window.scrollTo({ top: y, behavior: 'instant' });
+      }
+    },
+    clear: ({ restore = false } = {}) => {
+      owners.clear();
+      clearStyles();
+      if (restore) window.scrollTo({ top: y, behavior: 'instant' });
+    }
+  };
+})();
+window.ScrollLock = ScrollLock;
+
+const Isolate = (() => {
+  const changed = [];
+  const skip = el => el.matches('script, style, #mobile-overlay, #toast-container, #loader');
+  const off = () => {
+    changed.splice(0).reverse().forEach(item => {
+      if ('inert' in item.el) item.el.inert = item.inert;
+      if (item.aria === null) item.el.removeAttribute('aria-hidden');
+      else item.el.setAttribute('aria-hidden', item.aria);
+    });
+  };
+  return {
+    on: el => {
+      off();
+      let node = el;
+      while (node && node !== document.body) {
+        const parent = node.parentElement;
+        if (!parent) break;
+        [...parent.children].forEach(sibling => {
+          if (sibling === node || skip(sibling) || sibling.inert || sibling.getAttribute('aria-hidden') === 'true') return;
+          const item = { el: sibling, inert: !!sibling.inert, aria: sibling.getAttribute('aria-hidden') };
+          if ('inert' in sibling) sibling.inert = true;
+          else sibling.setAttribute('aria-hidden', 'true');
+          changed.push(item);
+        });
+        node = parent;
+      }
+    },
+    off
+  };
+})();
+window.Isolate = Isolate;
+
+const Layer = (() => {
+  const registrations = new Map();
+  let current = null;
+  let backPending = false;
+  let afterBack = [];
+  let closeSeq = 0;
+  // A reload keeps history state; a mark left from before it would point at a sheet that is not open.
+  if (history.state && (history.state.ankLayer || history.state.ankClosed)) {
+    const fresh = { ...history.state };
+    delete fresh.ankLayer;
+    delete fresh.ankClosed;
+    history.replaceState(fresh, '', location.href);
+  }
+  const setExpanded = (name, value) => {
+    document.querySelectorAll(`[data-open="${name}"]`).forEach(el => el.setAttribute('aria-expanded', value ? 'true' : 'false'));
+  };
+  // A sheet closed by its own controls (not by Back) still owns the history entry it pushed.
+  // Mark that entry as spent, then step back off it once the current task is done, so Back
+  // never lands on an entry that changes nothing. Anything that navigates in the same task
+  // (opening a chapter, opening another sheet) reuses the spent entry instead.
+  const clearHistoryMark = name => {
+    if (history.state?.ankLayer !== name) return;
+    const state = { ...(history.state || {}) };
+    delete state.ankLayer;
+    const token = ++closeSeq;
+    state.ankClosed = token;
+    history.replaceState(state, '', location.href);
+    setTimeout(() => {
+      if (history.state?.ankClosed !== token || current) return;
+      if (window.__chapterOpening && window.__chapterOpening === _chapterNavigation) return;
+      backPending = true;
+      setTimeout(() => { if (backPending) { backPending = false; afterBack.splice(0).forEach(run => run()); } }, 3000);
+      history.back();
+    }, 0);
+  };
+  const markOpen = name => {
+    if (history.state?.ankLayer === name) return;
+    const state = { ...(history.state || {}), ankLayer: name };
+    if (state.ankClosed) {
+      delete state.ankClosed;
+      history.replaceState(state, '', location.href);
+    } else {
+      history.pushState(state, '', location.href);
+    }
+  };
+  const open = (name, { el, close, reopen, scrim = true } = {}) => {
+    if (current?.name === name) return;
+    window.closeLangMenu?.();
+    if (current) current.close?.();
+    registrations.set(name, { el, close, reopen, scrim });
+    if (backPending) afterBack.push(() => { if (current?.name === name) markOpen(name); });
+    else markOpen(name);
+    current = { name, el, close, scrim };
+    ScrollLock.lock(name);
+    Isolate.on(el);
+    if (scrim) document.getElementById('mobile-overlay')?.classList.add('visible');
+    document.body.dataset.layer = name;
+    setExpanded(name, true);
+  };
+  const closed = name => {
+    if (current?.name !== name) return;
+    const hadScrim = current.scrim;
+    current = null;
+    Isolate.off();
+    ScrollLock.unlock(name);
+    if (hadScrim) document.getElementById('mobile-overlay')?.classList.remove('visible');
+    if (document.body.dataset.layer === name) delete document.body.dataset.layer;
+    setExpanded(name, false);
+    clearHistoryMark(name);
+  };
+  const reset = () => {
+    if (current) current.close?.();
+    Isolate.off();
+    ScrollLock.clear({ restore: false });
+    document.getElementById('mobile-overlay')?.classList.remove('visible');
+    delete document.body.dataset.layer;
+    document.querySelectorAll('[data-open][aria-expanded="true"]').forEach(el => el.setAttribute('aria-expanded', 'false'));
+  };
+  const closeTop = () => current?.close?.();
+  window.addEventListener('popstate', event => {
+    if (backPending) {
+      backPending = false;
+      afterBack.splice(0).forEach(run => run());
+      return;
+    }
+    const nextName = event.state?.ankLayer;
+    if (current) {
+      if (current.name !== nextName) current.close?.();
+    } else if (nextName) {
+      registrations.get(nextName)?.reopen?.();
+    }
+  });
+  return { open, closed, reset, closeTop };
+})();
+window.Layer = Layer;
 
 /* ── XP RANKS ──────────────────────────────────────── */
 /* `label` was originally Danish-only and shown to users in every locale.
@@ -644,11 +828,7 @@ const i18n = {
     // pill click handler (e.g. URL ?lang=, deep link, programmatic).
     const sel = document.querySelector('.lang-selector');
     if (sel?.classList.contains('open')) {
-      sel.classList.remove('open');
-      document.getElementById('mobile-overlay')?.classList.remove('visible');
-      if (window.matchMedia('(max-width: 600px)').matches) {
-        document.body.style.overflow = '';
-      }
+      window.closeLangMenu?.();
     }
 
     document.querySelectorAll('.lang-btn').forEach(b => {
@@ -890,8 +1070,10 @@ const XPSystem = {
     const navPct    = document.getElementById('nav-progress-pct');
     const navFill   = document.getElementById('nav-progress-fill');
     const xpMotivate = document.getElementById('xp-motivate');
+    const footerXp  = document.getElementById('footer-xp');
 
     if (xpDisplay) xpDisplay.textContent = AppState.xp;
+    if (footerXp) footerXp.innerHTML = `<span class="num">${AppState.xp}</span> ${i18n.t('xp_label')}`;
 
     const rank = XPSystem.getRank();
     const rankLabel = xpRankLabel(rank);
@@ -961,17 +1143,14 @@ const Wizard = {
 
   _escHandler: null,
   _advanceTimer: null,
+  _focusFrame: null,
 
   open: () => {
     const overlay = document.getElementById('wizard-overlay');
-    if (!overlay) return;
+    if (!overlay || !overlay.classList.contains('hidden')) return;
     const trigger = document.activeElement;
     overlay.classList.remove('hidden');
-    // Lock body scroll on phones so iOS rubber-band can't scroll the page
-    // behind the opaque overlay (matches rail / Bjørn / search behaviour).
-    if (window.matchMedia('(max-width: 600px)').matches) {
-      document.body.style.overflow = 'hidden';
-    }
+    Layer.open('wizard', { el: overlay, close: Wizard.close, reopen: Wizard.open });
     wizardState = { step: 0, answers: {}, direction: 'forward' };
     // Reset progress wrap visibility
     const pw = document.getElementById('wiz-progress-wrap');
@@ -995,7 +1174,8 @@ const Wizard = {
     };
     document.addEventListener('keydown', Wizard._escHandler);
     // Defer initial focus to first focusable element so screen readers announce it
-    requestAnimationFrame(() => {
+    Wizard._focusFrame = requestAnimationFrame(() => {
+      Wizard._focusFrame = null;
       const first = overlay.querySelector('button:not([disabled]), [tabindex]:not([tabindex="-1"])');
       first?.focus({ preventScroll: true });
     });
@@ -1006,6 +1186,9 @@ const Wizard = {
     if (!overlay) return;
     clearTimeout(Wizard._advanceTimer);
     Wizard._advanceTimer = null;
+    if (Wizard._focusFrame !== null) cancelAnimationFrame(Wizard._focusFrame);
+    Wizard._focusFrame = null;
+    Layer.closed('wizard');
     // Tear down focus trap and restore focus to opener
     Wizard._focusTrap?.deactivate();
     Wizard._focusTrap = null;
@@ -1014,14 +1197,8 @@ const Wizard = {
       document.removeEventListener('keydown', Wizard._escHandler);
       Wizard._escHandler = null;
     }
-    // Release body scroll lock (safe to clear unconditionally)
-    document.body.style.overflow = '';
-    // Animate out before hiding
-    overlay.classList.add('closing');
-    setTimeout(() => {
-      overlay.classList.remove('closing');
-      overlay.classList.add('hidden');
-    }, 250);
+    overlay.classList.remove('closing');
+    overlay.classList.add('hidden');
   },
 
   updateProgress: (stepIndex) => {
@@ -1280,8 +1457,7 @@ const Wizard = {
 
     document.getElementById('wiz-start')?.addEventListener('click', () => {
       Wizard.close();
-      showAppLayout();
-      openChapter(a.timing === 'pre_arrival' ? 0 : 1);
+      goWeek1();
     });
     document.getElementById('wiz-bjorn')?.addEventListener('click', () => {
       Wizard.close();
@@ -1433,10 +1609,7 @@ const buildRailNav = () => {
   // Top of the rail: a "Home" entry so users always have a clear path
   // back to the landing page (especially important on phones where the
   // logo is small and the chapter view fills the screen).
-  const homeLabel = {
-    en:'Home', fr:'Accueil', ar:'الرئيسية', es:'Inicio', da:'Hjem',
-    de:'Startseite', uk:'Головна', pl:'Strona główna', ur:'ہوم', fa:'خانه'
-  }[lang] || 'Home';
+  const homeLabel = homeLabelForLang(lang);
   const homeBtn = `<button class="rail-item rail-home"
     onclick="goHome()"
     aria-label="${homeLabel}">
@@ -1468,6 +1641,11 @@ const buildRailNav = () => {
 
   nav.innerHTML = homeBtn + chapterButtons;
 };
+
+const homeLabelForLang = lang => ({
+  en:'Home', fr:'Accueil', ar:'الرئيسية', es:'Inicio', da:'Hjem',
+  de:'Startseite', uk:'Головна', pl:'Strona główna', ur:'ہوم', fa:'خانه'
+}[lang] || 'Home');
 
 /* End-of-chapter navigator: lets users move to the previous / next
    chapter or jump to any chapter. Especially important on phones, where
@@ -1683,7 +1861,7 @@ const renderChapter = (index) => {
   if (main) {
     main.innerHTML = html;
     main.scrollTop = 0;
-    window.scrollTo({ top: document.getElementById('app-layout')?.offsetTop || 0, behavior: 'instant' });
+    window.scrollTo({ top: 0, behavior: scrollMode() });
   }
 
   // Update page title & meta description for SEO / browser tab. Title
@@ -1736,6 +1914,7 @@ const _loadFullChapters = () => {
 };
 
 const _finishOpenChapter = (index) => {
+  Layer.reset();
   showAppLayout();
   renderChapter(index);
   // Use pushState so each chapter open creates a real browser-history
@@ -1746,25 +1925,26 @@ const _finishOpenChapter = (index) => {
   const wantHash = '#chapter-' + index;
   if (location.hash !== wantHash) {
     if (history.pushState) {
-      history.pushState({ chapter: index }, '', wantHash);
+      // A sheet that was just closed to open this chapter leaves a spent entry: reuse it.
+      if (history.state?.ankClosed) history.replaceState({ chapter: index }, '', wantHash);
+      else history.pushState({ chapter: index }, '', wantHash);
     } else {
       location.hash = wantHash;
     }
   }
   window._currentChapterIdx = index;
+  window.__chapterOpening = 0;
   document.getElementById('chapter-rail')?.classList.remove('open');
   const hb = document.getElementById('hamburger');
   if (hb) {
     hb.classList.remove('open');
     hb.setAttribute('aria-expanded', 'false');
   }
-  // Clear shared mobile backdrop + scroll lock
-  document.getElementById('mobile-overlay')?.classList.remove('visible');
-  document.body.style.overflow = '';
 };
 
 window.openChapter = (index) => {
   const navigation = ++_chapterNavigation;
+  window.__chapterOpening = navigation;
   const ch = (window.CHAPTERS || [])[index];
   // If sections have no content yet (meta-only), lazy-load the full file first
   const needsLoad = ch && ch.sections && ch.sections.length > 0 && !ch.sections[0].content;
@@ -2031,8 +2211,15 @@ const updateDailyFeed = () => {
   const phraseSub = document.getElementById('daily-phrase-sub');
   const factVal   = document.getElementById('daily-fact-val');
 
-  if (phraseVal) phraseVal.textContent = `"${phrase.danish}" — ${phrase.meaning}`;
-  if (phraseSub) phraseSub.textContent = `Pronunciation: ${phrase.phonetic} · ${phrase.context}`;
+  if (phraseVal) {
+    phraseVal.textContent = phrase.danish;
+    phraseVal.setAttribute('lang', 'da');
+  }
+  if (phraseSub) phraseSub.textContent = phrase.meaning;
+  const dateVal = document.getElementById('daily-date');
+  if (dateVal) dateVal.textContent = new Intl.DateTimeFormat(window.currentLang || 'en', {
+    weekday: 'long', day: 'numeric', month: 'long', timeZone: 'Europe/Copenhagen'
+  }).format(new Date());
   if (factVal)   factVal.textContent = fact;
 
   // Daylight (approximate for Copenhagen)
@@ -2083,6 +2270,7 @@ const showAppLayout = () => {
    restores the hero, clears #chapter-N from the URL, and brings the
    user fully back to the landing page. */
 window.scrollToTop = () => {
+  Layer.reset();
   ++_chapterNavigation;
   // Tear down chapter view if open
   const app  = document.getElementById('app-layout');
@@ -2110,16 +2298,8 @@ window.scrollToTop = () => {
     hb.classList.remove('open');
     hb.setAttribute('aria-expanded', 'false');
   }
-  // Close Bjørn too — otherwise the chat panel stays open while the
-  // page scroll-lock is reset two lines below, letting the user scroll
-  // behind a still-floating panel.
-  if (typeof Bjorn !== 'undefined' && !document.getElementById('bjorn-widget')?.classList.contains('closed')) {
-    Bjorn.close();
-  }
   // Close lang dropdown too
-  document.querySelector('.lang-selector')?.classList.remove('open');
-  document.getElementById('mobile-overlay')?.classList.remove('visible');
-  document.body.style.overflow = '';
+  window.closeLangMenu?.();
   // Scroll to top
   window.scrollTo({ top: 0, behavior: scrollMode() });
 };
@@ -2308,6 +2488,20 @@ const initNavEdge = () => {
   }, { passive: true });
 };
 
+const initVisualViewport = () => {
+  const viewport = window.visualViewport;
+  if (!viewport) return;
+  const sync = () => {
+    const height = viewport.height || window.innerHeight;
+    const keyboard = Math.max(0, window.innerHeight - viewport.height - viewport.offsetTop);
+    document.documentElement.style.setProperty('--visual-viewport-height', `${height}px`);
+    document.documentElement.style.setProperty('--keyboard-inset', `${keyboard}px`);
+  };
+  sync();
+  viewport.addEventListener('resize', sync);
+  viewport.addEventListener('scroll', sync);
+};
+
 document.addEventListener('DOMContentLoaded', () => {
   const skip = document.querySelector('.skip-to-content');
   if (!skip) return;
@@ -2375,28 +2569,20 @@ const renderChaptersPreview = () => {
       ? `${String(readTimeRaw).replace(/\s*min\s*$/i, '').trim()} ${t_('minUnit', lang)}`
       : '';
     const num      = String(ch.id + 1).padStart(2, '0');
-    return `<button
+    return `<li><button
       class="ch-preview-card"
       onclick="openChapter(${ch.id})"
       style="--ch-color: ${ch.color || 'var(--nordic-blue)'}"
     >
-      <div class="ch-preview-icon" aria-hidden="true">${ch.icon}</div>
-      <div class="ch-preview-num">${i18n.t('chapter_label')} ${num}</div>
-      <div class="ch-preview-title">${title}</div>
-      <div class="ch-preview-sub">${subtitle}</div>
-      ${readTime ? `<div class="ch-preview-time">${readTime}</div>` : ''}
-    </button>`;
+      <span class="ch-preview-icon" aria-hidden="true">${ch.icon}</span>
+      <span class="ch-preview-num num" aria-hidden="true">${num}</span>
+      <span class="vh">${i18n.t('chapter_label')} ${ch.id + 1}</span>
+      <span class="ch-preview-title">${title}</span>
+      <span class="ch-preview-sub">${subtitle}</span>
+      ${readTime ? `<span class="ch-preview-time">${readTime}</span>` : ''}
+    </button></li>`;
   }).join('');
-
-  // Bjørn on Telegram: a compact QR tile that matches the chapter-card grid. On a laptop it shows the
-  // QR (scan with your phone to get Bjørn in Telegram); on touch/mobile it swaps to a tap-to-open
-  // button, since you cannot scan your own screen. Visible text supplies the localized link name.
-  const tgUrl = 'https://t.me/AskAnkommerBot';
-  grid.innerHTML += `<a class="ch-preview-card ch-qr-card" href="${tgUrl}" target="_blank" rel="noopener">
-      <span class="ch-qr-chip"><img class="ch-qr-img" src="/bjorn-telegram-qr.svg" alt="" width="150" height="150" loading="lazy" decoding="async"></span>
-      <span class="ch-qr-tap">✈️ ${i18n.t('tg_qr_open')}</span>
-      <span class="ch-qr-label">${i18n.t('tg_qr_label')}</span>
-    </a>`;
+  grid.style.setProperty('--rows', Math.ceil(chapData.length / 2));
 };
 window.renderChaptersPreview = renderChaptersPreview;
 
@@ -2561,7 +2747,8 @@ const initHeroFit = () => {
   const content = hero?.querySelector('.hero-content');
   const stats = hero?.querySelector('.hero-stats');
   const spire = hero?.querySelector('.sky-spire');
-  if (!content || !stats || !spire) return;
+  // The hero now sticks behind the page and the counters sit in its text column, so nothing needs fitting.
+  if (document.getElementById('tabbar') || !stats?.offsetParent || !content || !spire) return;
   const fit = () => {
     if (document.body.classList.contains('app-active')) return;
     hero.classList.remove('hero-crowded');
@@ -2610,101 +2797,45 @@ const initHeroFit = () => {
 const initMobileSidebar = () => {
   const hamburger = document.getElementById('hamburger');
   const rail = document.getElementById('chapter-rail');
+  let railTrap = null;
+  let railReturn = null;
 
-  // Expose a direct rail toggle that doesn't depend on the hamburger being
-  // visible — used by "📚 Browse all 16 chapters" on home and "Pick another
-  // chapter" inside chapters. The hamburger is display:none above 768px,
-  // so .click()-ing it silently fails on tablets.
+  const closeRail = () => {
+    if (!rail) return;
+    rail.classList.remove('open');
+    rail.removeAttribute('role');
+    rail.removeAttribute('aria-modal');
+    rail.removeAttribute('aria-labelledby');
+    hamburger?.classList.remove('open');
+    hamburger?.setAttribute('aria-expanded', 'false');
+    Layer.closed('rail');
+    const returnTo = railReturn || hamburger;
+    railTrap?.deactivate();
+    railTrap = null;
+    railReturn = null;
+    if (returnTo?.isConnected && document.activeElement !== returnTo) returnTo.focus({ preventScroll: true });
+  };
+  window.closeChapterRail = closeRail;
+
   window.openChapterRail = () => {
-    // First, dismiss any other open mobile modal that shares the overlay
-    // so we never end up with two stacked panels.
-    const langSel = document.querySelector('.lang-selector');
-    if (langSel?.classList.contains('open')) {
-      langSel.classList.remove('open');
-    }
-    rail?.classList.add('open');
+    if (!rail || rail.classList.contains('open')) return;
+    railReturn = document.activeElement;
+    window.closeLangMenu?.();
+    rail.classList.add('open');
+    rail.setAttribute('role', 'dialog');
+    rail.setAttribute('aria-modal', 'true');
+    rail.setAttribute('aria-labelledby', 'rail-header');
     hamburger?.classList.add('open');
     hamburger?.setAttribute('aria-expanded', 'true');
-    if (window.matchMedia('(max-width: 768px)').matches) {
-      document.getElementById('mobile-overlay')?.classList.add('visible');
-      document.body.style.overflow = 'hidden';
-      rail?.querySelector('button, a[href]')?.focus({ preventScroll: true });
-      // Scroll the active chapter into view inside the rail. With 16
-      // chapters at ~46px each the rail content exceeds the iPhone SE
-      // viewport, so a user reading chapter 13+ would land at
-      // scrollTop=0 and not see where they are.
-      requestAnimationFrame(() => {
-        rail?.querySelector('.rail-item.active')?.scrollIntoView({ block: 'center' });
-      });
-    } else {
-      // On desktop (>=1024px) the rail is already visible as a sidebar,
-      // so adding `.open` is a no-op visually. Scroll the rail into view
-      // and pulse-highlight the rail header so the user sees WHERE the
-      // chapter list lives — otherwise "Pick another chapter" feels
-      // broken (audit: Maria reported it "scrolled to top instead of
-      // opening a picker"). The pulse class is removed automatically.
-      rail?.scrollIntoView({ behavior: scrollMode(), block: 'start' });
-      rail?.classList.add('pulse-attn');
-      setTimeout(() => rail?.classList.remove('pulse-attn'), 1400);
-    }
+    Layer.open('rail', { el: rail, close: closeRail, reopen: window.openChapterRail });
+    railTrap = FocusTrap(rail, { onEscape: closeRail });
+    railTrap.activate(railReturn);
+    requestAnimationFrame(() => {
+      rail?.querySelector('.rail-item.active, .rail-item')?.focus({ preventScroll: true });
+      rail?.querySelector('.rail-item.active')?.scrollIntoView({ behavior: scrollMode(), block: 'center' });
+    });
   };
-
-  hamburger?.addEventListener('click', () => {
-    const opened = hamburger.classList.toggle('open');
-    rail?.classList.toggle('open', opened);
-    hamburger.setAttribute('aria-expanded', opened ? 'true' : 'false');
-    // Sync the shared mobile backdrop on small screens
-    if (window.matchMedia('(max-width: 768px)').matches) {
-      document.getElementById('mobile-overlay')?.classList.toggle('visible', opened);
-      document.body.style.overflow = opened ? 'hidden' : '';
-    }
-  });
-
-  const isShown = (el) => (el.checkVisibility ? el.checkVisibility()
-    : !!(el.offsetWidth || el.offsetHeight || el.getClientRects().length));
-  const focusRail = () => {
-    if (window.matchMedia('(max-width: 768px)').matches) {
-      rail?.querySelector('button, a[href]')?.focus({ preventScroll: true });
-    }
-  };
-  hamburger?.addEventListener('click', () => {
-    if (rail?.classList.contains('open')) focusRail();
-  });
-  document.addEventListener('keydown', (e) => {
-    if (!rail?.classList.contains('open') || !window.matchMedia('(max-width: 768px)').matches) return;
-    if ([...document.querySelectorAll('[role="dialog"], [aria-modal="true"]')].some(isShown)) return;
-    if (e.key === 'Escape') {
-      e.preventDefault();
-      rail.classList.remove('open');
-      hamburger?.classList.remove('open');
-      hamburger?.setAttribute('aria-expanded', 'false');
-      document.getElementById('mobile-overlay')?.classList.remove('visible');
-      document.body.style.overflow = '';
-      hamburger?.focus({ preventScroll: true });
-    } else if (e.key === 'Tab') {
-      const items = [...rail.querySelectorAll('button:not([disabled]), a[href], [tabindex="0"]')].filter(isShown);
-      const first = items[0], last = items[items.length - 1];
-      if (!rail.contains(document.activeElement) || (!e.shiftKey && document.activeElement === last)) {
-        e.preventDefault(); first?.focus();
-      } else if (e.shiftKey && document.activeElement === first) {
-        e.preventDefault(); last?.focus();
-      }
-    }
-  });
-
-  // Close on outside click
-  document.addEventListener('click', (e) => {
-    if (rail?.classList.contains('open') &&
-        !rail.contains(e.target) &&
-        !hamburger?.contains(e.target) &&
-        !e.target.closest('#mobile-overlay')) {
-      rail.classList.remove('open');
-      hamburger?.classList.remove('open');
-      hamburger?.setAttribute('aria-expanded', 'false');
-      document.getElementById('mobile-overlay')?.classList.remove('visible');
-      document.body.style.overflow = '';
-    }
-  });
+  hamburger?.addEventListener('click', () => rail?.classList.contains('open') ? closeRail() : window.openChapterRail());
 };
 
 /* ══════════════════════════════════════════════════════
@@ -2716,114 +2847,82 @@ const hideLoader = () => { document.getElementById('loader')?.classList.add('don
    LANGUAGE BUTTONS
 ══════════════════════════════════════════════════════ */
 const initLangButtons = () => {
-  // Sync active class on initial page load — handles ?lang= URL param and
-  // localStorage-saved language (HTML has class="active" hardcoded on EN button)
-  const lang = window.currentLang || 'en';
-  document.querySelectorAll('.lang-btn').forEach(b => {
-    const active = b.dataset.lang === lang;
-    b.classList.toggle('active', active);
-    b.setAttribute('aria-checked', active ? 'true' : 'false');
-  });
-
-  // Tag the .lang-selector with the current code so the mobile dropdown
-  // (CSS ::before content: attr(data-current-lang)) shows e.g. "EN" / "AR"
   const syncCurrentLang = () => {
     const selector = document.querySelector('.lang-selector');
     if (selector) selector.dataset.currentLang = (window.currentLang || 'en').toUpperCase();
+    document.querySelectorAll('.lang-btn').forEach(button => {
+      const active = button.dataset.lang === (window.currentLang || 'en');
+      button.classList.toggle('active', active);
+      button.setAttribute('aria-checked', active ? 'true' : 'false');
+      button.tabIndex = selector?.classList.contains('open') && active ? 0 : -1;
+    });
   };
   syncCurrentLang();
-  // Re-sync after every language switch
   window.addEventListener('langChange', syncCurrentLang);
 
-  // Tap the EN pill to expand/collapse the lang dropdown — works on
-  // every viewport size now (was previously phone-only). On phones the
-  // dropdown anchors to the viewport corner and dims the page with the
-  // shared mobile-overlay; on desktop/tablet it floats below the pill
-  // without a backdrop (closing on outside-click is enough).
   const selector = document.querySelector('.lang-selector');
-  const _overlay  = () => document.getElementById('mobile-overlay');
-  const _isPhone  = () => window.matchMedia('(max-width: 600px)').matches;
   const _closeLang = () => {
     selector?.classList.remove('open');
     selector?.setAttribute('aria-expanded', 'false');
-    _overlay()?.classList.remove('visible');
-    // Always release the body lock — even if it wasn't us who set it,
-    // the close path is the safe place to clear it.
-    if (_isPhone()) document.body.style.overflow = '';
+    document.querySelectorAll('.lang-btn').forEach(button => { button.tabIndex = -1; });
   };
   const _toggleLang = () => {
     const opening = !selector.classList.contains('open');
     selector.classList.toggle('open', opening);
     selector.setAttribute('aria-expanded', opening ? 'true' : 'false');
-    if (_isPhone()) {
-      _overlay()?.classList.toggle('visible', opening);
-      document.body.style.overflow = opening ? 'hidden' : '';
-    }
-    // When opening via keyboard, move focus into the menu so arrow/tab navigation works.
     if (opening) {
-      const firstBtn = selector.querySelector('.lang-btn');
-      // Defer focus a tick so the dropdown is rendered/visible first.
-      setTimeout(() => firstBtn?.focus(), 0);
-    }
+      syncCurrentLang();
+      requestAnimationFrame(() => selector.querySelector('.lang-btn[aria-checked="true"]')?.focus({ preventScroll: true }));
+    } else document.querySelectorAll('.lang-btn').forEach(button => { button.tabIndex = -1; });
   };
+  window.closeLangMenu = _closeLang;
   if (selector) {
     selector.addEventListener('click', (e) => {
-      // Toggle when click lands on the selector itself or its ::before
-      // pill (not a lang-btn inside the dropdown menu).
-      if (!e.target.closest('.lang-btn')) _toggleLang();
+      if (e.target.closest('.lang-btn')) {
+        i18n.setLang(e.target.closest('.lang-btn').dataset.lang);
+        _closeLang();
+      } else _toggleLang();
     });
-    // Keyboard support: Enter/Space on the pill opens/closes the dropdown.
-    // Without this, Tab can reach the pill but it has no way to expand.
     selector.addEventListener('keydown', (e) => {
-      if (e.target !== selector) return; // ignore when focus is on inner lang-btns
-      if (e.key === 'Enter' || e.key === ' ' || e.key === 'Spacebar') {
+      if (e.target === selector && ['Enter', ' ', 'Spacebar'].includes(e.key)) {
         e.preventDefault();
         _toggleLang();
+        return;
       }
+      const buttons = [...selector.querySelectorAll('.lang-btn')];
+      const current = e.target.closest('.lang-btn');
+      if (!current || !selector.classList.contains('open')) return;
+      let next = buttons.indexOf(current);
+      if (e.key === 'ArrowDown') next = (next + 1) % buttons.length;
+      else if (e.key === 'ArrowUp') next = (next - 1 + buttons.length) % buttons.length;
+      else if (e.key === 'Home') next = 0;
+      else if (e.key === 'End') next = buttons.length - 1;
+      else if (e.key === 'Escape') {
+        e.preventDefault();
+        _closeLang();
+        selector.focus({ preventScroll: true });
+        return;
+      } else if (e.key === 'Tab') {
+        _closeLang();
+        return;
+      } else return;
+      e.preventDefault();
+      buttons.forEach(button => { button.tabIndex = -1; });
+      buttons[next].tabIndex = 0;
+      buttons[next].focus({ preventScroll: true });
     });
-    // Close after picking a language. Use closest() so this also fires
-    // when the user's tap lands on the inner <span>EN</span> or the flag
-    // emoji text node — exact-class match would miss those targets and
-    // leave the dropdown + backdrop visually stuck after the language
-    // had already switched.
-    selector.addEventListener('click', (e) => {
-      if (e.target.closest('.lang-btn')) _closeLang();
-    });
-    // Close when clicking outside (only if lang is currently open — don't fight Bjørn's overlay)
     document.addEventListener('click', (e) => {
       if (selector.classList.contains('open') && !selector.contains(e.target) && !e.target.closest('#mobile-overlay')) {
         _closeLang();
       }
     });
-    // Close on Escape key for keyboard users
     document.addEventListener('keydown', (e) => {
-      if (e.key === 'Escape' && selector.classList.contains('open')) _closeLang();
+      if (e.key === 'Escape' && selector.classList.contains('open') && !selector.contains(e.target)) _closeLang();
     });
   }
 
-  // Shared overlay: tap backdrop to close whatever is open
-  const overlayEl = document.getElementById('mobile-overlay');
-  if (overlayEl) {
-    overlayEl.addEventListener('click', () => {
-      _closeLang();
-      // Close Bjørn (the IIFE exposes itself as the global `Bjorn`)
-      if (typeof Bjorn !== 'undefined' && Bjorn.close) Bjorn.close();
-      // Close hamburger / chapter rail if open
-      const rail = document.getElementById('chapter-rail');
-      const hb   = document.getElementById('hamburger');
-      if (rail?.classList.contains('open')) {
-        rail.classList.remove('open');
-        hb?.classList.remove('open');
-        hb?.setAttribute('aria-expanded', 'false');
-      }
-      overlayEl.classList.remove('visible');
-      document.body.style.overflow = '';
-    });
-  }
+  document.getElementById('mobile-overlay')?.addEventListener('click', () => Layer.closeTop());
 
-  document.querySelectorAll('.lang-btn').forEach(btn => {
-    btn.addEventListener('click', () => i18n.setLang(btn.dataset.lang));
-  });
 };
 
 /* ══════════════════════════════════════════════════════
@@ -2838,12 +2937,16 @@ const initBeginBtn = () => {
   if (!btn) return;
 
   if (AppState.wizardDone) {
+    btn.removeAttribute('data-open');
+    btn.removeAttribute('aria-haspopup');
+    btn.removeAttribute('aria-controls');
     btn.textContent = t_('continueJourney', window.currentLang || 'en');
-    btn.addEventListener('click', () => {
-      showAppLayout();
-      openChapter(1);
-    });
+    btn.addEventListener('click', () => goWeek1());
   } else {
+    btn.dataset.open = 'wizard';
+    btn.setAttribute('aria-haspopup', 'dialog');
+    btn.setAttribute('aria-controls', 'wizard-overlay');
+    btn.setAttribute('aria-expanded', 'false');
     btn.addEventListener('click', () => Wizard.open());
   }
 };
@@ -2867,6 +2970,8 @@ const initWizardClose = () => {
 const Search = (() => {
   let searchIndex = [];
   let selectedIdx = -1;
+  let pointerAt = '';
+  let hoverArmed = false;
 
   const buildIndex = () => {
     searchIndex = [];
@@ -2951,6 +3056,7 @@ const Search = (() => {
     if (!el) return;
     const cbInput = document.getElementById('search-input');
     selectedIdx = -1;
+    hoverArmed = false;
     // Combobox: a fresh render rebuilds the option list, so clear any
     // previously-tracked active descendant. Arrow keys re-establish it.
     if (cbInput) cbInput.removeAttribute('aria-activedescendant');
@@ -2993,7 +3099,9 @@ const Search = (() => {
       item.addEventListener('click', () => {
         activateResult(item);
       });
-      item.addEventListener('mouseenter', () => {
+      // Results that appear under a resting pointer must not take the keyboard selection: only a real move does.
+      item.addEventListener('mousemove', () => {
+        if (!hoverArmed || selectedIdx === parseInt(item.dataset.idx)) return;
         el.querySelectorAll('.search-result-item').forEach(i => { i.classList.remove('active'); i.setAttribute('aria-selected', 'false'); });
         item.classList.add('active');
         item.setAttribute('aria-selected', 'true');
@@ -3019,20 +3127,15 @@ const Search = (() => {
   };
 
   let focusTrap = null;
+  let focusFrames = [];
+  let focusTimer = null;
 
   const open = () => {
     const overlay = document.getElementById('search-overlay');
     const input   = document.getElementById('search-input');
     if (!overlay || !overlay.classList.contains('hidden')) return;
-    // Search takes over from the mobile rail before installing its focus trap.
-    if (document.getElementById('chapter-rail')?.classList.contains('open')) {
-      document.getElementById('chapter-rail').classList.remove('open');
-      const hamburger = document.getElementById('hamburger');
-      hamburger?.classList.remove('open');
-      hamburger?.setAttribute('aria-expanded', 'false');
-      document.getElementById('mobile-overlay')?.classList.remove('visible');
-      hamburger?.focus({ preventScroll: true });
-    }
+    const trigger = document.activeElement;
+    if (document.getElementById('chapter-rail')?.classList.contains('open')) window.closeChapterRail?.();
     buildIndex();
     _loadFullChapters().then(() => {
       if (overlay.classList.contains('hidden')) return;
@@ -3041,40 +3144,43 @@ const Search = (() => {
       render(query(q), q);
     });
     overlay.classList.remove('hidden');
-    document.body.style.overflow = 'hidden';
-    // Defer focus so the overlay is painted first — prevents dropped
-    // keystrokes. Belt-and-suspenders: two rAF frames AND a timeout
-    // fallback because audit found the rAF path occasionally raced with
-    // the click event handler returning focus to the trigger.
-    requestAnimationFrame(() => requestAnimationFrame(() => {
-      input?.focus();
+    Layer.open('search', { el: overlay, close, reopen: open });
+    focusTrap = FocusTrap(overlay, { onEscape: close });
+    focusTrap.activate(trigger);
+    const focusInput = () => {
+      if (overlay.classList.contains('hidden')) return;
+      input?.focus({ preventScroll: true });
       input?.select();
+    };
+    focusFrames = [];
+    focusFrames.push(requestAnimationFrame(() => {
+      focusFrames.push(requestAnimationFrame(focusInput));
     }));
-    setTimeout(() => {
+    focusTimer = setTimeout(() => {
       if (document.activeElement !== input) {
-        input?.focus();
-        input?.select();
+        focusInput();
       }
     }, 100);
     render([], '');
-    // Focus trap: Tab cycles inside, Escape closes, focus returns to trigger
-    focusTrap = FocusTrap(overlay, { onEscape: close });
-    focusTrap.activate(document.activeElement);
   };
 
   const close = () => {
     const overlay = document.getElementById('search-overlay');
     if (!overlay || overlay.classList.contains('hidden')) return;
+    focusFrames.forEach(cancelAnimationFrame);
+    focusFrames = [];
+    clearTimeout(focusTimer);
+    focusTimer = null;
+    Layer.closed('search');
+    focusTrap?.deactivate();
+    focusTrap = null;
     overlay.classList.add('hidden');
-    document.body.style.overflow = '';
     const input = document.getElementById('search-input');
     if (input) {
       input.value = '';
       input.setAttribute('aria-expanded', 'false');
       input.removeAttribute('aria-activedescendant');
     }
-    focusTrap?.deactivate();
-    focusTrap = null;
   };
 
   const init = () => {
@@ -3104,6 +3210,11 @@ const Search = (() => {
       const q = e.target.value.trim();
       debounce = setTimeout(() => render(query(q), q), 140);
     });
+
+    document.addEventListener('mousemove', (e) => {
+      const at = e.screenX + ',' + e.screenY;
+      if (at !== pointerAt) { pointerAt = at; hoverArmed = true; }
+    }, true);
 
     // Keyboard navigation inside overlay
     document.getElementById('search-overlay')?.addEventListener('keydown', (e) => {
@@ -3138,12 +3249,213 @@ const Search = (() => {
         if (selectedIdx >= 0 && items[selectedIdx]) cbInput.setAttribute('aria-activedescendant', items[selectedIdx].id);
         else cbInput.removeAttribute('aria-activedescendant');
       }
-      items[selectedIdx]?.scrollIntoView({ block: 'nearest' });
+      items[selectedIdx]?.scrollIntoView({ behavior: scrollMode(), block: 'nearest' });
     });
   };
 
   return { init, open, close };
 })();
+
+const ToolsDock = (() => {
+  let trigger = null;
+  let focusTrap = null;
+  let modeQuery = null;
+  const section = () => document.getElementById('tools-section');
+  const list = () => document.getElementById('dock-list');
+  const cards = () => [...document.querySelectorAll('#tools-section .tool-card')];
+  const rows = () => [...document.querySelectorAll('#dock-list .dock-tab')];
+  const currentId = () => section()?.querySelector('.tool-card.is-current')?.id || null;
+
+  const labelTool = id => {
+    const panel = section();
+    const title = document.querySelector(`#${id} h3`);
+    if (!panel || !title) return;
+    if (!title.id) title.id = `tool-title-${id}`;
+    panel.setAttribute('aria-labelledby', title.id);
+  };
+
+  const select = id => {
+    cards().forEach(card => card.classList.toggle('is-current', card.id === id));
+    rows().forEach(row => {
+      const selected = row.dataset.tool === id;
+      if (window.isSheetLayout?.()) {
+        row.classList.toggle('is-current', selected);
+        if (selected) row.setAttribute('aria-current', 'page');
+        else row.removeAttribute('aria-current');
+      }
+      else {
+        row.setAttribute('aria-selected', selected ? 'true' : 'false');
+        row.tabIndex = selected ? 0 : -1;
+      }
+    });
+  };
+
+  const focusCard = id => {
+    const card = document.getElementById(id);
+    if (!card) return;
+    card.tabIndex = -1;
+    card.focus({ preventScroll: true });
+  };
+
+  const showTool = id => {
+    if (!section() || !document.getElementById(id)) return;
+    select(id);
+    section().dataset.view = 'tool';
+    labelTool(id);
+    const back = document.getElementById('tools-back');
+    if (back) back.hidden = false;
+    focusCard(id);
+  };
+
+  const close = () => {
+    const panel = section();
+    if (!panel?.classList.contains('is-open')) return;
+    Layer.closed('tools');
+    panel.classList.remove('is-open');
+    panel.removeAttribute('role');
+    panel.removeAttribute('aria-modal');
+    panel.removeAttribute('aria-labelledby');
+    panel.dataset.view = 'list';
+    panel.setAttribute('aria-labelledby', 'tools-title');
+    const back = document.getElementById('tools-back');
+    if (back) back.hidden = true;
+    focusTrap?.deactivate();
+    focusTrap = null;
+  };
+
+  const open = (id = null) => {
+    const panel = section();
+    if (!panel) return;
+    if (panel.classList.contains('is-open')) {
+      if (id) showTool(id);
+      return;
+    }
+    trigger = document.activeElement;
+    if (id) select(id);
+    panel.dataset.view = id ? 'tool' : 'list';
+    panel.classList.add('is-open');
+    panel.setAttribute('role', 'dialog');
+    panel.setAttribute('aria-modal', 'true');
+    panel.setAttribute('aria-labelledby', 'tools-title');
+    if (id) labelTool(id);
+    const back = document.getElementById('tools-back');
+    if (back) back.hidden = !id;
+    Layer.open('tools', { el: panel, close, reopen: () => open(id) });
+    focusTrap = FocusTrap(panel, { onEscape: close });
+    focusTrap.activate(trigger);
+    requestAnimationFrame(() => {
+      if (id) focusCard(id);
+      else rows()[0]?.focus({ preventScroll: true });
+    });
+  };
+
+  const show = id => {
+    if (window.isSheetLayout?.()) {
+      open(id);
+      return;
+    }
+    select(id);
+    if (document.body.classList.contains('app-active')) window.goHome();
+    requestAnimationFrame(() => section()?.scrollIntoView({ behavior: scrollMode(), block: 'start' }));
+  };
+
+  const setMode = () => {
+    const sheet = window.isSheetLayout?.();
+    const dockList = list();
+    if (!dockList) return;
+    if (sheet) {
+      dockList.removeAttribute('role');
+      dockList.removeAttribute('aria-orientation');
+      rows().forEach(row => {
+        row.removeAttribute('role');
+        row.removeAttribute('aria-selected');
+        row.removeAttribute('tabindex');
+      });
+      cards().forEach(card => {
+        card.removeAttribute('role');
+        card.removeAttribute('aria-labelledby');
+        card.removeAttribute('tabindex');
+      });
+    } else {
+      dockList.setAttribute('role', 'tablist');
+      dockList.setAttribute('aria-orientation', 'vertical');
+      rows().forEach(row => {
+        row.setAttribute('role', 'tab');
+        row.id = `dock-tab-${row.dataset.tool}`;
+        row.setAttribute('aria-controls', row.dataset.tool);
+      });
+      cards().forEach(card => {
+        const row = document.querySelector(`#dock-tab-${card.id}`);
+        card.setAttribute('role', 'tabpanel');
+        card.setAttribute('aria-labelledby', row?.id || '');
+        card.tabIndex = -1;
+      });
+      select(currentId() || rows()[0]?.dataset.tool);
+    }
+    if (!sheet && section()?.classList.contains('is-open')) close();
+  };
+
+  const init = () => {
+    const dockList = list();
+    dockList?.querySelectorAll('.dock-tab').forEach(row => {
+      row.addEventListener('click', () => {
+        if (window.isSheetLayout?.()) showTool(row.dataset.tool);
+        else select(row.dataset.tool);
+      });
+    });
+    document.getElementById('tools-close')?.addEventListener('click', close);
+    document.getElementById('tools-back')?.addEventListener('click', () => {
+      const id = currentId();
+      section().dataset.view = 'list';
+      document.getElementById('tools-back').hidden = true;
+      rows().find(row => row.dataset.tool === id)?.focus({ preventScroll: true });
+    });
+    modeQuery = window.matchMedia(MQ_SHELL);
+    modeQuery.addEventListener?.('change', setMode);
+    setMode();
+  };
+
+  return { init, open, close, select, show };
+})();
+window.ToolsDock = ToolsDock;
+
+const initTabbar = () => {
+  const bar = document.getElementById('tabbar');
+  if (!bar) return;
+  const home = bar.querySelector('[data-tab="home"]');
+  const chapters = bar.querySelector('[data-tab="chapters"]');
+  const syncCurrent = () => {
+    const active = document.body.classList.contains('app-active');
+    if (active) {
+      home?.removeAttribute('aria-current');
+      chapters?.setAttribute('aria-current', 'page');
+    } else {
+      home?.setAttribute('aria-current', 'page');
+      chapters?.removeAttribute('aria-current');
+    }
+  };
+  syncCurrent();
+  new MutationObserver(syncCurrent).observe(document.body, { attributes: true, attributeFilter: ['class'] });
+  home?.addEventListener('click', () => window.goHome());
+  chapters?.addEventListener('click', e => {
+    e.stopPropagation();
+    if (document.body.classList.contains('app-active')) {
+      window.openChapterRail?.();
+      return;
+    }
+    const title = document.getElementById('chapters-preview-title');
+    if (title && !title.hasAttribute('tabindex')) title.tabIndex = -1;
+    document.getElementById('chapters-preview-section')?.scrollIntoView({ behavior: scrollMode(), block: 'start' });
+    title?.focus({ preventScroll: true });
+  });
+  bar.querySelectorAll('[data-open]').forEach(button => {
+    button.addEventListener('click', () => {
+      if (button.dataset.open === 'tools') ToolsDock.open();
+      else if (button.dataset.open === 'search') Search.open();
+      else if (button.dataset.open === 'bjorn') Bjorn.open();
+    });
+  });
+};
 
 /* ══════════════════════════════════════════════════════
    PERSISTENT ROADMAP STRIP — survives page refresh
@@ -3391,7 +3703,7 @@ const Timeline = (() => {
     const urgentLabel = t_('tlUrgent', lang);
 
     el.innerHTML = `
-      <div class="tl-phase-card">
+      <div class="tl-phase-card tl-panel">
         <div class="tl-phase-header" style="--phase-color:${data.color}">
           <div class="tl-phase-title">${data.icon} ${phaseLabel}</div>
           <div class="tl-phase-progress">
@@ -3400,14 +3712,14 @@ const Timeline = (() => {
           </div>
         </div>
         <p class="tl-phase-desc">${phaseDesc}</p>
-        <ul class="tl-task-list">
+        <ul class="tl-task-list tasks">
           ${data.tasks.map(t => {
             const markDone = {en:'Mark done',fr:'Marquer comme fait',ar:'تحديد كمنجز',es:'Marcar como hecho',da:'Marker som færdig',de:'Als erledigt markieren',uk:'Позначити виконаним',pl:'Oznacz jako zrobione',ur:'مکمل کا نشان لگائیں',fa:'علامت‌گذاری انجام شد'}[lang] || 'Mark done';
             const openCh   = {en:'Open chapter',fr:'Ouvrir le chapitre',ar:'افتح الفصل',es:'Abrir capítulo',da:'Åbn kapitel',de:'Kapitel öffnen',uk:'Відкрити розділ',pl:'Otwórz rozdział',ur:'باب کھولیں',fa:'باز کردن فصل'}[lang] || 'Open chapter';
             return `
-            <li class="tl-task ${completedTasks[t.id] ? 'done' : ''} ${t.urgent ? 'urgent' : ''}" data-id="${t.id}" data-chapter="${t.chapter}">
+            <li class="tl-task task ${completedTasks[t.id] ? 'done' : ''} ${t.urgent ? 'urgent' : ''}" data-id="${t.id}" data-chapter="${t.chapter}">
               <button class="tl-check-btn" aria-label="${markDone}" aria-pressed="${completedTasks[t.id] ? 'true' : 'false'}" onclick="Timeline.toggle('${t.id}')">
-                ${completedTasks[t.id] ? '✓' : ''}
+                ${completedTasks[t.id] ? Icons.svg('i-check') : ''}
               </button>
               <div class="tl-task-body">
                 <span class="tl-task-icon">${t.icon}</span>
@@ -3443,14 +3755,42 @@ const Timeline = (() => {
   };
 
   const init = () => {
-    document.querySelectorAll('.tl-tab').forEach(tab => {
+    const tabs = [...document.querySelectorAll('.tl-tab')];
+    const tabList = document.getElementById('timeline-tabs');
+    const activate = tab => {
+      tabs.forEach(t => {
+        const selected = t === tab;
+        t.classList.toggle('active', selected);
+        t.setAttribute('aria-selected', selected ? 'true' : 'false');
+        t.tabIndex = selected ? 0 : -1;
+      });
+      document.getElementById('timeline-content')?.setAttribute('aria-labelledby', tab.id);
+      render(tab.dataset.phase);
+      requestAnimationFrame(() => tab.scrollIntoView({ behavior: scrollMode(), block: 'nearest', inline: 'nearest' }));
+    };
+    tabs.forEach(tab => {
       tab.addEventListener('click', () => {
-        document.querySelectorAll('.tl-tab').forEach(t => t.classList.remove('active'));
-        tab.classList.add('active');
-        render(tab.dataset.phase);
+        activate(tab);
       });
     });
+    tabList?.addEventListener('keydown', e => {
+      const current = e.target.closest('.tl-tab');
+      if (!current) return;
+      const index = tabs.indexOf(current);
+      let next = index;
+      if (e.key === 'ArrowRight') next += document.dir === 'rtl' ? -1 : 1;
+      else if (e.key === 'ArrowLeft') next += document.dir === 'rtl' ? 1 : -1;
+      else if (e.key === 'Home') next = 0;
+      else if (e.key === 'End') next = tabs.length - 1;
+      else return;
+      e.preventDefault();
+      next = (next + tabs.length) % tabs.length;
+      tabs[next].focus();
+      tabs[next].click();
+    });
     render('week1');
+    const selected = tabs.find(tab => tab.getAttribute('aria-selected') === 'true') || tabs[0];
+    if (selected) document.getElementById('timeline-content')?.setAttribute('aria-labelledby', selected.id);
     window.addEventListener('storage', (e) => {
       if (e.key !== 'ankommer_tl_tasks') return;
       syncProgress(false);
@@ -3466,6 +3806,16 @@ const Timeline = (() => {
 })();
 
 window.Timeline = Timeline;
+window.goWeek1 = () => {
+  if (document.body.classList.contains('app-active')) window.goHome();
+  const tab = document.querySelector('.tl-tab[data-phase="week1"]');
+  if (!tab) return;
+  tab.click();
+  requestAnimationFrame(() => {
+    document.getElementById('timeline-section')?.scrollIntoView({ behavior: scrollMode(), block: 'start' });
+    document.getElementById('timeline-title')?.focus({ preventScroll: true });
+  });
+};
 
 document.addEventListener('DOMContentLoaded', () => {
 
@@ -3474,7 +3824,7 @@ document.addEventListener('DOMContentLoaded', () => {
   };
 
   const _homeAfterPaint = (label, fn) => {
-    if (window.matchMedia('(max-width: 600px)').matches && !location.hash) {
+    if (window.isSheetLayout?.() && !location.hash) {
       requestAnimationFrame(() => requestAnimationFrame(() => _try(label, fn)));
     } else _try(label, fn);
   };
@@ -3484,6 +3834,7 @@ document.addEventListener('DOMContentLoaded', () => {
   _homeAfterPaint('NavEdge', () => initNavEdge());
   _try('ThemeManager', () => ThemeManager.init());
   _try('Atmosphere',   () => Atmosphere.init());
+  _try('VisualViewport', () => initVisualViewport());
   _try('i18n',         () => i18n.applyAll());
   // Localize document.title on first paint. applyAll() translates the visible
   // UI + sets html[lang]/[dir] but does NOT touch <title>; updatePageTitle was
@@ -3504,12 +3855,15 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // Content
   _try('updateDailyFeed',       () => updateDailyFeed());
+  window.addEventListener('langChange', updateDailyFeed);
   _try('buildRailNav',          () => buildRailNav());
   _try('XPSystem',              () => XPSystem.updateUI());
   _homeAfterPaint('ChaptersPreview', () => renderChaptersPreview());
 
   // Search, Roadmap, Timeline
   _try('Search',      () => Search.init());
+  _try('ToolsDock',   () => ToolsDock.init());
+  _try('Tabbar',      () => initTabbar());
   _try('Roadmap',     () => RoadmapStrip.init());
   _homeAfterPaint('Timeline', () => Timeline.init());
 
@@ -3557,8 +3911,6 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
-  // Scroll animations (small delay for layout settle)
-  _try('scrollAnimations', () => setTimeout(initScrollAnimations, 500));
   _try('heroStats',        () => animateHeroStats());
 
   // Resume journey if wizard was completed
@@ -3578,6 +3930,9 @@ document.addEventListener('DOMContentLoaded', () => {
       const idx = parseInt(m[1], 10);
       const total = (window.CHAPTERS || []).length;
       if (idx >= 0 && idx < total) {
+        // Closing a sheet steps through history without leaving the chapter: keep the page as the reader left it.
+        if (idx === window._currentChapterIdx && document.body.classList.contains('app-active') &&
+            document.querySelector('#main-content .chapter-title')) return;
         window.openChapter(idx);
       } else if (total > 0) {
         // Out-of-range chapter (e.g. #chapter-99) — strip the bad hash

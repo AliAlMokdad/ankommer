@@ -19,9 +19,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 
-  <link rel="preload" href="css/main.css?v=86" as="style" fetchpriority="high" />
+  <link rel="preload" href="css/main.css?v=88" as="style" fetchpriority="high" />
   <link rel="preload" href="js/data.js?v=47" as="script" fetchpriority="high" />
-  <link rel="preload" href="js/app.js?v=85" as="script" fetchpriority="high" />
+  <link rel="preload" href="js/app.js?v=87" as="script" fetchpriority="high" />
 
   <script>
     try {
@@ -319,7 +319,7 @@
   </script>
 
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@400;600;700&family=DM+Mono:wght@400&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/main.css?v=86" />
+  <link rel="stylesheet" href="css/main.css?v=88" />
 </head>
 <body>
 <svg xmlns="http://www.w3.org/2000/svg" class="icon-sprite" aria-hidden="true" focusable="false" style="display:none">
@@ -497,7 +497,13 @@
      hear "Either way — we've got you. region" instead of just "region". -->
 <section id="hero" aria-labelledby="hero-line3">
   <!-- Animated sky gradient -->
-  <div class="hero-sky" id="hero-sky"></div>
+  <div class="hero-sky" id="hero-sky" aria-hidden="true">
+    <div class="sky-layer sky-dawn"></div>
+    <div class="sky-layer sky-day"></div>
+    <div class="sky-layer sky-dusk"></div>
+    <div class="sky-layer sky-night"></div>
+    <div class="sky-moon"></div>
+  </div>
 
   <!-- Stars (night mode) -->
   <div class="hero-stars" id="hero-stars"></div>
@@ -582,6 +588,8 @@
     </svg>
   </div>
 
+  <div class="hero-water" aria-hidden="true"></div>
+
   <!-- Rain canvas -->
   <canvas id="rain-canvas" class="rain-canvas"></canvas>
 
@@ -624,15 +632,16 @@
 <div class="nav-sentinel" id="nav-sentinel" aria-hidden="true"></div>
 
 <!-- ═══════════════════════════════════ SEARCH OVERLAY ═══════════════════════════════════ -->
-<div id="search-overlay" class="search-overlay hidden" role="dialog" aria-modal="true" aria-label="Search">
+<div id="search-overlay" class="search-overlay hidden" role="dialog" aria-modal="true" aria-label="Search" data-i18n-aria="nav_search">
   <div class="search-backdrop" id="search-backdrop"></div>
   <div class="search-modal">
+    <span class="sheet-handle" aria-hidden="true"></span>
     <div class="search-input-wrap">
       <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
       <input type="text" id="search-input" placeholder="Search chapters, topics, tasks…" data-i18n-placeholder="search_placeholder" aria-label="Search the guide" autocomplete="off" spellcheck="false" role="combobox" aria-expanded="false" aria-controls="search-listbox" aria-autocomplete="list" aria-haspopup="listbox" />
       <kbd class="search-esc-hint">ESC</kbd>
-      <button class="search-close" id="search-close" aria-label="Close search" type="button">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M18 6L6 18M6 6l12 12"/></svg>
+      <button class="search-close" id="search-close" aria-label="Dismiss" data-i18n-aria="pwa_dismiss_aria" type="button">
+        <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-close"></use></svg>
       </button>
     </div>
     <div id="search-results" class="search-results"></div>
@@ -665,23 +674,58 @@
 <!-- ═══════════════════════════════════ TIMELINE SECTION ═══════════════════════════════════ -->
 <section id="timeline-section" class="timeline-section" aria-labelledby="timeline-title">
   <div class="section-header">
-    <h2 class="section-title" id="timeline-title" data-i18n="timeline_title">Your First Year — Week by Week</h2>
+    <h2 class="section-title vh" id="timeline-title" tabindex="-1" data-i18n="timeline_title">Your First Year — Week by Week</h2>
     <p class="section-sub" data-i18n="timeline_sub">What to do and when. Tap any task to mark it done.</p>
   </div>
   <div class="timeline-tabs" id="timeline-tabs" role="tablist" aria-label="Your first year timeline">
-    <button class="tl-tab active" data-phase="week1" data-i18n="tl_tab_week1" role="tab" aria-selected="true" aria-controls="timeline-content">Week 1</button>
-    <button class="tl-tab" data-phase="month1" data-i18n="tl_tab_month1" role="tab" aria-selected="false" aria-controls="timeline-content">Month 1</button>
-    <button class="tl-tab" data-phase="month3" data-i18n="tl_tab_month3" role="tab" aria-selected="false" aria-controls="timeline-content">Month 3</button>
-    <button class="tl-tab" data-phase="month6" data-i18n="tl_tab_month6" role="tab" aria-selected="false" aria-controls="timeline-content">Month 6</button>
-    <button class="tl-tab" data-phase="year1" data-i18n="tl_tab_year1" role="tab" aria-selected="false" aria-controls="timeline-content">Year 1</button>
+    <button class="tl-tab active" id="tl-tab-week1" data-phase="week1" data-i18n="tl_tab_week1" role="tab" aria-selected="true" aria-controls="timeline-content" tabindex="0">Week 1</button>
+    <button class="tl-tab" id="tl-tab-month1" data-phase="month1" data-i18n="tl_tab_month1" role="tab" aria-selected="false" aria-controls="timeline-content" tabindex="-1">Month 1</button>
+    <button class="tl-tab" id="tl-tab-month3" data-phase="month3" data-i18n="tl_tab_month3" role="tab" aria-selected="false" aria-controls="timeline-content" tabindex="-1">Month 3</button>
+    <button class="tl-tab" id="tl-tab-month6" data-phase="month6" data-i18n="tl_tab_month6" role="tab" aria-selected="false" aria-controls="timeline-content" tabindex="-1">Month 6</button>
+    <button class="tl-tab" id="tl-tab-year1" data-phase="year1" data-i18n="tl_tab_year1" role="tab" aria-selected="false" aria-controls="timeline-content" tabindex="-1">Year 1</button>
   </div>
   <div id="timeline-content" class="timeline-content" role="tabpanel" aria-live="polite"></div>
 </section>
 
+
+<!-- ═══════════════════════════════════ DAILY FEED ═══════════════════════════════════ -->
+<section id="daily-section" class="daily-section">
+  <div class="daily-inner">
+    <div class="daily-card" id="daily-weather">
+      <div class="daily-icon"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-temperature"></use></svg></div>
+      <div class="daily-label" data-i18n="daily_dk">Today in Denmark</div>
+      <div class="daily-value" id="daily-weather-val">Fetching…</div>
+      <div class="daily-sub" id="daily-date"></div>
+    </div>
+    <div class="daily-card" id="daily-light">
+      <div class="daily-icon"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-sun"></use></svg></div>
+      <div class="daily-label" data-i18n="daily_light">Daylight today</div>
+      <div class="daily-value" id="daily-light-val">—</div>
+      <div class="daily-sub" id="daily-light-sub">—</div>
+    </div>
+    <div class="daily-card" id="daily-phrase">
+      <div class="daily-icon"><svg class="icon" aria-hidden="true" focusable="false"><use href="#c-12"></use></svg></div>
+      <div class="daily-label" data-i18n="daily_phrase">Danish phrase of the day</div>
+      <div class="daily-value" id="daily-phrase-val" lang="da">—</div>
+      <div class="daily-sub" id="daily-phrase-sub">—</div>
+    </div>
+    <div class="daily-card" id="daily-exchange">
+      <div class="daily-icon"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-exchange"></use></svg></div>
+      <div class="daily-label" data-i18n="daily_exchange">Live exchange rate</div>
+      <div class="daily-value" id="daily-exchange-val">Fetching…</div>
+    </div>
+    <div class="daily-card hidden" id="daily-fact">
+      <div class="daily-icon"><svg class="icon" aria-hidden="true" focusable="false"><use href="#c-13"></use></svg></div>
+      <div class="daily-label" data-i18n="daily_fact">Culture fact</div>
+      <div class="daily-value" id="daily-fact-val">—</div>
+    </div>
+  </div>
+</section>
 <!-- ═══════════════════════════════════ WIZARD OVERLAY ═══════════════════════════════════ -->
 <div id="wizard-overlay" class="wizard-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="wiz-step-label">
   <div class="wizard-modal">
-    <button class="wizard-close" id="wizard-close" aria-label="Close wizard">✕</button>
+    <span class="sheet-handle" aria-hidden="true"></span>
+    <button class="wizard-close" id="wizard-close" aria-label="Dismiss" data-i18n-aria="pwa_dismiss_aria"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-close"></use></svg></button>
 
     <!-- Progress Header -->
     <div class="wiz-progress-wrap" id="wiz-progress-wrap">
@@ -705,7 +749,7 @@
     <!-- Questions container -->
     <div id="wizard-questions"></div>
     <!-- Result screen -->
-    <div class="wizard-result hidden" id="wizard-result"></div>
+  <div class="wizard-result hidden" id="wizard-result" lang="en" dir="ltr"></div>
   </div>
 </div>
 
@@ -718,8 +762,9 @@
        and the XP widget. The inner <nav aria-label="Chapters"> is the
        single navigation landmark, which avoids nested-nav confusion for
        screen-reader users. -->
-  <aside class="chapter-rail" id="chapter-rail" aria-label="Journey sidebar">
-    <div class="rail-header" data-i18n="rail_header">Your Journey</div>
+  <aside class="chapter-rail" id="chapter-rail" aria-labelledby="rail-header">
+    <div class="sheet-handle" aria-hidden="true"></div>
+    <div class="rail-header" id="rail-header" data-i18n="rail_header">Your Journey</div>
     <nav class="rail-nav" id="rail-nav" aria-label="Chapters">
       <!-- Populated by JS -->
     </nav>
@@ -761,19 +806,35 @@
     <h2 id="chapters-preview-title" data-i18n="chapters_preview_title">16 Chapters. Every Step Covered.</h2>
     <p data-i18n="chapters_preview_sub">From before you land to citizenship — your complete guide to life in Denmark.</p>
   </div>
-  <div id="chapters-preview-grid" class="chapters-preview-grid">
+  <ol id="chapters-preview-grid" class="chapters-preview-grid">
     <!-- Populated by renderChaptersPreview() in app.js -->
-  </div>
+  </ol>
 </section>
 
 <!-- ═══════════════════════════════════ CALCULATORS SECTION ═══════════════════════════════════ -->
 <section id="tools-section" class="tools-section" aria-labelledby="tools-title">
+  <span class="sheet-handle" aria-hidden="true"></span>
+  <div class="tools-sheet-actions">
+    <button type="button" class="tools-back" id="tools-back" hidden><svg class="icon flip icon-back" aria-hidden="true" focusable="false"><use href="#i-arrow"></use></svg><span data-i18n="wiz_back">← Back</span></button>
+    <button type="button" class="tools-close" id="tools-close" aria-label="Dismiss" data-i18n-aria="pwa_dismiss_aria"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-close"></use></svg></button>
+  </div>
   <div class="section-header">
     <span class="section-eyebrow" data-i18n="eyebrow_tools">SMART TOOLS</span>
     <h2 id="tools-title" data-i18n="tools_title">Smart Tools</h2>
     <p data-i18n="tools_sub">Live data from Danish sources. Calculations updated for 2025-2026.</p>
     <p class="section-explainer" data-i18n="tools_explainer">Live data from Danish government sources (Statistics Denmark, DMI, Open-Meteo, DAWA). Treat results as guidance, not certified advice — verify exact numbers at borger.dk and skat.dk before acting.</p>
   </div>
+  <nav class="dock-list" id="dock-list" aria-label="Tools" data-i18n-aria="footer_tools">
+    <button type="button" class="dock-tab" data-tool="salary-tool" data-i18n="tool_salary_title">Salary Calculator</button>
+    <button type="button" class="dock-tab" data-tool="col-tool" data-i18n="tool_budget_title">Monthly Budget Estimator</button>
+    <button type="button" class="dock-tab" data-tool="weather-tool" data-i18n="tool_weather_title">Denmark Weather Planner</button>
+    <button type="button" class="dock-tab" data-tool="dawa-tool" data-i18n="tool_kommune_title">Find Your Kommune</button>
+    <button type="button" class="dock-tab" data-tool="journey-tool" data-i18n="tool_journey_title">Plan Your Journey</button>
+    <button type="button" class="dock-tab" data-tool="jobs-tool" data-i18n="tool_jobs_title">Find Work in Denmark</button>
+    <button type="button" class="dock-tab" data-tool="visa-tool" data-i18n="tool_visa_title">Visa Decision Tree</button>
+    <button type="button" class="dock-tab" data-tool="residency-tool" data-i18n="tool_res_title">Residency Timeline</button>
+    <button type="button" class="dock-tab" data-tool="cal-tool" data-i18n="tool_cal_title">Denmark Deadline Calendar</button>
+  </nav>
   <div class="tools-grid">
 
     <!-- Salary Calculator -->
@@ -1053,38 +1114,6 @@
 </section>
 
 
-<!-- ═══════════════════════════════════ DAILY FEED ═══════════════════════════════════ -->
-<section id="daily-section" class="daily-section">
-  <div class="daily-inner">
-    <div class="daily-card" id="daily-weather">
-      <div class="daily-icon"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-temperature"></use></svg></div>
-      <div class="daily-label" data-i18n="daily_dk">Today in Denmark</div>
-      <div class="daily-value" id="daily-weather-val">Fetching…</div>
-    </div>
-    <div class="daily-card" id="daily-phrase">
-      <div class="daily-icon"><svg class="icon" aria-hidden="true" focusable="false"><use href="#c-12"></use></svg></div>
-      <div class="daily-label" data-i18n="daily_phrase">Danish phrase of the day</div>
-      <div class="daily-value" id="daily-phrase-val">—</div>
-      <div class="daily-sub" id="daily-phrase-sub">—</div>
-    </div>
-    <div class="daily-card" id="daily-fact">
-      <div class="daily-icon"><svg class="icon" aria-hidden="true" focusable="false"><use href="#c-13"></use></svg></div>
-      <div class="daily-label" data-i18n="daily_fact">Culture fact</div>
-      <div class="daily-value" id="daily-fact-val">—</div>
-    </div>
-    <div class="daily-card" id="daily-light">
-      <div class="daily-icon"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-sun"></use></svg></div>
-      <div class="daily-label" data-i18n="daily_light">Daylight today</div>
-      <div class="daily-value" id="daily-light-val">—</div>
-      <div class="daily-sub" id="daily-light-sub">—</div>
-    </div>
-    <div class="daily-card" id="daily-exchange">
-      <div class="daily-icon"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-exchange"></use></svg></div>
-      <div class="daily-label" data-i18n="daily_exchange">Live exchange rate</div>
-      <div class="daily-value" id="daily-exchange-val">Fetching…</div>
-    </div>
-  </div>
-</section>
 
 </main>
 
@@ -1130,6 +1159,7 @@
       <div class="footer-progress-text">
         <span class="footer-progress-icon" aria-hidden="true">💾</span>
         <span class="footer-progress-label" data-i18n="footer_progress_label">Your progress saves automatically on this device.</span>
+        <span class="xp-line" id="footer-xp"><span data-i18n="xp_label">Viking Points</span> 0</span>
       </div>
       <div class="footer-progress-actions">
         <button type="button" class="footer-progress-btn" id="progress-reset-btn" data-i18n="footer_progress_reset">↺ Start over</button>
@@ -1203,6 +1233,7 @@
 
   <!-- Chat panel -->
   <div class="bjorn-panel" id="bjorn-panel" role="dialog" aria-modal="true" aria-labelledby="bjorn-panel-title">
+    <span class="sheet-handle" aria-hidden="true"></span>
     <div class="bjorn-panel-header">
       <div class="bjorn-panel-avatar">
         <svg viewBox="0 0 80 80" class="bjorn-svg-lg" aria-hidden="true">
@@ -1226,13 +1257,14 @@
         <span class="bjorn-status" data-i18n="bjorn_status">Denmark guide since 836 AD</span>
       </div>
       <div class="bjorn-header-actions">
+        <a class="bjorn-icon-btn bjorn-tg" href="https://t.me/AskAnkommerBot" target="_blank" rel="noopener noreferrer" data-i18n-aria="tg_qr_aria" data-i18n-title="tg_qr_label"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-telegram"></use></svg></a>
         <button class="bjorn-icon-btn" id="bjorn-translate-btn" title="Translate a Danish document" aria-label="Translate document" data-i18n-title="bjorn_translate_btn_title" data-i18n-aria="bjorn_translate_btn_aria">📋</button>
         <button class="bjorn-icon-btn" id="bjorn-clear-history" title="Clear chat history" aria-label="Clear history" data-i18n-title="bjorn_clear_history_title" data-i18n-aria="bjorn_clear_history_aria">🗑️</button>
         <button class="bjorn-icon-btn bjorn-fs-btn" id="bjorn-fullscreen" aria-pressed="false" title="Full screen" aria-label="Toggle full screen" data-i18n-title="bjorn_fullscreen_title" data-i18n-aria="bjorn_fullscreen_aria">
           <svg class="bjorn-fs-expand" viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9V5a1 1 0 0 1 1-1h4M20 9V5a1 1 0 0 0-1-1h-4M4 15v4a1 1 0 0 0 1 1h4M20 15v4a1 1 0 0 1-1 1h-4"/></svg>
           <svg class="bjorn-fs-exit" viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4H5a1 1 0 0 0-1 1v4M15 4h4a1 1 0 0 1 1 1v4M9 20H5a1 1 0 0 1-1-1v-4M15 20h4a1 1 0 0 0 1-1v-4"/></svg>
         </button>
-        <button class="bjorn-close-btn" id="bjorn-close" aria-label="Close Bjørn" data-i18n-aria="bjorn_close_aria">✕</button>
+        <button class="bjorn-close-btn" id="bjorn-close" aria-label="Close Bjørn" data-i18n-aria="bjorn_close_aria"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-close"></use></svg></button>
       </div>
     </div>
 
@@ -1282,6 +1314,28 @@
   </div>
 </div>
 
+<nav class="tabbar" id="tabbar" aria-label="Menu" data-i18n-aria="nav_menu">
+  <button type="button" class="tab" data-tab="home" aria-label="ANKOMMER" data-i18n-aria="nav_logo_label">
+    <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-home"></use></svg>
+  </button>
+  <button type="button" class="tab" data-tab="chapters" aria-label="Chapters" data-i18n-aria="footer_chapters">
+    <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-chapters"></use></svg>
+    <span class="tab-label" data-i18n="footer_chapters">Chapters</span>
+  </button>
+  <button type="button" class="tab" data-open="tools" aria-label="Tools" data-i18n-aria="footer_tools" aria-controls="tools-section" aria-haspopup="dialog" aria-expanded="false">
+    <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-tools"></use></svg>
+    <span class="tab-label" data-i18n="footer_tools">Tools</span>
+  </button>
+  <button type="button" class="tab" data-open="search" aria-label="Search" data-i18n-aria="nav_search" aria-controls="search-overlay" aria-haspopup="dialog" aria-expanded="false">
+    <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-search"></use></svg>
+    <span class="tab-label" data-i18n="nav_search">Search</span>
+  </button>
+  <button type="button" class="tab" data-open="bjorn" aria-label="Ask Bjørn" data-i18n-aria="nav_bjorn" aria-controls="bjorn-panel" aria-haspopup="dialog" aria-expanded="false">
+    <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-bjorn"></use></svg>
+    <span class="tab-label" data-i18n="nav_bjorn">Ask Bjørn</span>
+  </button>
+</nav>
+
 <!-- ═══════════════════════════════════ TOAST NOTIFICATIONS ═══════════════════════════════════ -->
 <div id="toast-container" class="toast-container" role="status" aria-live="polite" aria-atomic="true"></div>
 
@@ -1310,10 +1364,10 @@
      some browsers (Firefox especially) that didn't reliably coalesce the
      prefetched response with the script-src request. -->
 
-<script defer src="js/bjorn.js?v=59"></script>
+<script defer src="js/bjorn.js?v=61"></script>
 <script defer src="js/calculators.js?v=41"></script>
-<script defer src="js/apis.js?v=35"></script>
-<script defer src="js/app.js?v=85"></script>
+<script defer src="js/apis.js?v=37"></script>
+<script defer src="js/app.js?v=87"></script>
 <!-- Shared backdrop for mobile modals (lang dropdown, Bjørn panel) -->
 <div id="mobile-overlay" class="mobile-overlay" aria-hidden="true"></div>
 </body>

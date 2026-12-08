@@ -236,7 +236,7 @@ const APIs = (() => {
       el.classList.add('active');
       el.setAttribute('aria-selected', 'true');
       if (el.id) input.setAttribute('aria-activedescendant', el.id);
-      el.scrollIntoView({ block: 'nearest' });
+      el.scrollIntoView({ behavior: scrollMode(), block: 'nearest' });
     };
 
     let debounceTimer;
@@ -411,7 +411,8 @@ const APIs = (() => {
             const opt = new Option(`${kNavn} (${rate}%)`, rate, true, true);
             muniSelect.add(opt);
           }
-          document.getElementById('salary-tool')?.scrollIntoView({ behavior: scrollMode(), block: 'center' });
+          if (window.ToolsDock) window.ToolsDock.show('salary-tool');
+          else document.getElementById('salary-tool')?.scrollIntoView({ behavior: scrollMode(), block: 'center' });
           window.App?.showToast?.(`Tax rate set to ${rate}% (${kNavn} Kommune)`, 'success');
         }
       });
@@ -1136,7 +1137,7 @@ const APIs = (() => {
       el.classList.add('active');
       el.setAttribute('aria-selected', 'true');
       if (el.id) input.setAttribute('aria-activedescendant', el.id);
-      el.scrollIntoView({ block: 'nearest' });
+      el.scrollIntoView({ behavior: scrollMode(), block: 'nearest' });
     };
 
     let debounce;
