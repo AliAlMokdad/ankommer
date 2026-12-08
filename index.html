@@ -486,13 +486,13 @@
         onclick="event.stopPropagation(); window.openChapterRail?.();"
         data-i18n="hero_cta_browse">📚 Browse all 16 chapters</button>
     </div>
-    <!-- Live stats bar. The visitor and Bjorn figures are real counterapi snapshots: visitors updates live on page load; Bjorn is a periodically refreshed snapshot because its read endpoint is not CORS-enabled for the browser. -->
+    <!-- Live stats bar. The visitor and Bjorn figures are the last counts the counter service recorded before it was retired. They stay fixed until a new counter is connected. -->
     <div class="hero-stats" id="hero-stats">
-      <div class="hero-stat"><span class="hero-stat-num" id="stat-visitors">1375</span><span data-i18n="stat_users">newcomers helped</span></div>
+      <div class="hero-stat"><span class="hero-stat-num" id="stat-visitors">2245</span><span data-i18n="stat_users">newcomers helped</span></div>
       <div class="hero-stat-divider"></div>
       <div class="hero-stat"><span class="hero-stat-num">16</span><span data-i18n="stat_chapters">life chapters</span></div>
       <div class="hero-stat-divider"></div>
-      <div class="hero-stat"><span class="hero-stat-num" id="stat-bjorn">266</span><span data-i18n="stat_bjorn">questions answered by Bjørn</span></div>
+      <div class="hero-stat"><span class="hero-stat-num" id="stat-bjorn">345</span><span data-i18n="stat_bjorn">questions answered by Bjørn</span></div>
       <div class="hero-stat-divider"></div>
       <div class="hero-stat"><span class="hero-stat-num">10</span><span data-i18n="stat_langs">languages</span></div>
     </div>
