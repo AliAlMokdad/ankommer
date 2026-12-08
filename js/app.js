@@ -2278,14 +2278,10 @@ window.App = App;
 window.Wizard = Wizard;
 window.openBjorn = () => Bjorn.open();
 
-/* Skip-to-content link: <a href="#main-content"> alone scrolls but
-   doesn't move keyboard focus, because <main> isn't focusable by
-   default. <main> now has tabindex="-1" (HTML), but on home the <main>
-   sits inside app-layout.hidden — focus(.) on a hidden element is a
-   no-op. So we pick the right target dynamically: in chapter mode →
-   <main>; on home → the hero. The hero gets a programmatic tabindex
-   on first activation so it's focusable without leaving a stray attr
-   in the HTML. */
+/* Skip-to-content chooses the visible focus target: the chapter container
+   in chapter mode, or the hero on home. The chapter container has
+   tabindex="-1" in HTML; the hero gets it on first activation. Both sit
+   inside the persistent main landmark. */
 document.addEventListener('DOMContentLoaded', () => {
   const skip = document.querySelector('.skip-to-content');
   if (!skip) return;
@@ -2357,9 +2353,8 @@ const renderChaptersPreview = () => {
       class="ch-preview-card"
       onclick="openChapter(${ch.id})"
       style="--ch-color: ${ch.color || 'var(--nordic-blue)'}"
-      aria-label="${t_('chapterWord', lang)} ${ch.id + 1}: ${title}"
     >
-      <div class="ch-preview-icon">${ch.icon}</div>
+      <div class="ch-preview-icon" aria-hidden="true">${ch.icon}</div>
       <div class="ch-preview-num">${i18n.t('chapter_label')} ${num}</div>
       <div class="ch-preview-title">${title}</div>
       <div class="ch-preview-sub">${subtitle}</div>
@@ -2369,11 +2364,11 @@ const renderChaptersPreview = () => {
 
   // Bjørn on Telegram: a compact QR tile that matches the chapter-card grid. On a laptop it shows the
   // QR (scan with your phone to get Bjørn in Telegram); on touch/mobile it swaps to a tap-to-open
-  // button, since you cannot scan your own screen. Label + aria are localized (all languages, RTL-safe).
+  // button, since you cannot scan your own screen. Visible text supplies the localized link name.
   const tgUrl = 'https://t.me/AskAnkommerBot';
-  grid.innerHTML += `<a class="ch-preview-card ch-qr-card" href="${tgUrl}" target="_blank" rel="noopener" aria-label="${i18n.t('tg_qr_aria')}">
+  grid.innerHTML += `<a class="ch-preview-card ch-qr-card" href="${tgUrl}" target="_blank" rel="noopener">
       <span class="ch-qr-chip"><img class="ch-qr-img" src="/bjorn-telegram-qr.svg" alt="" width="150" height="150" loading="lazy" decoding="async"></span>
-      <span class="ch-qr-tap" aria-hidden="true">✈️ ${i18n.t('tg_qr_open')}</span>
+      <span class="ch-qr-tap">✈️ ${i18n.t('tg_qr_open')}</span>
       <span class="ch-qr-label">${i18n.t('tg_qr_label')}</span>
     </a>`;
 };
