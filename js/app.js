@@ -1597,14 +1597,14 @@ const renderChapter = (index) => {
 
   const checklistHtml = allTasks.length ? `
     <div class="mt-lg">
-      <h3 style="margin-bottom:12px">✅ ${t_('yourChecklist', lang)}</h3>
+      <h3 id="ch-checklist-heading" style="margin-bottom:12px">✅ ${t_('yourChecklist', lang)}</h3>
       <div class="chapter-progress-bar" style="--ch-accent:${ch.color}">
         <div class="chapter-progress-fill" id="ch-progress-fill" style="width:${pct}%;background:${ch.color}"></div>
       </div>
       <p id="ch-progress-count" style="font-size:0.8rem;color:var(--text-muted);margin-bottom:12px">${t_('tasksComplete', lang, doneTasks, allTasks.length)}</p>
-      <ul class="checklist">
+      <div class="checklist" role="group" aria-labelledby="ch-checklist-heading">
         ${allTasks.map(task => `
-          <li class="check-item ${AppState.completedTasks[task.id] ? 'done' : ''}"
+          <div class="check-item ${AppState.completedTasks[task.id] ? 'done' : ''}"
               role="checkbox" tabindex="0"
               aria-checked="${AppState.completedTasks[task.id] ? 'true' : 'false'}"
               onclick="toggleTask('${task.id}', ${task.xp || 10})"
@@ -1614,9 +1614,9 @@ const renderChapter = (index) => {
               <div class="check-label">${task.text[lang] || task.text.en || task.text}</div>
             </div>
             <div class="check-xp" aria-hidden="true">+${task.xp || 10} XP</div>
-          </li>
+          </div>
         `).join('')}
-      </ul>
+      </div>
     </div>
   ` : '';
 
@@ -1682,7 +1682,7 @@ const renderChapter = (index) => {
         <div class="chapter-meta">
           <span class="chapter-meta-tag">${String(ch.readTime || '10').replace(/\s*min\s*$/i, '').trim()} ${t_('minUnit', lang)}</span>
           <span class="chapter-meta-tag">${allTasks.length} ${t_('tasks', lang)}</span>
-          ${pct === 100 ? `<span class="chapter-meta-tag" style="background:rgba(106,158,106,0.15);color:var(--sage)">${t_('complete', lang)}</span>` : ''}
+          ${pct === 100 ? `<span class="chapter-meta-tag" style="background:rgba(106,158,106,0.15);color:var(--sage-text)">${t_('complete', lang)}</span>` : ''}
           ${ch.lastUpdated ? `<span class="chapter-meta-tag chapter-meta-updated" title="${ {en:'Last reviewed',fr:'Dernière révision',ar:'آخر مراجعة',es:'Última revisión',da:'Sidst opdateret',de:'Zuletzt geprüft',uk:'Востаннє переглянуто',pl:'Ostatnio sprawdzono',ur:'آخری جائزہ',fa:'آخرین بررسی'}[lang] || 'Last reviewed' }">🛠 ${ch.lastUpdated}</span>` : ''}
         </div>
       </div>
@@ -1741,7 +1741,7 @@ const _loadFullChapters = () => {
   if (_chaptersLoadPromise) return _chaptersLoadPromise;
   _chaptersLoadPromise = new Promise((resolve) => {
     const s = document.createElement('script');
-    s.src = 'js/data-chapters.js?v=35';
+    s.src = 'js/data-chapters.js?v=36';
     let settled = false;
     const done = (ok) => {
       if (settled) return;
@@ -2391,6 +2391,11 @@ const StatsTracker = (() => {
   // known value in localStorage so returning visitors see real numbers.
   const NS  = 'ankommer-dk';
   const API = 'https://api.counterapi.dev/v1';
+  /* Off: counterapi.dev v1 was retired and answers 410, so every visit and
+     every Bjørn answer only logged a console error. With the flag off,
+     apiHit fails fast and the fallback (HTML snapshot or this browser's
+     cached count) shows. A new backend sets API and NS and turns it on. */
+  const LIVE_COUNTER = false;
 
   /* Smooth count-up animation — but the COUNTER MUST BE CORRECT even if
      rAF never fires. Browsers throttle rAF in backgrounded tabs (and in
@@ -2460,6 +2465,7 @@ const StatsTracker = (() => {
   /* Hit /up to increment the counter and return the live backend count
      (or the cached value if that is higher). Caches the result. */
   const apiHit = async (key) => {
+    if (!LIVE_COUNTER) throw new Error('counter off');
     const r = await fetch(`${API}/${NS}/${key}/up`, { cache: 'no-store' });
     if (!r.ok) throw new Error(r.status);
     const d = await r.json();
@@ -3177,7 +3183,7 @@ const Timeline = (() => {
         { id:'tl_mitid',     icon:'🔐', text:{ en:'Activate MitID — your Danish digital identity', fr:'Activez MitID — votre identité numérique danoise', ar:'فعّل MitID — هويتك الرقمية الدنماركية', es:'Activa MitID — tu identidad digital danesa', da:'Aktivér MitID — din digitale danske identitet', de:'MitID aktivieren — Ihre dänische digitale Identität', uk:'Активуйте MitID — вашу цифрову датську ідентичність', pl:'Aktywuj MitID — swoją duńską tożsamość cyfrową', ur:'MitID فعال کریں — آپ کی ڈینش ڈیجیٹل شناخت', fa:'MitID را فعال کنید — هویت دیجیتال دانمارکی شما' }, source:'mitid.dk', urgent:true, chapter:1 },
         { id:'tl_ebox',      icon:'📬', text:{ en:'Set up e-Boks and enable push notifications', fr:'Configurez e-Boks et activez les notifications push', ar:'أعدّ e-Boks وفعّل الإشعارات الفورية', es:'Configura e-Boks y activa las notificaciones push', da:'Opsæt e-Boks og aktivér push-notifikationer', de:'e-Boks einrichten und Push-Benachrichtigungen aktivieren', uk:'Налаштуйте e-Boks та увімкніть push-повідомлення', pl:'Skonfiguruj e-Boks i włącz powiadomienia push', ur:'e-Boks ترتیب دیں اور پش نوٹیفکیشن فعال کریں', fa:'e-Boks را راه‌اندازی کنید و اعلان‌های فوری را فعال کنید' }, source:'e-boks.com', urgent:true, chapter:1 },
         { id:'tl_sim',       icon:'📱', text:{ en:'Get a Danish SIM card (TDC, Lebara, Oister, Lycamobile)', fr:'Obtenez une carte SIM danoise (TDC, Lebara, Oister, Lycamobile)', ar:'احصل على شريحة SIM دنماركية (TDC، Lebara، Oister، Lycamobile)', es:'Consigue una tarjeta SIM danesa (TDC, Lebara, Oister, Lycamobile)', da:'Få et dansk SIM-kort (TDC, Lebara, Oister, Lycamobile)', de:'Dänische SIM-Karte besorgen (TDC, Lebara, Oister, Lycamobile)', uk:'Придбайте датську SIM-карту (TDC, Lebara, Oister, Lycamobile)', pl:'Zdobądź duńską kartę SIM (TDC, Lebara, Oister, Lycamobile)', ur:'ڈینش سم کارڈ حاصل کریں (TDC, Lebara, Oister, Lycamobile)', fa:'سیم‌کارت دانمارکی بگیرید (TDC، Lebara، Oister، Lycamobile)' }, source:'—', urgent:false, chapter:1 },
-        { id:'tl_emergency', icon:'🚨', text:{ en:'Save 1813 (urgent medical) and 112 (emergency) in phone', fr:'Enregistrez le 1813 (urgences médicales) et le 112 (urgences) dans votre téléphone', ar:'احفظ 1813 (طوارئ طبية) و112 (طوارئ) في هاتفك', es:'Guarda el 1813 (urgencias médicas) y el 112 (emergencias) en tu teléfono', da:'Gem 1813 (akut lægelig) og 112 (nødopkald) i telefonen', de:'1813 (medizinischer Notfall) und 112 (Notruf) im Telefon speichern', uk:'Збережіть 1813 (медична допомога) та 112 (екстрений) у телефоні', pl:'Zapisz 1813 (nagłe medyczne) i 112 (ratunkowy) w telefonie', ur:'فون میں 1813 (ہنگامی طبی) اور 112 (ہنگامی) محفوظ کریں', fa:'1813 (اورژانس پزشکی) و 112 (اضطراری) را در تلفن ذخیره کنید' }, source:'sundhed.dk', urgent:true, chapter:5 },
+        { id:'tl_emergency', icon:'🚨', text:{ en:'Save 1813 (urgent medical, Copenhagen region) and 112 (emergency) in phone', fr:'Enregistrez le 1813 (urgences médicales, Région de Copenhague) et le 112 (urgences) dans votre téléphone', ar:'احفظ 1813 (طوارئ طبية، منطقة كوبنهاغن) و112 (طوارئ) في هاتفك', es:'Guarda el 1813 (urgencias médicas, Región de Copenhague) y el 112 (emergencias) en tu teléfono', da:'Gem 1813 (akut lægelig, Region Hovedstaden) og 112 (nødopkald) i telefonen', de:'1813 (medizinischer Notfall, Region Kopenhagen) und 112 (Notruf) im Telefon speichern', uk:'Збережіть 1813 (медична допомога, Регіон Копенгагена) та 112 (екстрений) у телефоні', pl:'Zapisz 1813 (nagłe medyczne, Region Kopenhagi) i 112 (ratunkowy) w telefonie', ur:'فون میں 1813 (ہنگامی طبی، کوپن ہیگن علاقہ) اور 112 (ہنگامی) محفوظ کریں', fa:'1813 (اورژانس پزشکی، Region Hovedstaden) و 112 (اضطراری) را در تلفن ذخیره کنید' }, source:'sundhed.dk', urgent:true, chapter:5 },
         { id:'tl_insurance', icon:'🛡️', text:{ en:'Confirm you have health insurance until yellow card arrives', fr:'Vérifiez que vous avez une assurance maladie jusqu\'à l\'arrivée de la carte jaune', ar:'تأكد من وجود تأمين صحي حتى وصول البطاقة الصفراء', es:'Confirma que tienes seguro médico hasta que llegue la tarjeta amarilla', da:'Bekræft at du har sundhedsforsikring indtil det gule sundhedskort ankommer', de:'Krankenversicherung bis zur gelben Karte bestätigen', uk:'Переконайтесь у медичній страховці до отримання жовтої картки', pl:'Potwierdź ubezpieczenie zdrowotne do otrzymania żółtej karty', ur:'تصدیق کریں کہ پیلا کارڈ آنے تک صحت بیمہ موجود ہے', fa:'مطمئن شوید که تا دریافت کارت زرد بیمه درمانی دارید' }, source:'—', urgent:true, chapter:5 },
       ]
     },

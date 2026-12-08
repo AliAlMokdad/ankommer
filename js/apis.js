@@ -1294,7 +1294,7 @@ const APIs = (() => {
         </div>
 
         <div class="journey-links">
-          <a href="https://www.rejsekort.dk/en/" target="_blank">Get Rejsekort</a>
+          <a href="https://www.rejsekort.dk/en-us" target="_blank">Get Rejsekort</a>
           <a href="https://www.dsb.dk/en/" target="_blank">DSB Trains</a>
           <a href="https://dinoffentligetransport.dk/en/" target="_blank">Local Transit (DOT)</a>
           <a href="https://www.flixbus.com/" target="_blank">FlixBus (budget)</a>

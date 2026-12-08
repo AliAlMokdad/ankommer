@@ -30,7 +30,7 @@ window.CHAPTERS = [
   <li><strong>Startup Denmark-visum</strong> — for iværksættere med en godkendt forretningsplan.</li>
 </ul>
 <p class="callout-warning">Ansøg så tidligt som muligt. Sagsbehandlingstider for ikke-EU-borgere er 1–4 måneder. Book ikke en enkeltbillet, før tilladelsen er godkendt.</p>
-<a href="https://www.nyidanmark.dk/da-DK" target="_blank" rel="noopener">→ Ansøg på nyidanmark.dk (officiel)</a>`,
+<a href="https://www.nyidanmark.dk/da/" target="_blank" rel="noopener">→ Ansøg på nyidanmark.dk (officiel)</a>`,
 fr:`<p><strong>Citoyens UE/EEE/nordiques :</strong> Vous n'avez pas besoin de visa ni de permis de travail. Vous avez le droit de vivre et travailler librement au Danemark. <strong>Deux inscriptions distinctes s'appliquent :</strong> (1) Votre <strong>adresse au registre civil (folkeregister)</strong> doit être enregistrée <strong>dans les 5 jours suivant votre emménagement</strong> (loi CPR §12 — infraction punissable d'amende). (2) Votre <strong>document de séjour UE</strong> auprès de SIRI est obligatoire si vous souhaitez rester plus de 3 mois.</p>
 <p><strong>Citoyens non-UE</strong> — il vous faut l'un de ces titres :</p>
 <ul>
@@ -2265,7 +2265,7 @@ de:`<p><strong>NemKonto</strong> (woertlich "Einfach-Konto") ist kein separates 
   <li><strong>Bikort</strong> — for a second job. Your main employer uses your main card; secondary employer uses the bikort (40% flat rate with no allowance).</li>
 </ul>
 <p class="callout-warning">Update your preliminary income assessment (forskudsopgørelse) if your circumstances change — new job, pay rise, starting a company, earning rental income. Getting it wrong means either a large bill or a refund at year end. SKAT does not penalise you for adjusting proactively.</p>
-<a href="https://skat.dk/en-us/individuals/tax-card-and-withholding-tax/" target="_blank" rel="noopener">→ Tax card at skat.dk (official, English)</a>`,
+<a href="https://skat.dk/en-us/individuals/tax-card" target="_blank" rel="noopener">→ Tax card at skat.dk (official, English)</a>`,
 da:`<p>Dit <strong>skattekort</strong> fortæller din arbejdsgiver præcis, hvor meget skat der skal trækkes fra din løn. Uden det er din arbejdsgiver juridisk forpligtet til at trække <strong>55%</strong> — den maksimale nødprocent. Det er ikke en straf; det er systemets standard, når intet kort eksisterer. Men du mister størstedelen af din første løn, hvis du ikke har ordnet det.</p>
 <p><strong>Hent dit skattekort, så snart du har dit CPR-nummer:</strong></p>
 <ol class="step-list">
@@ -2280,7 +2280,7 @@ da:`<p>Dit <strong>skattekort</strong> fortæller din arbejdsgiver præcis, hvor
   <li><strong>Bikort</strong> — til et bijob. Din primære arbejdsgiver bruger dit hovedkort; sekundær arbejdsgiver bruger bikortet (40% fast sats uden fradrag).</li>
 </ul>
 <p class="callout-warning">Opdater din forskudsopgørelse, hvis dine forhold ændrer sig — nyt job, lønstigning, start af firma, lejeindtægt. Fejl medfører enten en stor regning eller en tilbagebetaling ved årets afslutning. SKAT straffer dig ikke for at justere proaktivt.</p>
-<a href="https://skat.dk/en-us/individuals/tax-card-and-withholding-tax/" target="_blank" rel="noopener">→ Skattekort på skat.dk (officiel, engelsk)</a>`,
+<a href="https://skat.dk/en-us/individuals/tax-card" target="_blank" rel="noopener">→ Skattekort på skat.dk (officiel, engelsk)</a>`,
 fr:`<p>Votre <strong>skattekort</strong> (carte d'impôt) indique à votre employeur exactement combien de taxes prélever sur votre salaire. Sans elle, votre employeur est légalement tenu de prélever <strong>55%</strong> — le taux d'urgence maximum. Ce n'est pas une pénalité ; c'est le mode par défaut du système danois. Mais vous perdrez la majeure partie de votre première paie si vous n'avez pas réglé cela.</p>
 <p><strong>Obtenez votre skattekort immédiatement après avoir reçu votre numéro CPR :</strong></p>
 <ol class="step-list">
@@ -2295,7 +2295,7 @@ fr:`<p>Votre <strong>skattekort</strong> (carte d'impôt) indique à votre emplo
   <li><strong>Bikort</strong> — pour un second emploi. Votre employeur principal utilise votre carte principale ; l'employeur secondaire utilise le bikort (taux forfaitaire de 40% sans abattement).</li>
 </ul>
 <p class="callout-warning">Mettez à jour votre forskudsopgørelse si votre situation change — nouvel emploi, augmentation, création d'entreprise, revenus locatifs. Une erreur entraîne soit une grosse facture soit un remboursement en fin d'année. SKAT ne vous pénalise pas pour un ajustement proactif.</p>
-<a href="https://skat.dk/en-us/individuals/tax-card-and-withholding-tax/" target="_blank" rel="noopener">→ Carte d'impôt sur skat.dk (officiel, anglais)</a>`,
+<a href="https://skat.dk/en-us/individuals/tax-card" target="_blank" rel="noopener">→ Carte d'impôt sur skat.dk (officiel, anglais)</a>`,
 ar:`<p><strong>skattekort</strong> (بطاقة الضريبة) يُخبر صاحب العمل بالضبط كم يجب خصمه من راتبك. بدونها، يُلزَم صاحب العمل قانونياً بخصم <strong>55%</strong> — الحد الأقصى لمعدل الطوارئ. ليست عقوبة؛ بل هو الإعداد الافتراضي للنظام الدنماركي عند غياب البطاقة. لكنك ستخسر معظم راتبك الأول إن لم تُرتّب أمرها.</p>
 <p><strong>احصل على skattekort فور حصولك على رقم CPR:</strong></p>
 <ol class="step-list">
@@ -2310,7 +2310,7 @@ ar:`<p><strong>skattekort</strong> (بطاقة الضريبة) يُخبر صاح
   <li><strong>Bikort</strong> — لوظيفة ثانوية. يستخدم صاحب العمل الرئيسي البطاقة الرئيسية؛ أما صاحب العمل الثانوي فيستخدم bikort (نسبة ثابتة 40% بلا إعفاء).</li>
 </ul>
 <p class="callout-warning">حدّث forskudsopgørelse عند تغيّر ظروفك — وظيفة جديدة، زيادة راتب، بدء شركة، دخل إيجار. الخطأ يعني إما فاتورة كبيرة أو استرداد في نهاية العام. لا يُعاقبك SKAT على التعديل الاستباقي.</p>
-<a href="https://skat.dk/en-us/individuals/tax-card-and-withholding-tax/" target="_blank" rel="noopener">← بطاقة الضريبة على skat.dk (رسمي، إنجليزي)</a>`,
+<a href="https://skat.dk/en-us/individuals/tax-card" target="_blank" rel="noopener">← بطاقة الضريبة على skat.dk (رسمي، إنجليزي)</a>`,
 es:`<p>Tu <strong>skattekort</strong> (tarjeta fiscal) le indica a tu empleador exactamente cuánto impuesto deducir de tu salario. Sin ella, tu empleador está legalmente obligado a deducir el <strong>55%</strong> — la tasa máxima de emergencia. No es una penalización; es el valor por defecto del sistema cuando no existe tarjeta. Pero perderás la mayor parte de tu primer sueldo si no lo has resuelto.</p>
 
 <p><strong>Obtén tu skattekort inmediatamente después de recibir tu número CPR:</strong></p>
@@ -2326,7 +2326,7 @@ es:`<p>Tu <strong>skattekort</strong> (tarjeta fiscal) le indica a tu empleador 
   <li><strong>Bikort</strong> — para un segundo empleo. Tu empleador principal usa tu tarjeta principal; el empleador secundario usa el bikort (tipo fijo del 40% sin deducción).</li>
 </ul>
 <p class="callout-warning">Actualiza tu forskudsopgørelse si cambian tus circunstancias — nuevo trabajo, aumento de sueldo, inicio de empresa, ingresos por alquiler. Equivocarse significa una gran factura o una devolución a fin de año. SKAT no te penaliza por ajustar proactivamente.</p>
-<a href="https://skat.dk/en-us/individuals/tax-card-and-withholding-tax/" target="_blank" rel="noopener">→ Tarjeta fiscal en skat.dk (oficial, inglés)</a>`,
+<a href="https://skat.dk/en-us/individuals/tax-card" target="_blank" rel="noopener">→ Tarjeta fiscal en skat.dk (oficial, inglés)</a>`,
 de:`<p>Ihr <strong>skattekort</strong> (Steuerkarte) teilt Ihrem Arbeitgeber genau mit, wie viel Steuer von Ihrem Gehalt einzubehalten ist. Ohne sie ist Ihr Arbeitgeber gesetzlich verpflichtet, <strong>55%</strong> einzubehalten — der maximale Notfall-Steuersatz. Das ist keine Strafe; es ist der Systemstandard, wenn keine Karte vorhanden ist. Aber Sie verlieren den groessten Teil Ihres ersten Gehalts, wenn Sie das nicht geregelt haben.</p>
 <p><strong>Holen Sie sich Ihre skattekort sofort nach Erhalt Ihrer CPR-Nummer:</strong></p>
 <ol class="step-list">
@@ -2341,7 +2341,7 @@ de:`<p>Ihr <strong>skattekort</strong> (Steuerkarte) teilt Ihrem Arbeitgeber gen
   <li><strong>Bikort</strong> — fuer eine Nebenstelle. Ihr Hauptarbeitgeber verwendet Ihre Hauptkarte; der Nebenarbeitgeber verwendet den bikort (Pauschalsatz 40% ohne Freibetrag).</li>
 </ul>
 <p class="callout-warning">Aktualisieren Sie Ihre forskudsopgorelse, wenn sich Ihre Umstaende aendern — neuer Job, Gehaltserhoe hung, Unternehmensgruendung, Mieteinnahmen. Fehler bedeuten entweder eine grosse Rechnung oder eine Erstattung am Jahresende. SKAT bestraft Sie nicht fuer proaktive Anpassungen.</p>
-<a href="https://skat.dk/en-us/individuals/tax-card-and-withholding-tax/" target="_blank" rel="noopener">→ Steuerkarte auf skat.dk (offiziell, Englisch)</a>`,
+<a href="https://skat.dk/en-us/individuals/tax-card" target="_blank" rel="noopener">→ Steuerkarte auf skat.dk (offiziell, Englisch)</a>`,
           uk:`<p>Ваша <strong>skattekort</strong> (податкова картка) повідомляє роботодавцю, скільки саме податку утримати з вашої зарплати. Без неї роботодавець зобов'язаний за законом утримувати <strong>55%</strong> — максимальна аварійна ставка. Це не штраф — це стандарт системи при відсутності картки. Але ви втратите більшу частину першої зарплати, якщо не впорядкуєте це.</p>
 <p><strong>Отримайте skattekort одразу після отримання номера CPR:</strong></p>
 <ol class="step-list">
@@ -2356,7 +2356,7 @@ de:`<p>Ihr <strong>skattekort</strong> (Steuerkarte) teilt Ihrem Arbeitgeber gen
   <li><strong>Bikort</strong> — для другої роботи. Головний роботодавець використовує основну картку; другорядний роботодавець — bikort (фіксована ставка 40% без пільг).</li>
 </ul>
 <p class="callout-warning">Оновлюйте forskudsopgørelse при зміні обставин — нова робота, підвищення зарплати, відкриття фірми, дохід від оренди. Помилки призводять або до великого рахунку, або до відшкодування наприкінці року. SKAT не штрафує за проактивне коригування.</p>
-<a href="https://skat.dk/en-us/individuals/tax-card-and-withholding-tax/" target="_blank" rel="noopener">→ Податкова картка на skat.dk (офіційний, англійська)</a>`,
+<a href="https://skat.dk/en-us/individuals/tax-card" target="_blank" rel="noopener">→ Податкова картка на skat.dk (офіційний, англійська)</a>`,
                pl:`<p>Twoja <strong>skattekort</strong> (karta podatkowa) mówi pracodawcy dokładnie, ile podatku potrącić z Twojej pensji. Bez niej pracodawca jest prawnie zobowiązany do potrącenia <strong>55%</strong> — maksymalna stawka awaryjna. To nie kara, lecz domyślna wartość systemu przy braku karty. Ale stracisz większość pierwszej wypłaty, jeśli tego nie załatwisz.</p>
 <p><strong>Jak uzyskać kartę podatkową:</strong></p>
 <ol class="step-list">
@@ -2371,7 +2371,7 @@ de:`<p>Ihr <strong>skattekort</strong> (Steuerkarte) teilt Ihrem Arbeitgeber gen
   <li><strong>Bikort</strong> — do drugiej pracy. Główny pracodawca używa głównej karty; drugorzędny używa bikort (stała stawka 40% bez ulgi).</li>
 </ul>
 <p class="callout-warning">Zaktualizuj forskudsopgørelse przy zmianie sytuacji — nowa praca, podwyżka, założenie firmy, dochód z najmu. Błąd oznacza duży rachunek lub zwrot na koniec roku. SKAT nie karze za proaktywne korekty.</p>
-<a href="https://skat.dk/en-us/individuals/tax-card-and-withholding-tax/" target="_blank" rel="noopener">→ Karta podatkowa na skat.dk (oficjalne, angielski)</a>`,
+<a href="https://skat.dk/en-us/individuals/tax-card" target="_blank" rel="noopener">→ Karta podatkowa na skat.dk (oficjalne, angielski)</a>`,
           ur:`<p>آپ کا <strong>skattekort</strong> (ٹیکس کارڈ) آجر کو بتاتا ہے کہ آپ کی تنخواہ سے کتنا ٹیکس کاٹنا ہے۔ اس کے بغیر آجر قانونی طور پر <strong>55%</strong> کاٹنے کا پابند ہے — زیادہ سے زیادہ ایمرجنسی ریٹ۔ یہ سزا نہیں، بلکہ کارڈ کی غیر موجودگی میں نظام کی ڈیفالٹ ویلیو ہے۔ لیکن اگر یہ انتظام نہ کیا تو پہلی تنخواہ کا بیشتر حصہ چلا جائے گا۔</p>
 <p><strong>ٹیکس کارڈ کیسے حاصل کریں:</strong></p>
 <ol class="step-list">
@@ -2386,7 +2386,7 @@ de:`<p>Ihr <strong>skattekort</strong> (Steuerkarte) teilt Ihrem Arbeitgeber gen
   <li><strong>Bikort</strong> — دوسری نوکری کے لیے۔ اہم آجر مرکزی کارڈ استعمال کرتا ہے؛ ثانوی آجر bikort (40% فلیٹ ریٹ بغیر الاؤنس) استعمال کرتا ہے۔</li>
 </ul>
 <p class="callout-warning">حالات بدلنے پر forskudsopgørelse اپ ڈیٹ کریں — نئی نوکری، تنخواہ میں اضافہ، کمپنی شروع کرنا، کرایہ کی آمدنی۔ غلطی سال کے آخر میں بڑا بل یا ریفنڈ لا سکتی ہے۔ SKAT فعال طور پر تصحیح کرنے پر جرمانہ نہیں کرتا۔</p>
-<a href="https://skat.dk/en-us/individuals/tax-card-and-withholding-tax/" target="_blank" rel="noopener">→ skat.dk پر ٹیکس کارڈ (سرکاری، انگریزی)</a>`,
+<a href="https://skat.dk/en-us/individuals/tax-card" target="_blank" rel="noopener">→ skat.dk پر ٹیکس کارڈ (سرکاری، انگریزی)</a>`,
           fa:`<p><strong>skattekort</strong> (کارت مالیاتی) به کارفرما می‌گوید چه مقدار از حقوق شما کسر شود. بدون آن، کارفرما طبق قانون ملزم به کسر <strong>۵۵٪</strong> است — بالاترین نرخ اضطراری. این جریمه نیست، بلکه پیش‌فرض سیستم در غیاب کارت است. اما اگر ترتیب آن را ندهید، بیشتر اولین حقوق از دست می‌رود.</p>` }
       },
       {
@@ -2408,7 +2408,7 @@ de:`<p>Ihr <strong>skattekort</strong> (Steuerkarte) teilt Ihrem Arbeitgeber gen
   <li>Red number = you owe SKAT money (deducted from NemKonto, or you can pay manually)</li>
 </ul>
 <p>You can also submit missing deductions manually at skat.dk up to 3 years retroactively. Many newcomers miss deductions in their first year and can claim them back.</p>
-<a href="https://skat.dk/en-us/individuals/the-annual-income-assessment/" target="_blank" rel="noopener">→ Guide to årsopgørelsen (SKAT official)</a>`,
+<a href="https://skat.dk/en-us/individuals/tax-assessment-notice/tax-assessment-notice-aarsopgoerelse" target="_blank" rel="noopener">→ Guide to årsopgørelsen (SKAT official)</a>`,
 da:`<p>Hvert år i <strong>marts</strong> offentliggør SKAT din <strong>årsopgørelse</strong> — den endelige skatteafregning for det foregående år. Den sammenligner, hvad du faktisk tjente og betalte, med dit estimat, og beregner om du skylder penge eller får en tilbagebetaling.</p>
 <p><strong>Den gode nyhed:</strong> De fleste får penge tilbage. Danskere modtager i gennemsnit en tilbagebetaling på ca. 5.000–8.000 kr. om året.</p>
 <p><strong>Typiske årsager til tilbagebetaling:</strong></p>
@@ -2425,7 +2425,7 @@ da:`<p>Hvert år i <strong>marts</strong> offentliggør SKAT din <strong>årsopg
   <li>Rødt tal = du skylder SKAT penge (trækkes fra NemKonto, eller du kan betale manuelt)</li>
 </ul>
 <p>Du kan også indberette manglende fradrag manuelt på skat.dk op til 3 år tilbage. Mange nyankomne overser fradrag i første år og kan kræve dem tilbage.</p>
-<a href="https://skat.dk/en-us/individuals/the-annual-income-assessment/" target="_blank" rel="noopener">→ Guide til årsopgørelsen (SKAT officiel)</a>`,
+<a href="https://skat.dk/en-us/individuals/tax-assessment-notice/tax-assessment-notice-aarsopgoerelse" target="_blank" rel="noopener">→ Guide til årsopgørelsen (SKAT officiel)</a>`,
 fr:`<p>Chaque année en <strong>mars</strong>, SKAT publie votre <strong>årsopgørelse</strong> — le relevé fiscal final de l'année précédente. Il compare ce que vous avez réellement gagné et payé avec votre estimation, et calcule si vous devez de l'argent ou recevez un remboursement.</p>
 <p><strong>La bonne nouvelle :</strong> la plupart des gens obtiennent un remboursement. Les Danois reçoivent en moyenne environ 5 000 à 8 000 DKK par an.</p>
 <p><strong>Raisons courantes d'un remboursement :</strong></p>
@@ -2442,7 +2442,7 @@ fr:`<p>Chaque année en <strong>mars</strong>, SKAT publie votre <strong>årsopg
   <li>Chiffre rouge = vous devez de l'argent à SKAT (prélevé sur NemKonto, ou vous pouvez payer manuellement)</li>
 </ul>
 <p>Vous pouvez également soumettre des déductions manquantes sur skat.dk jusqu'à 3 ans en arrière. Beaucoup de nouveaux arrivants ratent des déductions leur première année et peuvent les récupérer.</p>
-<a href="https://skat.dk/en-us/individuals/the-annual-income-assessment/" target="_blank" rel="noopener">→ Guide sur l'årsopgørelse (SKAT officiel)</a>`,
+<a href="https://skat.dk/en-us/individuals/tax-assessment-notice/tax-assessment-notice-aarsopgoerelse" target="_blank" rel="noopener">→ Guide sur l'årsopgørelse (SKAT officiel)</a>`,
 ar:`<p>كل عام في <strong>مارس</strong>، ينشر SKAT <strong>årsopgørelse</strong> — التقرير الضريبي النهائي للعام السابق. يقارن ما كسبته فعلاً ودفعته مع تقديرك، ويحسب إما ما تدين به أو ما يُعاد إليك.</p>
 <p><strong>البشرى الطيبة:</strong> معظم الناس يحصلون على استرداد. يتلقى الدنماركيون استرداداً متوسطاً يبلغ نحو 5,000–8,000 DKK سنوياً.</p>
 <p><strong>أسباب شائعة للاسترداد:</strong></p>
@@ -2459,7 +2459,7 @@ ar:`<p>كل عام في <strong>مارس</strong>، ينشر SKAT <strong>årsop
   <li>رقم أحمر = مبلغ مستحق لـ SKAT (يُخصم من NemKonto أو تدفعه يدوياً)</li>
 </ul>
 <p>يمكنك أيضاً تقديم خصومات فائتة يدوياً على skat.dk حتى 3 سنوات إلى الوراء. يفوّت كثير من الوافدين خصومات في سنتهم الأولى ويمكنهم المطالبة بها لاحقاً.</p>
-<a href="https://skat.dk/en-us/individuals/the-annual-income-assessment/" target="_blank" rel="noopener">← دليل årsopgørelse (SKAT رسمي)</a>`,
+<a href="https://skat.dk/en-us/individuals/tax-assessment-notice/tax-assessment-notice-aarsopgoerelse" target="_blank" rel="noopener">← دليل årsopgørelse (SKAT رسمي)</a>`,
 es:`<p>Cada año en <strong>marzo</strong>, SKAT publica tu <strong>årsopgørelse</strong> — la declaración fiscal final del año anterior. Compara lo que realmente ganaste y pagaste con tu estimación, y calcula si debes dinero o recibes una devolución.</p>
 <p><strong>La buena noticia:</strong> la mayoría de la gente recibe una devolución. Los daneses reciben una devolución media de unos 5.000–8.000 DKK al año.</p>
 <p><strong>Motivos habituales de devolución:</strong></p>
@@ -2476,7 +2476,7 @@ es:`<p>Cada año en <strong>marzo</strong>, SKAT publica tu <strong>årsopgørel
   <li>Número rojo = debes dinero a SKAT (se deduce de NemKonto, o puedes pagar manualmente)</li>
 </ul>
 <p>También puedes presentar deducciones que faltaron manualmente en skat.dk con hasta 3 años de retroactividad. Muchos recién llegados pierden deducciones en su primer año y pueden reclamarlas después.</p>
-<a href="https://skat.dk/en-us/individuals/the-annual-income-assessment/" target="_blank" rel="noopener">→ Guía de årsopgørelse (SKAT oficial)</a>`,
+<a href="https://skat.dk/en-us/individuals/tax-assessment-notice/tax-assessment-notice-aarsopgoerelse" target="_blank" rel="noopener">→ Guía de årsopgørelse (SKAT oficial)</a>`,
 de:`<p>Jedes Jahr im <strong>Maerz</strong> veroef fentlicht SKAT Ihre <strong>aarsopgoerelse</strong> (Jahressteuerbescheid) — die endgueltige Steuerklaerung fuer das vergangene Jahr. Sie vergleicht, was Sie tatsaechlich verdient und gezahlt haben, mit Ihrer Schaetzung, und berechnet, ob Sie Geld schulden oder eine Erstattung erhalten.</p>
 <p><strong>Die gute Nachricht:</strong> Die meisten Menschen erhalten eine Erstattung. Daenen erhalten durchschnittlich etwa 5.000–8.000 DKK pro Jahr zurueck.</p>
 <p><strong>Haeufige Gruende fuer eine Erstattung:</strong></p>
@@ -2493,7 +2493,7 @@ de:`<p>Jedes Jahr im <strong>Maerz</strong> veroef fentlicht SKAT Ihre <strong>a
   <li>Rote Zahl = Sie schulden SKAT Geld (wird von NemKonto abgezogen, oder Sie zahlen manuell)</li>
 </ul>
 <p>Sie koennen fehlende Abzuege auch manuell auf skat.dk bis zu 3 Jahre rueckwirkend einreichen. Viele Neuankoemmlinge versaeumen Abzuege in ihrem ersten Jahr und koennen diese nachfordern.</p>
-<a href="https://skat.dk/en-us/individuals/the-annual-income-assessment/" target="_blank" rel="noopener">→ Anleitung zur aarsopgoerelse (SKAT offiziell)</a>`,
+<a href="https://skat.dk/en-us/individuals/tax-assessment-notice/tax-assessment-notice-aarsopgoerelse" target="_blank" rel="noopener">→ Anleitung zur aarsopgoerelse (SKAT offiziell)</a>`,
           uk:`<p>Щороку у <strong>березні</strong> SKAT публікує вашу <strong>årsopgørelse</strong> — остаточну податкову відомість за попередній рік. Вона порівнює те, що ви фактично заробили і заплатили, з вашою оцінкою, і розраховує, чи ви щось заборгували, чи вам повернуть гроші.</p>
 <p><strong>Гарна новина:</strong> більшість людей отримує відшкодування. Датчани отримують у середньому близько 5 000–8 000 DKK на рік.</p>
 <p><strong>Типові причини відшкодування:</strong></p>
@@ -2510,7 +2510,7 @@ de:`<p>Jedes Jahr im <strong>Maerz</strong> veroef fentlicht SKAT Ihre <strong>a
   <li>Червоне число = ви заборгували SKAT (знімається з NemKonto, або сплачуєте вручну)</li>
 </ul>
 <p>Ви також можете вручну внести пропущені вирахування на skat.dk за останні 3 роки. Багато новоприбулих пропускають вирахування в перший рік і можуть повернути їх потім.</p>
-<a href="https://skat.dk/en-us/individuals/the-annual-income-assessment/" target="_blank" rel="noopener">→ Посібник з årsopgørelse (SKAT офіційний)</a>`,
+<a href="https://skat.dk/en-us/individuals/tax-assessment-notice/tax-assessment-notice-aarsopgoerelse" target="_blank" rel="noopener">→ Посібник з årsopgørelse (SKAT офіційний)</a>`,
                pl:`<p>Co roku w marcu SKAT wysyła Ci <strong>årsopgørelse</strong> — roczne zeznanie podatkowe. Pokazuje łączny dochód, zapłacony podatek i czy masz nadpłatę, czy niedopłatę.</p>
 <p><strong>Co zrobić:</strong></p>
 <ul>
@@ -2526,7 +2526,7 @@ de:`<p>Jedes Jahr im <strong>Maerz</strong> veroef fentlicht SKAT Ihre <strong>a
   <li>Odsetki od kredytu (rentefradrag)</li>
 </ul>
 <p>Możesz ręcznie dodać pominięte odliczenia za ostatnie 3 lata na skat.dk.</p>
-<a href="https://skat.dk/en-us/individuals/the-annual-income-assessment/" target="_blank" rel="noopener">→ Przewodnik po årsopgørelse (SKAT oficjalne)</a>`,
+<a href="https://skat.dk/en-us/individuals/tax-assessment-notice/tax-assessment-notice-aarsopgoerelse" target="_blank" rel="noopener">→ Przewodnik po årsopgørelse (SKAT oficjalne)</a>`,
           ur:`<p>ہر سال <strong>مارچ</strong> میں، SKAT (ڈنمارک کا محکمہ ٹیکس) آپ کی <strong>årsopgørelse</strong> (سالانہ ٹیکس بیان) شائع کرتا ہے۔ یہ آپ نے جو اصل میں کمایا اور ادا کیا اس کا آپ کے اندازے سے موازنہ کرتا ہے، اور حساب لگاتا ہے کہ آپ پیسے واجب الادا ہیں یا ریفنڈ ملے گا۔</p>
 <p><strong>اچھی خبر:</strong> زیادہ تر لوگوں کو ریفنڈ ملتا ہے۔ ڈینش لوگوں کو اوسطاً سالانہ تقریباً DKK 5,000–8,000 ریفنڈ ملتا ہے۔</p>
 <p><strong>ریفنڈ کی عام وجوہات:</strong></p>
@@ -2543,7 +2543,7 @@ de:`<p>Jedes Jahr im <strong>Maerz</strong> veroef fentlicht SKAT Ihre <strong>a
   <li>سرخ نمبر = آپ SKAT کو پیسے واجب ہیں (NemKonto سے کاٹا جائے گا، یا آپ دستی ادا کر سکتے ہیں)</li>
 </ul>
 <p>آپ skat.dk پر 3 سال پیچھے تک چھوٹی ہوئی کٹوتیاں بھی دستی داخل کر سکتے ہیں۔ پہلے سال میں بہت سے نئے آنے والے کٹوتیاں چھوڑ دیتے ہیں اور واپس لے سکتے ہیں۔</p>
-<a href="https://skat.dk/en-us/individuals/the-annual-income-assessment/" target="_blank" rel="noopener">→ årsopgørelse کا رہنما (SKAT سرکاری)</a>`,
+<a href="https://skat.dk/en-us/individuals/tax-assessment-notice/tax-assessment-notice-aarsopgoerelse" target="_blank" rel="noopener">→ årsopgørelse کا رہنما (SKAT سرکاری)</a>`,
           fa:`<p>هر سال در <strong>مارس</strong>، SKAT (اداره مالیات دانمارک) <strong>årsopgørelse</strong> (اظهارنامه مالیاتی سالانه) شما را منتشر می‌کند. این میزان واقعی درآمد و مالیات پرداختی را با تخمین مقایسه می‌کند و محاسبه می‌کند که آیا بدهکارید یا مستحق استرداد هستید.</p>` }
       },
       {
@@ -2885,37 +2885,37 @@ de:`<p>Die meisten dänischen Banken verlangen eine CPR-Nummer, um ein vollstän
 <p>It contains your CPR number, your name, and — critically — the name and address of <strong>your assigned GP (praktiserende læge)</strong>.</p>
 <p class="callout-warning">Until you receive your sundhedskort, you are <strong>not covered</strong> by the Danish public health system. If you need a doctor before it arrives: visit an out-of-hours clinic (lægevagten), call 1813 for guidance, or see a private doctor and claim the cost back later via SKAT. Also check if your home country insurance covers the gap period.</p>
 <p>If your card is lost or damaged: order a replacement at <a href="https://sundhedskort.dk" target="_blank" rel="noopener">sundhedskort.dk</a> using your MitID. A new one arrives within a week.</p>
-<a href="https://www.sundhed.dk/borger/patienthaandbogen/sundhedssystemet/sygesikring/sygesikringsbevis/" target="_blank" rel="noopener">→ About the sundhedskort (sundhed.dk official)</a>`,
+<a href="https://www.sundhed.dk/borger/patientrettigheder/sygesikring-og-laegevalg/det-gule-sundhedskort/" target="_blank" rel="noopener">→ About the sundhedskort (sundhed.dk official)</a>`,
 da:`<p>Dit <strong>sundhedskort</strong> (sygesikringsbevis) er det gule plastikkort, der beviser din ret til gratis dansk sundhedspleje. Det ankommer automatisk med posten, typisk 2–4 uger efter dit CPR-nummer er udstedt.</p>
 <p>Det indeholder dit CPR-nummer, dit navn og — afgørende — navn og adresse på <strong>din praktiserende læge</strong>.</p>
 <p class="callout-warning">Indtil du modtager dit sundhedskort, er du <strong>ikke dækket</strong> af det danske offentlige sundhedssystem. Har du brug for en læge, inden det ankommer: besøg en lægevagt, ring til 1813 for vejledning, eller se en privat læge og få udgifterne refunderet senere. Tjek også om dit hjemlands forsikring dækker overgangsperioden.</p>
 <p>Er kortet tabt eller beskadiget: bestil et nyt på <a href="https://sundhedskort.dk" target="_blank" rel="noopener">sundhedskort.dk</a> med MitID. Et nyt ankommer inden for en uge.</p>
-<a href="https://www.sundhed.dk/borger/patienthaandbogen/sundhedssystemet/sygesikring/sygesikringsbevis/" target="_blank" rel="noopener">→ Om sundhedskortet (sundhed.dk officiel)</a>`,
+<a href="https://www.sundhed.dk/borger/patientrettigheder/sygesikring-og-laegevalg/det-gule-sundhedskort/" target="_blank" rel="noopener">→ Om sundhedskortet (sundhed.dk officiel)</a>`,
 fr:`<p>Votre <strong>sundhedskort</strong> (carte d'assurance maladie) est la carte plastique jaune qui prouve votre droit aux soins de santé danois gratuits. Elle arrive automatiquement par courrier, généralement 2 à 4 semaines après l'émission de votre numéro CPR.</p>
 <p>Elle contient votre numéro CPR, votre nom et — élément crucial — le nom et l'adresse de <strong>votre médecin généraliste attribué (praktiserende læge)</strong>.</p>
 <p class="callout-warning">Jusqu'à la réception de votre sundhedskort, vous n'êtes <strong>pas couvert</strong> par le système de santé public danois. Si vous avez besoin d'un médecin avant son arrivée : consultez une clinique hors horaires (lægevagten), appelez le 1813 pour des conseils, ou consultez un médecin privé et réclamez les frais plus tard via SKAT. Vérifiez également si l'assurance de votre pays d'origine couvre la période de transition.</p>
 <p>Si votre carte est perdue ou endommagée : commandez un remplacement sur <a href="https://sundhedskort.dk" target="_blank" rel="noopener">sundhedskort.dk</a> avec votre MitID. La nouvelle carte arrive en moins d'une semaine.</p>
-<a href="https://www.sundhed.dk/borger/patienthaandbogen/sundhedssystemet/sygesikring/sygesikringsbevis/" target="_blank" rel="noopener">→ À propos du sundhedskort (sundhed.dk officiel)</a>`,
+<a href="https://www.sundhed.dk/borger/patientrettigheder/sygesikring-og-laegevalg/det-gule-sundhedskort/" target="_blank" rel="noopener">→ À propos du sundhedskort (sundhed.dk officiel)</a>`,
 ar:`<p><strong>sundhedskort</strong> (بطاقة التأمين الصحي) هي البطاقة البلاستيكية الصفراء التي تُثبت حقك في الرعاية الصحية الدنماركية المجانية. تصل تلقائياً بالبريد عادةً بعد 2–4 أسابيع من إصدار رقم CPR.</p>
 <p>تحتوي على رقم CPR واسمك وبالأهم — اسم وعنوان <strong>طبيبك العام المعيّن (praktiserende læge)</strong>.</p>
 <p class="callout-warning">حتى تستلم sundhedskort، أنت <strong>غير مشمول</strong> بنظام الصحة العام الدنماركي. إذا احتجت طبيباً قبل وصولها: زر عيادة ما خارج أوقات العمل (lægevagten)، أو اتصل بـ 1813 للإرشاد، أو استشر طبيباً خاصاً وطالب بالتعويض لاحقاً عبر SKAT. تحقق أيضاً من تغطية تأمين بلدك الأصلي لفترة الانتقال.</p>
 <p>إن فُقدت البطاقة أو تلفت: اطلب استبدالها على <a href="https://sundhedskort.dk" target="_blank" rel="noopener">sundhedskort.dk</a> باستخدام MitID. تصل البطاقة الجديدة خلال أسبوع.</p>
-<a href="https://www.sundhed.dk/borger/patienthaandbogen/sundhedssystemet/sygesikring/sygesikringsbevis/" target="_blank" rel="noopener">← حول sundhedskort (sundhed.dk رسمي)</a>`,
+<a href="https://www.sundhed.dk/borger/patientrettigheder/sygesikring-og-laegevalg/det-gule-sundhedskort/" target="_blank" rel="noopener">← حول sundhedskort (sundhed.dk رسمي)</a>`,
 es:`<p>Tu <strong>sundhedskort</strong> (tarjeta del seguro médico) es la tarjeta de plástico amarilla que acredita tu derecho a la sanidad pública gratuita de Dinamarca. Llega automáticamente por correo, normalmente entre 2 y 4 semanas después de que se emita tu número CPR.</p>
 <p>Contiene tu número CPR, tu nombre y, lo más importante, el nombre y la dirección de <strong>tu médico de cabecera asignado (praktiserende læge)</strong>.</p>
 <p class="callout-warning">Hasta que recibas tu sundhedskort, <strong>no estás cubierto</strong> por el sistema de salud público danés. Si necesitas un médico antes de que llegue: acude a una clínica de atención urgente (lægevagten), llama al 1813 para orientarte, o ve a un médico privado y solicita el reembolso más adelante a través de SKAT. Comprueba también si el seguro de tu país de origen cubre el período de transición.</p>
 <p>Si pierdes o dañas la tarjeta: pide un reemplazo en <a href="https://sundhedskort.dk" target="_blank" rel="noopener">sundhedskort.dk</a> con tu MitID. La nueva tarjeta llega en menos de una semana.</p>
-<a href="https://www.sundhed.dk/borger/patienthaandbogen/sundhedssystemet/sygesikring/sygesikringsbevis/" target="_blank" rel="noopener">→ Sobre el sundhedskort (sundhed.dk oficial)</a>`,
+<a href="https://www.sundhed.dk/borger/patientrettigheder/sygesikring-og-laegevalg/det-gule-sundhedskort/" target="_blank" rel="noopener">→ Sobre el sundhedskort (sundhed.dk oficial)</a>`,
 de:`<p>Ihr <strong>sundhedskort</strong> (Krankenversicherungskarte) ist die gelbe Plastikkarte, die Ihren Anspruch auf kostenlose dänische Gesundheitsversorgung belegt. Sie kommt automatisch per Post, in der Regel 2–4 Wochen nach Ausstellung Ihrer CPR-Nummer.</p>
 <p>Sie enthält Ihre CPR-Nummer, Ihren Namen und — besonders wichtig — Name und Adresse Ihres <strong>zugeteilten Hausarztes (praktiserende læge)</strong>.</p>
 <p class="callout-warning">Bis Sie Ihr sundhedskort erhalten, sind Sie <strong>nicht</strong> vom dänischen öffentlichen Gesundheitssystem abgedeckt. Falls Sie vorher einen Arzt benötigen: besuchen Sie eine Notaufnahme-Klinik (lægevagten), rufen Sie 1813 für Beratung an, oder konsultieren Sie einen Privatarzt und fordern Sie die Kosten später über SKAT zurück. Prüfen Sie außerdem, ob Ihre Krankenversicherung aus dem Heimatland die Übergangszeit abdeckt.</p>
 <p>Bei Verlust oder Beschädigung der Karte: Bestellen Sie auf <a href="https://sundhedskort.dk" target="_blank" rel="noopener">sundhedskort.dk</a> mit MitID einen Ersatz. Die neue Karte kommt innerhalb einer Woche an.</p>
-<a href="https://www.sundhed.dk/borger/patienthaandbogen/sundhedssystemet/sygesikring/sygesikringsbevis/" target="_blank" rel="noopener">→ Über das sundhedskort (sundhed.dk offiziell)</a>`,
+<a href="https://www.sundhed.dk/borger/patientrettigheder/sygesikring-og-laegevalg/det-gule-sundhedskort/" target="_blank" rel="noopener">→ Über das sundhedskort (sundhed.dk offiziell)</a>`,
           uk:`<p>Ваша <strong>sundhedskort</strong> (картка медичного страхування) — це жовта пластикова картка, яка підтверджує ваше право на безкоштовну данську охорону здоров'я. Вона автоматично надходить поштою, зазвичай через 2–4 тижні після видачі номера CPR.</p>
 <p>Картка містить ваш номер CPR, ім'я та — що дуже важливо — ім'я та адресу <strong>вашого закріпленого сімейного лікаря (praktiserende læge)</strong>.</p>
 <p class="callout-warning">До отримання sundhedskort ви <strong>не охоплені</strong> данською державною системою охорони здоров'я. Якщо потрібен лікар до її прибуття: зверніться до нічної клініки (lægevagten), зателефонуйте на 1813 за порадою, або відвідайте приватного лікаря і потім відшкодуйте витрати через SKAT. Також перевірте, чи покриває страхування вашої країни перехідний період.</p>
 <p>Якщо картку втрачено або пошкоджено: замовте заміну на <a href="https://sundhedskort.dk" target="_blank" rel="noopener">sundhedskort.dk</a> через MitID. Нова приходить протягом тижня.</p>
-<a href="https://www.sundhed.dk/borger/patienthaandbogen/sundhedssystemet/sygesikring/sygesikringsbevis/" target="_blank" rel="noopener">→ Про sundhedskort (sundhed.dk офіційний)</a>`,
+<a href="https://www.sundhed.dk/borger/patientrettigheder/sygesikring-og-laegevalg/det-gule-sundhedskort/" target="_blank" rel="noopener">→ Про sundhedskort (sundhed.dk офіційний)</a>`,
                pl:`<p>Twoja <strong>sundhedskort</strong> (żółta karta zdrowia) to klucz do duńskiego systemu opieki zdrowotnej. Wydawana przez gminę po rejestracji adresu.</p>
 <p><strong>Co zawiera:</strong> Twoje dane, numer CPR, imię i adres lekarza pierwszego kontaktu.</p>
 <p><strong>Jak ją uzyskać:</strong> Zarejestruj adres w gminie — karta zostanie wysłana pocztą automatycznie. Możesz też pobrać cyfrową wersję przez sundhed.dk (MitID).</p>
@@ -2925,7 +2925,7 @@ ur:`<p>آپ کی <strong>sundhedskort</strong> (ہیلتھ انشورنس کار
 <p>اس میں آپ کا CPR نمبر، آپ کا نام، اور — سب سے اہم — <strong>آپ کے مقرر شدہ GP (praktiserende læge)</strong> کا نام اور پتہ درج ہوتا ہے۔</p>
 <p class="callout-warning">sundhedskort ملنے تک آپ ڈنمارک کے سرکاری صحت نظام سے <strong>مستفید نہیں ہیں</strong>۔ اگر کارڈ آنے سے پہلے ڈاکٹر کی ضرورت ہو تو: آؤٹ آف آورز کلینک (lægevagten) جائیں، رہنمائی کے لیے 1813 پر کال کریں، یا نجی ڈاکٹر سے ملیں اور بعد میں SKAT کے ذریعے خرچہ واپس لیں۔</p>
 <p>اگر کارڈ گم یا خراب ہو جائے: <a href="https://sundhedskort.dk" target="_blank" rel="noopener">sundhedskort.dk</a> پر MitID سے نئے کارڈ کی درخواست کریں۔ ایک ہفتے میں نیا کارڈ مل جائے گا۔</p>
-<a href="https://www.sundhed.dk/borger/patienthaandbogen/sundhedssystemet/sygesikring/sygesikringsbevis/" target="_blank" rel="noopener">→ sundhedskort کے بارے میں (sundhed.dk سرکاری)</a>`,
+<a href="https://www.sundhed.dk/borger/patientrettigheder/sygesikring-og-laegevalg/det-gule-sundhedskort/" target="_blank" rel="noopener">→ sundhedskort کے بارے میں (sundhed.dk سرکاری)</a>`,
           fa:`<p><strong>sundhedskort</strong> (کارت بیمه درمانی) شما کارت پلاستیکی زرد رنگی است که حق شما برای مراقبت‌های بهداشتی رایگان دانمارک را اثبات می‌کند. به‌طور خودکار با پست می‌آید، معمولاً ۲ تا ۴ هفته پس از صدور شماره CPR.</p>` }
       },
       {
@@ -3381,7 +3381,7 @@ de:`<p>In ein anderes Land zu ziehen ist eine der psychologisch anspruchsvollste
 <p><strong>Opcje prywatne:</strong></p>
 <ul>
   <li>Prywatny psycholog: 800–1200 DKK/sesja (część refundowana przy skierowaniu)</li>
-  <li>Online: <a href="https://www.mindhelper.dk" target="_blank" rel="noopener">mindhelper.dk</a></li>
+  <li>Online: <a href="https://mindhelper.dk/" target="_blank" rel="noopener">mindhelper.dk</a></li>
   <li>Telefon zaufania (Livslinjen): <strong>70 201 201</strong> (24/7)</li>
 </ul>
 <a href="https://www.sundhed.dk/borger/patienthaandbogen/psykiatri-og-psykologi/" target="_blank" rel="noopener">→ Zasoby zdrowia psychicznego (sundhed.dk)</a>`,
@@ -3416,7 +3416,7 @@ ur:`<p>کسی نئے ملک میں منتقل ہونا ذہنی طور پر سب
   <li>Medical aids and orthopaedic devices</li>
 </ul>
 <p class="callout-warning"><strong>Join within 6 months of arriving in Denmark</strong> — there is a waiting period rule, and joining early gives maximum benefit. The longer you wait, the more dental bills you pay before you're covered.</p>
-<a href="https://www.sygeforsikring.dk/english" target="_blank" rel="noopener">→ Join Sygeforsikring "denmark" (English page)</a>`,
+<a href="https://www.sygeforsikring.dk/health-insurance" target="_blank" rel="noopener">→ Join Sygeforsikring "denmark" (English page)</a>`,
 da:`<p><strong>Sygeforsikring "danmark"</strong> er en non-profit gensidig forsikringsfond med mere end 2,3 millioner medlemmer. For et lille månedligt beløb refunderer den en del af udgifter, det offentlige system ikke dækker.</p>
 <p><strong>Hvad den dækker (Gruppe 1, ~130–175 kr./måned, 2025):</strong></p>
 <ul>
@@ -3428,7 +3428,7 @@ da:`<p><strong>Sygeforsikring "danmark"</strong> er en non-profit gensidig forsi
   <li>Hjælpemidler og ortopædiske hjælpemidler</li>
 </ul>
 <p class="callout-warning"><strong>Tilmeld dig inden for 6 måneder efter ankomst til Danmark</strong> — der er en karensregel, og tidlig tilmelding giver maksimal fordel. Jo længere du venter, jo flere tandlægeregninger betaler du selv.</p>
-<a href="https://www.sygeforsikring.dk/english" target="_blank" rel="noopener">→ Tilmeld dig Sygeforsikring "danmark" (engelsk side)</a>`,
+<a href="https://www.sygeforsikring.dk/health-insurance" target="_blank" rel="noopener">→ Tilmeld dig Sygeforsikring "danmark" (engelsk side)</a>`,
 fr:`<p><strong>Sygeforsikring "denmark"</strong> est une mutuelle à but non lucratif à laquelle appartiennent plus de 2,3 millions de Danois. Pour une petite cotisation mensuelle, elle rembourse une partie des dépenses non couvertes par le système public.</p>
 <p><strong>Ce qu'elle couvre (Groupe 1, ~130–175 DKK/mois, 2025) :</strong></p>
 <ul>
@@ -3440,7 +3440,7 @@ fr:`<p><strong>Sygeforsikring "denmark"</strong> est une mutuelle à but non luc
   <li>Aides médicales et dispositifs orthopédiques</li>
 </ul>
 <p class="callout-warning"><strong>Inscrivez-vous dans les 6 mois suivant votre arrivée au Danemark</strong> — il y a une règle de délai de carence, et s'inscrire tôt donne un bénéfice maximal. Plus vous attendez, plus vous payez de factures dentaires avant d'être couvert.</p>
-<a href="https://www.sygeforsikring.dk/english" target="_blank" rel="noopener">→ Rejoindre Sygeforsikring "denmark" (page en anglais)</a>`,
+<a href="https://www.sygeforsikring.dk/health-insurance" target="_blank" rel="noopener">→ Rejoindre Sygeforsikring "denmark" (page en anglais)</a>`,
 ar:`<p><strong>Sygeforsikring "denmark"</strong> صندوق تأمين تعاوني غير ربحي يضم أكثر من 2.3 مليون دنماركي. مقابل رسوم شهرية بسيطة، يُعيد جزءاً من النفقات غير المشمولة بالنظام العام.</p>
 <p><strong>ما يشمله (المجموعة 1، ~130–175 DKK/شهر، 2025):</strong></p>
 <ul>
@@ -3452,7 +3452,7 @@ ar:`<p><strong>Sygeforsikring "denmark"</strong> صندوق تأمين تعاو�
   <li>المساعدات الطبية والأجهزة التعويضية</li>
 </ul>
 <p class="callout-warning"><strong>انضم خلال 6 أشهر من وصولك إلى الدنمارك</strong> — هناك فترة انتظار، والانضمام المبكر يمنحك أقصى استفادة. كلما تأخرت، دفعت المزيد من فواتير الأسنان قبل أن تُغطّى.</p>
-<a href="https://www.sygeforsikring.dk/english" target="_blank" rel="noopener">← انضم لـ Sygeforsikring "denmark" (صفحة إنجليزية)</a>`,
+<a href="https://www.sygeforsikring.dk/health-insurance" target="_blank" rel="noopener">← انضم لـ Sygeforsikring "denmark" (صفحة إنجليزية)</a>`,
 es:`<p><strong>Sygeforsikring "denmark"</strong> es un fondo de seguro mutuo sin ánimo de lucro al que pertenecen más de 2,3 millones de daneses. Por una pequeña cuota mensual, reembolsa parte de los gastos que el sistema público no cubre.</p>
 <p><strong>Qué cubre (Grupo 1, ~130–175 DKK/mes, 2025):</strong></p>
 <ul>
@@ -3464,7 +3464,7 @@ es:`<p><strong>Sygeforsikring "denmark"</strong> es un fondo de seguro mutuo sin
   <li>Ayudas médicas y dispositivos ortopédicos</li>
 </ul>
 <p class="callout-warning"><strong>Únete en los primeros 6 meses tras tu llegada a Dinamarca</strong> — existe un período de carencia, y unirte pronto te da el máximo beneficio. Cuanto más esperes, más facturas dentales pagarás de tu bolsillo.</p>
-<a href="https://www.sygeforsikring.dk/english" target="_blank" rel="noopener">→ Únete a Sygeforsikring "denmark" (página en inglés)</a>`,
+<a href="https://www.sygeforsikring.dk/health-insurance" target="_blank" rel="noopener">→ Únete a Sygeforsikring "denmark" (página en inglés)</a>`,
 de:`<p><strong>Sygeforsikring "denmark"</strong> ist ein gemeinnütziger Versicherungsverein auf Gegenseitigkeit, dem mehr als 2,3 Millionen Dänen angehören. Für einen kleinen monatlichen Beitrag erstattet er einen Teil der Ausgaben, die das öffentliche System nicht übernimmt.</p>
 <p><strong>Was abgedeckt ist (Gruppe 1, ~130–175 DKK/Monat, 2025):</strong></p>
 <ul>
@@ -3476,7 +3476,7 @@ de:`<p><strong>Sygeforsikring "denmark"</strong> ist ein gemeinnütziger Versich
   <li>Medizinische Hilfsmittel und orthopädische Geräte</li>
 </ul>
 <p class="callout-warning"><strong>Treten Sie innerhalb von 6 Monaten nach Ihrer Ankunft in Dänemark bei</strong> — es gilt eine Wartezeit-Regelung, und ein früher Beitritt bringt den maximalen Vorteil. Je länger Sie warten, desto mehr Zahnarztkosten zahlen Sie vor der Deckung selbst.</p>
-<a href="https://www.sygeforsikring.dk/english" target="_blank" rel="noopener">→ Sygeforsikring "denmark" beitreten (Seite auf Englisch)</a>`,
+<a href="https://www.sygeforsikring.dk/health-insurance" target="_blank" rel="noopener">→ Sygeforsikring "denmark" beitreten (Seite auf Englisch)</a>`,
           uk:`<p><strong>Sygeforsikring "denmark"</strong> — некомерційний взаємний страховий фонд, до якого належать понад 2,3 мільйони данців. За невеликий місячний внесок він відшкодовує частину витрат, які не покриває державна система.</p>
 <p><strong>Що покриває (Група 1, ~130–175 DKK/місяць, 2025):</strong></p>
 <ul>
@@ -3488,7 +3488,7 @@ de:`<p><strong>Sygeforsikring "denmark"</strong> ist ein gemeinnütziger Versich
   <li>Медичні засоби та ортопедичні пристрої</li>
 </ul>
 <p class="callout-warning"><strong>Вступайте протягом 6 місяців після прибуття до Данії</strong> — діє правило очікувального терміну, і ранній вступ дає максимальну вигоду. Що довше чекаєте, то більше стоматологічних рахунків сплатите самостійно.</p>
-<a href="https://www.sygeforsikring.dk/english" target="_blank" rel="noopener">→ Приєднатися до Sygeforsikring "denmark" (сторінка англійською)</a>`,
+<a href="https://www.sygeforsikring.dk/health-insurance" target="_blank" rel="noopener">→ Приєднатися до Sygeforsikring "denmark" (сторінка англійською)</a>`,
                pl:`<p><strong>Sygeforsikring "denmark"</strong> to dobrowolne uzupełniające ubezpieczenie zdrowotne, z którego korzysta ponad 2 miliony Duńczyków (~35% populacji). Pokrywa ono część kosztów, które publiczny system ochrony zdrowia pozostawia do zapłaty przez pacjenta.</p>
 <p><strong>Co obejmuje (Grupa 1, ~131 DKK/mies.):</strong></p>
 <ul>
@@ -3498,7 +3498,7 @@ de:`<p><strong>Sygeforsikring "denmark"</strong> ist ein gemeinnütziger Versich
   <li>Niektóre leki bez recepty</li>
 </ul>
 <p class="callout-warning">Możesz dołączyć tylko w ciągu 6 miesięcy od zameldowania w Danii lub ukończenia 30 lat. Nie przegap tego okna!</p>
-<a href="https://www.sygeforsikring.dk/english" target="_blank" rel="noopener">→ Dołącz do Sygeforsikring "denmark" (strona po angielsku)</a>`,
+<a href="https://www.sygeforsikring.dk/health-insurance" target="_blank" rel="noopener">→ Dołącz do Sygeforsikring "denmark" (strona po angielsku)</a>`,
 ur:`<p><strong>Sygeforsikring "denmark"</strong> ایک غیر منافع بخش باہمی انشورنس فنڈ ہے جس کے ساتھ 23 لاکھ سے زیادہ ڈنمارکی جڑے ہوئے ہیں۔ معمولی ماہانہ فیس کے عوض یہ ان اخراجات کا ایک حصہ واپس کرتا ہے جو سرکاری نظام کور نہیں کرتا۔</p>
 <p><strong>یہ کیا کور کرتا ہے (گروپ 1، ~130–175 DKK/ماہ، 2025):</strong></p>
 <ul>
@@ -3509,7 +3509,7 @@ ur:`<p><strong>Sygeforsikring "denmark"</strong> ایک غیر منافع بخش
   <li>نفسیات (GP ریفرل کے بغیر): جزوی واپسی</li>
 </ul>
 <p class="callout-warning"><strong>ڈنمارک آنے کے 6 ماہ کے اندر شامل ہوں</strong> — انتظار کی مدت کا قاعدہ ہے، اور جلد شامل ہونے سے زیادہ سے زیادہ فائدہ ملتا ہے۔ جتنا انتظار کریں گے، اتنے زیادہ دانتوں کے بل خود ادا کرنے پڑیں گے۔</p>
-<a href="https://www.sygeforsikring.dk/english" target="_blank" rel="noopener">→ Sygeforsikring "denmark" میں شامل ہوں (انگریزی صفحہ)</a>`,
+<a href="https://www.sygeforsikring.dk/health-insurance" target="_blank" rel="noopener">→ Sygeforsikring "denmark" میں شامل ہوں (انگریزی صفحہ)</a>`,
           fa:`<p><strong>Sygeforsikring "denmark"</strong> یک صندوق بیمه متقابل غیرانتفاعی است که بیش از ۲٫۳ میلیون دانمارکی به آن پیوسته‌اند. در ازای حق عضویت ماهانه اندک، بخشی از هزینه‌هایی که سیستم دولتی پوشش نمی‌دهد را بازمی‌گرداند.</p>` }
       }
     ],
@@ -3545,8 +3545,8 @@ ur:`<p><strong>Sygeforsikring "denmark"</strong> ایک غیر منافع بخش
 </table>
 <p><strong>Payment:</strong> barselsdagpenge at a maximum rate of <strong>DKK 4,865 per week</strong> (2025) from Udbetaling Danmark. Many employers top this up to full salary — check your employment contract or collective agreement.</p>
 <p><strong>Eligibility — the gotcha for newcomers:</strong> to receive barselsdagpenge from the state, you must have worked <strong>at least 160 hours in Denmark in the 4 months</strong> immediately before your leave starts. Newcomers who just arrived may not qualify yet — check with your kommune and Udbetaling Danmark before assuming.</p>
-<p>Apply for barsel via your employer and through <a href="https://www.borger.dk/familie-og-boern/graviditet-og-foedsel/barsel" target="_blank" rel="noopener">borger.dk</a> at least 8 weeks before the expected birth.</p>
-<a href="https://www.borger.dk/familie-og-boern/graviditet-og-foedsel/barsel" target="_blank" rel="noopener">→ Full parental leave guide (borger.dk official)</a>`,
+<p>Apply for barsel via your employer and through <a href="https://www.borger.dk/familie-og-boern/barsel-oversigt" target="_blank" rel="noopener">borger.dk</a> at least 8 weeks before the expected birth.</p>
+<a href="https://www.borger.dk/familie-og-boern/barsel-oversigt" target="_blank" rel="noopener">→ Full parental leave guide (borger.dk official)</a>`,
 da:`<p>Danmarks barselssystem er et af verdens mest generøse. Barselsloven blev reformeret den <strong>2. august 2022</strong> for at give begge forældre lige og individuelle rettigheder, med yderligere opdateringer i 2024.</p>
 <p><strong>Fordeling af orlov under post-2022-modellen (pr. forælder):</strong></p>
 <table class="info-table">
@@ -3559,8 +3559,8 @@ da:`<p>Danmarks barselssystem er et af verdens mest generøse. Barselsloven blev
 </table>
 <p><strong>Betaling:</strong> barselsdagpenge med en maksimal sats på <strong>4.865 kr. per uge</strong> (2025) fra Udbetaling Danmark. Mange arbejdsgivere topper op til fuld løn — tjek din ansættelseskontrakt.</p>
 <p><strong>Berettigelse — fælden for nyankomne:</strong> for at modtage barselsdagpenge fra staten skal du have arbejdet <strong>mindst 160 timer i Danmark i de 4 måneder</strong> umiddelbart inden din orlov starter. Nyankomne er muligvis ikke berettiget endnu — tjek med din kommune og Udbetaling Danmark.</p>
-<p>Ansøg om barsel via din arbejdsgiver og på <a href="https://www.borger.dk/familie-og-boern/graviditet-og-foedsel/barsel" target="_blank" rel="noopener">borger.dk</a> mindst 8 uger inden den forventede fødsel.</p>
-<a href="https://www.borger.dk/familie-og-boern/graviditet-og-foedsel/barsel" target="_blank" rel="noopener">→ Komplet guide til barselsorlov (borger.dk officiel)</a>`,
+<p>Ansøg om barsel via din arbejdsgiver og på <a href="https://www.borger.dk/familie-og-boern/barsel-oversigt" target="_blank" rel="noopener">borger.dk</a> mindst 8 uger inden den forventede fødsel.</p>
+<a href="https://www.borger.dk/familie-og-boern/barsel-oversigt" target="_blank" rel="noopener">→ Komplet guide til barselsorlov (borger.dk officiel)</a>`,
 fr:`<p>Le système de congé parental danois est l'un des plus généreux au monde. La Barselslov a été réformée le <strong>2 août 2022</strong> pour donner aux deux parents des droits égaux et individuels, avec d'autres mises à jour en 2024.</p>
 <p><strong>Répartition du congé sous le modèle post-2022 (par parent) :</strong></p>
 <table class="info-table">
@@ -3573,8 +3573,8 @@ fr:`<p>Le système de congé parental danois est l'un des plus généreux au mon
 </table>
 <p><strong>Rémunération :</strong> barselsdagpenge à un taux maximum de <strong>4 865 DKK par semaine</strong> (2025) d'Udbetaling Danmark. De nombreux employeurs complètent jusqu'au salaire complet — vérifiez votre contrat ou convention collective.</p>
 <p><strong>Éligibilité — le piège pour les nouveaux arrivants :</strong> pour recevoir les barselsdagpenge de l'État, vous devez avoir travaillé <strong>au moins 160 heures au Danemark dans les 4 mois</strong> précédant immédiatement votre congé. Les nouveaux arrivants peuvent ne pas encore être éligibles — vérifiez avec votre commune et Udbetaling Danmark.</p>
-<p>Demandez le congé parental via votre employeur et sur <a href="https://www.borger.dk/familie-og-boern/graviditet-og-foedsel/barsel" target="_blank" rel="noopener">borger.dk</a> au moins 8 semaines avant la naissance prévue.</p>
-<a href="https://www.borger.dk/familie-og-boern/graviditet-og-foedsel/barsel" target="_blank" rel="noopener">→ Guide complet du congé parental (borger.dk officiel)</a>`,
+<p>Demandez le congé parental via votre employeur et sur <a href="https://www.borger.dk/familie-og-boern/barsel-oversigt" target="_blank" rel="noopener">borger.dk</a> au moins 8 semaines avant la naissance prévue.</p>
+<a href="https://www.borger.dk/familie-og-boern/barsel-oversigt" target="_blank" rel="noopener">→ Guide complet du congé parental (borger.dk officiel)</a>`,
 ar:`<p>نظام إجازة الوالدية في الدنمارك من أكثر الأنظمة سخاءً في العالم. جرى إصلاح Barselslov في <strong>2 أغسطس 2022</strong> لمنح الوالدين حقوقاً متساوية وفردية، مع تحديثات إضافية عام 2024.</p>
 <p><strong>توزيع الإجازة بموجب نموذج ما بعد 2022 (لكل والد):</strong></p>
 <table class="info-table">
@@ -3587,8 +3587,8 @@ ar:`<p>نظام إجازة الوالدية في الدنمارك من أكثر 
 </table>
 <p><strong>الأجر:</strong> barselsdagpenge بحد أقصى <strong>4,865 DKK أسبوعياً</strong> (2025) من Udbetaling Danmark. كثير من أصحاب العمل يكملون الفرق للراتب الكامل — تحقق من عقدك أو الاتفاقية الجماعية.</p>
 <p><strong>الأهلية — المفاجأة للوافدين الجدد:</strong> للحصول على barselsdagpenge من الدولة يجب أن تكون قد عملت <strong>160 ساعة على الأقل في الدنمارك خلال 4 أشهر</strong> قبيل بدء إجازتك. الوافدون الجدد ربما لا يستوفون الشرط بعد — تحقق مع بلديتك وUdbetaling Danmark.</p>
-<p>تقدّم بطلب الإجازة عبر صاحب عملك وعلى <a href="https://www.borger.dk/familie-og-boern/graviditet-og-foedsel/barsel" target="_blank" rel="noopener">borger.dk</a> قبل 8 أسابيع على الأقل من الموعد المتوقع للولادة.</p>
-<a href="https://www.borger.dk/familie-og-boern/graviditet-og-foedsel/barsel" target="_blank" rel="noopener">← دليل إجازة الوالدية الكامل (borger.dk رسمي)</a>`,
+<p>تقدّم بطلب الإجازة عبر صاحب عملك وعلى <a href="https://www.borger.dk/familie-og-boern/barsel-oversigt" target="_blank" rel="noopener">borger.dk</a> قبل 8 أسابيع على الأقل من الموعد المتوقع للولادة.</p>
+<a href="https://www.borger.dk/familie-og-boern/barsel-oversigt" target="_blank" rel="noopener">← دليل إجازة الوالدية الكامل (borger.dk رسمي)</a>`,
 es:`<p>El sistema de baja parental de Dinamarca es uno de los más generosos del mundo. La Barselslov fue reformada el <strong>2 de agosto de 2022</strong> para dar a ambos progenitores derechos iguales e individuales, con más actualizaciones en 2024.</p>
 <p><strong>Distribución de la baja bajo el modelo post-2022 (por progenitor):</strong></p>
 <table class="info-table">
@@ -3601,8 +3601,8 @@ es:`<p>El sistema de baja parental de Dinamarca es uno de los más generosos del
 </table>
 <p><strong>Pago:</strong> barselsdagpenge con un tipo máximo de <strong>4.865 DKK por semana</strong> (2025) de Udbetaling Danmark. Muchos empleadores completan la diferencia hasta el salario completo — revisa tu contrato laboral o el convenio colectivo.</p>
 <p><strong>Requisitos — la trampa para los recién llegados:</strong> para recibir barselsdagpenge del Estado, debes haber trabajado <strong>al menos 160 horas en Dinamarca en los 4 meses</strong> inmediatamente anteriores al inicio de tu baja. Los recién llegados puede que aún no cumplan el requisito — consulta con tu municipio y Udbetaling Danmark antes de dar nada por sentado.</p>
-<p>Solicita la baja a través de tu empleador y en <a href="https://www.borger.dk/familie-og-boern/graviditet-og-foedsel/barsel" target="_blank" rel="noopener">borger.dk</a> al menos 8 semanas antes de la fecha prevista del parto.</p>
-<a href="https://www.borger.dk/familie-og-boern/graviditet-og-foedsel/barsel" target="_blank" rel="noopener">→ Guía completa de la baja parental (borger.dk oficial)</a>`,
+<p>Solicita la baja a través de tu empleador y en <a href="https://www.borger.dk/familie-og-boern/barsel-oversigt" target="_blank" rel="noopener">borger.dk</a> al menos 8 semanas antes de la fecha prevista del parto.</p>
+<a href="https://www.borger.dk/familie-og-boern/barsel-oversigt" target="_blank" rel="noopener">→ Guía completa de la baja parental (borger.dk oficial)</a>`,
 de:`<p>Das dänische Elternurlaubssystem ist eines der großzügigsten der Welt. Das Barselslov (Elternurlaubsgesetz) wurde am <strong>2. August 2022</strong> reformiert, um beiden Elternteilen gleiche und individuelle Rechte zu geben, mit weiteren Aktualisierungen im Jahr 2024.</p>
 <p><strong>Aufteilung des Urlaubs nach dem Modell ab 2022 (pro Elternteil):</strong></p>
 <table class="info-table">
@@ -3615,8 +3615,8 @@ de:`<p>Das dänische Elternurlaubssystem ist eines der großzügigsten der Welt.
 </table>
 <p><strong>Vergütung:</strong> barselsdagpenge (Elterngeld) mit einem Höchstsatz von <strong>4.865 DKK pro Woche</strong> (2025) von Udbetaling Danmark. Viele Arbeitgeber stocken auf das volle Gehalt auf — prüfen Sie Ihren Arbeitsvertrag oder den Tarifvertrag.</p>
 <p><strong>Anspruchsvoraussetzungen — die Falle für Neuankömmlinge:</strong> Um barselsdagpenge vom Staat zu erhalten, müssen Sie <strong>mindestens 160 Stunden in Dänemark in den 4 Monaten</strong> unmittelbar vor Urlaubsbeginn gearbeitet haben. Neu Angekommene erfüllen diese Voraussetzung möglicherweise noch nicht — erkundigen Sie sich vorher bei Ihrer Gemeinde und bei Udbetaling Danmark.</p>
-<p>Beantragen Sie den Elternurlaub über Ihren Arbeitgeber und über <a href="https://www.borger.dk/familie-og-boern/graviditet-og-foedsel/barsel" target="_blank" rel="noopener">borger.dk</a> mindestens 8 Wochen vor dem erwarteten Geburtstermin.</p>
-<a href="https://www.borger.dk/familie-og-boern/graviditet-og-foedsel/barsel" target="_blank" rel="noopener">→ Vollständiger Leitfaden zum Elternurlaub (borger.dk offiziell)</a>`,
+<p>Beantragen Sie den Elternurlaub über Ihren Arbeitgeber und über <a href="https://www.borger.dk/familie-og-boern/barsel-oversigt" target="_blank" rel="noopener">borger.dk</a> mindestens 8 Wochen vor dem erwarteten Geburtstermin.</p>
+<a href="https://www.borger.dk/familie-og-boern/barsel-oversigt" target="_blank" rel="noopener">→ Vollständiger Leitfaden zum Elternurlaub (borger.dk offiziell)</a>`,
           uk:`<p>Данська система декретної відпустки — одна з найщедріших у світі. Barselslov (закон про декретну відпустку) було реформовано <strong>2 серпня 2022 року</strong>, щоб дати обом батькам рівні та індивідуальні права, з подальшими змінами у 2024 році.</p>
 <p><strong>Розподіл відпустки за моделлю після 2022 року (на одного з батьків):</strong></p>
 <table class="info-table">
@@ -3629,8 +3629,8 @@ de:`<p>Das dänische Elternurlaubssystem ist eines der großzügigsten der Welt.
 </table>
 <p><strong>Оплата:</strong> barselsdagpenge (допомога у декреті) за максимальною ставкою <strong>4 865 DKK на тиждень</strong> (2025) від Udbetaling Danmark. Багато роботодавців доплачують до повної зарплати — перевіряйте свій трудовий договір або колективну угоду.</p>
 <p><strong>Умови отримання — підводний камінь для новоприбулих:</strong> для отримання barselsdagpenge від держави потрібно відпрацювати <strong>щонайменше 160 годин у Данії за 4 місяці</strong> безпосередньо перед початком відпустки. Новоприбулі можуть ще не відповідати вимогам — уточніть у своїй комуні та Udbetaling Danmark перед тим, як планувати.</p>
-<p>Подайте заявку на barsel через роботодавця та на <a href="https://www.borger.dk/familie-og-boern/graviditet-og-foedsel/barsel" target="_blank" rel="noopener">borger.dk</a> не менш ніж за 8 тижнів до очікуваної дати пологів.</p>
-<a href="https://www.borger.dk/familie-og-boern/graviditet-og-foedsel/barsel" target="_blank" rel="noopener">→ Повний посібник з декретної відпустки (borger.dk офіційний)</a>`,
+<p>Подайте заявку на barsel через роботодавця та на <a href="https://www.borger.dk/familie-og-boern/barsel-oversigt" target="_blank" rel="noopener">borger.dk</a> не менш ніж за 8 тижнів до очікуваної дати пологів.</p>
+<a href="https://www.borger.dk/familie-og-boern/barsel-oversigt" target="_blank" rel="noopener">→ Повний посібник з декретної відпустки (borger.dk офіційний)</a>`,
                pl:`<p>Duński urlop rodzicielski należy do najhojniejszych na świecie. System zmieniono w 2022 r.</p>
 <p><strong>Podział urlopu:</strong></p>
 <ul>
@@ -3641,7 +3641,7 @@ de:`<p>Das dänische Elternurlaubssystem ist eines der großzügigsten der Welt.
 </ul>
 <p><strong>Zasiłek (barselsdagpenge):</strong> maks. 4 765 DKK/tydz. (2025). Wiele umów zbiorowych uzupełnia do pełnej pensji.</p>
 <p class="callout-warning">Jako pracownik migrujący Twoje prawa mogą się różnić — sprawdź z Udbetaling Danmark i działem HR.</p>
-<a href="https://www.borger.dk/familie-og-boern/Barsel" target="_blank" rel="noopener">→ Pełny przewodnik po urlopie rodzicielskim (borger.dk oficjalne)</a>`,
+<a href="https://www.borger.dk/familie-og-boern/barsel-oversigt" target="_blank" rel="noopener">→ Pełny przewodnik po urlopie rodzicielskim (borger.dk oficjalne)</a>`,
 ur:`<p>ڈنمارک کا والدین کی چھٹی کا نظام (barsel) دنیا کے سب سے فیاضانہ نظاموں میں سے ایک ہے۔ اس نظام کو <strong>2 اگست 2022</strong> کو اصلاح کیا گیا تاکہ دونوں والدین کو برابر اور انفرادی حقوق ملیں۔</p>
 <p><strong>چھٹی کی تقسیم (فی والدین):</strong></p>
 <table class="info-table">
@@ -3653,7 +3653,7 @@ ur:`<p>ڈنمارک کا والدین کی چھٹی کا نظام (barsel) دن�
   <tr><td>منتقل ہونے والی چھٹی</td><td>ہر والدین</td><td><strong>13 ہفتے ہر ایک</strong></td><td>ہاں</td></tr>
 </table>
 <p><strong>ادائیگی:</strong> barselsdagpenge زیادہ سے زیادہ <strong>4,865 DKK فی ہفتہ</strong> (2025) Udbetaling Danmark سے۔ بہت سے آجر اسے مکمل تنخواہ تک پورا کرتے ہیں۔</p>
-<a href="https://www.borger.dk/familie-og-boern/graviditet-og-foedsel/barsel" target="_blank" rel="noopener">→ والدین کی چھٹی کی مکمل رہنمائی (borger.dk سرکاری)</a>`,
+<a href="https://www.borger.dk/familie-og-boern/barsel-oversigt" target="_blank" rel="noopener">→ والدین کی چھٹی کی مکمل رہنمائی (borger.dk سرکاری)</a>`,
           fa:`<p>سیستم مرخصی والدین در دانمارک (barsel) یکی از سخاوتمندانه‌ترین سیستم‌های جهان است. این سیستم در <strong>۲ اوت ۲۰۲۲</strong> اصلاح شد تا هر دو والدین از حقوق برابر و فردی برخوردار شوند.</p>` }
       },
       {
@@ -3753,7 +3753,7 @@ de:`<p>Dänemarks öffentlich subventionierte Kinderbetreuung ist weltklasse. De
 </ul>
 <p><strong>Koszty:</strong> Maks. 25% rzeczywistych kosztów — reszta pokrywana przez rząd. Ulgi dochodowe mogą zmniejszyć kwotę do 0 DKK.</p>
 <p><strong>Jak się zapisać:</strong> Przez stronę gminy lub bezpośrednio. W Kopenhadze listy oczekujących bywają długie — zapisz się już w ciąży.</p>
-<a href="https://www.borger.dk/familie-og-boern/pasning-af-boern" target="_blank" rel="noopener">→ Informacje o opiece nad dziećmi (borger.dk)</a>`,
+<a href="https://www.borger.dk/familie-og-boern/boernepasning" target="_blank" rel="noopener">→ Informacje o opiece nad dziećmi (borger.dk)</a>`,
 ur:`<p>ڈنمارک کی سرکاری سبسڈی والی چائلڈ کیئر عالمی معیار کی ہے۔ ریاست اصل لاگت کا بڑا حصہ برداشت کرتی ہے — آپ <strong>زیادہ سے زیادہ اصل لاگت کا 25%</strong> ادا کرتے ہیں۔</p>
 <table class="info-table">
   <tr><th>قسم</th><th>عمر</th><th>زیادہ سے زیادہ والدین کی فیس (2025)</th></tr>
@@ -3925,7 +3925,7 @@ de:`<p>Der <strong>børnecheck</strong> (offiziell <em>børne- og ungeydelse</em
   <li>15–17 lat: <strong>1 035 DKK/kwartał</strong></li>
 </ul>
 <p>Świadczenia wypłacane automatycznie na NemKonto po rejestracji dziecka z numerem CPR.</p>
-<a href="https://www.borger.dk/familie-og-boern/bornefamilieydelse" target="_blank" rel="noopener">→ Świadczenia na dzieci (lifeindenmark.borger.dk)</a>`,
+<a href="https://www.borger.dk/familie-og-boern/familieydelser-oversigt/boerne-ungeydelse" target="_blank" rel="noopener">→ Świadczenia na dzieci (lifeindenmark.borger.dk)</a>`,
 ur:`<p><strong>Børnecheck</strong> (سرکاری نام: børne- og ungeydelse) ریاست کی طرف سے ہر 18 سال سے کم عمر بچے کے لیے ٹیکس سے پاک ادائیگی ہے۔ قابل ذکر بات: <strong>آپ کو درخواست نہیں دینی ہوتی۔</strong> یہ آپ کے NemKonto میں خود بخود ادا ہو جاتا ہے جب آپ کا بچہ CPR نمبر کے ساتھ رجسٹر ہو۔</p>
 <p><strong>شرحیں (2025):</strong></p>
 <table class="info-table">
@@ -4615,7 +4615,7 @@ ur:`<p>ڈنمارکی یونیورسٹی کی ثقافت زیادہ تر مما�
   <tr><th>Scheme</th><th>Eligibility</th><th>Apply via</th></tr>
   <tr><td><strong>Pay Limit Scheme (Beløbsordningen)</strong></td><td>Job offer with salary above DKK <strong>552,000/yr (2026)</strong>. Most flexible. Allows job-switching after 6 months.</td><td>Your employer applies via SIRI</td></tr>
   <tr><td><strong>Supplementary Pay Limit Scheme</strong></td><td>Lower threshold (DKK 446,000/yr in 2026) but only for nationals of selected high-income countries with a labour-market need.</td><td>SIRI</td></tr>
-  <tr><td><strong>Positive List (high education / labour shortage)</strong></td><td>Your profession appears on the <a href="https://www.nyidanmark.dk/en-GB/Words-and-concepts/SIRI/Positive-Lists/Positive-List-for-People-with-a-Higher-Education" target="_blank" rel="noopener">Positive List</a> (engineers, doctors, certain IT, nurses, etc.). No salary threshold beyond market wage.</td><td>SIRI</td></tr>
+  <tr><td><strong>Positive List (high education / labour shortage)</strong></td><td>Your profession appears on the <a href="https://www.nyidanmark.dk/en-GB/You-want-to-apply/Work/Positive-List-Higher-Education" target="_blank" rel="noopener">Positive List</a> (engineers, doctors, certain IT, nurses, etc.). No salary threshold beyond market wage.</td><td>SIRI</td></tr>
   <tr><td><strong>Fast-track Scheme</strong></td><td>Your employer is a SIRI-certified company. Approval in ~1 month vs 1–4 months. 4 sub-tracks: Pay Limit, Educational, Researcher, Short-term.</td><td>Certified employer applies</td></tr>
   <tr><td><strong>Researcher / Establishment Card</strong></td><td>For researchers and recent graduates from approved Danish universities seeking work after studies.</td><td>SIRI / your university</td></tr>
 </table>
@@ -4626,7 +4626,7 @@ da:`<p>Er du ikke EU/EØS-borger, kan du kun arbejde i Danmark med en opholds- o
   <tr><th>Ordning</th><th>Berettigelse</th><th>Ansøg via</th></tr>
   <tr><td><strong>Beløbsordningen</strong></td><td>Jobtilbud med løn over <strong>552.000 kr./år (2026)</strong>. Mest fleksibel. Tillader jobskifte efter 6 måneder.</td><td>Din arbejdsgiver ansøger via SIRI</td></tr>
   <tr><td><strong>Supplerende beløbsordning</strong></td><td>Lavere tærskel (446.000 kr./år i 2026), men kun for statsborgere i udvalgte høj-indkomstlande med arbejdsmarkedsbehov.</td><td>SIRI</td></tr>
-  <tr><td><strong>Positivlisten</strong></td><td>Dit erhverv fremgår af <a href="https://www.nyidanmark.dk/en-GB/Words-and-concepts/SIRI/Positive-Lists/Positive-List-for-People-with-a-Higher-Education" target="_blank" rel="noopener">Positivlisten</a> (ingeniører, læger, visse IT-profiler, sygeplejersker osv.). Ingen løngrænse ud over markedsløn.</td><td>SIRI</td></tr>
+  <tr><td><strong>Positivlisten</strong></td><td>Dit erhverv fremgår af <a href="https://www.nyidanmark.dk/en-GB/You-want-to-apply/Work/Positive-List-Higher-Education" target="_blank" rel="noopener">Positivlisten</a> (ingeniører, læger, visse IT-profiler, sygeplejersker osv.). Ingen løngrænse ud over markedsløn.</td><td>SIRI</td></tr>
   <tr><td><strong>Greencard-ordningen (Fast-track)</strong></td><td>Din arbejdsgiver er SIRI-certificeret. Godkendelse på ~1 måned vs. 1–4 måneder. 4 spor: Beløb, Uddannelse, Forsker, Kortvarigt.</td><td>Certificeret arbejdsgiver ansøger</td></tr>
   <tr><td><strong>Forsker / Etableringsbevis</strong></td><td>For forskere og nyuddannede fra godkendte danske universiteter der søger arbejde efter studierne.</td><td>SIRI / dit universitet</td></tr>
 </table>
@@ -4637,7 +4637,7 @@ fr:`<p>Si vous êtes un citoyen non-UE/EEE, vous ne pouvez travailler au Danemar
   <tr><th>Régime</th><th>Éligibilité</th><th>Postuler via</th></tr>
   <tr><td><strong>Régime de plafond salarial (Beløbsordningen)</strong></td><td>Offre d'emploi avec salaire supérieur à <strong>552 000 DKK/an (2026)</strong>. Le plus flexible. Permet de changer d'emploi après 6 mois.</td><td>Votre employeur postule via SIRI</td></tr>
   <tr><td><strong>Régime supplémentaire de plafond salarial</strong></td><td>Seuil plus bas (446 000 DKK/an en 2026) mais réservé aux ressortissants de pays sélectionnés à hauts revenus avec un besoin du marché du travail.</td><td>SIRI</td></tr>
-  <tr><td><strong>Liste positive (formation supérieure / pénurie de main-d'œuvre)</strong></td><td>Votre profession figure sur la <a href="https://www.nyidanmark.dk/en-GB/Words-and-concepts/SIRI/Positive-Lists/Positive-List-for-People-with-a-Higher-Education" target="_blank" rel="noopener">Liste positive</a> (ingénieurs, médecins, certains IT, infirmiers, etc.). Pas de seuil salarial au-delà du salaire du marché.</td><td>SIRI</td></tr>
+  <tr><td><strong>Liste positive (formation supérieure / pénurie de main-d'œuvre)</strong></td><td>Votre profession figure sur la <a href="https://www.nyidanmark.dk/en-GB/You-want-to-apply/Work/Positive-List-Higher-Education" target="_blank" rel="noopener">Liste positive</a> (ingénieurs, médecins, certains IT, infirmiers, etc.). Pas de seuil salarial au-delà du salaire du marché.</td><td>SIRI</td></tr>
   <tr><td><strong>Régime accéléré (Fast-track)</strong></td><td>Votre employeur est une entreprise certifiée SIRI. Approbation en ~1 mois vs 1–4 mois. 4 sous-filières : Plafond salarial, Formation, Chercheur, Court terme.</td><td>Employeur certifié postule</td></tr>
   <tr><td><strong>Carte chercheur / d'établissement</strong></td><td>Pour les chercheurs et diplômés récents d'universités danoises approuvées cherchant un emploi après les études.</td><td>SIRI / votre université</td></tr>
 </table>
@@ -4648,7 +4648,7 @@ ar:`<p>إن كنت مواطناً من خارج الاتحاد الأوروبي/
   <tr><th>النظام</th><th>الأهلية</th><th>التقديم عبر</th></tr>
   <tr><td><strong>نظام حد الراتب (Beløbsordningen)</strong></td><td>عرض عمل براتب يتجاوز <strong>552,000 DKK/سنة (2026)</strong>. الأكثر مرونة. يسمح بتغيير الوظيفة بعد 6 أشهر.</td><td>يتقدم صاحب عملك عبر SIRI</td></tr>
   <tr><td><strong>نظام حد الراتب التكميلي</strong></td><td>حد أدنى أقل (446,000 DKK/سنة في 2026) لكن لمواطني دول ذات دخل مرتفع محددة ذات حاجة سوقية.</td><td>SIRI</td></tr>
-  <tr><td><strong>القائمة الإيجابية (تعليم عالٍ / نقص عمالة)</strong></td><td>مهنتك مدرجة في <a href="https://www.nyidanmark.dk/en-GB/Words-and-concepts/SIRI/Positive-Lists/Positive-List-for-People-with-a-Higher-Education" target="_blank" rel="noopener">القائمة الإيجابية</a> (مهندسون، أطباء، تقنية معلومات، ممرضون إلخ). لا حد راتب بخلاف أجر السوق.</td><td>SIRI</td></tr>
+  <tr><td><strong>القائمة الإيجابية (تعليم عالٍ / نقص عمالة)</strong></td><td>مهنتك مدرجة في <a href="https://www.nyidanmark.dk/en-GB/You-want-to-apply/Work/Positive-List-Higher-Education" target="_blank" rel="noopener">القائمة الإيجابية</a> (مهندسون، أطباء، تقنية معلومات، ممرضون إلخ). لا حد راتب بخلاف أجر السوق.</td><td>SIRI</td></tr>
   <tr><td><strong>نظام المسار السريع</strong></td><td>صاحب عملك شركة معتمدة من SIRI. موافقة في ~شهر مقابل 1–4 أشهر. 4 مسارات فرعية: راتب، تعليمي، باحث، قصير الأجل.</td><td>صاحب عمل معتمد يتقدم</td></tr>
   <tr><td><strong>بطاقة باحث / تأسيس</strong></td><td>للباحثين والخريجين الجدد من جامعات دنماركية معتمدة يبحثون عن عمل بعد الدراسة.</td><td>SIRI / جامعتك</td></tr>
 </table>
@@ -4659,7 +4659,7 @@ es:`<p>Si eres ciudadano de fuera de la UE/EEE, solo puedes trabajar en Dinamarc
   <tr><th>Esquema</th><th>Requisitos</th><th>Solicitar a través de</th></tr>
   <tr><td><strong>Esquema de Límite Salarial (Beløbsordningen)</strong></td><td>Oferta de trabajo con salario superior a <strong>552.000 DKK/año (2026)</strong>. El más flexible. Permite cambiar de empleo después de 6 meses.</td><td>Tu empleador solicita a través de SIRI</td></tr>
   <tr><td><strong>Esquema de Límite Salarial Complementario</strong></td><td>Umbral más bajo (446.000 DKK/año en 2026), pero solo para ciudadanos de países de ingresos altos seleccionados con necesidad en el mercado laboral.</td><td>SIRI</td></tr>
-  <tr><td><strong>Lista Positiva (educación superior / escasez de mano de obra)</strong></td><td>Tu profesión aparece en la <a href="https://www.nyidanmark.dk/en-GB/Words-and-concepts/SIRI/Positive-Lists/Positive-List-for-People-with-a-Higher-Education" target="_blank" rel="noopener">Lista Positiva</a> (ingenieros, médicos, ciertos perfiles de TI, enfermeros, etc.). Sin umbral salarial más allá del salario de mercado.</td><td>SIRI</td></tr>
+  <tr><td><strong>Lista Positiva (educación superior / escasez de mano de obra)</strong></td><td>Tu profesión aparece en la <a href="https://www.nyidanmark.dk/en-GB/You-want-to-apply/Work/Positive-List-Higher-Education" target="_blank" rel="noopener">Lista Positiva</a> (ingenieros, médicos, ciertos perfiles de TI, enfermeros, etc.). Sin umbral salarial más allá del salario de mercado.</td><td>SIRI</td></tr>
   <tr><td><strong>Esquema Fast-track</strong></td><td>Tu empleador es una empresa certificada por SIRI. Aprobación en ~1 mes frente a 1–4 meses. 4 subvías: Límite salarial, Educativo, Investigador, Corto plazo.</td><td>El empleador certificado solicita</td></tr>
   <tr><td><strong>Tarjeta de Investigador / Establecimiento</strong></td><td>Para investigadores y recién graduados de universidades danesas aprobadas que buscan trabajo después de sus estudios.</td><td>SIRI / tu universidad</td></tr>
 </table>
@@ -4670,7 +4670,7 @@ de:`<p>Wenn Sie Staatsangehöriger eines Nicht-EU/EWR-Landes sind, können Sie i
   <tr><th>Regelung</th><th>Voraussetzungen</th><th>Beantragen über</th></tr>
   <tr><td><strong>Gehaltsgrenzregelung (Beløbsordningen)</strong></td><td>Jobangebot mit Gehalt über <strong>552.000 DKK/Jahr (2026)</strong>. Am flexibelsten. Erlaubt Jobwechsel nach 6 Monaten.</td><td>Ihr Arbeitgeber beantragt über SIRI</td></tr>
   <tr><td><strong>Ergänzende Gehaltsgrenzregelung</strong></td><td>Niedrigere Schwelle (446.000 DKK/Jahr in 2026), aber nur für Staatsangehörige bestimmter einkommensstarker Länder mit Arbeitskräftebedarf.</td><td>SIRI</td></tr>
-  <tr><td><strong>Positivliste (Hochschulbildung / Fachkräftemangel)</strong></td><td>Ihr Beruf erscheint auf der <a href="https://www.nyidanmark.dk/en-GB/Words-and-concepts/SIRI/Positive-Lists/Positive-List-for-People-with-a-Higher-Education" target="_blank" rel="noopener">Positivliste</a> (Ingenieure, Ärzte, bestimmte IT-Profile, Krankenpfleger usw.). Keine Gehaltsschwelle über dem Marktlohn.</td><td>SIRI</td></tr>
+  <tr><td><strong>Positivliste (Hochschulbildung / Fachkräftemangel)</strong></td><td>Ihr Beruf erscheint auf der <a href="https://www.nyidanmark.dk/en-GB/You-want-to-apply/Work/Positive-List-Higher-Education" target="_blank" rel="noopener">Positivliste</a> (Ingenieure, Ärzte, bestimmte IT-Profile, Krankenpfleger usw.). Keine Gehaltsschwelle über dem Marktlohn.</td><td>SIRI</td></tr>
   <tr><td><strong>Fast-Track-Regelung</strong></td><td>Ihr Arbeitgeber ist ein SIRI-zertifiziertes Unternehmen. Genehmigung in ~1 Monat statt 1–4 Monate. 4 Unterrouten: Gehaltsgrenze, Bildung, Forscher, Kurzfristig.</td><td>Zertifizierter Arbeitgeber beantragt</td></tr>
   <tr><td><strong>Forscher- / Gründerkarte</strong></td><td>Für Forscher und Absolventen anerkannter dänischer Universitäten, die nach dem Studium Arbeit suchen.</td><td>SIRI / Ihre Universität</td></tr>
 </table>
@@ -4681,7 +4681,7 @@ de:`<p>Wenn Sie Staatsangehöriger eines Nicht-EU/EWR-Landes sind, können Sie i
   <tr><th>Схема</th><th>Умови</th><th>Подати через</th></tr>
   <tr><td><strong>Схема зарплатного ліміту (Beløbsordningen)</strong></td><td>Пропозиція роботи із зарплатою понад <strong>552 000 DKK/рік (2026)</strong>. Найгнучкіша. Дозволяє змінити роботу після 6 місяців.</td><td>Ваш роботодавець подає через SIRI</td></tr>
   <tr><td><strong>Додаткова схема зарплатного ліміту</strong></td><td>Нижчий поріг (446 000 DKK/рік у 2026), але лише для громадян окремих країн із високим доходом і потребами ринку праці.</td><td>SIRI</td></tr>
-  <tr><td><strong>Позитивний список (вища освіта / брак кадрів)</strong></td><td>Ваша професія є в <a href="https://www.nyidanmark.dk/en-GB/Words-and-concepts/SIRI/Positive-Lists/Positive-List-for-People-with-a-Higher-Education" target="_blank" rel="noopener">Позитивному списку</a> (інженери, лікарі, певні IT-фахівці, медсестри тощо). Немає зарплатного порогу понад ринкову ставку.</td><td>SIRI</td></tr>
+  <tr><td><strong>Позитивний список (вища освіта / брак кадрів)</strong></td><td>Ваша професія є в <a href="https://www.nyidanmark.dk/en-GB/You-want-to-apply/Work/Positive-List-Higher-Education" target="_blank" rel="noopener">Позитивному списку</a> (інженери, лікарі, певні IT-фахівці, медсестри тощо). Немає зарплатного порогу понад ринкову ставку.</td><td>SIRI</td></tr>
   <tr><td><strong>Прискорена схема (Fast-track)</strong></td><td>Ваш роботодавець є сертифікованою компанією SIRI. Схвалення ~за 1 місяць проти 1–4 місяців. 4 підтипи: зарплатний ліміт, освіта, дослідник, короткостроковий.</td><td>Сертифікований роботодавець подає</td></tr>
   <tr><td><strong>Картка дослідника / засновника</strong></td><td>Для дослідників і нещодавніх випускників визнаних данських університетів, що шукають роботу після навчання.</td><td>SIRI / ваш університет</td></tr>
 </table>
@@ -4701,7 +4701,7 @@ ur:`<p>اگر آپ EU/EEA کے شہری نہیں ہیں تو کام کرنے ک�
 <table class="info-table">
   <tr><th>اسکیم</th><th>اہلیت</th><th>درخواست</th></tr>
   <tr><td><strong>تنخواہ کی حد (Beløbsordningen)</strong></td><td><strong>552,000 DKK/سال (2026)</strong> سے زیادہ تنخواہ والی نوکری۔ سب سے لچکدار۔</td><td>آپ کا آجر SIRI کے ذریعے</td></tr>
-  <tr><td><strong>مثبت فہرست (Positive List)</strong></td><td>آپ کا پیشہ <a href="https://www.nyidanmark.dk/en-GB/Words-and-concepts/SIRI/Positive-Lists/Positive-List-for-People-with-a-Higher-Education" target="_blank" rel="noopener">مثبت فہرست</a> میں (انجینئر، ڈاکٹر، IT، نرسیں وغیرہ)</td><td>SIRI</td></tr>
+  <tr><td><strong>مثبت فہرست (Positive List)</strong></td><td>آپ کا پیشہ <a href="https://www.nyidanmark.dk/en-GB/You-want-to-apply/Work/Positive-List-Higher-Education" target="_blank" rel="noopener">مثبت فہرست</a> میں (انجینئر، ڈاکٹر، IT، نرسیں وغیرہ)</td><td>SIRI</td></tr>
   <tr><td><strong>Fast-track اسکیم</strong></td><td>آپ کا آجر SIRI سے تصدیق شدہ کمپنی ہے۔ ~1 ماہ میں منظوری</td><td>تصدیق شدہ آجر</td></tr>
 </table>
 <p><strong>سب سے مفید سائٹ:</strong> <a href="https://www.workindenmark.dk" target="_blank" rel="noopener">workindenmark.dk</a></p>`,
@@ -5039,7 +5039,7 @@ ur:`<p>آپ کی ڈینش تنخواہ کی پرچی (lønseddel) پہلے گی�
   <li><strong>Krifa</strong> — non-sector-specific, English support</li>
   <li><strong>ASE</strong> — for self-employed and flexible workers</li>
 </ul>
-<a href="https://www.ase.dk/en" target="_blank" rel="noopener">→ ASE a-kasse (English)</a>`,
+<a href="https://www.ase.dk/eng" target="_blank" rel="noopener">→ ASE a-kasse (English)</a>`,
 da:`<p><strong>A-kasse</strong> (arbejdsløshedskasse) er Danmarks dagpengesystem. Det er <strong>frivilligt, ikke automatisk</strong> — du skal tilmelde dig og betale bidrag for at modtage dagpenge, hvis du mister dit job.</p>
 <p><strong>Nøglefakta (2025):</strong></p>
 <ul>
@@ -5057,7 +5057,7 @@ da:`<p><strong>A-kasse</strong> (arbejdsløshedskasse) er Danmarks dagpengesyste
   <li><strong>Krifa</strong> — ikke-sektorspecifik, engelsk support</li>
   <li><strong>ASE</strong> — for selvstændige og fleksible arbejdere</li>
 </ul>
-<a href="https://www.ase.dk/en" target="_blank" rel="noopener">→ ASE a-kasse (engelsk)</a>`,
+<a href="https://www.ase.dk/eng" target="_blank" rel="noopener">→ ASE a-kasse (engelsk)</a>`,
 fr:`<p>L'<strong>a-kasse</strong> (arbejdsløshedskasse) est le système d'assurance chômage danois. Il est <strong>volontaire, pas automatique</strong> — vous devez adhérer et payer des cotisations pour recevoir des prestations si vous perdez votre emploi.</p>
 <p><strong>Informations clés (2025) :</strong></p>
 <ul>
@@ -5075,7 +5075,7 @@ fr:`<p>L'<strong>a-kasse</strong> (arbejdsløshedskasse) est le système d'assur
   <li><strong>Krifa</strong> — non spécifique à un secteur, support en anglais</li>
   <li><strong>ASE</strong> — pour les indépendants et travailleurs flexibles</li>
 </ul>
-<a href="https://www.ase.dk/en" target="_blank" rel="noopener">→ ASE a-kasse (anglais)</a>`,
+<a href="https://www.ase.dk/eng" target="_blank" rel="noopener">→ ASE a-kasse (anglais)</a>`,
 ar:`<p><strong>A-kasse</strong> (arbejdsløshedskasse) هو نظام التأمين ضد البطالة في الدنمارك. وهو <strong>طوعي وليس تلقائياً</strong> — يجب الانضمام ودفع الاشتراكات لاستلام المزايا عند فقدان العمل.</p>
 <p><strong>حقائق أساسية (2025):</strong></p>
 <ul>
@@ -5093,7 +5093,7 @@ ar:`<p><strong>A-kasse</strong> (arbejdsløshedskasse) هو نظام التأم�
   <li><strong>Krifa</strong> — غير قطاعية، دعم بالإنجليزية</li>
   <li><strong>ASE</strong> — للعمال المستقلين والمرنين</li>
 </ul>
-<a href="https://www.ase.dk/en" target="_blank" rel="noopener">← ASE a-kasse (إنجليزي)</a>`,
+<a href="https://www.ase.dk/eng" target="_blank" rel="noopener">← ASE a-kasse (إنجليزي)</a>`,
 es:`<p>La <strong>A-kasse</strong> (arbejdsløshedskasse) es el sistema de seguro de desempleo de Dinamarca. Es <strong>voluntario, no automático</strong> — debes inscribirte y pagar contribuciones para recibir prestaciones si pierdes tu trabajo.</p>
 <p><strong>Datos clave (2025):</strong></p>
 <ul>
@@ -5111,7 +5111,7 @@ es:`<p>La <strong>A-kasse</strong> (arbejdsløshedskasse) es el sistema de segur
   <li><strong>Krifa</strong> — no específica de sector, apoyo en inglés</li>
   <li><strong>ASE</strong> — para trabajadores independientes y flexibles</li>
 </ul>
-<a href="https://www.ase.dk/en" target="_blank" rel="noopener">→ ASE a-kasse (inglés)</a>`,
+<a href="https://www.ase.dk/eng" target="_blank" rel="noopener">→ ASE a-kasse (inglés)</a>`,
 de:`<p>Die <strong>A-kasse</strong> (arbejdsløshedskasse) ist das dänische Arbeitslosenversicherungssystem. Es ist <strong>freiwillig, nicht automatisch</strong> — Sie müssen beitreten und Beiträge zahlen, um Leistungen zu erhalten, wenn Sie Ihren Job verlieren.</p>
 <p><strong>Wichtige Fakten (2025):</strong></p>
 <ul>
@@ -5129,7 +5129,7 @@ de:`<p>Die <strong>A-kasse</strong> (arbejdsløshedskasse) ist das dänische Arb
   <li><strong>Krifa</strong> — nicht branchenspezifisch, englischer Support</li>
   <li><strong>ASE</strong> — für Selbstständige und flexible Arbeitnehmer</li>
 </ul>
-<a href="https://www.ase.dk/en" target="_blank" rel="noopener">→ ASE a-kasse (Englisch)</a>`,
+<a href="https://www.ase.dk/eng" target="_blank" rel="noopener">→ ASE a-kasse (Englisch)</a>`,
           uk:`<p><strong>A-kasse</strong> (arbejdsløshedskasse) — данська система страхування від безробіття. Вона <strong>добровільна, не автоматична</strong> — треба вступити й сплачувати внески, щоб отримати допомогу при втраті роботи.</p>
 <p><strong>Ключові факти (2025):</strong></p>
 <ul>
@@ -5147,7 +5147,7 @@ de:`<p>Die <strong>A-kasse</strong> (arbejdsløshedskasse) ist das dänische Arb
   <li><strong>Krifa</strong> — не галузева, підтримка англійською</li>
   <li><strong>ASE</strong> — для самозайнятих і гнучких працівників</li>
 </ul>
-<a href="https://www.ase.dk/en" target="_blank" rel="noopener">→ ASE a-kasse (англійська)</a>`,
+<a href="https://www.ase.dk/eng" target="_blank" rel="noopener">→ ASE a-kasse (англійська)</a>`,
                pl:`<p><strong>A-kasse</strong> (Arbejdsløshedskasse — kasa bezrobotnych) to dobrowolne ubezpieczenie na wypadek bezrobocia w Danii. Jeśli stracisz pracę i jesteś członkiem A-kasse, możesz otrzymać zasiłek — nawet 90% poprzedniego wynagrodzenia przez pierwsze 3 miesiące (do max. 19 728 DKK/mies. brutto, 2025).</p>
 <p><strong>Jak działa:</strong></p>
 <ul>
@@ -5156,7 +5156,7 @@ de:`<p>Die <strong>A-kasse</strong> (arbejdsløshedskasse) ist das dänische Arb
   <li>Kwalifikujesz się do zasiłku po 12 miesiącach członkostwa i przepracowaniu min. 1 924 godz. w ciągu ostatnich 3 lat</li>
 </ul>
 <p class="callout-warning">Zapisz się od razu po przyjeździe — okres oczekiwania wynosi 1 rok. Większość nowo przybyłych czeka zbyt długo.</p>
-<a href="https://www.ase.dk/en" target="_blank" rel="noopener">→ ASE A-kasse (angielski)</a>`,
+<a href="https://www.ase.dk/eng" target="_blank" rel="noopener">→ ASE A-kasse (angielski)</a>`,
 ur:`<p><strong>A-kasse</strong> (بے روزگاری انشورنس فنڈ) ڈنمارک کا بے روزگاری بیمہ نظام ہے۔ یہ <strong>رضاکارانہ، خودکار نہیں</strong> — آپ کو شامل ہونا اور ادائیگی کرنی ہوگی۔</p>
 <p><strong>اہم حقائق (2025):</strong></p>
 <ul>
@@ -5166,7 +5166,7 @@ ur:`<p><strong>A-kasse</strong> (بے روزگاری انشورنس فنڈ) ڈن
   <li><strong>انتظار کی مدت:</strong> کم از کم 12 ماہ رکنیت اور پچھلے 3 سالوں میں کم از کم 1,924 گھنٹے کام</li>
 </ul>
 <p class="callout-warning"><strong>ملازمت کے پہلے مہینے میں A-kasse میں شامل ہوں۔</strong> 12 ماہ کی انتظار کی مدت کا مطلب ہے کہ دیر سے شامل ہونا مہنگا پڑتا ہے۔</p>
-<a href="https://www.ase.dk/en" target="_blank" rel="noopener">→ ASE a-kasse (انگریزی)</a>`,
+<a href="https://www.ase.dk/eng" target="_blank" rel="noopener">→ ASE a-kasse (انگریزی)</a>`,
           fa:`<p><strong>A-kasse</strong> (صندوق بیمه بیکاری) سیستم بیمه بیکاری دانمارک است. <strong>داوطلبانه است، نه خودکار</strong> — باید عضو شوید و حق عضویت بپردازید.</p>` }
       },
       {
@@ -5455,7 +5455,7 @@ ur:`<p>ڈنمارک کاروبار کے لیے کئی قانونی ڈھانچے 
 </ol>
 <p><strong>VAT registration (momsregistrering):</strong> Mandatory once your annual turnover exceeds <strong>DKK 50,000</strong>. Danish VAT (moms) is 25% — one of the highest in the world, but largely passed on to consumers. Register at virk.dk at the same time or when you cross the threshold.</p>
 <p class="callout-warning">You must be a legal resident in Denmark (have a CPR number and valid residence status) to register a Danish business. Non-EU founders on a tourist visa cannot legally operate a Danish company.</p>
-<a href="https://virk.dk/myndigheder/erhvervsstyrelsen/selvbetjening" target="_blank" rel="noopener">→ Register your business at virk.dk</a>`,
+<a href="https://virk.dk/myndigheder/stat/ERST/" target="_blank" rel="noopener">→ Register your business at virk.dk</a>`,
 da:`<p>Enhver virksomhed i Danmark registreres med et unikt <strong>CVR-nummer</strong> (Det Centrale Virksomhedsregister). Det er din virksomheds identitetsnummer — svarende til et personligt CPR-nummer.</p>
 <p><strong>Registrér på virk.dk (10 minutter, næsten gratis):</strong></p>
 <ol class="step-list">
@@ -5467,7 +5467,7 @@ da:`<p>Enhver virksomhed i Danmark registreres med et unikt <strong>CVR-nummer</
 </ol>
 <p><strong>Momsregistrering:</strong> Obligatorisk, når din årlige omsætning overstiger <strong>50.000 kr.</strong>. Dansk moms er 25% — en af de højeste i verden, men overvæltes stort set på forbrugerne. Registrér på virk.dk samtidigt eller når du krydser tærsklen.</p>
 <p class="callout-warning">Du skal være lovlig beboer i Danmark (have CPR-nummer og gyldig opholdsstatus) for at registrere en dansk virksomhed. Ikke-EU-grundlæggere på turistvisa kan ikke lovligt drive et dansk selskab.</p>
-<a href="https://virk.dk/myndigheder/erhvervsstyrelsen/selvbetjening" target="_blank" rel="noopener">→ Registrér din virksomhed på virk.dk</a>`,
+<a href="https://virk.dk/myndigheder/stat/ERST/" target="_blank" rel="noopener">→ Registrér din virksomhed på virk.dk</a>`,
 fr:`<p>Chaque entreprise au Danemark est enregistrée avec un unique <strong>numéro CVR</strong> (Registre Central des Entreprises). C'est le numéro d'identité de votre entreprise — équivalent au numéro CPR personnel.</p>
 <p><strong>S'enregistrer sur virk.dk (10 minutes, presque gratuit) :</strong></p>
 <ol class="step-list">
@@ -5479,7 +5479,7 @@ fr:`<p>Chaque entreprise au Danemark est enregistrée avec un unique <strong>num
 </ol>
 <p><strong>Inscription à la TVA (momsregistrering) :</strong> Obligatoire une fois que votre chiffre d'affaires annuel dépasse <strong>50 000 DKK</strong>. La TVA danoise (moms) est de 25% — l'une des plus élevées au monde, mais largement répercutée sur les consommateurs. Enregistrez-vous sur virk.dk en même temps ou quand vous dépassez le seuil.</p>
 <p class="callout-warning">Vous devez être résident légal au Danemark (avoir un numéro CPR et un statut de résidence valide) pour enregistrer une entreprise danoise. Les fondateurs non-UE avec un visa touristique ne peuvent pas légalement exploiter une société danoise.</p>
-<a href="https://virk.dk/myndigheder/erhvervsstyrelsen/selvbetjening" target="_blank" rel="noopener">→ Enregistrez votre entreprise sur virk.dk</a>`,
+<a href="https://virk.dk/myndigheder/stat/ERST/" target="_blank" rel="noopener">→ Enregistrez votre entreprise sur virk.dk</a>`,
 ar:`<p>كل شركة في الدنمارك مسجّلة برقم <strong>CVR</strong> فريد (سجل الشركات المركزي). هذا هو رقم هوية شركتك — يعادل رقم CPR الشخصي.</p>
 <p><strong>السجّل على virk.dk (10 دقائق، مجاني إلى حد بعيد):</strong></p>
 <ol class="step-list">
@@ -5491,7 +5491,7 @@ ar:`<p>كل شركة في الدنمارك مسجّلة برقم <strong>CVR</st
 </ol>
 <p><strong>تسجيل ضريبة القيمة المضافة (momsregistrering):</strong> إلزامي حين يتجاوز إجمالي مبيعاتك السنوية <strong>50,000 DKK</strong>. ضريبة القيمة المضافة الدنماركية (moms) 25% — من أعلاها في العالم، لكنها تُحمَّل إلى المستهلك في الغالب. سجّل على virk.dk في نفس الوقت أو عند تجاوز الحد.</p>
 <p class="callout-warning">يجب أن تكون مقيماً قانونياً في الدنمارك (برقم CPR وحالة إقامة سارية) لتسجيل شركة دنماركية. لا يمكن للمؤسسين من خارج الاتحاد الأوروبي بتأشيرة سياحية إدارة شركة دنماركية قانونياً.</p>
-<a href="https://virk.dk/myndigheder/erhvervsstyrelsen/selvbetjening" target="_blank" rel="noopener">← سجّل شركتك على virk.dk</a>`,
+<a href="https://virk.dk/myndigheder/stat/ERST/" target="_blank" rel="noopener">← سجّل شركتك على virk.dk</a>`,
 es:`<p>Cada empresa en Dinamarca está registrada con un único <strong>número CVR</strong> (Registro Central de Empresas). Este es el número de identidad de tu empresa — equivalente al número CPR personal.</p>
 <p><strong>Regístrate en virk.dk (10 minutos, casi gratuito):</strong></p>
 <ol class="step-list">
@@ -5503,7 +5503,7 @@ es:`<p>Cada empresa en Dinamarca está registrada con un único <strong>número 
 </ol>
 <p><strong>Registro del IVA (momsregistrering):</strong> Obligatorio una vez que tu facturación anual supere los <strong>50.000 DKK</strong>. El IVA danés (moms) es del 25% — uno de los más altos del mundo, pero en gran medida se traslada a los consumidores. Regístrate en virk.dk al mismo tiempo o cuando superes el umbral.</p>
 <p class="callout-warning">Debes ser residente legal en Dinamarca (tener un número CPR y estado de residencia válido) para registrar una empresa danesa. Los fundadores no pertenecientes a la UE con visa de turista no pueden operar legalmente una empresa danesa.</p>
-<a href="https://virk.dk/myndigheder/erhvervsstyrelsen/selvbetjening" target="_blank" rel="noopener">→ Registra tu empresa en virk.dk</a>`,
+<a href="https://virk.dk/myndigheder/stat/ERST/" target="_blank" rel="noopener">→ Registra tu empresa en virk.dk</a>`,
 de:`<p>Jedes Unternehmen in Dänemark wird mit einer eindeutigen <strong>CVR-Nummer</strong> (Centralt Virksomhedsregister) registriert. Dies ist die Identifikationsnummer Ihres Unternehmens — vergleichbar mit der persönlichen CPR-Nummer.</p>
 <p><strong>Registrierung auf virk.dk (10 Minuten, größtenteils kostenlos):</strong></p>
 <ol class="step-list">
@@ -5515,7 +5515,7 @@ de:`<p>Jedes Unternehmen in Dänemark wird mit einer eindeutigen <strong>CVR-Num
 </ol>
 <p><strong>Mehrwertsteuerregistrierung (momsregistrering):</strong> Pflicht, sobald Ihr Jahresumsatz <strong>50.000 DKK</strong> übersteigt. Die dänische Mehrwertsteuer (moms) beträgt 25 % — eine der höchsten weltweit, wird aber weitgehend an die Verbraucher weitergegeben. Registrieren Sie sich gleichzeitig auf virk.dk oder wenn Sie die Schwelle überschreiten.</p>
 <p class="callout-warning">Sie müssen legaler Einwohner Dänemarks sein (CPR-Nummer und gültiger Aufenthaltsstatus), um ein dänisches Unternehmen zu registrieren. Nicht-EU-Gründer mit Touristenvisum können keine dänische Gesellschaft legal betreiben.</p>
-<a href="https://virk.dk/myndigheder/erhvervsstyrelsen/selvbetjening" target="_blank" rel="noopener">→ Registrieren Sie Ihr Unternehmen auf virk.dk</a>`,
+<a href="https://virk.dk/myndigheder/stat/ERST/" target="_blank" rel="noopener">→ Registrieren Sie Ihr Unternehmen auf virk.dk</a>`,
           uk:`<p>Кожна компанія в Данії реєструється з унікальним <strong>номером CVR</strong> (Centralt Virksomhedsregister — Центральний реєстр підприємств). Це ідентифікаційний номер вашого бізнесу — аналог особистого CPR-номера.</p>
 <p><strong>Реєстрація на virk.dk (10 хвилин, переважно безкоштовно):</strong></p>
 <ol class="step-list">
@@ -5527,7 +5527,7 @@ de:`<p>Jedes Unternehmen in Dänemark wird mit einer eindeutigen <strong>CVR-Num
 </ol>
 <p><strong>Реєстрація ПДВ (momsregistrering):</strong> Обов'язкова, коли річний оборот перевищує <strong>50 000 DKK</strong>. Данський ПДВ (moms) становить 25% — один із найвищих у світі, але здебільшого перекладається на споживачів. Зареєструйтеся на virk.dk одразу або коли перетнете поріг.</p>
 <p class="callout-warning">Щоб зареєструвати данську компанію, ви повинні бути законним резидентом Данії (мати CPR-номер і дійсний статус проживання). Засновники не-ЄС із туристичною візою не можуть легально керувати данською компанією.</p>
-<a href="https://virk.dk/myndigheder/erhvervsstyrelsen/selvbetjening" target="_blank" rel="noopener">→ Зареєструйте свій бізнес на virk.dk</a>`,
+<a href="https://virk.dk/myndigheder/stat/ERST/" target="_blank" rel="noopener">→ Зареєструйте свій бізнес на virk.dk</a>`,
                pl:`<p>Rejestracja firmy w Danii odbywa się przez <a href="https://virk.dk" target="_blank" rel="noopener">virk.dk</a>.</p>
 <p><strong>Kroki rejestracji (enkeltmand lub ApS):</strong></p>
 <ol class="step-list">
@@ -5549,7 +5549,7 @@ ur:`<p>ڈنمارک کا ہر کاروبار منفرد <strong>CVR نمبر</st
 </ol>
 <p><strong>VAT رجسٹریشن (momsregistrering):</strong> جب سالانہ ٹرن اوور <strong>50,000 DKK</strong> سے تجاوز کرے تو لازمی ہے۔ ڈینش VAT (moms) 25% ہے۔</p>
 <p class="callout-warning">ڈینش کاروبار رجسٹر کرنے کے لیے آپ کو ڈنمارک میں قانونی رہائشی ہونا ضروری ہے (CPR نمبر اور درست رہائشی حیثیت)۔</p>
-<a href="https://virk.dk/myndigheder/erhvervsstyrelsen/selvbetjening" target="_blank" rel="noopener">→ virk.dk پر اپنا کاروبار رجسٹر کریں</a>`,
+<a href="https://virk.dk/myndigheder/stat/ERST/" target="_blank" rel="noopener">→ virk.dk پر اپنا کاروبار رجسٹر کریں</a>`,
           fa:`<p>هر کسب‌وکاری در دانمارک با یک <strong>شماره CVR</strong> منحصربه‌فرد (Centralt Virksomhedsregister — ثبت مرکزی شرکت‌ها) ثبت می‌شود. این شناسه کسب‌وکار شماست — معادل شماره CPR شخصی.</p>` }
       },
       {
@@ -6099,7 +6099,7 @@ ur:`<p>ڈنمارک میں تقریباً 4.2 ملین سائیکلیں 5.9 مل
   <li>Works on all buses, metro, S-tog (city trains), and regional trains</li>
   <li>Costs ~15–20% less per trip than buying single tickets</li>
   <li>Deposit: DKK 80 for the card + minimum DKK 70 to top up</li>
-  <li>Buy at stations, 7-Eleven, or <a href="https://www.rejsekort.dk/en" target="_blank" rel="noopener">rejsekort.dk</a></li>
+  <li>Buy at stations, 7-Eleven, or <a href="https://www.rejsekort.dk/en-us" target="_blank" rel="noopener">rejsekort.dk</a></li>
   <li>Always check in AND check out — failure to check out causes an overcharge</li>
 </ul>
 <p><strong>Monthly passes:</strong> If you commute the same route every day, a period card (periodekort) for specific zones is usually cheaper than using Rejsekort. Calculate at rejseplanen.dk.</p>
@@ -6123,7 +6123,7 @@ fr:`<p>Les transports publics danois sont excellents dans les villes et très bo
   <li>Fonctionne sur tous les bus, le métro, le S-tog (trains de banlieue) et les trains régionaux</li>
   <li>Coûte environ 15–20% moins cher par trajet que les billets individuels</li>
   <li>Dépôt : 80 DKK pour la carte + minimum 70 DKK à recharger</li>
-  <li>À acheter dans les gares, les 7-Eleven ou sur <a href="https://www.rejsekort.dk/en" target="_blank" rel="noopener">rejsekort.dk</a></li>
+  <li>À acheter dans les gares, les 7-Eleven ou sur <a href="https://www.rejsekort.dk/en-us" target="_blank" rel="noopener">rejsekort.dk</a></li>
   <li>Enregistrez-vous TOUJOURS à l'entrée ET à la sortie — oublier de pointer à la sortie provoque une surfacturation</li>
 </ul>
 <p><strong>Abonnements mensuels :</strong> Si vous faites le même trajet chaque jour, un abonnement de période (periodekort) pour des zones spécifiques est généralement moins cher que le Rejsekort. Calculez sur rejseplanen.dk.</p>
@@ -6135,7 +6135,7 @@ ar:`<p>وسائل النقل العام الدنماركية ممتازة في �
   <li>تعمل على جميع الحافلات والمترو وقطارات S-tog والقطارات الإقليمية</li>
   <li>تكلف ~15–20% أقل لكل رحلة من شراء تذاكر فردية</li>
   <li>وديعة: 80 DKK للبطاقة + 70 DKK كحد أدنى للشحن</li>
-  <li>اشترِها في المحطات أو 7-Eleven أو على <a href="https://www.rejsekort.dk/en" target="_blank" rel="noopener">rejsekort.dk</a></li>
+  <li>اشترِها في المحطات أو 7-Eleven أو على <a href="https://www.rejsekort.dk/en-us" target="_blank" rel="noopener">rejsekort.dk</a></li>
   <li>دائماً سجّل الدخول والخروج — نسيان تسجيل الخروج يؤدي إلى رسوم زائدة</li>
 </ul>
 <p><strong>تصاريح شهرية:</strong> إن كنت تتنقل على نفس الخط يومياً، عادةً ما يكون تصريح المدة (periodekort) لمناطق محددة أوفر من Rejsekort. احسب على rejseplanen.dk.</p>
@@ -6147,7 +6147,7 @@ es:`<p>El transporte público danés es excelente en las ciudades y muy bueno en
   <li>Funciona en todos los autobuses, metro, S-tog (trenes de cercanías) y trenes regionales</li>
   <li>Cuesta aproximadamente un 15–20% menos por viaje que comprar billetes individuales</li>
   <li>Depósito: 80 DKK por la tarjeta + mínimo 70 DKK de recarga</li>
-  <li>Compra en estaciones, 7-Eleven o en <a href="https://www.rejsekort.dk/en" target="_blank" rel="noopener">rejsekort.dk</a></li>
+  <li>Compra en estaciones, 7-Eleven o en <a href="https://www.rejsekort.dk/en-us" target="_blank" rel="noopener">rejsekort.dk</a></li>
   <li>Registra siempre la entrada Y la salida — no registrar la salida genera un cobro excesivo</li>
 </ul>
 <p><strong>Abonos mensuales:</strong> Si haces el mismo trayecto a diario, un abono de periodo (periodekort) para zonas específicas suele ser más económico que usar el Rejsekort. Calcula en rejseplanen.dk.</p>
@@ -6159,7 +6159,7 @@ de:`<p>Der dänische öffentliche Nahverkehr ist in den Städten ausgezeichnet u
   <li>Funktioniert in allen Bussen, der Metro, den S-Bahnen (S-tog) und Regionalzügen</li>
   <li>Kostet ca. 15–20 % weniger pro Fahrt als Einzeltickets</li>
   <li>Kaution: 80 DKK für die Karte + mindestens 70 DKK Aufladeguthaben</li>
-  <li>Kaufen Sie sie an Bahnhöfen, im 7-Eleven oder auf <a href="https://www.rejsekort.dk/en" target="_blank" rel="noopener">rejsekort.dk</a></li>
+  <li>Kaufen Sie sie an Bahnhöfen, im 7-Eleven oder auf <a href="https://www.rejsekort.dk/en-us" target="_blank" rel="noopener">rejsekort.dk</a></li>
   <li>Immer ein- UND auschecken — vergessenes Auschecken führt zu Überbelastung</li>
 </ul>
 <p><strong>Zeitkarten:</strong> Wenn Sie täglich dieselbe Strecke pendeln, ist eine Zeitkarte (Periodekort) für bestimmte Zonen meist günstiger als das Rejsekort. Berechnen Sie dies auf rejseplanen.dk.</p>
@@ -6171,7 +6171,7 @@ de:`<p>Der dänische öffentliche Nahverkehr ist in den Städten ausgezeichnet u
   <li>Діє у всіх автобусах, метро, приміських електричках (S-tog) і регіональних поїздах</li>
   <li>Коштує ~15–20% менше за поїздку, ніж разові квитки</li>
   <li>Застава: 80 DKK за картку + мінімум 70 DKK поповнення</li>
-  <li>Купити на станціях, у 7-Eleven або на <a href="https://www.rejsekort.dk/en" target="_blank" rel="noopener">rejsekort.dk</a></li>
+  <li>Купити на станціях, у 7-Eleven або на <a href="https://www.rejsekort.dk/en-us" target="_blank" rel="noopener">rejsekort.dk</a></li>
   <li>Завжди відмічайтеся при вході І при виході — якщо забудете вийти, буде нараховано зайве</li>
 </ul>
 <p><strong>Місячні проїзні:</strong> Якщо ви щодня їздите одним маршрутом, проїзний на певний термін (periodekort) для конкретних зон зазвичай дешевший, ніж Rejsekort. Розрахуйте на rejseplanen.dk.</p>
@@ -6192,7 +6192,7 @@ ur:`<p>ڈنمارکی پبلک ٹرانسپورٹ شہروں میں بہترین
   <li>تمام بسوں، میٹرو، S-tog (شہری ٹرینیں)، اور علاقائی ٹرینوں پر کام کرتا ہے</li>
   <li>سنگل ٹکٹوں سے ~15–20% سستا</li>
   <li>ڈپازٹ: کارڈ کے لیے 80 DKK + کم از کم 70 DKK ٹاپ اپ</li>
-  <li>سٹیشنوں، 7-Eleven، یا <a href="https://www.rejsekort.dk/en" target="_blank" rel="noopener">rejsekort.dk</a> پر خریدیں</li>
+  <li>سٹیشنوں، 7-Eleven، یا <a href="https://www.rejsekort.dk/en-us" target="_blank" rel="noopener">rejsekort.dk</a> پر خریدیں</li>
   <li>ہمیشہ چیک ان اور چیک آؤٹ کریں — چیک آؤٹ نہ کرنے پر زیادہ چارج ہوتا ہے</li>
 </ul>
 <p><strong>ماہانہ پاس:</strong> اگر آپ روزانہ ایک ہی راستے سے آتے جاتے ہیں تو مخصوص زونوں کے لیے پیریڈ کارڈ (periodekort) عام طور پر سستا پڑتا ہے۔</p>
@@ -7752,7 +7752,7 @@ ur:`<p>ڈنمارک میں ڈیٹنگ براہ راست اور مساواتی ہ
 </ul>
 <p><strong>EU/EEA citizens:</strong> If you are an EU citizen exercising treaty rights in Denmark (working, studying, or being self-employed), you have the right to bring your partner under EU free movement rules. The process is simpler — apply for an EU residence document at <a href="https://www.nyidanmark.dk" target="_blank" rel="noopener">nyidanmark.dk</a>.</p>
 <p><strong>Processing time:</strong> Typically 6–12 months from application. Your partner can apply for permission to work while the application is being processed.</p>
-<a href="https://www.nyidanmark.dk/en-GB/You-want-to-apply/Family/Spouse-or-cohabitant" target="_blank" rel="noopener">→ Family reunification guide (nyidanmark.dk, English)</a>`,
+<a href="https://www.nyidanmark.dk/en-GB/You-want-to-apply/Family/Family-reunification/Spouse-or-cohabiting-partner" target="_blank" rel="noopener">→ Family reunification guide (nyidanmark.dk, English)</a>`,
 da:`<p>Ønsker du at hente en udenlandsk partner eller ægtefælle til Danmark, hedder processen <strong>familiesammenføring</strong>. Reglerne har flere elementer og bør forstås tidligt.</p>
 <p><strong>Vigtigste krav (2025):</strong></p>
 <ul>
@@ -7764,7 +7764,7 @@ da:`<p>Ønsker du at hente en udenlandsk partner eller ægtefælle til Danmark, 
 </ul>
 <p><strong>EU/EØS-borgere:</strong> Udøver du traktatrettigheder i Danmark (arbejder, studerer eller er selvstændig), har du ret til at medbringe din partner efter EU's regler om fri bevægelighed. Processen er enklere — ansøg om EU-opholdsdokument på <a href="https://www.nyidanmark.dk" target="_blank" rel="noopener">nyidanmark.dk</a>.</p>
 <p><strong>Behandlingstid:</strong> Typisk 6–12 måneder fra ansøgning. Din partner kan søge om arbejdstilladelse mens sagen behandles.</p>
-<a href="https://www.nyidanmark.dk/en-GB/You-want-to-apply/Family/Spouse-or-cohabitant" target="_blank" rel="noopener">→ Guide til familiesammenføring (nyidanmark.dk, engelsk)</a>`,
+<a href="https://www.nyidanmark.dk/en-GB/You-want-to-apply/Family/Family-reunification/Spouse-or-cohabiting-partner" target="_blank" rel="noopener">→ Guide til familiesammenføring (nyidanmark.dk, engelsk)</a>`,
 fr:`<p>Si vous êtes au Danemark et souhaitez amener un partenaire ou conjoint étranger, le processus s'appelle <strong>familiesammenføring</strong> (regroupement familial). Les règles comportent plusieurs éléments et doivent être comprises tôt.</p>
 <p><strong>Conditions principales (2025) :</strong></p>
 <ul>
@@ -7776,7 +7776,7 @@ fr:`<p>Si vous êtes au Danemark et souhaitez amener un partenaire ou conjoint �
 </ul>
 <p><strong>Citoyens UE/EEE :</strong> Si vous êtes un citoyen de l'UE exerçant des droits conventionnels au Danemark (travaillant, étudiant ou indépendant), vous avez le droit d'amener votre partenaire selon les règles de libre circulation de l'UE. Le processus est plus simple — demandez un document de résidence UE sur <a href="https://www.nyidanmark.dk" target="_blank" rel="noopener">nyidanmark.dk</a>.</p>
 <p><strong>Délai de traitement :</strong> Généralement 6 à 12 mois à partir de la demande. Votre partenaire peut demander l'autorisation de travailler pendant le traitement de la demande.</p>
-<a href="https://www.nyidanmark.dk/en-GB/You-want-to-apply/Family/Spouse-or-cohabitant" target="_blank" rel="noopener">→ Guide du regroupement familial (nyidanmark.dk, anglais)</a>`,
+<a href="https://www.nyidanmark.dk/en-GB/You-want-to-apply/Family/Family-reunification/Spouse-or-cohabiting-partner" target="_blank" rel="noopener">→ Guide du regroupement familial (nyidanmark.dk, anglais)</a>`,
 ar:`<p>إن كنت في الدنمارك وتريد إحضار شريك أجنبي أو زوج، تسمّى العملية <strong>familiesammenføring</strong> (لم الشمل الأسري). القواعد متعدّدة الجوانب ويجب فهمها مبكراً.</p>
 <p><strong>المتطلبات الرئيسية (2025):</strong></p>
 <ul>
@@ -7788,7 +7788,7 @@ ar:`<p>إن كنت في الدنمارك وتريد إحضار شريك أجنب
 </ul>
 <p><strong>مواطنو الاتحاد الأوروبي/المنطقة الاقتصادية الأوروبية:</strong> إن كنت مواطناً أوروبياً تمارس حقوقك التعاهدية في الدنمارك (العمل أو الدراسة أو العمل الحر)، فلديك الحق في إحضار شريكك وفق قواعد حرية التنقل الأوروبية. العملية أبسط — تقدم للحصول على وثيقة إقامة أوروبية على <a href="https://www.nyidanmark.dk" target="_blank" rel="noopener">nyidanmark.dk</a>.</p>
 <p><strong>مدة المعالجة:</strong> عادةً 6–12 شهراً من تاريخ الطلب. يمكن لشريكك التقدم للحصول على إذن عمل أثناء معالجة الطلب.</p>
-<a href="https://www.nyidanmark.dk/en-GB/You-want-to-apply/Family/Spouse-or-cohabitant" target="_blank" rel="noopener">← دليل لم الشمل الأسري (nyidanmark.dk، بالإنجليزية)</a>`,
+<a href="https://www.nyidanmark.dk/en-GB/You-want-to-apply/Family/Family-reunification/Spouse-or-cohabiting-partner" target="_blank" rel="noopener">← دليل لم الشمل الأسري (nyidanmark.dk، بالإنجليزية)</a>`,
 es:`<p>Si estás en Dinamarca y quieres traer a un pareja o cónyuge extranjero, el proceso se llama <strong>familiesammenføring</strong> (reagrupación familiar). Las normas son estrictas y deben entenderse con anticipación.</p>
 <p><strong>Requisitos principales (2025):</strong></p>
 <ul>
@@ -7800,7 +7800,7 @@ es:`<p>Si estás en Dinamarca y quieres traer a un pareja o cónyuge extranjero,
 </ul>
 <p><strong>Ciudadanos de la UE/EEE:</strong> Si eres ciudadano de la UE ejerciendo derechos del tratado en Dinamarca (trabajando, estudiando o siendo autónomo), tienes derecho a traer a tu pareja bajo las normas de libre circulación de la UE. El proceso es más sencillo — solicita un documento de residencia de la UE en <a href="https://www.nyidanmark.dk" target="_blank" rel="noopener">nyidanmark.dk</a>.</p>
 <p><strong>Tiempo de procesamiento:</strong> Generalmente 6–12 meses desde la solicitud. Tu pareja puede solicitar permiso para trabajar mientras se procesa la solicitud.</p>
-<a href="https://www.nyidanmark.dk/en-GB/You-want-to-apply/Family/Spouse-or-cohabitant" target="_blank" rel="noopener">→ Guía de reagrupación familiar (nyidanmark.dk, inglés)</a>`,
+<a href="https://www.nyidanmark.dk/en-GB/You-want-to-apply/Family/Family-reunification/Spouse-or-cohabiting-partner" target="_blank" rel="noopener">→ Guía de reagrupación familiar (nyidanmark.dk, inglés)</a>`,
 de:`<p>Wenn Sie in Dänemark sind und einen ausländischen Partner oder Ehepartner nachziehen möchten, heißt der Prozess <strong>Familiesammenføring</strong> (Familienzusammenführung). Die Regeln haben mehrere Komponenten und sollten frühzeitig verstanden werden.</p>
 <p><strong>Wesentliche Voraussetzungen (2025):</strong></p>
 <ul>
@@ -7812,7 +7812,7 @@ de:`<p>Wenn Sie in Dänemark sind und einen ausländischen Partner oder Ehepartn
 </ul>
 <p><strong>EU/EWR-Bürger:</strong> Wenn Sie EU-Bürger sind und in Dänemark Vertragsrechte ausüben (arbeiten, studieren oder selbstständig sind), haben Sie das Recht, Ihren Partner nach EU-Freizügigkeitsregeln mitzubringen. Der Prozess ist einfacher — beantragen Sie ein EU-Aufenthaltsdokument auf <a href="https://www.nyidanmark.dk" target="_blank" rel="noopener">nyidanmark.dk</a>.</p>
 <p><strong>Bearbeitungszeit:</strong> In der Regel 6–12 Monate ab Antragstellung. Ihr Partner kann während der Bearbeitung eine Arbeitserlaubnis beantragen.</p>
-<a href="https://www.nyidanmark.dk/en-GB/You-want-to-apply/Family/Spouse-or-cohabitant" target="_blank" rel="noopener">→ Leitfaden zur Familienzusammenführung (nyidanmark.dk, Englisch)</a>`,
+<a href="https://www.nyidanmark.dk/en-GB/You-want-to-apply/Family/Family-reunification/Spouse-or-cohabiting-partner" target="_blank" rel="noopener">→ Leitfaden zur Familienzusammenführung (nyidanmark.dk, Englisch)</a>`,
           uk:`<p>Якщо ви перебуваєте в Данії і хочете привезти іноземного партнера або чоловіка/дружину, цей процес називається <strong>familiesammenføring</strong> (возз'єднання сім'ї). Правила мають кілька компонентів і їх слід зрозуміти заздалегідь.</p>
 <p><strong>Ключові вимоги (2025):</strong></p>
 <ul>
@@ -7824,7 +7824,7 @@ de:`<p>Wenn Sie in Dänemark sind und einen ausländischen Partner oder Ehepartn
 </ul>
 <p><strong>Громадяни ЄС/ЄЕЗ:</strong> Якщо ви є громадянином ЄС і реалізуєте договірні права в Данії (працюєте, навчаєтеся або займаєтеся підприємницькою діяльністю), ви маєте право привезти партнера за правилами вільного пересування ЄС. Процес простіший — зверніться за документом про проживання в ЄС на <a href="https://www.nyidanmark.dk" target="_blank" rel="noopener">nyidanmark.dk</a>.</p>
 <p><strong>Термін розгляду:</strong> Зазвичай 6–12 місяців від подачі заявки. Ваш партнер може подати заявку на дозвіл на роботу під час розгляду заявки.</p>
-<a href="https://www.nyidanmark.dk/en-GB/You-want-to-apply/Family/Spouse-or-cohabitant" target="_blank" rel="noopener">→ Посібник з возз'єднання сім'ї (nyidanmark.dk, англійська)</a>`,
+<a href="https://www.nyidanmark.dk/en-GB/You-want-to-apply/Family/Family-reunification/Spouse-or-cohabiting-partner" target="_blank" rel="noopener">→ Посібник з возз'єднання сім'ї (nyidanmark.dk, англійська)</a>`,
                pl:`<p>Łączenie rodzin w Danii możliwe jest dla małżonków i partnerów zarejestrowanych. Wymagania:</p>
 <ul>
   <li>Wnioskodawca w Danii musi być obywatelem duńskim lub mieć stały pobyt / pobyt unijny</li>
@@ -7833,7 +7833,7 @@ de:`<p>Wenn Sie in Dänemark sind und einen ausländischen Partner oder Ehepartn
   <li>Wymagana kaucja integracyjna (integrationsgaranti) lub spełnienie kryteriów wyjątku</li>
 </ul>
 <p>Czas rozpatrzenia: 3–12 miesięcy. Aplikuj przez <a href="https://www.nyidanmark.dk" target="_blank" rel="noopener">nyidanmark.dk</a>.</p>
-<a href="https://www.nyidanmark.dk/en-GB/You-want-to-apply/Family-reunification/Spouse-or-cohabitant" target="_blank" rel="noopener">→ Przewodnik po łączeniu rodzin (nyidanmark.dk, angielski)</a>`,
+<a href="https://www.nyidanmark.dk/en-GB/You-want-to-apply/Family/Family-reunification/Spouse-or-cohabiting-partner" target="_blank" rel="noopener">→ Przewodnik po łączeniu rodzin (nyidanmark.dk, angielski)</a>`,
 ur:`<p>اگر آپ ڈنمارک میں ہیں اور کسی غیر ملکی پارٹنر کو لانا چاہتے ہیں، تو یہ عمل <strong>familiesammenføring</strong> (خاندان کا اتحاد) کہلاتا ہے۔ قوانین کے کئی اجزاء ہیں اور انہیں جلد سمجھ لینا چاہیے۔</p>
 <p><strong>اہم تقاضے (2025):</strong></p>
 <ul>
@@ -7844,7 +7844,7 @@ ur:`<p>اگر آپ ڈنمارک میں ہیں اور کسی غیر ملکی پا
   <li><strong>مالی ضمانت (sikkerhedsstillelse):</strong> ~57,000 DKK (2025)</li>
 </ul>
 <p><strong>EU/EEA شہری:</strong> اگر آپ ڈنمارک میں EU معاہدے کے حقوق استعمال کر رہے ہیں تو یہ عمل آسان ہے۔</p>
-<a href="https://www.nyidanmark.dk/en-GB/You-want-to-apply/Family/Spouse-or-cohabitant" target="_blank" rel="noopener">→ خاندانی اتحاد گائیڈ (nyidanmark.dk، انگریزی)</a>`,
+<a href="https://www.nyidanmark.dk/en-GB/You-want-to-apply/Family/Family-reunification/Spouse-or-cohabiting-partner" target="_blank" rel="noopener">→ خاندانی اتحاد گائیڈ (nyidanmark.dk، انگریزی)</a>`,
           fa:`<p>اگر در دانمارک هستید و می‌خواهید شریک زندگی خارجی خود را بیاورید، این فرآیند <strong>familiesammenføring</strong> (اجتماع خانوادگی) نامیده می‌شود. قوانین چندین مؤلفه دارند و باید زود فهمیده شوند.</p>` }
       },
       {
@@ -8122,7 +8122,7 @@ ur:`<p>ڈنمارک میں غیر شادی شدہ والدین کے لیے مض�
   <li><strong>Children:</strong> Denmark prioritises shared parental authority (fælles forældremyndighed). The default is shared custody.</li>
 </ul>
 <p><strong>Familieretshuset</strong> is the Danish Family Law Agency — they handle divorce, separation, custody, and child support. Their website has English guidance.</p>
-<a href="https://www.familieretshuset.dk/english" target="_blank" rel="noopener">→ Familieretshuset (English)</a>`,
+<a href="https://familieretshuset.dk/familieretshuset/en/" target="_blank" rel="noopener">→ Familieretshuset (English)</a>`,
 da:`<p>Danmark har en af verdens enkleste og mest civiliserede skilsmisseprocesser.</p>
 <p><strong>Processen:</strong></p>
 <ul>
@@ -8132,7 +8132,7 @@ da:`<p>Danmark har en af verdens enkleste og mest civiliserede skilsmisseprocess
   <li><strong>Børn:</strong> Danmark prioriterer fælles forældremyndighed. Standard er delt forældremyndighed.</li>
 </ul>
 <p><strong>Familieretshuset</strong> er den danske myndighed for familieretlige sager — de håndterer skilsmisse, separation, forældremyndighed og børnebidrag. Deres hjemmeside har engelsksprogede vejledninger.</p>
-<a href="https://www.familieretshuset.dk/english" target="_blank" rel="noopener">→ Familieretshuset (engelsk)</a>`,
+<a href="https://familieretshuset.dk/familieretshuset/en/" target="_blank" rel="noopener">→ Familieretshuset (engelsk)</a>`,
 fr:`<p>Le Danemark a l'un des processus de divorce les plus simples et les plus civilisés au monde.</p>
 <p><strong>Le processus :</strong></p>
 <ul>
@@ -8142,7 +8142,7 @@ fr:`<p>Le Danemark a l'un des processus de divorce les plus simples et les plus 
   <li><strong>Enfants :</strong> Le Danemark privilégie l'autorité parentale partagée (fælles forældremyndighed). La garde partagée est le défaut.</li>
 </ul>
 <p><strong>Familieretshuset</strong> est l'Agence danoise du droit de la famille — elle gère les divorces, séparations, gardes et pensions alimentaires. Leur site web a des guides en anglais.</p>
-<a href="https://www.familieretshuset.dk/english" target="_blank" rel="noopener">→ Familieretshuset (anglais)</a>`,
+<a href="https://familieretshuset.dk/familieretshuset/en/" target="_blank" rel="noopener">→ Familieretshuset (anglais)</a>`,
 ar:`<p>الدنمارك لديها من أبسط وأكثر إجراءات الطلاق حضارةً في العالم.</p>
 <p><strong>الإجراء:</strong></p>
 <ul>
@@ -8152,7 +8152,7 @@ ar:`<p>الدنمارك لديها من أبسط وأكثر إجراءات ال�
   <li><strong>الأطفال:</strong> الدنمارك تُقدّم الوصاية المشتركة على الأطفال (fælles forældremyndighed). الحضانة المشتركة هي الخيار الافتراضي.</li>
 </ul>
 <p><strong>Familieretshuset</strong> هي وكالة قانون الأسرة الدنماركية — تتولى الطلاق والانفصال والحضانة ونفقة الأطفال. موقعها الإلكتروني يوفر إرشادات باللغة الإنجليزية.</p>
-<a href="https://www.familieretshuset.dk/english" target="_blank" rel="noopener">← Familieretshuset (بالإنجليزية)</a>`,
+<a href="https://familieretshuset.dk/familieretshuset/en/" target="_blank" rel="noopener">← Familieretshuset (بالإنجليزية)</a>`,
 es:`<p>Dinamarca tiene uno de los procesos de divorcio más simples y civilizados del mundo.</p>
 <p><strong>El proceso:</strong></p>
 <ul>
@@ -8162,7 +8162,7 @@ es:`<p>Dinamarca tiene uno de los procesos de divorcio más simples y civilizado
   <li><strong>Hijos:</strong> Dinamarca prioriza la custodia parental compartida (fælles forældremyndighed). La custodia compartida es la opción predeterminada.</li>
 </ul>
 <p><strong>Familieretshuset</strong> es la Agencia Danesa de Derecho de Familia — gestiona divorcios, separaciones, custodia y pensión alimenticia. Su sitio web tiene orientación en inglés.</p>
-<a href="https://www.familieretshuset.dk/english" target="_blank" rel="noopener">→ Familieretshuset (inglés)</a>`,
+<a href="https://familieretshuset.dk/familieretshuset/en/" target="_blank" rel="noopener">→ Familieretshuset (inglés)</a>`,
 de:`<p>Dänemark hat eines der einfachsten und zivilisiertesten Scheidungsverfahren der Welt.</p>
 <p><strong>Das Verfahren:</strong></p>
 <ul>
@@ -8172,7 +8172,7 @@ de:`<p>Dänemark hat eines der einfachsten und zivilisiertesten Scheidungsverfah
   <li><strong>Kinder:</strong> Dänemark priorisiert gemeinsame elterliche Sorge (Fælles forældremyndighed). Gemeinsames Sorgerecht ist die Standardoption.</li>
 </ul>
 <p><strong>Familieretshuset</strong> ist die dänische Familienrechtsbehörde — sie bearbeitet Scheidungen, Trennungen, Sorgerecht und Unterhalt. Ihre Website bietet Orientierung auf Englisch.</p>
-<a href="https://www.familieretshuset.dk/english" target="_blank" rel="noopener">→ Familieretshuset (Englisch)</a>`,
+<a href="https://familieretshuset.dk/familieretshuset/en/" target="_blank" rel="noopener">→ Familieretshuset (Englisch)</a>`,
           uk:`<p>Данія має один із найпростіших і найцивілізованіших процесів розлучення у світі.</p>
 <p><strong>Процедура:</strong></p>
 <ul>
@@ -8182,7 +8182,7 @@ de:`<p>Dänemark hat eines der einfachsten und zivilisiertesten Scheidungsverfah
   <li><strong>Діти:</strong> Данія надає пріоритет спільній батьківській владі (fælles forældremyndighed). Спільна опіка є стандартним варіантом.</li>
 </ul>
 <p><strong>Familieretshuset</strong> — данське Агентство з сімейного права, яке займається розлученнями, роздільним проживанням, опікою та аліментами. На їхньому сайті є інструкції англійською мовою.</p>
-<a href="https://www.familieretshuset.dk/english" target="_blank" rel="noopener">→ Familieretshuset (англійська)</a>`,
+<a href="https://familieretshuset.dk/familieretshuset/en/" target="_blank" rel="noopener">→ Familieretshuset (англійська)</a>`,
                pl:`<p><strong>Familieretshuset</strong> to duńska agencja rządowa zajmująca się sprawami rodzinnymi — rozwodem, alimentami, prawem do kontaktów z dziećmi i opieką rodzicielską.</p>
 <p><strong>Co robią:</strong></p>
 <ul>
@@ -8192,7 +8192,7 @@ de:`<p>Dänemark hat eines der einfachsten und zivilisiertesten Scheidungsverfah
   <li>Doradztwo w sprawach rodzicielstwa po rozstaniu</li>
 </ul>
 <p>Pierwszym krokiem przy problemach rodzinnych jest zazwyczaj kontakt z Familieretshuset — nie sądem.</p>
-<a href="https://www.familieretshuset.dk/english" target="_blank" rel="noopener">→ Familieretshuset (angielski)</a>`,
+<a href="https://familieretshuset.dk/familieretshuset/en/" target="_blank" rel="noopener">→ Familieretshuset (angielski)</a>`,
 ur:`<p><strong>Familieretshuset</strong> ڈنمارک کی سرکاری ایجنسی ہے جو خاندانی معاملات سنبھالتی ہے — طلاق، گزارہ بھتہ، بچوں سے ملنے کا حق اور والدینی نگہداشت۔</p>
 <p><strong>وہ کیا کرتے ہیں:</strong></p>
 <ul>
@@ -8202,7 +8202,7 @@ ur:`<p><strong>Familieretshuset</strong> ڈنمارک کی سرکاری ایجن
   <li>علیحدگی کے بعد والدینی مشاورت</li>
 </ul>
 <p>خاندانی مسائل پر عام طور پر پہلا قدم Familieretshuset سے رابطہ ہے — عدالت نہیں۔</p>
-<a href="https://www.familieretshuset.dk/english" target="_blank" rel="noopener">→ Familieretshuset (انگریزی)</a>`,
+<a href="https://familieretshuset.dk/familieretshuset/en/" target="_blank" rel="noopener">→ Familieretshuset (انگریزی)</a>`,
           fa:`<p><strong>Familieretshuset</strong> آژانس دولتی دانمارکی است که امور خانوادگی را مدیریت می‌کند — طلاق، نفقه، حق ملاقات با فرزند و حضانت.</p>` }
       }
     ],
@@ -8619,7 +8619,7 @@ de:`<p>Das dänische Gesundheitssystem umfasst umfangreiche Unterstützung für 
 <p><strong>Zasoby po angielsku:</strong></p>
 <ul>
   <li><a href="https://www.expatcounseling.dk" target="_blank" rel="noopener">expatcounseling.dk</a> — psychologowie mówiący po angielsku</li>
-  <li><a href="https://www.mindhelper.dk" target="_blank" rel="noopener">mindhelper.dk</a> — zasoby po angielsku i duńsku</li>
+  <li><a href="https://mindhelper.dk/" target="_blank" rel="noopener">mindhelper.dk</a> — zasoby po angielsku i duńsku</li>
 </ul>
 <a href="https://www.livslinjen.dk" target="_blank" rel="noopener">→ Livslinjen — wsparcie kryzysowe</a>`,
 ur:`<p>اگر آپ جذباتی بحران میں ہیں، فوری مدد دستیاب ہے:</p>
@@ -9516,7 +9516,7 @@ de:`<p>Rechtliche Hilfe ist in Dänemark auch bei begrenztem Einkommen auf versc
   <li>You may continue to stay in Denmark during the appeal process if you applied before your permit expired</li>
   <li>Seek legal advice immediately — legal aid offices and the Danish Bar Association (Advokatsamfundet) can review your case and explain next steps. ANKOMMER does not handle, assess, advise on, or affect any individual case.</li>
 </ol>
-<p><strong>SIRI — the Danish Agency for International Recruitment and Integration:</strong> Your main immigration authority for work and family permits. Their website has English guidance. <a href="https://www.siri.dk/en" target="_blank" rel="noopener">siri.dk/en</a></p>
+<p><strong>SIRI — the Danish Agency for International Recruitment and Integration:</strong> Your main immigration authority for work and family permits. Their website has English guidance. <a href="https://siri.dk/english/" target="_blank" rel="noopener">siri.dk/en</a></p>
 <p><strong>Udlændingenævnet — the Immigration Appeals Board:</strong> Independent body for appeals on immigration decisions. <a href="https://www.udlaendingenaevnet.dk/en" target="_blank" rel="noopener">udlaendingenaevnet.dk/en</a></p>`,
 da:`<p>Din ret til at opholde dig i Danmark er fundamentet for alt andet. At beskytte den proaktivt er afgørende.</p>
 <p><strong>Fornyelse af opholdstilladelse — kritiske regler:</strong></p>
@@ -9531,7 +9531,7 @@ da:`<p>Din ret til at opholde dig i Danmark er fundamentet for alt andet. At bes
   <li>Du kan fortsat opholde dig i Danmark under klageprocessen, hvis du ansøgte inden tilladelsen udløb</li>
   <li>Søg juridisk rådgivning straks — Dansk Flygtningehjælp og retshjælpskontorer kan rådgive om klagemulighederne</li>
 </ol>
-<p><strong>SIRI — Styrelsen for International Rekruttering og Integration:</strong> Din primære udlændingemyndighed for arbejds- og familietilladelser. Deres hjemmeside har engelsksprogede vejledninger. <a href="https://www.siri.dk/en" target="_blank" rel="noopener">siri.dk/en</a></p>
+<p><strong>SIRI — Styrelsen for International Rekruttering og Integration:</strong> Din primære udlændingemyndighed for arbejds- og familietilladelser. Deres hjemmeside har engelsksprogede vejledninger. <a href="https://siri.dk/english/" target="_blank" rel="noopener">siri.dk/en</a></p>
 <p><strong>Udlændingenævnet — Klagenævnet for udlændingesager:</strong> Uafhængigt organ for klager over udlændingeafgørelser. <a href="https://www.udlaendingenaevnet.dk/en" target="_blank" rel="noopener">udlaendingenaevnet.dk/en</a></p>`,
 fr:`<p>Votre droit de rester au Danemark est le fondement de tout le reste. Le protéger de manière proactive est essentiel.</p>
 <p><strong>Renouvellements de permis — règles critiques :</strong></p>
@@ -9546,7 +9546,7 @@ fr:`<p>Votre droit de rester au Danemark est le fondement de tout le reste. Le p
   <li>Vous pouvez continuer à séjourner au Danemark pendant la procédure d'appel si vous avez fait votre demande avant l'expiration de votre permis</li>
   <li>Cherchez immédiatement un conseil juridique — le Conseil danois pour les réfugiés et les bureaux d'aide juridique peuvent conseiller sur les perspectives d'appel</li>
 </ol>
-<p><strong>SIRI — l'Agence danoise pour le recrutement et l'intégration internationaux :</strong> Votre principale autorité d'immigration pour les permis de travail et familiaux. Leur site web a des guides en anglais. <a href="https://www.siri.dk/en" target="_blank" rel="noopener">siri.dk/en</a></p>
+<p><strong>SIRI — l'Agence danoise pour le recrutement et l'intégration internationaux :</strong> Votre principale autorité d'immigration pour les permis de travail et familiaux. Leur site web a des guides en anglais. <a href="https://siri.dk/english/" target="_blank" rel="noopener">siri.dk/en</a></p>
 <p><strong>Udlændingenævnet — le Conseil de recours en matière d'immigration :</strong> Organe indépendant pour les recours contre les décisions d'immigration. <a href="https://www.udlaendingenaevnet.dk/en" target="_blank" rel="noopener">udlaendingenaevnet.dk/en</a></p>`,
 ar:`<p>حقك في البقاء في الدنمارك هو أساس كل شيء آخر. حمايته بشكل استباقي أمر أساسي.</p>
 <p><strong>تجديد التصاريح — قواعد حرجة:</strong></p>
@@ -9561,7 +9561,7 @@ ar:`<p>حقك في البقاء في الدنمارك هو أساس كل شيء 
   <li>يمكنك الاستمرار في البقاء في الدنمارك أثناء عملية الاستئناف إن تقدمت قبل انتهاء صلاحية تصريحك</li>
   <li>اطلب مشورة قانونية فوراً — يمكن لـMajlsc الدنماركي للاجئين ومكاتب المساعدة القانونية تقديم مشورة حول فرص الاستئناف</li>
 </ol>
-<p><strong>SIRI — الوكالة الدنماركية للتوظيف الدولي والاندماج:</strong> سلطتك الرئيسية للهجرة لتصاريح العمل والأسرة. موقعها الإلكتروني لديه إرشادات بالإنجليزية. <a href="https://www.siri.dk/en" target="_blank" rel="noopener">siri.dk/en</a></p>
+<p><strong>SIRI — الوكالة الدنماركية للتوظيف الدولي والاندماج:</strong> سلطتك الرئيسية للهجرة لتصاريح العمل والأسرة. موقعها الإلكتروني لديه إرشادات بالإنجليزية. <a href="https://siri.dk/english/" target="_blank" rel="noopener">siri.dk/en</a></p>
 <p><strong>Udlændingenævnet — مجلس استئناف الهجرة:</strong> هيئة مستقلة لاستئنافات قرارات الهجرة. <a href="https://www.udlaendingenaevnet.dk/en" target="_blank" rel="noopener">udlaendingenaevnet.dk/en</a></p>`,
 es:`<p>Tu derecho a permanecer en Dinamarca es la base de todo lo demás. Protegerlo de forma proactiva es esencial.</p>
 <p><strong>Renovaciones de permisos — reglas críticas:</strong></p>
@@ -9576,7 +9576,7 @@ es:`<p>Tu derecho a permanecer en Dinamarca es la base de todo lo demás. Proteg
   <li>Puedes continuar permaneciendo en Dinamarca durante el proceso de apelación si solicitaste antes de que expirara tu permiso</li>
   <li>Busca asesoramiento legal de inmediato — el Consejo Danés para los Refugiados y las oficinas de asistencia jurídica pueden asesorarte sobre las perspectivas de apelación</li>
 </ol>
-<p><strong>SIRI — la Agencia Danesa para el Reclutamiento e Integración Internacional:</strong> Tu principal autoridad de inmigración para permisos de trabajo y familiares. Su sitio web tiene orientación en inglés. <a href="https://www.siri.dk/en" target="_blank" rel="noopener">siri.dk/en</a></p>
+<p><strong>SIRI — la Agencia Danesa para el Reclutamiento e Integración Internacional:</strong> Tu principal autoridad de inmigración para permisos de trabajo y familiares. Su sitio web tiene orientación en inglés. <a href="https://siri.dk/english/" target="_blank" rel="noopener">siri.dk/en</a></p>
 <p><strong>Udlændingenævnet — el Tribunal de Apelación de Inmigración:</strong> Organismo independiente para apelaciones sobre decisiones de inmigración. <a href="https://www.udlaendingenaevnet.dk/en" target="_blank" rel="noopener">udlaendingenaevnet.dk/en</a></p>`,
 de:`<p>Ihr Aufenthaltsrecht in Dänemark ist die Grundlage für alles andere. Es proaktiv zu schützen ist unerlässlich.</p>
 <p><strong>Verlängerung der Aufenthaltserlaubnis — wichtige Regeln:</strong></p>
@@ -9591,7 +9591,7 @@ de:`<p>Ihr Aufenthaltsrecht in Dänemark ist die Grundlage für alles andere. Es
   <li>Sie dürfen während des Beschwerdeverfahrens in Dänemark bleiben, wenn Sie vor Ablauf Ihrer Erlaubnis beantragt haben</li>
   <li>Holen Sie sofort Rechtsberatung ein — der Dänische Flüchtlingsrat und Rechtsberatungsstellen können zu Beschwerdechancen beraten</li>
 </ol>
-<p><strong>SIRI — die Dänische Agentur für Internationale Rekrutierung und Integration:</strong> Ihre wichtigste Ausländerbehörde für Arbeits- und Familienerlaubnisse. Ihre Website bietet englischsprachige Anleitungen. <a href="https://www.siri.dk/en" target="_blank" rel="noopener">siri.dk/en</a></p>
+<p><strong>SIRI — die Dänische Agentur für Internationale Rekrutierung und Integration:</strong> Ihre wichtigste Ausländerbehörde für Arbeits- und Familienerlaubnisse. Ihre Website bietet englischsprachige Anleitungen. <a href="https://siri.dk/english/" target="_blank" rel="noopener">siri.dk/en</a></p>
 <p><strong>Udlændingenævnet — der Einwanderungsbeschwerderat:</strong> Unabhängiges Gremium für Beschwerden gegen Einwanderungsentscheidungen. <a href="https://www.udlaendingenaevnet.dk/en" target="_blank" rel="noopener">udlaendingenaevnet.dk/en</a></p>`,
           uk:`<p>Ваше право на перебування в Данії є основою всього іншого. Проактивний захист цього права є необхідним.</p>
 <p><strong>Поновлення дозволів — критично важливі правила:</strong></p>
@@ -9606,7 +9606,7 @@ de:`<p>Ihr Aufenthaltsrecht in Dänemark ist die Grundlage für alles andere. Es
   <li>Ви можете продовжувати перебувати в Данії протягом апеляційного процесу, якщо ви подали заяву до закінчення строку дії дозволу</li>
   <li>Негайно зверніться за юридичною консультацією — Данська рада у справах біженців та юридичні консультаційні офіси можуть проконсультувати щодо перспектив апеляції</li>
 </ol>
-<p><strong>SIRI — Данське агентство з міжнародного рекрутингу та інтеграції:</strong> Ваш головний імміграційний орган з питань дозволів на роботу та сім'ю. На їхньому сайті є інструкції англійською. <a href="https://www.siri.dk/en" target="_blank" rel="noopener">siri.dk/en</a></p>
+<p><strong>SIRI — Данське агентство з міжнародного рекрутингу та інтеграції:</strong> Ваш головний імміграційний орган з питань дозволів на роботу та сім'ю. На їхньому сайті є інструкції англійською. <a href="https://siri.dk/english/" target="_blank" rel="noopener">siri.dk/en</a></p>
 <p><strong>Udlændingenævnet — Апеляційна рада з питань імміграції:</strong> Незалежний орган з апеляцій щодо рішень з питань імміграції. <a href="https://www.udlaendingenaevnet.dk/en" target="_blank" rel="noopener">udlaendingenaevnet.dk/en</a></p>`,
                pl:`<p>Twoje prawo do pobytu w Danii jest fundamentem wszystkiego. Chroń je proaktywnie.</p>
 <p><strong>Przedłużenie pozwolenia — kluczowe zasady:</strong></p>
@@ -9621,7 +9621,7 @@ de:`<p>Ihr Aufenthaltsrecht in Dänemark ist die Grundlage für alles andere. Es
   <li>Możesz pozostawać w Danii podczas postępowania odwoławczego, jeśli złożyłeś wniosek przed wygaśnięciem</li>
   <li>Natychmiast zasięgnij porady prawnej</li>
 </ol>
-<p><strong>SIRI</strong> (<a href="https://www.siri.dk/en" target="_blank" rel="noopener">siri.dk/en</a>): Twój główny organ imigracyjny dla pozwoleń na pracę i pobyt rodzinny.</p>
+<p><strong>SIRI</strong> (<a href="https://siri.dk/english/" target="_blank" rel="noopener">siri.dk/en</a>): Twój główny organ imigracyjny dla pozwoleń na pracę i pobyt rodzinny.</p>
 <p><strong>Udlændingenævnet</strong>: Niezależny organ odwoławczy. <a href="https://www.udlaendingenaevnet.dk/en" target="_blank" rel="noopener">udlaendingenaevnet.dk/en</a></p>`,
                ur:`<p>ڈنمارک میں آپ کا اقامت حق سب سے اہم چیز ہے۔ اسے فعال طور پر محفوظ رکھیں۔</p>
 <p><strong>اجازت نامہ تجدید — اہم قوانین:</strong></p>
@@ -9636,7 +9636,7 @@ de:`<p>Ihr Aufenthaltsrecht in Dänemark ist die Grundlage für alles andere. Es
   <li>اگر میعاد سے پہلے درخواست دی تھی تو اپیل کے دوران ڈنمارک میں رہ سکتے ہیں</li>
   <li>فوری قانونی مشورہ لیں — ڈینش ریفیوجی کونسل اور retshjælp دفاتر اپیل کی امکانات پر رہنمائی کر سکتے ہیں</li>
 </ol>
-<p><strong>SIRI</strong> (<a href="https://www.siri.dk/en" target="_blank" rel="noopener">siri.dk/en</a>): کام اور خاندانی اجازت ناموں کے لیے آپ کا مرکزی امیگریشن ادارہ۔</p>
+<p><strong>SIRI</strong> (<a href="https://siri.dk/english/" target="_blank" rel="noopener">siri.dk/en</a>): کام اور خاندانی اجازت ناموں کے لیے آپ کا مرکزی امیگریشن ادارہ۔</p>
 <p><strong>Udlændingenævnet</strong>: امیگریشن فیصلوں کی اپیل کے لیے آزاد ادارہ۔ <a href="https://www.udlaendingenaevnet.dk/en" target="_blank" rel="noopener">udlaendingenaevnet.dk/en</a></p>`,
           fa:`<p>حق اقامت شما در دانمارک اساسی‌ترین چیز است. آن را به‌صورت فعالانه حفاظت کنید.</p>` }
       }

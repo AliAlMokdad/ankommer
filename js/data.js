@@ -2366,7 +2366,7 @@ const VISA_TREE = {
           ur: "آپ کو اسٹوڈنٹ ریزیڈنس پرمٹ درکار ہے۔ آپ کا تعلیمی ادارہ منظور شدہ ہونا چاہیے۔ اپنی شروعات سے کم از کم 2 ماہ پہلے newtodenmark.dk پر درخواست دیں۔ آپ کلاس کے باہر 15 گھنٹے/ہفتہ کام کر سکتے ہیں۔",
           fa: "به مجوز اقامت دانشجویی نیاز دارید. مؤسسه آموزشی شما باید تأیید شده باشد. حداقل ۲ ماه قبل از شروع، در newtodenmark.dk درخواست دهید. می‌توانید خارج از زمان کلاس ۱۵ ساعت در هفته کار کنید.",
         },
-        link: "https://www.nyidanmark.dk/en-GB/You-want-to-apply/Studies",
+        link: "https://www.nyidanmark.dk/en-GB/You-want-to-apply/Study",
         linkText: {
           en: "Student permit →", fr: "Permis étudiant →", ar: "تصريح طالب ←", es: "Permiso de estudiante →", da: "Studietilladelse →",
           de: "Studienerlaubnis →", uk: "Студентський дозвіл →", pl: "Pozwolenie studenckie →", ur: "اسٹوڈنٹ پرمٹ ←", fa: "مجوز دانشجویی ←",

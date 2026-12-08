@@ -18,6 +18,11 @@
   --rye:            #C8A96E;
   --sage:           #6A9E6A;
   --copper:         #B87333;
+  /* Text-safe variants of the accents (WCAG AA 4.5:1 on the light and dark grounds) */
+  --amber-text:       #8A5800;
+  --sage-text:        #3F6B3F;
+  --nordic-blue-text: #245A8A;
+  --nordic-blue-fill: #2E6DA4; /* fill under white text, same in both themes */
 
   /* Semantic light-mode */
   --bg:             #F5F2EC;
@@ -80,6 +85,9 @@
   --nordic-red:     #FF4D6A;
   /* Amber lifted for foreground contrast on dark bg */
   --amber:          #F0B340;
+  --amber-text:       #F0B340;
+  --sage-text:        #7FB27F;
+  --nordic-blue-text: #5B9BD5;
 }
 
 /* RTL support for Arabic */
@@ -108,7 +116,7 @@
   line-height: 2.2;
 }
 [lang="ur"] p, [lang="ur"] li, [lang="ur"] label,
-[lang="ur"] button, [lang="ur"] .check-label { line-height: 2; }
+[lang="ur"] button, [lang="ur"] .check-item, [lang="ur"] .check-label { line-height: 2; }
 
 /* RTL + typography for Farsi/Persian — Vazirmatn modern typeface */
 [lang="fa"] {
@@ -552,7 +560,7 @@ html.skip-loader #loader { display: none; }
   display: flex; align-items: center; gap: 7px;
   padding: 7px 14px;
   border-radius: var(--r-lg);
-  background: var(--nordic-blue);
+  background: var(--nordic-blue-fill);
   color: white;
   font-size: 0.82rem; font-weight: 600;
   transition: background var(--t-fast), transform var(--t-fast);
@@ -1279,12 +1287,12 @@ body.app-active .footer-top {
   border-left-color: transparent;
   border-right-color: var(--ch-accent);
 }
-.rail-item.completed { color: var(--sage); }
+.rail-item.completed { color: var(--sage-text); }
 .rail-item.completed .rail-check { opacity: 1; }
 .rail-icon { font-size: 1rem; flex-shrink: 0; width: 20px; text-align: center; }
 .rail-check {
   margin-left: auto; font-size: 0.75rem;
-  color: var(--sage); opacity: 0;
+  color: var(--sage-text); opacity: 0;
   transition: opacity var(--t-fast);
 }
 .rail-xp {
@@ -1309,7 +1317,7 @@ body.app-active .footer-top {
   transition: width 0.5s ease;
 }
 .xp-rank {
-  font-size: 0.72rem; color: var(--amber);
+  font-size: 0.72rem; color: var(--amber-text);
   font-weight: 700; text-align: center;
 }
 
@@ -1335,7 +1343,8 @@ body.app-active .footer-top {
 .chapter-num {
   font-size: 0.72rem; font-weight: 700;
   text-transform: uppercase; letter-spacing: 0.1em;
-  color: var(--ch-accent); margin-bottom: 8px;
+  color: var(--text);
+  color: color-mix(in srgb, var(--ch-accent) 55%, var(--text)); margin-bottom: 8px;
   display: flex; align-items: center; gap: 8px;
 }
 .chapter-num::after {
@@ -1376,7 +1385,7 @@ body.app-active .footer-top {
 .bjorn-tip-body strong {
   display: block; font-size: 0.75rem; font-weight: 700;
   text-transform: uppercase; letter-spacing: 0.06em;
-  color: var(--nordic-blue); margin-bottom: 4px;
+  color: var(--nordic-blue-text); margin-bottom: 4px;
 }
 .bjorn-tip-body p { font-size: 0.92rem; color: var(--text-muted); line-height: 1.6; }
 
@@ -1501,7 +1510,7 @@ body.app-active .footer-top {
 .check-sub { font-size: 0.8rem; color: var(--text-muted); margin-top: 2px; }
 .check-xp {
   margin-left: auto; font-size: 0.7rem;
-  color: var(--amber); font-weight: 700;
+  color: var(--amber-text); font-weight: 700;
   flex-shrink: 0; white-space: nowrap;
 }
 
@@ -1521,7 +1530,7 @@ body.app-active .footer-top {
   padding: 8px 18px; border-radius: var(--r-lg);
   background: rgba(46,109,164,0.1);
   border: 1px solid rgba(46,109,164,0.2);
-  color: var(--nordic-blue);
+  color: var(--nordic-blue-text);
   font-size: 0.85rem; font-weight: 600;
   cursor: pointer; transition: all var(--t-fast);
   margin-top: 16px;
@@ -3052,8 +3061,8 @@ body:has(.bjorn-widget.fullscreen) .pwa-install-banner { display: none; }
 }
 .tl-tab:hover { border-color: var(--nordic-blue); color: var(--nordic-blue); }
 .tl-tab.active {
-  background: var(--nordic-blue); color: #fff;
-  border-color: var(--nordic-blue); box-shadow: 0 3px 12px rgba(46,109,164,.3);
+  background: var(--nordic-blue-fill); color: #fff;
+  border-color: var(--nordic-blue-fill); box-shadow: 0 3px 12px rgba(46,109,164,.3);
 }
 .tl-phase-card {
   background: var(--bg-card); border-radius: 18px;
@@ -3102,6 +3111,7 @@ body:has(.bjorn-widget.fullscreen) .pwa-install-banner { display: none; }
   background: rgba(198,12,48,0.12); color: var(--flag-red);
   border-radius: 4px; padding: 1px 6px; flex-shrink: 0;
 }
+[data-theme="dark"] .tl-urgent-badge { color: #FF7088; }
 .tl-chapter-btn {
   color: var(--text-faint); background: none; border: none; cursor: pointer;
   font-size: 0.85rem; padding: 4px 6px; border-radius: 6px;
@@ -3538,7 +3548,8 @@ body:has(.bjorn-widget.fullscreen) .pwa-install-banner { display: none; }
   body { font-size: 11pt; color: #000; background: #fff; }
 
   h1, h2, h3 { color: #000; page-break-after: avoid; }
-  p, li { line-height: 1.6; orphans: 3; widows: 3; }
+  .chapter-num { color: #1A1A2E; color: color-mix(in srgb, var(--ch-accent) 55%, #1A1A2E); }
+  p, li, .check-item { line-height: 1.6; orphans: 3; widows: 3; }
 
   .chapter-title { font-size: 22pt; margin-bottom: 12pt; }
   .chapter-intro { font-size: 12pt; color: #444; margin-bottom: 16pt; }
@@ -4189,14 +4200,14 @@ body { overflow-wrap: break-word; }
   padding: 14px 18px;
   font-size: 1rem;
   font-weight: 600;
-  background: var(--flag-red);
+  background: #C60C30; /* brand red in both themes: white on the lifted dark red was 3.2:1 */
   color: #fff;
   border: none;
   border-radius: var(--r-lg);
   cursor: pointer;
   transition: transform 0.15s ease, background 0.15s ease;
 }
-.ch-end-all:hover { background: var(--brand-red, var(--flag-red)); transform: translateY(-1px); }
+.ch-end-all:hover { background: #C60C30; transform: translateY(-1px); }
 .ch-end-all:active { transform: translateY(0); }
 
 /* On phones: stack the prev/next vertically so each gets full width and
@@ -5059,7 +5070,7 @@ h3 { letter-spacing: -0.012em; }
 /* Round 2A: chapter "Last reviewed" tag — small, dim, never shouts */
 .chapter-meta-updated {
   background: rgba(106,158,106,0.08) !important;
-  color: var(--sage) !important;
+  color: var(--sage-text) !important;
   font-variant-numeric: tabular-nums;
   letter-spacing: 0.02em;
 }
