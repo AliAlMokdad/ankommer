@@ -7,19 +7,20 @@
  *   - Cross-origin APIs:     pass through, never cache (live data only)
  */
 
-const CACHE_NAME = 'ankommer-v140';
+const CACHE_NAME = 'ankommer-v141';
 
 const PRECACHE_URLS = [
   '/',
   '/index.html',
-  '/css/main.css?v=85',
-  '/js/app.js?v=84',
-  '/js/data.js?v=46',
+  '/css/main.css?v=86',
+  '/js/app.js?v=85',
+  '/js/icons.js?v=1',
+  '/js/data.js?v=47',
   '/js/data-chapters.js?v=36',
   '/js/data-chapters-meta.js?v=31',
-  '/js/bjorn.js?v=58',
-  '/js/calculators.js?v=40',
-  '/js/apis.js?v=34',
+  '/js/bjorn.js?v=59',
+  '/js/calculators.js?v=41',
+  '/js/apis.js?v=35',
   '/manifest.json',
   '/icons/icon-192.png',
   '/icons/icon-512.png',
@@ -27,6 +28,7 @@ const PRECACHE_URLS = [
   '/bjorn-telegram-qr.svg',
   // Static chapter pages — so offline first-visit to /chapter/X.html
   // returns the chapter, not the homepage.
+  '/chapter/index.html',
   '/chapter/before-you-land.html',
   '/chapter/first-72-hours.html',
   '/chapter/papers-and-legal-identity.html',

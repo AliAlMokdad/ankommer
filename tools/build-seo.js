@@ -155,6 +155,12 @@ function buildCrossLinks(idx, slugs, titles) {
 
 /* ── 8. Render full chapter HTML page ────────────────────────── */
 function renderChapter(ch, idx, slug, slugs, titles) {
+  const stylesheet = fs.readFileSync(path.join(ROOT, 'css/main.css'), 'utf8');
+  const tokens = stylesheet.slice(stylesheet.indexOf(':root {'), stylesheet.indexOf('/* RTL support'));
+  const shell = fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8');
+  const sprite = shell.match(/<svg xmlns="http:\/\/www.w3.org\/2000\/svg" class="icon-sprite"[\s\S]*?<\/svg>/)[0];
+  const fontUrl = shell.match(/<link href="(https:\/\/fonts.googleapis.com\/css2[^"]+)"/)[1];
+
   const title = ch.title?.en || `Chapter ${idx + 1}`;
   const subtitle = ch.subtitle?.en || '';
   const intro = ch.intro?.en || '';
@@ -169,9 +175,20 @@ function renderChapter(ch, idx, slug, slugs, titles) {
 <html lang="en">
 <head>
 <meta charset="UTF-8">
+<script>
+try {
+  var theme = localStorage.getItem('ankommer_theme') || localStorage.getItem('ankommer-theme');
+  if (!theme) theme = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+  document.documentElement.dataset.theme = theme;
+} catch (e) {}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="${fontUrl}">
+<script defer src="/js/icons.js?v=1"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self' https://api.open-meteo.com https://open.er-api.com https://api.counterapi.dev https://ankommer-bjorn-proxy.ankommer.workers.dev; base-uri 'self'; form-action 'self'; object-src 'none';" />
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self' https://api.open-meteo.com https://open.er-api.com https://ankommer-bjorn-proxy.ankommer.workers.dev; base-uri 'self'; form-action 'self'; object-src 'none';" />
 <meta name="referrer" content="strict-origin-when-cross-origin" />
 <meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=(), payment=(), usb=(), magnetometer=(), accelerometer=(), gyroscope=()" />
 <title>${esc(title)} — Moving to Denmark | ANKOMMER</title>
@@ -213,43 +230,52 @@ ${ch.lastUpdated ? `<meta property="article:modified_time" content="${ch.lastUpd
 ${jsonld}
 
 <style>
-  :root { --accent: ${ch.color || '#C60C30'}; --bg: #F5F2EC; --text: #1A1A2E; --muted: #5C5C78; --card: #fff; --border: rgba(0,0,0,0.1); }
-  @media (prefers-color-scheme: dark) {
-    :root { --bg: #0F1B2D; --text: #E8E3DC; --muted: #8899AA; --card: #1A2840; --border: rgba(255,255,255,0.1); }
-  }
+  ${tokens}
   * { box-sizing: border-box; }
-  body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif; line-height: 1.65; color: var(--text); background: var(--bg); }
+  body { margin: 0; font-family: var(--font-body); line-height: 1.65; color: var(--text); background: var(--bg); }
   a { color: var(--accent); text-decoration: none; }
   a:hover { text-decoration: underline; }
-  .topbar { background: var(--card); border-bottom: 1px solid var(--border); padding: 14px 20px; position: sticky; top: 0; z-index: 10; }
+  .topbar { background: var(--surface); border-bottom: 1px solid var(--border); padding: 14px 20px; position: sticky; top: 0; z-index: 10; }
   .topbar-inner { max-width: 760px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; }
-  .brand { font-weight: 800; font-size: 1.2rem; letter-spacing: 0.05em; color: var(--text); }
-  .brand-a { color: #C60C30; }
-  .topbar-cta { background: var(--accent); color: #fff !important; padding: 8px 16px; border-radius: 999px; font-size: 0.88rem; font-weight: 600; }
+  .brand { font-weight: 800; font-size: 20px; letter-spacing: 0.05em; color: var(--text); }
+  .brand-a { color: var(--urgent); }
+  .topbar-cta { background: var(--accent); color: var(--accent-ink) !important; padding: 8px 16px; border-radius: 999px; font-size: 14px; font-weight: 600; }
   .topbar-cta:hover { text-decoration: none; opacity: 0.9; }
   main { max-width: 760px; margin: 0 auto; padding: 32px 20px 64px; }
-  .ch-eyebrow { color: var(--accent); font-size: 0.82rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.18em; }
-  h1 { font-size: 2.4rem; line-height: 1.15; margin: 8px 0 16px; }
-  .ch-intro { font-size: 1.08rem; color: var(--muted); margin: 0 0 32px; }
+  .ch-eyebrow { color: var(--accent); font-size: 14px; font-weight: 700; text-transform: none; letter-spacing: normal; }
+  h1 { font-size: 40px; line-height: 1.15; margin: 8px 0 16px; }
+  .ch-intro { font-size: 16px; color: var(--ink-2); margin: 0 0 32px; }
   .ch-section { margin: 40px 0; padding-top: 24px; border-top: 1px solid var(--border); }
-  .ch-section h2 { font-size: 1.4rem; margin: 0 0 16px; }
+  .ch-section h2 { font-size: 20px; margin: 0 0 16px; }
   .ch-section-body p { margin: 0 0 14px; }
   .ch-section-body ul, .ch-section-body ol { margin: 0 0 14px; padding-inline-start: 22px; }
   .ch-section-body li { margin-bottom: 6px; }
   .ch-section-body a { color: var(--accent); }
   .ch-section-body strong { color: var(--text); }
-  .ch-section-body .callout-warning, .ch-section-body .callout, .ch-section-body .callout-info { padding: 14px 16px; border-radius: 8px; background: rgba(232,160,32,0.08); border-left: 4px solid var(--accent); margin: 14px 0; }
-  .ch-section-body .step-num { display: inline-block; width: 22px; height: 22px; background: var(--accent); color: #fff; border-radius: 50%; text-align: center; font-size: 0.78rem; line-height: 22px; margin-right: 8px; }
-  .ch-nav { margin: 48px 0 24px; padding-top: 24px; border-top: 1px solid var(--border); display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; font-size: 0.95rem; }
+  .ch-section-body .callout-warning, .ch-section-body .callout, .ch-section-body .callout-info { padding: 14px 16px; border-radius: 8px; background: rgba(232,160,32,0.08); border-inline-start: 4px solid var(--accent); margin: 14px 0; }
+  .ch-section-body .step-num { display: inline-block; width: 22px; height: 22px; background: var(--accent); color: var(--accent-ink); border-radius: var(--r-pill); text-align: center; font-size: 14px; line-height: 22px; margin-inline-end: 8px; }
+  .ch-nav { margin: 48px 0 24px; padding-top: 24px; border-top: 1px solid var(--border); display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; font-size: 16px; }
   .ch-nav a { font-weight: 500; }
-  .ch-nav-home { color: var(--muted) !important; }
-  .footer { max-width: 760px; margin: 0 auto; padding: 32px 20px; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.85rem; }
-  .footer a { color: var(--muted); }
-  .interactive-cta { display: block; margin: 32px 0; padding: 16px 20px; background: var(--accent); color: #fff !important; border-radius: 12px; text-align: center; font-weight: 600; }
+  .ch-nav-home { color: var(--ink-2) !important; }
+  .footer { max-width: 760px; margin: 0 auto; padding: 32px 20px; border-top: 1px solid var(--border); color: var(--ink-2); font-size: 14px; }
+  .footer a { color: var(--ink-2); }
+  .interactive-cta { display: block; margin: 32px 0; padding: 16px 20px; background: var(--accent); color: var(--accent-ink) !important; border-radius: var(--r-2); text-align: center; font-weight: 600; }
   .interactive-cta:hover { text-decoration: none; opacity: 0.92; }
+  h1, h2 { font-family: var(--font-display); }
+  .ch-section-body { font-size: var(--fs-3); }
+  .ch-section-body [style*="font-size"] { font-size: inherit !important; }
+  .ch-section-body { overflow-wrap: anywhere; }
+  .ch-section-body .callout-warning { color: var(--urgent); background: var(--urgent-wash); border-color: var(--urgent); }
+  .ch-section-body table { display: block; max-width: 100%; overflow-x: auto; }
+  .topbar-cta { min-height: 44px; display: inline-flex; align-items: center; }
+  .icon { display: inline-block; width: 24px; height: 24px; vertical-align: middle; }
+  :focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; }
+  @media (forced-colors: active) { :focus-visible { outline-color: Highlight; } }
+  @media (min-width: 900px) { h1 { font-size: 72px; } }
 </style>
 </head>
 <body>
+${sprite}
 
 <header class="topbar">
   <div class="topbar-inner">
@@ -330,6 +356,9 @@ ${chapterEntries}
 
 /* ── 10. Run ────────────────────────────────────────────────── */
 function main() {
+  const stylesheet = fs.readFileSync(path.join(ROOT, 'css/main.css'), 'utf8');
+  const foundation = stylesheet.slice(stylesheet.indexOf(':root {'), stylesheet.indexOf('/* RTL support'));
+
   const { CHAPTERS } = loadChapters();
   if (!Array.isArray(CHAPTERS)) {
     console.error('Failed to load CHAPTERS from data.js');
@@ -371,13 +400,22 @@ function main() {
 <html lang="en"><head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self' https://api.open-meteo.com https://open.er-api.com https://api.counterapi.dev https://ankommer-bjorn-proxy.ankommer.workers.dev; base-uri 'self'; form-action 'self'; object-src 'none';" />
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self' https://api.open-meteo.com https://open.er-api.com https://ankommer-bjorn-proxy.ankommer.workers.dev; base-uri 'self'; form-action 'self'; object-src 'none';" />
 <meta name="referrer" content="strict-origin-when-cross-origin" />
 <title>All Chapters — Moving to Denmark Guide | ANKOMMER</title>
 <meta name="description" content="Browse all 16 chapters of the ANKOMMER moving-to-Denmark guide: CPR, MitID, housing, banking, healthcare, work permits, family reunification, and more.">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="${SITE_URL}/chapter/">
-<style>body{font-family:system-ui;max-width:760px;margin:40px auto;padding:0 20px;line-height:1.6}h1{font-size:2rem}a{color:#C60C30;text-decoration:none}a:hover{text-decoration:underline}li{margin:10px 0}small{color:#666}</style>
+<style>
+${foundation}
+body { font: 16px/var(--lh-body) var(--font-body); max-width: 760px; margin: 40px auto; padding: 0 16px; background: var(--page); color: var(--ink); }
+h1 { font-family: var(--font-display); font-size: var(--fs-6); }
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+li { margin-block: 12px; }
+small { font-size: var(--fs-2); color: var(--ink-2); }
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; }
+</style>
 </head><body>
 <p><a href="/">← Home</a></p>
 <h1>All chapters</h1>

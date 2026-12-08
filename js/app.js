@@ -619,6 +619,12 @@ const i18n = {
   },
   setLang: (lang) => {
     window.currentLang = lang;
+    const families = {ar:'Cairo:wght@400;600;700', fa:'Vazirmatn:wght@400;600;700', ur:'Noto+Nastaliq+Urdu:wght@400;700'};
+    let face = document.getElementById('script-font');
+    if (families[lang]) {
+      if (!face) { face = document.createElement('link'); face.id = 'script-font'; face.rel = 'stylesheet'; document.head.appendChild(face); }
+      face.href = 'https://fonts.googleapis.com/css2?family=' + families[lang] + '&display=swap';
+    }
     safeSetItem('ankommer_lang', lang);
     const url = new URL(location.href);
     url.searchParams.set('lang', lang);
@@ -709,10 +715,8 @@ const Atmosphere = {
     }
     document.addEventListener('visibilitychange', syncMotion);
     setInterval(Atmosphere.setTimeOfDay, 60 * 1000);
-    // Kick off the weather-driven atmosphere. Show light rain immediately
-    // so there's something during the network round-trip; swap to the real
-    // condition once Copenhagen's weather is back.
-    Atmosphere.applyEffect('rain', 60); // small drop count while loading
+    // Keep the weather picture static while the forecast loads.
+    Atmosphere.applyEffect('cloudy');
     Atmosphere.fetchWeather();
     // Re-fetch every 30 minutes so a sunny morning becomes a wet afternoon
     // without needing a reload.
@@ -747,6 +751,7 @@ const Atmosphere = {
     const controller = new AbortController();
     const timer = setTimeout(() => controller.abort(), 5000);
     try {
+      if (navigator.onLine === false) throw new TypeError('Offline');
       const url = 'https://api.open-meteo.com/v1/forecast' +
         '?latitude=55.6761&longitude=12.5683' +
         '&current=weather_code,is_day,temperature_2m' +
@@ -786,16 +791,8 @@ const Atmosphere = {
     return 'cloudy';
   },
 
-  // Stop whatever's running, then start the new effect. Idempotent — safe to
-  // call repeatedly (e.g. on the 30-minute weather refresh).
-  applyEffect: (cond, drops = null) => {
-    Atmosphere.stopPrecip();
-    if (Atmosphere._motionPaused) return;
-    if (cond === 'rain') Atmosphere.startRain(drops || 120);
-    else if (cond === 'snow') Atmosphere.startSnow(drops || 90);
-    // 'clear', 'cloudy', 'fog' → nothing animated; CSS handles the look
-    // (see [data-weather="..."] selectors in main.css for sun rays / fog).
-  },
+  // Clear the old canvas while CSS presents the current weather.
+  applyEffect: () => { Atmosphere.stopPrecip(); },
 
   stopPrecip: () => {
     if (Atmosphere._rafToken) {
@@ -809,93 +806,6 @@ const Atmosphere = {
     }
   },
 
-  // Internal: shared canvas setup + resize wiring. Returns ctx + resize fn.
-  _setupCanvas: () => {
-    const canvas = document.getElementById('rain-canvas');
-    if (!canvas) return null;
-    const ctx = canvas.getContext('2d');
-    const resize = () => {
-      canvas.width  = window.innerWidth;
-      canvas.height = window.innerHeight;
-    };
-    resize();
-    if (Atmosphere._resizeBound) window.removeEventListener('resize', Atmosphere._resizeBound);
-    Atmosphere._resizeBound = resize;
-    window.addEventListener('resize', resize);
-    return { canvas, ctx };
-  },
-
-  startRain: (count = 120) => {
-    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-    const setup = Atmosphere._setupCanvas();
-    if (!setup) return;
-    const { canvas, ctx } = setup;
-    // Mobile gets fewer drops to save battery / CPU
-    const adjusted = window.innerWidth < 600 ? Math.round(count * 0.6) : count;
-    const drops = Array.from({ length: adjusted }, () => ({
-      x:    Math.random() * window.innerWidth,
-      y:    Math.random() * window.innerHeight,
-      len:  Math.random() * 18 + 8,
-      spd:  Math.random() * 4 + 3,
-      opac: Math.random() * 0.4 + 0.15,
-      w:    Math.random() * 0.8 + 0.3,
-    }));
-    const draw = () => {
-      ctx.clearRect(0, 0, canvas.width, canvas.height);
-      drops.forEach(d => {
-        ctx.beginPath();
-        ctx.moveTo(d.x, d.y);
-        ctx.lineTo(d.x - d.len * 0.12, d.y + d.len);
-        ctx.strokeStyle = `rgba(180,210,255,${d.opac})`;
-        ctx.lineWidth = d.w;
-        ctx.stroke();
-        d.y += d.spd;
-        d.x -= d.spd * 0.08;
-        if (d.y > canvas.height) {
-          d.y = -20;
-          d.x = Math.random() * canvas.width;
-        }
-      });
-      Atmosphere._rafToken = requestAnimationFrame(draw);
-    };
-    Atmosphere._rafToken = requestAnimationFrame(draw);
-  },
-
-  startSnow: (count = 90) => {
-    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-    const setup = Atmosphere._setupCanvas();
-    if (!setup) return;
-    const { canvas, ctx } = setup;
-    const adjusted = window.innerWidth < 600 ? Math.round(count * 0.6) : count;
-    const flakes = Array.from({ length: adjusted }, () => ({
-      x:     Math.random() * window.innerWidth,
-      y:     Math.random() * window.innerHeight,
-      r:     Math.random() * 2 + 1,             // radius 1–3 px
-      spd:   Math.random() * 0.8 + 0.4,         // gentle fall
-      sway:  Math.random() * 0.6 + 0.3,         // horizontal drift
-      phase: Math.random() * Math.PI * 2,
-      opac:  Math.random() * 0.5 + 0.4,
-    }));
-    const draw = () => {
-      ctx.clearRect(0, 0, canvas.width, canvas.height);
-      flakes.forEach(f => {
-        f.phase += 0.015;
-        f.y += f.spd;
-        f.x += Math.sin(f.phase) * f.sway;
-        if (f.y > canvas.height + 5) {
-          f.y = -5;
-          f.x = Math.random() * canvas.width;
-        }
-        ctx.beginPath();
-        ctx.arc(f.x, f.y, f.r, 0, 2 * Math.PI);
-        ctx.fillStyle = `rgba(255,255,255,${f.opac})`;
-        ctx.fill();
-      });
-      Atmosphere._rafToken = requestAnimationFrame(draw);
-    };
-    Atmosphere._rafToken = requestAnimationFrame(draw);
-  },
-
   generateStars: () => {
     const container = document.getElementById('hero-stars');
     if (!container) return;
@@ -904,14 +814,10 @@ const Atmosphere = {
       const x    = Math.random() * 100;
       const y    = Math.random() * 60;
       const size = Math.random() * 2 + 0.5;
-      const dur  = Math.random() * 3 + 2;
-      const del  = Math.random() * 4;
-      return `<div style="position:absolute;left:${x}%;top:${y}%;width:${size}px;height:${size}px;border-radius:50%;background:rgba(255,255,255,${0.4+Math.random()*0.6});animation:star-twinkle ${dur}s ${del}s ease-in-out infinite alternate"></div>`;
+      return `<div style="position:absolute;inset-inline-start:${x}%;top:${y}%;width:${size}px;height:${size}px;border-radius:var(--r-pill);background:rgba(255,255,255,${0.02+Math.random()*0.06})"></div>`;
     }).join('');
 
-    const style = document.createElement('style');
-    style.textContent = `@keyframes star-twinkle{from{opacity:0.2;transform:scale(0.8)}to{opacity:1;transform:scale(1.2)}}`;
-    document.head.appendChild(style);
+
   }
 };
 
@@ -949,9 +855,7 @@ const ThemeManager = {
     // display:none on phones, so screen-reader users rely on this one for state).
     const railBtn = document.querySelector('.rail-theme-btn');
     if (railBtn) railBtn.setAttribute('aria-pressed', theme === 'dark' ? 'true' : 'false');
-    if (btn) btn.innerHTML = theme === 'dark'
-      ? `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>`
-      : `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>`;
+    if (btn) btn.replaceChildren(Icons.svg('i-theme'));
     window.dispatchEvent(new CustomEvent('themeChange', { detail: theme }));
   }
 };
@@ -1664,7 +1568,7 @@ const renderChapter = (index) => {
       <div class="chapter-progress-bar" style="--ch-accent:${ch.color}">
         <div class="chapter-progress-fill" id="ch-progress-fill" style="width:${pct}%;background:${ch.color}"></div>
       </div>
-      <p id="ch-progress-count" style="font-size:0.8rem;color:var(--text-muted);margin-bottom:12px">${t_('tasksComplete', lang, doneTasks, allTasks.length)}</p>
+      <p id="ch-progress-count" style="font-size:14px;color:var(--text-muted);margin-bottom:12px">${t_('tasksComplete', lang, doneTasks, allTasks.length)}</p>
       <div class="checklist" role="group" aria-labelledby="ch-checklist-heading">
         ${allTasks.map(task => `
           <div class="check-item ${AppState.completedTasks[task.id] ? 'done' : ''}"
@@ -1695,7 +1599,7 @@ const renderChapter = (index) => {
 
   const comingSoon = (!ch.sections || ch.sections.length === 0) ? `
     <div style="text-align:center;padding:60px 20px">
-      <div style="font-size:3rem;margin-bottom:16px">${ch.icon}</div>
+      <div style="font-size:40px;margin-bottom:16px">${ch.icon}</div>
       <h3 style="margin-bottom:12px;color:var(--text-muted)">${t_('comingSoonTitle', lang)}</h3>
       <p style="color:var(--text-muted);max-width:400px;margin:0 auto 24px">
         ${t_('comingSoonBody', lang)}
@@ -1730,7 +1634,7 @@ const renderChapter = (index) => {
   const fallbackNotice = (lang !== 'en' && !fullyTranslated) ? `
     <div style="margin:0 0 16px;padding:10px 14px;border-radius:10px;
                 background:rgba(46,109,164,0.08);border-left:3px solid var(--nordic-blue,#2E6DA4);
-                font-size:0.85rem;color:var(--text-muted);">
+                font-size:14px;color:var(--text-muted);">
       🌐 ${T_NOTICE[lang] || ''}
     </div>
   ` : '';
@@ -2092,6 +1996,7 @@ window.toggleTask = (taskId, xp) => {
    CONFETTI
 ══════════════════════════════════════════════════════ */
 const launchConfetti = () => {
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
   const colors = ['#C60C30','#2E6DA4','#E8A020','#6A9E6A','#F5F2EC','#B87333'];
   const count = 80;
   for (let i = 0; i < count; i++) {
@@ -2111,26 +2016,6 @@ const launchConfetti = () => {
 /* ══════════════════════════════════════════════════════
    STORIES
 ══════════════════════════════════════════════════════ */
-const renderStories = (filter = 'all') => {
-  const grid = document.getElementById('stories-grid');
-  if (!grid) return;
-
-  const filtered = filter === 'all' ? STORIES : STORIES.filter(s => s.category === filter);
-
-  grid.innerHTML = filtered.map(s => `
-    <div class="story-card">
-      <div class="story-bg" style="background:${s.gradient}"></div>
-      <div class="story-content">
-        <p class="story-quote">"${s.quote}"</p>
-        <div class="story-meta">
-          <span class="story-tag">— ${s.name}, from ${s.from}</span>
-          <span class="story-tag">${s.city}</span>
-          <span class="story-tag">${s.year}</span>
-        </div>
-      </div>
-    </div>
-  `).join('');
-};
 
 /* ══════════════════════════════════════════════════════
    DAILY FEED
@@ -2236,7 +2121,7 @@ window.scrollToTop = () => {
   document.getElementById('mobile-overlay')?.classList.remove('visible');
   document.body.style.overflow = '';
   // Scroll to top
-  window.scrollTo({ top: 0, behavior: 'smooth' });
+  window.scrollTo({ top: 0, behavior: scrollMode() });
 };
 // Public alias — clearer name for future callers
 window.goHome = window.scrollToTop;
@@ -2259,24 +2144,24 @@ window.printChecklist = () => {
   lines.push(`<html><head><meta charset="utf-8"><title>${_pt('title')} — ANKOMMER</title>`);
   lines.push(`<style>
     body{font-family:Georgia,serif;max-width:680px;margin:40px auto;color:#1a1a2e;line-height:1.6}
-    h1{font-size:1.6rem;color:#C60C30;border-bottom:2px solid #C60C30;padding-bottom:8px}
-    h2{font-size:1.1rem;color:#2E6DA4;margin:24px 0 8px}
+    h1{font-size:26px;color:#C60C30;border-bottom:2px solid #C60C30;padding-bottom:8px}
+    h2{font-size:20px;color:#2E6DA4;margin:24px 0 8px}
     .task{display:flex;align-items:flex-start;gap:10px;padding:6px 0;border-bottom:1px solid #eee}
     .box{width:16px;height:16px;border:2px solid #888;border-radius:3px;flex-shrink:0;margin-top:3px}
     .done .box{background:#6A9E6A;border-color:#6A9E6A}
     .done .label{text-decoration:line-through;color:#999}
-    .xp{font-size:0.75rem;color:#888;margin-left:auto;flex-shrink:0}
-    .meta{font-size:0.8rem;color:#888;margin-top:40px;border-top:1px solid #eee;padding-top:12px}
+    .xp{font-size:14px;color:#888;margin-left:auto;flex-shrink:0}
+    .meta{font-size:14px;color:#888;margin-top:40px;border-top:1px solid #eee;padding-top:12px}
     @media print{body{margin:20px}}
   </style></head><body>`);
   lines.push(`<h1>🇩🇰 ${_pt('title')}</h1>`);
-  lines.push(`<p style="color:#888;font-size:0.85rem">${_pt('printed')} · ankommer.org · ${new Date().toLocaleDateString()}</p>`);
+  lines.push(`<p style="color:#888;font-size:14px">${_pt('printed')} · ankommer.org · ${new Date().toLocaleDateString()}</p>`);
 
   CHAPTERS.forEach(ch => {
     const tasks = ch.checklist || [];
     if (!tasks.length) return;
     const done = tasks.filter(t => AppState.completedTasks[t.id]).length;
-    lines.push(`<h2>${ch.icon} ${ch.title[lang] || ch.title.en} <span style="font-size:0.75rem;font-weight:400;color:#888">(${done}/${tasks.length} ${_pt('done')})</span></h2>`);
+    lines.push(`<h2>${ch.icon} ${ch.title[lang] || ch.title.en} <span style="font-size:14px;font-weight:400;color:#888">(${done}/${tasks.length} ${_pt('done')})</span></h2>`);
     tasks.forEach(t => {
       const isDone = !!AppState.completedTasks[t.id];
       const label = t.text[lang] || t.text.en || t.text;
@@ -2354,6 +2239,75 @@ window.openBjorn = () => Bjorn.open();
    in chapter mode, or the hero on home. The chapter container has
    tabindex="-1" in HTML; the hero gets it on first activation. Both sit
    inside the persistent main landmark. */
+
+const initNavSurface = () => {
+  const nav = document.getElementById('main-nav');
+  const hero = document.getElementById('hero');
+  if (!nav || !hero) return;
+  /* Clear only while the page rests at the top. Once the hero moves under
+     the bar, its buttons, numbers and skyline would run through the bar's
+     text, so the bar takes its tinted surface from the first scroll. The
+     sentinel sits in the flow just before the hero and takes no space. */
+  const sentinel = document.createElement('div');
+  sentinel.className = 'nav-top-sentinel';
+  sentinel.setAttribute('aria-hidden', 'true');
+  hero.before(sentinel);
+  let overHero = true;
+  const sync = () => nav.classList.toggle('over-hero', overHero && !document.body.classList.contains('app-active'));
+  const observer = new IntersectionObserver(([entry]) => {
+    overHero = entry.isIntersecting;
+    sync();
+  }, {threshold: 0});
+  observer.observe(sentinel);
+  let wasChapter = document.body.classList.contains('app-active');
+  new MutationObserver(() => {
+    const chapter = document.body.classList.contains('app-active');
+    if (chapter !== wasChapter) {
+      wasChapter = chapter;
+      observer.unobserve(sentinel);
+      observer.observe(sentinel);
+    }
+    sync();
+  }).observe(document.body, {attributes:true, attributeFilter:['class']});
+  sync();
+};
+
+const initNavEdge = () => {
+  const nav = document.getElementById('main-nav');
+  if (!nav) return;
+  const fine = matchMedia('(pointer: fine)');
+  const motion = matchMedia('(prefers-reduced-motion: reduce)');
+  const transparency = matchMedia('(prefers-reduced-transparency: reduce)');
+  const supported = CSS.supports('backdrop-filter', 'blur(1px)') || CSS.supports('-webkit-backdrop-filter', 'blur(1px)');
+  let left = 0, width = 1, extent = 1, frame = 0, next = 50, last = 50;
+  const geometry = () => {
+    const bounds = nav.getBoundingClientRect();
+    left = bounds.left; width = bounds.width || 1;
+    extent = Math.max(1, document.documentElement.scrollHeight - innerHeight);
+  };
+  const disabled = () => !supported || motion.matches || transparency.matches;
+  const schedule = value => {
+    if (disabled()) return;
+    next = Math.round(Math.max(0, Math.min(100, value)) * 10) / 10;
+    if (frame || next === last) return;
+    frame = requestAnimationFrame(() => {
+      frame = 0;
+      if (disabled() || next === last) return;
+      last = next; nav.style.setProperty('--lx', next + '%');
+    });
+  };
+  // Reads are cached on resize; interaction frames only write the highlight.
+  geometry();
+  const resize = new ResizeObserver(geometry);
+  resize.observe(nav); resize.observe(document.body);
+  nav.addEventListener('pointermove', event => {
+    if (fine.matches) schedule((event.clientX - left) / width * 100);
+  }, { passive: true });
+  window.addEventListener('scroll', () => {
+    if (!fine.matches) schedule(14 + Math.max(0, Math.min(1, scrollY / extent)) * 72);
+  }, { passive: true });
+};
+
 document.addEventListener('DOMContentLoaded', () => {
   const skip = document.querySelector('.skip-to-content');
   if (!skip) return;
@@ -2374,7 +2328,7 @@ document.addEventListener('DOMContentLoaded', () => {
     // interfere with focus() in some Chromium builds — focus would
     // silently bail back to <body>. Synchronous focus is rock-solid.
     target.focus({ preventScroll: true });
-    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    target.scrollIntoView({ behavior: scrollMode(), block: 'start' });
   });
 });
 
@@ -2392,7 +2346,7 @@ const initScrollAnimations = () => {
     });
   }, { threshold: 0.1 });
 
-  ['.tool-card', '.story-card', '.daily-card', '.section-header'].forEach(sel => {
+  ['.tool-card', '.daily-card', '.section-header'].forEach(sel => {
     document.querySelectorAll(sel).forEach((el, i) => {
       el.style.cssText += `;opacity:0;transform:translateY(28px);transition:opacity 0.5s ${i * 0.07}s ease,transform 0.5s ${i * 0.07}s ease`;
       observer.observe(el);
@@ -2493,6 +2447,7 @@ const StatsTracker = (() => {
     // Synchronous final value FIRST — rAF is icing.
     el.textContent = n.toLocaleString();
     if (fromRaw === n) return;
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
     const dur = 1600;
     const start = performance.now();
     // Reset to start value for the animation if rAF is alive (will overwrite
@@ -2688,7 +2643,7 @@ const initMobileSidebar = () => {
       // chapter list lives — otherwise "Pick another chapter" feels
       // broken (audit: Maria reported it "scrolled to top instead of
       // opening a picker"). The pulse class is removed automatically.
-      rail?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      rail?.scrollIntoView({ behavior: scrollMode(), block: 'start' });
       rail?.classList.add('pulse-attn');
       setTimeout(() => rail?.classList.remove('pulse-attn'), 1400);
     }
@@ -2755,18 +2710,7 @@ const initMobileSidebar = () => {
 /* ══════════════════════════════════════════════════════
    LOADING SCREEN
 ══════════════════════════════════════════════════════ */
-const hideLoader = () => {
-  setTimeout(() => {
-    const el = document.getElementById('loader');
-    if (!el) return;
-    el.classList.add('done');
-    // Remove the loader from the DOM after the fade-out transition so
-    // the position:fixed full-screen z-index:9999 node can't catch
-    // hover/scroll events on slow devices. Matches the 600ms transition
-    // declared on #loader.done.
-    setTimeout(() => { el.remove(); }, 700);
-  }, 1800);
-};
+const hideLoader = () => { document.getElementById('loader')?.classList.add('done'); };
 
 /* ══════════════════════════════════════════════════════
    LANGUAGE BUTTONS
@@ -2885,15 +2829,6 @@ const initLangButtons = () => {
 /* ══════════════════════════════════════════════════════
    FILTER BUTTONS (stories)
 ══════════════════════════════════════════════════════ */
-const initStoryFilters = () => {
-  document.querySelectorAll('.filter-btn').forEach(btn => {
-    btn.addEventListener('click', () => {
-      document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
-      btn.classList.add('active');
-      renderStories(btn.dataset.filter);
-    });
-  });
-};
 
 /* ══════════════════════════════════════════════════════
    BEGIN JOURNEY BUTTON
@@ -3077,7 +3012,7 @@ const Search = (() => {
       const sec = document.getElementById(`ch-sec-${chapter}-${parseInt(section)}`);
       if (sec) {
         if (!sec.classList.contains('open')) toggleSection(sec.id);
-        sec.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        sec.scrollIntoView({ behavior: scrollMode(), block: 'start' });
         sec.querySelector('.section-toggle')?.focus({ preventScroll: true });
       }
     }
@@ -3471,7 +3406,7 @@ const Timeline = (() => {
             const openCh   = {en:'Open chapter',fr:'Ouvrir le chapitre',ar:'افتح الفصل',es:'Abrir capítulo',da:'Åbn kapitel',de:'Kapitel öffnen',uk:'Відкрити розділ',pl:'Otwórz rozdział',ur:'باب کھولیں',fa:'باز کردن فصل'}[lang] || 'Open chapter';
             return `
             <li class="tl-task ${completedTasks[t.id] ? 'done' : ''} ${t.urgent ? 'urgent' : ''}" data-id="${t.id}" data-chapter="${t.chapter}">
-              <button class="tl-check-btn" aria-label="${markDone}" onclick="Timeline.toggle('${t.id}')">
+              <button class="tl-check-btn" aria-label="${markDone}" aria-pressed="${completedTasks[t.id] ? 'true' : 'false'}" onclick="Timeline.toggle('${t.id}')">
                 ${completedTasks[t.id] ? '✓' : ''}
               </button>
               <div class="tl-task-body">
@@ -3545,6 +3480,8 @@ document.addEventListener('DOMContentLoaded', () => {
   };
 
   // Core systems
+  _try('NavSurface', () => initNavSurface());
+  _homeAfterPaint('NavEdge', () => initNavEdge());
   _try('ThemeManager', () => ThemeManager.init());
   _try('Atmosphere',   () => Atmosphere.init());
   _try('i18n',         () => i18n.applyAll());
@@ -3703,11 +3640,11 @@ document.addEventListener('DOMContentLoaded', () => {
       const target = document.querySelector(a.getAttribute('href'));
       if (target) {
         e.preventDefault();
-        target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        target.scrollIntoView({ behavior: scrollMode(), block: 'start' });
       }
     });
   });
 
-  console.log('%cANKOMMER 🇩🇰', 'font-size:24px;font-weight:bold;color:#C60C30;font-family:serif');
-  console.log('%cYour life in Denmark. Chapter by chapter.', 'color:#2E6DA4;font-size:12px');
+  console.log('%cANKOMMER 🇩🇰', 'font-size:26px;font-weight:bold;color:#C60C30;font-family:serif');
+  console.log('%cYour life in Denmark. Chapter by chapter.', 'color:#2E6DA4;font-size:14px');
 });

@@ -5,6 +5,11 @@
 
 const APIs = (() => {
 
+  // Use the existing failure paths without opening requests while offline.
+  const request = (...args) => navigator.onLine === false
+    ? Promise.reject(new TypeError('Offline'))
+    : fetch(...args);
+
   // AbortSignal.timeout polyfill — Safari < 16.4, Chrome < 103, Firefox < 100
   // throw TypeError without this. Falls back to AbortController + setTimeout.
   const timeoutSignal = (ms) => {
@@ -26,11 +31,11 @@ const APIs = (() => {
     el.classList.remove('hidden');
     el.innerHTML = `
       <div style="padding:14px 16px;border-radius:10px;background:rgba(198,12,48,0.08);border:1px solid rgba(198,12,48,0.25);color:var(--text);">
-        <div style="font-size:0.9rem;font-weight:600;margin-bottom:4px;">⚠️ ${esc(message)}</div>
-        <div style="font-size:0.8rem;color:var(--text-muted);margin-bottom:${retryFn ? '10px' : '0'};">
+        <div style="font-size:14px;font-weight:600;margin-bottom:4px;">⚠️ ${esc(message)}</div>
+        <div style="font-size:14px;color:var(--text-muted);margin-bottom:${retryFn ? '10px' : '0'};">
           The service may be temporarily unavailable. Check your connection and try again.
         </div>
-        ${retryFn ? `<button class="btn-secondary" ${retryAttr} style="font-size:0.85rem;padding:6px 14px;">Retry</button>` : ''}
+        ${retryFn ? `<button class="btn-secondary" ${retryAttr} style="font-size:14px;padding:6px 14px;">Retry</button>` : ''}
       </div>
     `;
     if (retryFn) {
@@ -55,7 +60,7 @@ const APIs = (() => {
   const fetchRates = async () => {
     if (cachedRates && Date.now() - ratesLastFetched < 3600000) return cachedRates;
     try {
-      const res = await fetch('https://open.er-api.com/v6/latest/DKK', { signal: timeoutSignal(5000) });
+      const res = await request('https://open.er-api.com/v6/latest/DKK', { signal: timeoutSignal(5000) });
       const data = await res.json();
       if (data.result === 'success') {
         cachedRates = data.rates;
@@ -271,7 +276,7 @@ const APIs = (() => {
 
   const fetchDAWASuggestions = async (query, suggestionsEl, inputEl, onSelect) => {
     try {
-      const res = await fetch(
+      const res = await request(
         `https://api.dataforsyningen.dk/adresser/autocomplete?q=${encodeURIComponent(query)}&per_side=7&srid=4326`,
         { signal: timeoutSignal(5000) }
       );
@@ -371,15 +376,15 @@ const APIs = (() => {
             </div>
             <div class="dawa-stat-card">
               <div class="dawa-stat-label">Region</div>
-              <div class="dawa-stat-val" style="font-size:0.95rem">${info.region}</div>
+              <div class="dawa-stat-val" style="font-size:16px">${info.region}</div>
             </div>
             <div class="dawa-stat-card">
               <div class="dawa-stat-label">Your hospital</div>
-              <div class="dawa-stat-val" style="font-size:0.85rem;line-height:1.3">${info.hospital}</div>
+              <div class="dawa-stat-val" style="font-size:14px;line-height:1.3">${info.hospital}</div>
             </div>
             <div class="dawa-stat-card">
               <div class="dawa-stat-label">Borgerservice</div>
-              <div class="dawa-stat-val" style="font-size:0.82rem;line-height:1.3">${info.borgerservice}</div>
+              <div class="dawa-stat-val" style="font-size:14px;line-height:1.3">${info.borgerservice}</div>
             </div>
           </div>
 
@@ -406,7 +411,7 @@ const APIs = (() => {
             const opt = new Option(`${kNavn} (${rate}%)`, rate, true, true);
             muniSelect.add(opt);
           }
-          document.getElementById('salary-tool')?.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          document.getElementById('salary-tool')?.scrollIntoView({ behavior: scrollMode(), block: 'center' });
           window.App?.showToast?.(`Tax rate set to ${rate}% (${kNavn} Kommune)`, 'success');
         }
       });
@@ -907,7 +912,7 @@ const APIs = (() => {
           ].join(','),
           timezone: 'Europe/Copenhagen',
         });
-        const res  = await fetch(`${base}?${params}`, { signal: timeoutSignal(6000) });
+        const res  = await request(`${base}?${params}`, { signal: timeoutSignal(6000) });
         if (!res.ok) throw new Error(`weather HTTP ${res.status}`);
         const json = await res.json();
         if (json.daily?.temperature_2m_max?.[0] != null) {
@@ -1152,7 +1157,7 @@ const APIs = (() => {
         // Try Rejseplanen via CORS proxy
         try {
           const proxyUrl = `https://api.allorigins.win/raw?url=${encodeURIComponent('https://xmlopen.rejseplanen.dk/bin/rest.exe/location.name/?input=' + encodeURIComponent(q) + '&type=S&format=json')}`;
-          const res  = await fetch(proxyUrl, { signal: timeoutSignal(4000) });
+          const res  = await request(proxyUrl, { signal: timeoutSignal(4000) });
           const data = await res.json();
           const stops = data?.LocationList?.StopLocation || [];
           const arr   = Array.isArray(stops) ? stops : [stops];
@@ -1464,7 +1469,7 @@ const APIs = (() => {
     if (!weatherVal) return;
 
     try {
-      const res = await fetch(
+      const res = await request(
         'https://api.open-meteo.com/v1/forecast?latitude=55.68&longitude=12.57' +
         '&current=temperature_2m,weathercode,windspeed_10m,precipitation&timezone=Europe%2FCopenhagen',
         { signal: timeoutSignal(5000) }

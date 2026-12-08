@@ -2,13 +2,169 @@
 <html lang="en"><head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self' https://api.open-meteo.com https://open.er-api.com https://api.counterapi.dev https://ankommer-bjorn-proxy.ankommer.workers.dev; base-uri 'self'; form-action 'self'; object-src 'none';" />
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self' https://api.open-meteo.com https://open.er-api.com https://ankommer-bjorn-proxy.ankommer.workers.dev; base-uri 'self'; form-action 'self'; object-src 'none';" />
 <meta name="referrer" content="strict-origin-when-cross-origin" />
 <title>All Chapters — Moving to Denmark Guide | ANKOMMER</title>
 <meta name="description" content="Browse all 16 chapters of the ANKOMMER moving-to-Denmark guide: CPR, MitID, housing, banking, healthcare, work permits, family reunification, and more.">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://ankommer.org/chapter/">
-<style>body{font-family:system-ui;max-width:760px;margin:40px auto;padding:0 20px;line-height:1.6}h1{font-size:2rem}a{color:#C60C30;text-decoration:none}a:hover{text-decoration:underline}li{margin:10px 0}small{color:#666}</style>
+<style>
+:root {
+  /* brand */
+  --flag-red: #C60C30;
+  --night: #0F1B2D;
+  --dusk: #1B3A5C;
+  --nordic: #2E6DA4;
+  --chalk: #F5F2EC;
+  --amber: #E8A020; /* skyline detail only: flag, spire, lit windows */
+
+  /* type: three families, seven sizes */
+  --font-display: 'Playfair Display', Georgia, 'Times New Roman', serif;
+  --font-body: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-mono: 'DM Mono', ui-monospace, 'Cascadia Mono', Consolas, monospace;
+  --fs-1: 12px;  /* status words in bars, never reading text */
+  --fs-2: 14px;  /* secondary lines, labels */
+  --fs-3: 16px;  /* body */
+  --fs-4: 20px;  /* row titles, lead, phone sub-headings */
+  --fs-5: 26px;  /* section headings on phone, panel titles */
+  --fs-6: 40px;  /* page titles on phone, section headings on laptop */
+  --fs-7: 72px;  /* hero and chapter title on laptop */
+  --lh-body: 1.6;
+  --lh-head: 1.12;
+  --lh-display: 1.02;
+
+  /* space: one 4 px scale */
+  --s-1: 4px; --s-2: 8px; --s-3: 12px; --s-4: 16px; --s-5: 24px;
+  --s-6: 32px; --s-7: 48px; --s-8: 64px; --s-9: 96px;
+
+  /* shape: three radii */
+  --r-1: 8px;     /* fields, focus, small marks */
+  --r-2: 20px;    /* sheets, panels, bars, the page edge */
+  --r-pill: 999px;/* buttons, chips */
+
+  /* depth: two shadows, one light from above */
+  --shadow-1: 0 1px 2px rgb(15 27 45 / .10), 0 12px 32px -16px rgb(15 27 45 / .38);
+  --shadow-2: 0 2px 8px rgb(15 27 45 / .12), 0 36px 80px -28px rgb(15 27 45 / .60);
+
+  /* motion */
+  --ease-out: cubic-bezier(.22, 1, .36, 1);
+  --ease-move: cubic-bezier(.65, .05, .36, 1);
+  --ease-spring: cubic-bezier(.22, 1, .36, 1);
+  --d-1: 140ms;   /* press */
+  --d-2: 240ms;   /* state change */
+  --d-3: 560ms;   /* sheet rise */
+  --d-4: 900ms;   /* hero entrance */
+  --d-sky: 1600ms;/* sky change */
+
+  /* glass: one token, two strengths */
+  --glass-blur: 20px;
+  --glass-sat: 160%;
+  --glass-a-1: .74;  /* strength 1: bars and the today strip */
+  --glass-a-2: .88;  /* strength 2: sheets and menus that hold long text */
+
+  /* layout */
+  --bar-h: 56px;
+  --tab-h: 64px;
+  --gutter: var(--s-4);
+  --measure: 66ch;
+  --wrap: 1200px;
+}
+
+/* light theme (default) */
+:root {
+  color-scheme: light;
+  --page: #F5F2EC;
+  --surface: #FFFFFF;
+  --surface-2: #EFEBE3;
+  --ink: #0F1B2D;
+  --ink-2: #1B3A5C;
+  --line: rgb(15 27 45 / .14);
+  --line-strong: rgb(15 27 45 / .30);
+  --accent: #2E6DA4;
+  --accent-ink: #FFFFFF;
+  --urgent: #C60C30;
+  --urgent-wash: rgb(198 12 48 / .07);
+  --quiet-bg: #0F1B2D;
+  --quiet-ink: #F5F2EC;
+  --focus: #0F1B2D;
+  --glass-rgb: 245 242 236;
+  --glass-edge: rgb(15 27 45 / .10);
+  --glass-hi: rgb(255 255 255 / .95);
+  --glass-hi-rest: rgb(255 255 255 / .30);
+  --sky-band: .20;
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --page: #0F1B2D;
+  --surface: #15263B;
+  --surface-2: #1B2F47;
+  --ink: #F5F2EC;
+  --ink-2: #BCCADB;
+  --line: rgb(245 242 236 / .14);
+  --line-strong: rgb(245 242 236 / .30);
+  --accent: #8DBBE6;
+  --accent-ink: #0F1B2D;
+  --urgent: #FF6B82;
+  --urgent-wash: rgb(255 107 130 / .09);
+  --quiet-bg: #F5F2EC;
+  --quiet-ink: #0F1B2D;
+  --focus: #F5F2EC;
+  --glass-rgb: 15 27 45;
+  --glass-a-1: .64;
+  --glass-a-2: .84;
+  --glass-edge: rgb(245 242 236 / .12);
+  --glass-hi: rgb(255 255 255 / .55);
+  --glass-hi-rest: rgb(255 255 255 / .10);
+  --sky-band: .34;
+}
+
+/* right-to-left scripts: same stylesheet, only the faces and leading change */
+:root[lang="ar"] { --font-display: 'Cairo', var(--font-body); --font-body: 'Cairo', 'Cairo Fallback', sans-serif; --lh-body: 1.75; }
+:root[lang="fa"] { --font-display: 'Vazirmatn', var(--font-body); --font-body: 'Vazirmatn', system-ui, sans-serif; --lh-body: 1.8; }
+:root[lang="ur"] { --font-display: 'Noto Nastaliq Urdu', serif; --font-body: 'Noto Nastaliq Urdu', serif; --lh-body: 2.1; --lh-head: 1.9; --lh-display: 1.8; }
+
+@supports (transition-timing-function: linear(0, 1)) {
+  :root { --ease-spring: linear(0, .013 .6%, .05 1.2%, .2 2.6%, .45 4.4%, .79 7.4%, .94 9.3%, 1.03 11.6%, 1.06 13.8%, 1.058 15.6%, 1.03 19.5%, 1.008 24%, .998 30%, 1.0007 40%, 1); }
+}
+
+/* Existing consumers retain their property names. */
+:root {
+  --danish-night: var(--night); --danish-dusk: var(--dusk);
+  --nordic-blue: var(--accent); --ice: var(--surface-2);
+  --brand-red: var(--urgent); --nordic-red: var(--accent);
+  --rye: var(--ink-2); --sage: var(--accent); --copper: var(--ink-2);
+  --amber-text: var(--ink-2); --sage-text: var(--accent);
+  --nordic-blue-text: var(--accent); --nordic-blue-fill: #2E6DA4;
+  --bg: var(--page); --bg-secondary: var(--surface-2);
+  --bg-card: var(--surface); --bg-card-hover: var(--surface-2);
+  --text: var(--ink); --text-muted: var(--ink-2); --text-faint: var(--ink-2);
+  --text-primary: var(--ink); --text-secondary: var(--ink-2);
+  --border: var(--line); --border-strong: var(--line-strong);
+  --shadow-sm: var(--shadow-1); --shadow-md: var(--shadow-1); --shadow-lg: var(--shadow-2);
+  --ch-accent: var(--accent); --tool-accent: var(--accent);
+  --font-arabic: 'Cairo', 'Cairo Fallback', sans-serif;
+  --font-quote: var(--font-display);
+  --r-sm: var(--r-1); --r-md: var(--r-1); --r-lg: var(--r-2); --r-xl: var(--r-2);
+  --t-fast: var(--d-1) var(--ease-out); --t-med: var(--d-2) var(--ease-out); --t-slow: var(--d-3) var(--ease-out);
+  --nav-h: var(--bar-h); --rail-w: 260px;
+}
+:root[data-theme="dark"] { --flag-red: var(--urgent); }
+
+/* Arial width fitted to the Arabic hero corpus. Cairo uses 1303/571 metrics. */
+@font-face {
+  font-family: 'Cairo Fallback'; src: local('Arial');
+  size-adjust: 125.7%; ascent-override: 103.66%; descent-override: 45.43%; line-gap-override: 0%;
+}
+
+
+body { font: 16px/var(--lh-body) var(--font-body); max-width: 760px; margin: 40px auto; padding: 0 16px; background: var(--page); color: var(--ink); }
+h1 { font-family: var(--font-display); font-size: var(--fs-6); }
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+li { margin-block: 12px; }
+small { font-size: var(--fs-2); color: var(--ink-2); }
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; }
+</style>
 </head><body>
 <p><a href="/">← Home</a></p>
 <h1>All chapters</h1>

@@ -2460,3 +2460,23 @@ const VISA_TREE = {
     ],
   },
 };
+
+// Shared helpers for the scripts that load after this one.
+if (typeof window !== 'undefined') {
+  // If the icon file did not load, the page still works: icons fall back to nothing.
+  if (typeof Icons === 'undefined') window.Icons = { svg: () => document.createTextNode(''), strip: text => text, decorate: () => {} };
+  // Programmatic scrolling follows the visitor's reduced-motion setting.
+  window.scrollMode = () => (matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth');
+}
+
+// Apply available labels before the remaining deferred scripts finish loading.
+if (typeof document !== 'undefined') {
+  const firstLanguage = document.documentElement.lang || 'en';
+  document.querySelectorAll('[data-i18n]').forEach(element => {
+    const key = element.dataset.i18n;
+    const value = TRANSLATIONS[firstLanguage]?.[key] || TRANSLATIONS.en[key];
+    if (value) element.textContent = value;
+  });
+  document.documentElement.classList.remove('i18n-pending');
+  if (typeof Icons !== 'undefined') Icons.decorate(document.body);
+}

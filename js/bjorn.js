@@ -799,7 +799,7 @@ I'm currently in offline / fallback mode (no internet, the AI service is unreach
         if (thinkEl && !thinkEl.querySelector('.thinking-hint')) {
           const s = document.createElement('span');
           s.className = 'thinking-hint';
-          s.style.cssText = 'font-size:0.72rem;color:var(--text-faint);margin-left:8px';
+          s.style.cssText = 'font-size:14px;color:var(--text-faint);margin-left:8px';
           s.textContent = 'Still thinking…';
           thinkEl.appendChild(s);
         }

@@ -475,7 +475,7 @@ const Calculators = (() => {
           <div class="breakdown-row"><span class="breakdown-label">${t('amBidrag')}</span><span class="breakdown-val red">– ${formatDKK(r.amBidrag)}</span></div>
           <div class="breakdown-row"><span class="breakdown-label">${t('incomeTax')}</span><span class="breakdown-val red">– ${formatDKK(r.baseTax)}</span></div>
           ${r.topTax > 0 ? `<div class="breakdown-row"><span class="breakdown-label">${t('topTax')}</span><span class="breakdown-val red">– ${formatDKK(r.topTax)}</span></div>` : ''}
-          <div class="breakdown-row" style="border-top:2px solid var(--border-strong);padding-top:8px;margin-top:4px"><span class="breakdown-label" style="font-weight:700;color:var(--text)">${t('netMonthly')}</span><span class="breakdown-val green" style="font-size:1rem">${formatDKK(r.net)}</span></div>
+          <div class="breakdown-row" style="border-top:2px solid var(--border-strong);padding-top:8px;margin-top:4px"><span class="breakdown-label" style="font-weight:700;color:var(--text)">${t('netMonthly')}</span><span class="breakdown-val green" style="font-size:16px">${formatDKK(r.net)}</span></div>
           <div class="breakdown-row"><span class="breakdown-label" style="color:var(--text-faint)">${t('effRate')}</span><span class="breakdown-val" style="color:var(--text-faint)">${r.effectiveRate}%</span></div>
           <div class="breakdown-row"><span class="breakdown-label" style="color:var(--text-faint)">${t('netAnnual')}</span><span class="breakdown-val" style="color:var(--text-faint)">${formatDKK(r.netAnnual)}</span></div>
         `;
@@ -515,6 +515,10 @@ const Calculators = (() => {
   };
 
   const animateCounter = (el, from, to, duration, formatter) => {
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      if (el) el.textContent = formatter ? formatter(to) : to.toLocaleString();
+      return;
+    }
     if (!el) return;
     const start = performance.now();
     const update = (now) => {
@@ -941,11 +945,11 @@ const Calculators = (() => {
         : null;
 
       resultDiv.innerHTML = `
-        <div style="font-size:0.82rem;color:var(--text-muted);margin-bottom:12px">
+        <div style="font-size:14px;color:var(--text-muted);margin-bottom:12px">
           ${intro}
           ${nextMilestone ? `${t('nextMilestone')} <strong>${yearsToNext} ${t('years')}</strong> (${nextMilestone.date.toLocaleDateString(dateLocale(), {month:'long', year:'numeric'})}).` : t('allMilestones')}
         </div>
-        ${rules.note ? `<div style="font-size:0.8rem;color:var(--amber);margin-bottom:12px;padding:8px 12px;background:rgba(232,160,32,0.1);border-radius:8px">ℹ️ ${rules.note}</div>` : ''}
+        ${rules.note ? `<div style="font-size:16px;color:var(--urgent);margin-bottom:12px;padding:8px 12px;background:var(--urgent-wash);border-radius:8px">ℹ️ ${rules.note}</div>` : ''}
         <div class="res-timeline">
           ${milestones.map(m => `
             <div class="res-milestone">
@@ -957,7 +961,7 @@ const Calculators = (() => {
             </div>
           `).join('')}
         </div>
-        <a href="https://www.nyidanmark.dk/en-GB/You-want-to-apply/Permanent-residence-permit" target="_blank" rel="noopener" style="font-size:0.8rem;color:var(--nordic-blue);margin-top:12px;display:inline-block">→ Official permanent residency requirements</a>
+        <a href="https://www.nyidanmark.dk/en-GB/You-want-to-apply/Permanent-residence-permit" target="_blank" rel="noopener" style="font-size:14px;color:var(--nordic-blue);margin-top:12px;display:inline-block">→ Official permanent residency requirements</a>
       `;
 
       resultDiv.classList.remove('hidden');
@@ -1075,7 +1079,7 @@ const Calculators = (() => {
       if (!msgEl) {
         msgEl = document.createElement('div');
         msgEl.className = 'cal-inline-msg';
-        msgEl.style.cssText = 'margin-top:10px;padding:10px 12px;border-radius:8px;font-size:0.85rem;';
+        msgEl.style.cssText = 'margin-top:10px;padding:10px 12px;border-radius:8px;font-size:14px;';
         btn.insertAdjacentElement('afterend', msgEl);
       }
       msgEl.style.background = kind === 'error' ? 'rgba(198,12,48,0.1)' : 'rgba(46,109,164,0.1)';
