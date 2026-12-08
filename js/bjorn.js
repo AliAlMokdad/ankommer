@@ -723,7 +723,7 @@ I'm currently in offline / fallback mode (no internet, the AI service is unreach
     _activeController = controller;
     const abortTimer = setTimeout(() => controller.abort(), 25000);
 
-    let response;
+    let response, data;
     try {
       const useProxy = !!PROXY_URL;
       const endpoint = useProxy
@@ -745,6 +745,11 @@ I'm currently in offline / fallback mode (no internet, the AI service is unreach
         }),
         signal: controller.signal
       });
+      try { data = await response.json(); }
+      catch (e) {
+        if (response.ok || controller.signal.aborted) throw e;
+        data = {};
+      }
     } catch (e) {
       dropUserTurn(); // network error before any response: remove our own turn
       throw e;
@@ -755,7 +760,7 @@ I'm currently in offline / fallback mode (no internet, the AI service is unreach
 
     if (!response.ok) {
       dropUserTurn(); // rollback OUR unanswered user message by identity
-      const errBody = await response.json().catch(() => ({}));
+      const errBody = data;
       // The proxy returns { error: "string" }; Groq returns { error: { message } }.
       // Accept both so the real reason surfaces instead of a generic "API error".
       const rawErr = errBody && errBody.error;
@@ -807,9 +812,6 @@ I'm currently in offline / fallback mode (no internet, the AI service is unreach
       throw new Error(msg);
     }
 
-    let data;
-    try { data = await response.json(); }
-    catch (e) { dropUserTurn(); throw e; }
     let reply = data.choices?.[0]?.message?.content;
     if (!reply) {
       dropUserTurn(); // rollback OUR unanswered user message by identity
@@ -1393,18 +1395,10 @@ I'm currently in offline / fallback mode (no internet, the AI service is unreach
     // Escape behaviour: when full screen, the first Escape shrinks back to the
     // card; in card mode it closes the panel. Shared by the document-scope
     // handler and the focus trap so both stage Escape the same way.
-    // Reentrancy guard: when focus is inside the panel a single Escape fires
-    // BOTH the focus trap's onEscape AND the document handler below. Without
-    // this flag that one keypress runs escapeOrShrink twice — shrinking
-    // fullscreen->card and then immediately closing the card, so Escape from
-    // full screen would skip the card entirely. The flag collapses the two
-    // synchronous calls of one keypress into a single action; a microtask
-    // re-arms it before the next genuine keypress.
-    let _escBusy = false;
-    const escapeOrShrink = () => {
-      if (_escBusy) return;
-      _escBusy = true;
-      Promise.resolve().then(() => { _escBusy = false; });
+    const escapeOrShrink = (e) => {
+      if (e?._bjornHandled) return;
+      if (e) e._bjornHandled = true;
+      e?.preventDefault();
       const w = document.getElementById('bjorn-widget');
       if (w && w.classList.contains('fullscreen')) toggleFullscreen();
       else close();
@@ -1415,8 +1409,7 @@ I'm currently in offline / fallback mode (no internet, the AI service is unreach
     // panel and ESC wouldn't reach the trap. This catches it everywhere.
     _escHandler = (e) => {
       if (e.key === 'Escape' && isOpen) {
-        e.preventDefault();
-        escapeOrShrink();
+        escapeOrShrink(e);
       }
     };
     document.addEventListener('keydown', _escHandler);
@@ -1611,7 +1604,10 @@ I'm currently in offline / fallback mode (no internet, the AI service is unreach
       });
     }
     if (translateClose && translatePanel) {
-      translateClose.addEventListener('click', () => translatePanel.classList.add('hidden'));
+      translateClose.addEventListener('click', () => {
+        translatePanel.classList.add('hidden');
+        translateBtn?.focus({ preventScroll: true });
+      });
     }
     if (translateSend) {
       translateSend.addEventListener('click', () => {

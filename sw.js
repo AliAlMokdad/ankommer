@@ -7,18 +7,19 @@
  *   - Cross-origin APIs:     pass through, never cache (live data only)
  */
 
-const CACHE_NAME = 'ankommer-v136';
+const CACHE_NAME = 'ankommer-v138';
 
 const PRECACHE_URLS = [
   '/',
   '/index.html',
-  '/css/main.css',
-  '/js/app.js',
-  '/js/data.js',
-  '/js/data-chapters.js',
-  '/js/bjorn.js',
-  '/js/calculators.js',
-  '/js/apis.js',
+  '/css/main.css?v=85',
+  '/js/app.js?v=83',
+  '/js/data.js?v=46',
+  '/js/data-chapters.js?v=36',
+  '/js/data-chapters-meta.js?v=31',
+  '/js/bjorn.js?v=58',
+  '/js/calculators.js?v=40',
+  '/js/apis.js?v=34',
   '/manifest.json',
   '/icons/icon-192.png',
   '/icons/icon-512.png',
@@ -95,7 +96,7 @@ self.addEventListener('fetch', event => {
   if (isNavigation) {
     event.respondWith(networkFirst(request));
   } else {
-    event.respondWith(cacheFirst(request));
+    event.respondWith(cacheFirst(request, event));
   }
 });
 
@@ -104,14 +105,17 @@ async function networkFirst(request) {
   try {
     const fresh = await fetch(request);
     if (fresh.ok) {
-      const cache = await caches.open(CACHE_NAME);
-      cache.put(request, fresh.clone());
+      try {
+        const cache = await caches.open(CACHE_NAME);
+        await cache.put(request, fresh.clone());
+      } catch (_) { /* A cache write must not discard a good response. */ }
     }
     return fresh;
   } catch (_) {
-    const cached = await caches.match(request);
+    const cache = await caches.open(CACHE_NAME);
+    const cached = await cache.match(request) || await cache.match(new URL(request.url).pathname);
     if (cached) return cached;
-    const root = await caches.match('/');
+    const root = await cache.match('/');
     if (root) return root;
     throw _;
   }
@@ -119,25 +123,27 @@ async function networkFirst(request) {
 
 // JS/CSS/manifest — cache-first, but quietly refresh in the background.
 // Repeat visits load instantly from cache; updates land on next visit.
-async function cacheFirst(request) {
-  const cached = await caches.match(request);
-  const networkPromise = fetch(request).then(response => {
+async function cacheFirst(request, event) {
+  const cache = await caches.open(CACHE_NAME);
+  const url = new URL(request.url);
+  const precached = PRECACHE_URLS.find(asset => new URL(asset, self.location.origin).pathname === url.pathname);
+  const cached = await cache.match(request);
+  const networkPromise = fetch(request).then(async response => {
     if (response.ok) {
-      caches.open(CACHE_NAME).then(c => c.put(request, response.clone()));
+      try { await cache.put(request, response.clone()); }
+      catch (_) { /* Keep serving the network response when storage is full. */ }
     }
     return response;
   }).catch(() => null);
 
+  event.waitUntil(networkPromise);
   if (cached) return cached;
   // Await the promise — using `|| networkPromise` would always be truthy
   // (a Promise is always truthy), so the fallback fetch could never run.
   const fromNetwork = await networkPromise;
   if (fromNetwork) return fromNetwork;
-  // Offline AND uncached: fall back to the cached root shell rather than
-  // re-firing fetch() (which would just fail again and throw). This gives
-  // users a clean offline experience instead of a raw browser error page.
-  const root = await caches.match('/');
-  if (root) return root;
+  const offlineCopy = precached && await cache.match(precached);
+  if (offlineCopy) return offlineCopy;
   return new Response('Offline and asset not cached', {
     status: 503,
     statusText: 'Service Unavailable',

@@ -2622,7 +2622,7 @@ body:has(.bjorn-widget.fullscreen) .pwa-install-banner { display: none; }
 .weather-date-row input[type="date"] {
   width: 100%; padding: 9px 12px; border-radius: 10px;
   border: 1.5px solid var(--border-strong); background: var(--bg-secondary);
-  color: var(--text-primary); font-size: 0.92rem; font-family: inherit;
+  color: var(--text); font-size: 0.92rem; font-family: inherit;
   cursor: pointer; transition: border-color .18s;
 }
 .weather-date-row input[type="date"]:focus {
@@ -2860,7 +2860,7 @@ body:has(.bjorn-widget.fullscreen) .pwa-install-banner { display: none; }
 [data-theme="dark"] .dawa-item:hover,
 [data-theme="dark"] .dawa-item.active { background: rgba(255,255,255,.08); }
 [data-theme="dark"] .month-btn { background: rgba(255,255,255,.06); }
-[data-theme="dark"] .weather-date-row input[type="date"] { background: rgba(255,255,255,.06); color: var(--text-primary); }
+[data-theme="dark"] .weather-date-row input[type="date"] { background: rgba(255,255,255,.06); color: var(--text); }
 [data-theme="dark"] .weather-quick-btn { background: rgba(255,255,255,.06); }
 [data-theme="dark"] .weather-badge-live    { background: rgba(26,122,74,.25); color: #5ecf91; }
 [data-theme="dark"] .weather-badge-history { background: rgba(26,95,154,.25); color: #7ab8e8; }
@@ -2910,7 +2910,7 @@ body:has(.bjorn-widget.fullscreen) .pwa-install-banner { display: none; }
 .search-icon { width: 20px; height: 20px; color: var(--text-faint); flex-shrink: 0; }
 .search-input-wrap input {
   flex: 1; border: none; background: transparent;
-  font-size: 1.05rem; color: var(--text-primary);
+  font-size: 1.05rem; color: var(--text);
   font-family: inherit; outline: none;
 }
 .search-input-wrap input::placeholder { color: var(--text-faint); }
@@ -2963,7 +2963,7 @@ body:has(.bjorn-widget.fullscreen) .pwa-install-banner { display: none; }
 }
 .sri-body { flex: 1; min-width: 0; }
 .sri-title {
-  font-size: 0.88rem; font-weight: 600; color: var(--text-primary);
+  font-size: 0.88rem; font-weight: 600; color: var(--text);
   white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
 }
 .sri-title mark { background: rgba(198, 12, 48, 0.15); background: color-mix(in srgb, var(--flag-red) 15%, transparent); color: var(--flag-red); border-radius: 2px; }
@@ -3104,7 +3104,7 @@ body:has(.bjorn-widget.fullscreen) .pwa-install-banner { display: none; }
 }
 .tl-task-body { flex: 1; display: flex; align-items: center; gap: 8px; min-width: 0; }
 .tl-task-icon { font-size: 1rem; flex-shrink: 0; }
-.tl-task-text { font-size: 0.84rem; color: var(--text-secondary); line-height: 1.4; }
+.tl-task-text { font-size: 0.84rem; color: var(--text-muted); line-height: 1.4; }
 .tl-urgent-badge {
   display: inline-block; font-size: 0.62rem; font-weight: 700;
   text-transform: uppercase; letter-spacing: 0.06em;
@@ -3705,7 +3705,6 @@ body:has(.bjorn-widget.fullscreen) .pwa-install-banner { display: none; }
   .weather-quick-btn,
   .col-city-tab,
   .filter-chip,
-  .wdot,
   .tl-chapter-btn,
   .nav-logo,
   .bjorn-nav-btn,
@@ -4065,19 +4064,7 @@ body { overflow-wrap: break-word; }
    slides in from the hamburger when in app mode). Desktop is untouched.
 ═══════════════════════════════════════════════════════════════════ */
 @media (max-width: 600px) {
-  #timeline-section,
-  #chapters-preview-section,
-  #tools-section,
-  #daily-section,
-  .footer-top {
-    display: none !important;
-  }
-  /* The "my roadmap" strip is sticky and floats over the hero on the
-     simplified phone home, so hide it there. It's still useful in chapter
-     mode (body.app-active) where it sits above the chapter content. */
-  body:not(.app-active) .my-roadmap-strip {
-    display: none !important;
-  }
+  .footer-top { display: none !important; }
   /* Tighten the now-standalone footer so it doesn't look orphaned */
   #main-footer .footer-inner {
     padding-top: 24px;
@@ -5243,4 +5230,111 @@ h3 { letter-spacing: -0.012em; }
   }
   .rail-theme-btn svg { width: 20px; height: 20px; flex-shrink: 0; }
   .rail-theme-btn:hover { background: var(--bg-secondary); }
+}
+
+/* Release 1: retain the existing layout with room for its contents. */
+@media (min-width: 769px) {
+  body.app-active #main-footer { margin-inline-start: var(--rail-w); }
+}
+@media (min-width: 601px) {
+  body:not(.app-active) #hero.hero-crowded {
+    height: auto;
+    min-height: 100svh;
+    padding-block: calc(var(--nav-h) + 24px) calc(var(--hero-skyline-height) + 12px);
+  }
+  .hero-crowded .hero-content { padding-block: 0; }
+  .hero-crowded .hero-stats { flex-wrap: nowrap; }
+  .hero-crowded .hero-stat { min-width: 0; flex: 1; padding-inline: clamp(8px, 2vw, 24px); }
+}
+.ch-preview-title, .chapter-title, .section-toggle, .tool-title {
+  overflow-wrap: normal;
+  word-break: normal;
+  -webkit-hyphens: auto;
+  hyphens: auto;
+  min-width: 0;
+}
+.weather-bar-row span:last-child {
+  width: auto;
+  min-width: 40px;
+  white-space: nowrap;
+}
+.weather-metric-val { white-space: nowrap; }
+/* Inline star animation shorthands otherwise override the early pause rule. */
+.hero-stars > div { animation-play-state: paused !important; }
+[data-time="night"] .hero-stars > div,
+[data-time="evening"] .hero-stars > div { animation-play-state: running !important; }
+#hero.hero-motion-paused *, #hero.hero-motion-paused::before,
+#hero.hero-motion-paused *::before, #hero.hero-motion-paused *::after {
+  animation-play-state: paused !important;
+}
+/* The install banner stays below every active modal. */
+.pwa-install-banner { z-index: 850; }
+@media (max-width: 768px) {
+  .tl-check-btn, .tl-tab, .roadmap-prio-chip, .roadmap-edit-btn,
+  .roadmap-dismiss-btn, #tools-section button, #tools-section input,
+  #tools-section select, #daily-section button {
+    min-width: 44px;
+    min-height: 44px;
+  }
+  .tl-task-body { display: grid; grid-template-columns: auto minmax(0, 1fr); column-gap: 6px; row-gap: 2px; align-items: start; }
+  .tl-task-icon { line-height: 1.4; }
+  .tl-task-text { overflow-wrap: break-word; -webkit-hyphens: auto; hyphens: auto; hyphenate-limit-chars: 10 4 4; -webkit-hyphenate-limit-before: 4; -webkit-hyphenate-limit-after: 4; }
+  .tl-urgent-badge { grid-column: 2; justify-self: start; }
+  .roadmap-strip-left { flex-shrink: 1; min-width: 0; }
+  .roadmap-strip-title, .roadmap-prio-chip { white-space: normal; }
+  .roadmap-strip-priorities { min-width: 0; }
+}
+@media (max-width: 600px) {
+  .tools-grid { grid-template-columns: minmax(0, 1fr); }
+  .tool-card { min-width: 0; }
+  .hero-content { padding-bottom: calc(20vw + 24px); }
+  .hero-stats { transform: none !important; }
+  .hero-stat { min-width: 0; }
+  .hero-stat span:last-child { overflow-wrap: normal; hyphens: auto; }
+  .bjorn-panel-header { flex-wrap: wrap; }
+  .bjorn-panel-info { flex-basis: calc(100% - 58px); }
+  .bjorn-header-actions { margin-left: 0; margin-inline-start: auto; }
+  .tl-task { padding-inline: 4px; gap: 6px; }
+  .tl-task-list { padding-inline: 6px; }
+  .tl-progress-bar { width: min(120px, 30vw); }
+  .roadmap-strip-actions { flex-wrap: wrap; }
+  body:not(.app-active) .my-roadmap-strip { position: relative; top: auto; }
+}
+
+@media (max-width: 600px) {
+  .ch-preview-num { color: var(--text-muted); }
+  .ch-qr-tap { background: var(--nordic-blue-fill); }
+}
+
+@media (max-width: 768px) {
+  .tool-chapter-btn { white-space: normal; hyphens: auto; max-width: 100%; }
+}
+
+@media (max-width: 768px) {
+  .footer-progress-btn { min-height: 44px; min-width: 44px; }
+}
+
+@media (max-width: 600px) {
+  .weather-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .weather-metric { min-width: 0; }
+  .weather-metric-lbl, .weather-pack-chip { hyphens: auto; overflow-wrap: normal; }
+  .weather-pack-chip { white-space: normal; max-width: 100%; }
+  .ch-preview-card { overflow-wrap: normal; hyphens: auto; }
+}
+
+@media (max-width: 360px) {
+  .weather-grid { grid-template-columns: minmax(0, 1fr); }
+}
+
+/* Text contrast in the sections restored on phones. */
+@media (max-width: 600px) {
+  .section-header > .section-eyebrow { opacity: 1; }
+  #salary-calc-btn { background: #237A45; }
+  #col-calc-btn, .col-city-tab.active { background: var(--nordic-blue-fill); }
+  #journey-search-btn { background: #0077A8; }
+  #jobs-search-btn { background: #995A2B; }
+  #res-calc-btn { background: #3F6B3F; }
+  #cal-download-btn { background: #B84800; }
+  .tool-chapter-btn { background: #C60C30; }
+  .weather-temp-display { color: var(--nordic-blue-text) !important; }
 }

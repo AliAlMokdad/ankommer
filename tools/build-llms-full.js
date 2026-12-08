@@ -115,7 +115,7 @@ const body = CHAPTERS.map((ch, i) => {
     return `\n## ${stitle}\n\n${sbody}\n`;
   }).join('');
 
-  return `\n\n---\n\n# Chapter ${i}: ${title}${subtitle ? ` — ${subtitle}` : ''}\n\nSource: ${url}\n\n${intro}\n${sections}`;
+  return `\n\n---\n\n# Chapter ${i + 1}: ${title}${subtitle ? ` — ${subtitle}` : ''}\n\nSource: ${url}\n\n${intro}\n${sections}`;
 }).join('');
 
 const out = `${header}${body}\n`;

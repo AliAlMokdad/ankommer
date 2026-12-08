@@ -317,7 +317,8 @@ const safeGetJSON = (key, fallback) =>
 
 // Guards against localStorage quota exceeded errors
 const safeSetItem = (key, value) => {
-  try { localStorage.setItem(key, value); } catch (e) { /* quota exceeded — silently skip */ }
+  try { localStorage.setItem(key, value); return true; }
+  catch (e) { return false; } // quota exceeded or storage denied
 };
 
 // Safari private mode + disabled-storage browsers throw on read too —
@@ -490,7 +491,7 @@ const FocusTrap = (container, { onEscape } = {}) => {
       keyHandler = (e) => {
         if (e.key === 'Escape' && onEscape) {
           e.preventDefault();
-          onEscape();
+          onEscape(e);
           return;
         }
         if (e.key !== 'Tab') return;
@@ -619,6 +620,9 @@ const i18n = {
   setLang: (lang) => {
     window.currentLang = lang;
     safeSetItem('ankommer_lang', lang);
+    const url = new URL(location.href);
+    url.searchParams.set('lang', lang);
+    history.replaceState(history.state, '', url);
 
     // Update html[lang] and html[dir] for screen readers + RTL
     document.documentElement.setAttribute('lang', lang);
@@ -680,11 +684,30 @@ const Atmosphere = {
   _rafToken: null,
   _resizeBound: null,
   _condition: 'cloudy',
+  _heroVisible: true,
+  _motionPaused: false,
+  _starsReady: false,
 
   init: () => {
     Atmosphere.setTimeOfDay();
     Atmosphere.setSeason();
-    Atmosphere.generateStars();
+    const hero = document.getElementById('hero');
+    const syncMotion = () => {
+      const paused = document.hidden || !Atmosphere._heroVisible || document.body.classList.contains('app-active');
+      hero?.classList.toggle('hero-motion-paused', paused);
+      if (paused === Atmosphere._motionPaused) return;
+      Atmosphere._motionPaused = paused;
+      if (paused) Atmosphere.stopPrecip();
+      else Atmosphere.applyEffect(Atmosphere._condition);
+    };
+    if (hero) {
+      new IntersectionObserver(([entry]) => {
+        Atmosphere._heroVisible = entry.isIntersecting;
+        syncMotion();
+      }).observe(hero);
+      new MutationObserver(syncMotion).observe(document.body, { attributes: true, attributeFilter: ['class'] });
+    }
+    document.addEventListener('visibilitychange', syncMotion);
     setInterval(Atmosphere.setTimeOfDay, 60 * 1000);
     // Kick off the weather-driven atmosphere. Show light rain immediately
     // so there's something during the network round-trip; swap to the real
@@ -703,6 +726,10 @@ const Atmosphere = {
     else if (h >= 10 && h < 17) time = 'day';
     else if (h >= 17 && h < 21) time = 'evening';
     document.documentElement.setAttribute('data-time', time);
+    if ((time === 'night' || time === 'evening') && !Atmosphere._starsReady) {
+      Atmosphere.generateStars();
+      Atmosphere._starsReady = true;
+    }
   },
 
   setSeason: () => {
@@ -717,12 +744,14 @@ const Atmosphere = {
   // Open-Meteo current weather for Copenhagen — free, no key, supports CORS.
   // Falls back to "cloudy" silently on any failure so we never hang the UI.
   fetchWeather: async () => {
+    const controller = new AbortController();
+    const timer = setTimeout(() => controller.abort(), 5000);
     try {
       const url = 'https://api.open-meteo.com/v1/forecast' +
         '?latitude=55.6761&longitude=12.5683' +
         '&current=weather_code,is_day,temperature_2m' +
         '&timezone=Europe/Copenhagen';
-      const r = await fetch(url, { cache: 'no-store' });
+      const r = await fetch(url, { cache: 'no-store', signal: controller.signal });
       if (!r.ok) throw new Error('http ' + r.status);
       const j = await r.json();
       const code  = j?.current?.weather_code;
@@ -733,9 +762,12 @@ const Atmosphere = {
       document.documentElement.setAttribute('data-daypart', isDay ? 'day' : 'night');
       Atmosphere.applyEffect(cond);
     } catch {
-      // Silent fallback: leave whatever's already running, mark cloudy.
+      // Resume the same fallback after the hero becomes visible again.
+      Atmosphere._condition = 'cloudy';
       document.documentElement.setAttribute('data-weather', 'cloudy');
       Atmosphere.applyEffect('cloudy');
+    } finally {
+      clearTimeout(timer);
     }
   },
 
@@ -758,6 +790,7 @@ const Atmosphere = {
   // call repeatedly (e.g. on the 30-minute weather refresh).
   applyEffect: (cond, drops = null) => {
     Atmosphere.stopPrecip();
+    if (Atmosphere._motionPaused) return;
     if (cond === 'rain') Atmosphere.startRain(drops || 120);
     else if (cond === 'snow') Atmosphere.startSnow(drops || 90);
     // 'clear', 'cloudy', 'fog' → nothing animated; CSS handles the look
@@ -926,12 +959,21 @@ const ThemeManager = {
 /* ══════════════════════════════════════════════════════
    GAMIFICATION — XP & RANKS
 ══════════════════════════════════════════════════════ */
+// XP changed while the store refused a write. It is kept on top of whatever
+// the store or another tab says, and cleared once a write goes through.
+let unsavedXp = 0;
+const saveXp = (delta) => {
+  const saved = safeSetItem('ankommer_xp', AppState.xp);
+  unsavedXp = saved ? 0 : unsavedXp + delta;
+  return saved;
+};
 const XPSystem = {
   add: (points, label) => {
     AppState.xp += points;
-    safeSetItem('ankommer_xp', AppState.xp);
+    const saved = saveXp(points);
     XPSystem.updateUI();
     if (label) App.showToast(`+${points} XP — ${label}`, 'success');
+    return saved;
   },
   getRank: () => {
     const rank = [...XP_RANKS].reverse().find(r => AppState.xp >= r.min);
@@ -1014,10 +1056,12 @@ const Wizard = {
   _focusTrap: null,
 
   _escHandler: null,
+  _advanceTimer: null,
 
   open: () => {
     const overlay = document.getElementById('wizard-overlay');
     if (!overlay) return;
+    const trigger = document.activeElement;
     overlay.classList.remove('hidden');
     // Lock body scroll on phones so iOS rubber-band can't scroll the page
     // behind the opaque overlay (matches rail / Bjørn / search behaviour).
@@ -1034,7 +1078,7 @@ const Wizard = {
     Wizard.renderStep(0);
     // Activate focus trap (Tab cycles inside modal)
     Wizard._focusTrap = FocusTrap(overlay, { onEscape: Wizard.close });
-    Wizard._focusTrap.activate(document.activeElement);
+    Wizard._focusTrap.activate(trigger);
     // Belt-and-suspenders: the FocusTrap's keydown listener is scoped to
     // the overlay, so an ESC keypress while focus is on document.body
     // (which can happen mid-session) wouldn't reach it. Catch ESC at the
@@ -1056,6 +1100,8 @@ const Wizard = {
   close: () => {
     const overlay = document.getElementById('wizard-overlay');
     if (!overlay) return;
+    clearTimeout(Wizard._advanceTimer);
+    Wizard._advanceTimer = null;
     // Tear down focus trap and restore focus to opener
     Wizard._focusTrap?.deactivate();
     Wizard._focusTrap = null;
@@ -1094,6 +1140,8 @@ const Wizard = {
   },
 
   renderStep: (stepIndex) => {
+    clearTimeout(Wizard._advanceTimer);
+    Wizard._advanceTimer = null;
     wizardState.step = stepIndex;
     const q = WIZARD_QUESTIONS[stepIndex];
     if (!q) return;
@@ -1162,9 +1210,20 @@ const Wizard = {
       </div>
     `;
 
+    const advance = (delay) => {
+      clearTimeout(Wizard._advanceTimer);
+      Wizard._advanceTimer = setTimeout(() => {
+        wizardState.direction = 'forward';
+        Wizard.nextStep();
+      }, delay);
+    };
+    container.querySelector('.wiz-opt')?.focus({ preventScroll: true });
+
     // ── Bind option clicks ──────────────────────────────
     container.querySelectorAll('.wiz-opt').forEach(btn => {
       btn.addEventListener('click', () => {
+        clearTimeout(Wizard._advanceTimer);
+        Wizard._advanceTimer = null;
         const val = btn.dataset.value;
 
         if (q.multi) {
@@ -1189,14 +1248,14 @@ const Wizard = {
           // Auto-advance when max reached
           if (selectedSet.size >= q.maxSelect) {
             wizardState.answers[q.id] = [...selectedSet];
-            setTimeout(() => { wizardState.direction = 'forward'; Wizard.nextStep(); }, 520);
+            advance(520);
           }
         } else {
           // Single select — highlight + auto-advance
           container.querySelectorAll('.wiz-opt').forEach(b => b.classList.remove('selected'));
           btn.classList.add('selected');
           wizardState.answers[q.id] = val;
-          setTimeout(() => { wizardState.direction = 'forward'; Wizard.nextStep(); }, 360);
+          advance(360);
         }
       });
     });
@@ -1219,6 +1278,8 @@ const Wizard = {
   },
 
   nextStep: () => {
+    clearTimeout(Wizard._advanceTimer);
+    Wizard._advanceTimer = null;
     const next = wizardState.step + 1;
     if (next >= WIZARD_QUESTIONS.length) {
       Wizard.showResult();
@@ -1232,6 +1293,7 @@ const Wizard = {
     const lang = window.currentLang || 'en';
     const a = wizardState.answers;
 
+    const alreadyDone = AppState.wizardDone || !!safeGetItem('ankommer_wizard');
     // Persist profile
     AppState.profile = a;
     safeSetItem('ankommer_profile', JSON.stringify(a));
@@ -1239,7 +1301,7 @@ const Wizard = {
     AppState.wizardDone = true;
 
     // Award XP
-    XPSystem.add(100, 'Completed your journey profile!');
+    if (!alreadyDone) XPSystem.add(100, 'Completed your journey profile!');
 
     // Dispatch events
     window.dispatchEvent(new CustomEvent('profileSet', { detail: a }));
@@ -1309,6 +1371,7 @@ const Wizard = {
     `;
 
     resultEl.classList.remove('hidden');
+    resultEl.querySelector('button')?.focus({ preventScroll: true });
     launchConfetti();
 
     document.getElementById('wiz-start')?.addEventListener('click', () => {
@@ -1372,23 +1435,23 @@ const Wizard = {
     const p = [];
 
     if (a.timing === 'just_arrived' || a.timing === 'settling') {
-      p.push({ title:'Register your address', desc:'borger.dk or Borgerservice — the absolute first step. Everything else depends on this.', chapter:'Chapter 1: First 72 Hours', chapterIndex:1 });
-      p.push({ title:'Get your CPR number', desc:'Your Civil Registration number — required for doctors, banks, tax, phone contracts, everything.', chapter:'Chapter 1: First 72 Hours', chapterIndex:1 });
-      p.push({ title:'Activate MitID & set up e-Boks', desc:'Your digital identity and official mail. Missing a letter from SKAT can be very costly.', chapter:'Chapter 1: First 72 Hours', chapterIndex:1 });
+      p.push({ title:'Register your address', desc:'borger.dk or Borgerservice — the absolute first step. Everything else depends on this.', chapter:'Chapter 2: First 72 Hours', chapterIndex:1 });
+      p.push({ title:'Get your CPR number', desc:'Your Civil Registration number — required for doctors, banks, tax, phone contracts, everything.', chapter:'Chapter 2: First 72 Hours', chapterIndex:1 });
+      p.push({ title:'Activate MitID & set up e-Boks', desc:'Your digital identity and official mail. Missing a letter from SKAT can be very costly.', chapter:'Chapter 2: First 72 Hours', chapterIndex:1 });
     }
     if (a.timing === 'pre_arrival') {
-      p.push({ title:'Apply for your visa / residence permit', desc:'Start today at newtodenmark.dk — processing takes 1–4 months. Don\'t book a one-way ticket yet.', chapter:'Chapter 0: Before You Land', chapterIndex:0 });
-      p.push({ title:'Start your housing search now', desc:'BoligPortal.dk and Lejebolig.dk — the Copenhagen market is competitive. Earlier is always better.', chapter:'Chapter 0: Before You Land', chapterIndex:0 });
-      p.push({ title:'Set up Wise or Revolut', desc:'International banking sorted before you land. Bring funds for 2+ months of expenses as a buffer.', chapter:'Chapter 0: Before You Land', chapterIndex:0 });
+      p.push({ title:'Apply for your visa / residence permit', desc:'Start today at newtodenmark.dk — processing takes 1–4 months. Don\'t book a one-way ticket yet.', chapter:'Chapter 1: Before You Land', chapterIndex:0 });
+      p.push({ title:'Start your housing search now', desc:'BoligPortal.dk and Lejebolig.dk — the Copenhagen market is competitive. Earlier is always better.', chapter:'Chapter 1: Before You Land', chapterIndex:0 });
+      p.push({ title:'Set up Wise or Revolut', desc:'International banking sorted before you land. Bring funds for 2+ months of expenses as a buffer.', chapter:'Chapter 1: Before You Land', chapterIndex:0 });
     }
     if (a.timing === 'established') {
-      p.push({ title:'Verify your tax situation with SKAT', desc:'SKAT.dk — make sure your skattekort is correct. Many newcomers overpay without knowing.', chapter:'Chapter 2: Papers & Legal Identity', chapterIndex:2 });
-      p.push({ title:'Join an a-kasse if you haven\'t', desc:'Unemployment insurance is essential. You can\'t join while unemployed — do it now.', chapter:'Chapter 8: Employment', chapterIndex:8 });
+      p.push({ title:'Verify your tax situation with SKAT', desc:'SKAT.dk — make sure your skattekort is correct. Many newcomers overpay without knowing.', chapter:'Chapter 3: Papers & Legal Identity', chapterIndex:2 });
+      p.push({ title:'Join an a-kasse if you haven\'t', desc:'Unemployment insurance is essential. You can\'t join while unemployed — do it now.', chapter:'Chapter 9: Employment', chapterIndex:8 });
     }
     if (a.reason === 'work' || a.reason === 'startup') {
-      p.push({ title:'Get your skattekort (tax card) from SKAT', desc:'Register at skat.dk on day one. Without it, your employer deducts maximum tax (55%+).', chapter:'Chapter 2: Papers & Legal Identity', chapterIndex:2 });
+      p.push({ title:'Get your skattekort (tax card) from SKAT', desc:'Register at skat.dk on day one. Without it, your employer deducts maximum tax (55%+).', chapter:'Chapter 3: Papers & Legal Identity', chapterIndex:2 });
       if (a.timing !== 'established') {
-        p.push({ title:'Join an a-kasse within your first month', desc:'Unemployment insurance for workers. ASE and Krifa are popular English-friendly options.', chapter:'Chapter 8: Employment', chapterIndex:8 });
+        p.push({ title:'Join an a-kasse within your first month', desc:'Unemployment insurance for workers. ASE and Krifa are popular English-friendly options.', chapter:'Chapter 9: Employment', chapterIndex:8 });
       }
     }
     if (a.reason === 'study') {
@@ -1402,13 +1465,13 @@ const Wizard = {
       p.push({ title:'Join daycare / school waitlist immediately', desc:'Copenhagen waitlists for pasningsgaranti (guaranteed childcare) can be 6–18 months. Apply on day one.', chapter:null });
     }
     if (a.anxiety?.includes('health')) {
-      p.push({ title:'Register with a local GP (læge) right away', desc:'sundhed.dk — find a doctor taking new patients near your address. This is your gateway to the health system.', chapter:'Chapter 5: Healthcare', chapterIndex:5 });
+      p.push({ title:'Register with a local GP (læge) right away', desc:'sundhed.dk — find a doctor taking new patients near your address. This is your gateway to the health system.', chapter:'Chapter 6: Healthcare', chapterIndex:5 });
     }
     if (a.anxiety?.includes('housing') && a.timing !== 'pre_arrival') {
-      p.push({ title:'Secure even temporary accommodation first', desc:'You need a registered address for your CPR. AirBnb or student housing works while you search properly.', chapter:'Chapter 3: Housing', chapterIndex:3 });
+      p.push({ title:'Secure even temporary accommodation first', desc:'You need a registered address for your CPR. AirBnb or student housing works while you search properly.', chapter:'Chapter 4: Housing', chapterIndex:3 });
     }
     if (a.anxiety?.includes('money')) {
-      p.push({ title:'Open a Danish bank account (requires CPR)', desc:'Compare Lunar, Danske Bank, Nordea, and Jyske Bank — fees and onboarding speed vary. Once open, designate it as your NemKonto at nemkonto.dk.', chapter:'Chapter 4: Money & Banking', chapterIndex:4 });
+      p.push({ title:'Open a Danish bank account (requires CPR)', desc:'Compare Lunar, Danske Bank, Nordea, and Jyske Bank — fees and onboarding speed vary. Once open, designate it as your NemKonto at nemkonto.dk.', chapter:'Chapter 5: Money & Banking', chapterIndex:4 });
     }
     if (a.anxiety?.includes('language')) {
       p.push({ title:'Enroll in Danskuddannelse (free Danish lessons)', desc:'All newcomers are legally entitled to 3 years of free, subsidised Danish instruction. Enroll early.', chapter:null });
@@ -1682,7 +1745,7 @@ const renderChapter = (index) => {
         <div class="chapter-meta">
           <span class="chapter-meta-tag">${String(ch.readTime || '10').replace(/\s*min\s*$/i, '').trim()} ${t_('minUnit', lang)}</span>
           <span class="chapter-meta-tag">${allTasks.length} ${t_('tasks', lang)}</span>
-          ${pct === 100 ? `<span class="chapter-meta-tag" style="background:rgba(106,158,106,0.15);color:var(--sage-text)">${t_('complete', lang)}</span>` : ''}
+          <span id="ch-complete-badge" class="chapter-meta-tag${pct === 100 ? '' : ' hidden'}" style="background:rgba(106,158,106,0.15);color:var(--sage-text)">${t_('complete', lang)}</span>
           ${ch.lastUpdated ? `<span class="chapter-meta-tag chapter-meta-updated" title="${ {en:'Last reviewed',fr:'Dernière révision',ar:'آخر مراجعة',es:'Última revisión',da:'Sidst opdateret',de:'Zuletzt geprüft',uk:'Востаннє переглянуто',pl:'Ostatnio sprawdzono',ur:'آخری جائزہ',fa:'آخرین بررسی'}[lang] || 'Last reviewed' }">🛠 ${ch.lastUpdated}</span>` : ''}
         </div>
       </div>
@@ -1733,6 +1796,7 @@ const renderChapter = (index) => {
   buildRailNav();
 };
 
+let _chapterNavigation = 0;
 let _chaptersFullLoaded = false;
 let _chaptersLoadPromise = null;
 
@@ -1796,6 +1860,7 @@ const _finishOpenChapter = (index) => {
 };
 
 window.openChapter = (index) => {
+  const navigation = ++_chapterNavigation;
   const ch = (window.CHAPTERS || [])[index];
   // If sections have no content yet (meta-only), lazy-load the full file first
   const needsLoad = ch && ch.sections && ch.sections.length > 0 && !ch.sections[0].content;
@@ -1808,7 +1873,8 @@ window.openChapter = (index) => {
       const loadingMsg = {en:'Loading chapter…',fr:'Chargement du chapitre…',ar:'جارٍ تحميل الفصل…',es:'Cargando capítulo…',da:'Indlæser kapitel…',de:'Kapitel wird geladen…',uk:'Завантаження розділу…',pl:'Wczytywanie rozdziału…',ur:'باب لوڈ ہو رہا ہے…',fa:'در حال بارگذاری فصل…'}[lang] || 'Loading chapter…';
       main.innerHTML = `<div style="padding:3rem;text-align:center;opacity:.6">${loadingMsg}</div>`;
     }
-    _loadFullChapters().then(() => {
+    return _loadFullChapters().then(() => {
+      if (navigation !== _chapterNavigation) return false;
       // _loadFullChapters resolves on both success and network failure to
       // keep the SPA from hanging — but on failure CHAPTERS is still empty
       // and renderChapter would show "Full content coming soon" for a
@@ -1816,16 +1882,18 @@ window.openChapter = (index) => {
       // actionable retry instead.
       if (_chaptersFullLoaded) {
         _finishOpenChapter(index);
+        return true;
       } else if (main) {
         const lang = window.currentLang || 'en';
         const errMsg = {en:'Could not load this chapter — check your connection and try again.',fr:'Impossible de charger ce chapitre — vérifiez votre connexion et réessayez.',ar:'تعذر تحميل هذا الفصل — تحقق من اتصالك وحاول مرة أخرى.',es:'No se pudo cargar este capítulo — comprueba tu conexión y vuelve a intentarlo.',da:'Kunne ikke indlæse kapitlet — tjek din forbindelse og prøv igen.',de:'Kapitel konnte nicht geladen werden — bitte Verbindung prüfen und erneut versuchen.',uk:'Не вдалося завантажити розділ — перевірте з’єднання та повторіть.',pl:'Nie udało się załadować rozdziału — sprawdź połączenie i spróbuj ponownie.',ur:'یہ باب لوڈ نہیں ہو سکا — کنکشن چیک کریں اور دوبارہ کوشش کریں۔',fa:'بارگذاری این فصل ممکن نشد — اتصال خود را بررسی کنید و دوباره امتحان کنید.'}[lang] || 'Could not load this chapter — check your connection and try again.';
         const retryLabel = {en:'Reload',fr:'Recharger',ar:'إعادة تحميل',es:'Recargar',da:'Genindlæs',de:'Neu laden',uk:'Перезавантажити',pl:'Przeładuj',ur:'دوبارہ لوڈ کریں',fa:'بارگذاری مجدد'}[lang] || 'Reload';
         main.innerHTML = `<div style="padding:3rem;text-align:center;opacity:.7"><p style="margin-bottom:1rem">${errMsg}</p><button onclick="location.reload()" style="padding:0.5rem 1.25rem;border-radius:8px;border:1px solid currentColor;background:transparent;color:inherit;cursor:pointer">${retryLabel}</button></div>`;
       }
+      return false;
     });
-    return;
   }
   _finishOpenChapter(index);
+  return Promise.resolve(true);
 };
 
 /* ══════════════════════════════════════════════════════
@@ -1935,7 +2003,7 @@ const PWAInstall = (() => {
       if (!deferredPrompt) return;
       deferredPrompt.prompt();
       const { outcome } = await deferredPrompt.userChoice;
-      if (outcome === 'accepted') hideBanner();
+      hideBanner();
       deferredPrompt = null;
     });
 
@@ -1976,8 +2044,9 @@ window.toggleTask = (taskId, xp) => {
   if (wasComplete) {
     delete AppState.completedTasks[taskId];
     // Mirror XPSystem.add() for symmetry — mutate then persist + update UI
+    const before = AppState.xp;
     AppState.xp = Math.max(0, AppState.xp - xp);
-    safeSetItem('ankommer_xp', AppState.xp);
+    saveXp(AppState.xp - before);
   } else {
     AppState.completedTasks[taskId] = true;
     // Pass a non-empty label so the +XP toast actually shows on task completion (Round 2A bug).
@@ -2008,6 +2077,8 @@ window.toggleTask = (taskId, xp) => {
     if (fill) fill.style.width = pct + '%';
     const cnt = document.getElementById('ch-progress-count');
     if (cnt) cnt.textContent = t_('tasksComplete', window.currentLang || 'en', done, allTasks.length);
+    document.getElementById('ch-complete-badge')?.classList.toggle('hidden', pct !== 100);
+    buildRailNav();
     // Celebrate completion
     if (!wasComplete && allTasks.length > 0 && done === allTasks.length) {
       App.showToast(i18n.t('complete_msg'), 'success');
@@ -2108,7 +2179,7 @@ const updateDailyFeed = () => {
     winter: '2°C · Cold, possibly snowy · Layer up'
   };
   const season = document.documentElement.getAttribute('data-season') || 'spring';
-  if (weatherVal) weatherVal.textContent = seasons[season];
+  if (weatherVal && !weatherVal.dataset.live) weatherVal.textContent = seasons[season];
 };
 
 /* ══════════════════════════════════════════════════════
@@ -2127,6 +2198,7 @@ const showAppLayout = () => {
    restores the hero, clears #chapter-N from the URL, and brings the
    user fully back to the landing page. */
 window.scrollToTop = () => {
+  ++_chapterNavigation;
   // Tear down chapter view if open
   const app  = document.getElementById('app-layout');
   const main = document.getElementById('main-content');
@@ -2525,6 +2597,56 @@ window.StatsTracker = StatsTracker;
 
 const animateHeroStats = () => StatsTracker.init();
 
+// Keep the original hero wherever it fits. Measure the main skyline spire,
+// excluding the SVG's empty sky and thin decorative antenna above the roofs.
+const initHeroFit = () => {
+  const hero = document.getElementById('hero');
+  const content = hero?.querySelector('.hero-content');
+  const stats = hero?.querySelector('.hero-stats');
+  const spire = hero?.querySelector('.sky-spire');
+  if (!content || !stats || !spire) return;
+  const fit = () => {
+    if (document.body.classList.contains('app-active')) return;
+    hero.classList.remove('hero-crowded');
+    hero.style.removeProperty('--hero-skyline-height');
+    if (window.matchMedia('(min-width: 601px)').matches) {
+      const bounds = hero.getBoundingClientRect();
+      const skylineTop = spire.getBoundingClientRect().top - bounds.top;
+      const statsBottom = content.offsetTop + stats.offsetTop + stats.offsetHeight;
+      const rows = new Set([...stats.querySelectorAll('.hero-stat')].map(el => el.offsetTop));
+      if (statsBottom > skylineTop || rows.size > 1) {
+        hero.style.setProperty('--hero-skyline-height', `${bounds.height - skylineTop}px`);
+        hero.classList.add('hero-crowded');
+      }
+    }
+  };
+  const observer = new ResizeObserver(fit);
+  observer.observe(content);
+  observer.observe(hero.querySelector('.hero-skyline'));
+  window.addEventListener('resize', fit);
+  window.addEventListener('langChange', fit);
+  // Returning home: let the hero finish opening, then measure.
+  let wasApp = document.body.classList.contains('app-active');
+  const afterExpand = () => {
+    const isApp = document.body.classList.contains('app-active');
+    if (isApp === wasApp) return;
+    wasApp = isApp;
+    if (isApp) return;
+    let done = false;
+    const run = (e) => {
+      if (done || (e && (e.target !== hero || e.propertyName !== 'height'))) return;
+      done = true;
+      hero.removeEventListener('transitionend', run);
+      fit();
+    };
+    hero.addEventListener('transitionend', run);
+    setTimeout(run, 450);
+  };
+  new MutationObserver(afterExpand).observe(document.body, { attributes: true, attributeFilter: ['class'] });
+  document.fonts.ready.then(fit);
+  fit();
+};
+
 /* ══════════════════════════════════════════════════════
    MOBILE SIDEBAR
 ══════════════════════════════════════════════════════ */
@@ -2549,6 +2671,7 @@ const initMobileSidebar = () => {
     if (window.matchMedia('(max-width: 768px)').matches) {
       document.getElementById('mobile-overlay')?.classList.add('visible');
       document.body.style.overflow = 'hidden';
+      rail?.querySelector('button, a[href]')?.focus({ preventScroll: true });
       // Scroll the active chapter into view inside the rail. With 16
       // chapters at ~46px each the rail content exceeds the iPhone SE
       // viewport, so a user reading chapter 13+ would land at
@@ -2577,6 +2700,38 @@ const initMobileSidebar = () => {
     if (window.matchMedia('(max-width: 768px)').matches) {
       document.getElementById('mobile-overlay')?.classList.toggle('visible', opened);
       document.body.style.overflow = opened ? 'hidden' : '';
+    }
+  });
+
+  const isShown = (el) => (el.checkVisibility ? el.checkVisibility()
+    : !!(el.offsetWidth || el.offsetHeight || el.getClientRects().length));
+  const focusRail = () => {
+    if (window.matchMedia('(max-width: 768px)').matches) {
+      rail?.querySelector('button, a[href]')?.focus({ preventScroll: true });
+    }
+  };
+  hamburger?.addEventListener('click', () => {
+    if (rail?.classList.contains('open')) focusRail();
+  });
+  document.addEventListener('keydown', (e) => {
+    if (!rail?.classList.contains('open') || !window.matchMedia('(max-width: 768px)').matches) return;
+    if ([...document.querySelectorAll('[role="dialog"], [aria-modal="true"]')].some(isShown)) return;
+    if (e.key === 'Escape') {
+      e.preventDefault();
+      rail.classList.remove('open');
+      hamburger?.classList.remove('open');
+      hamburger?.setAttribute('aria-expanded', 'false');
+      document.getElementById('mobile-overlay')?.classList.remove('visible');
+      document.body.style.overflow = '';
+      hamburger?.focus({ preventScroll: true });
+    } else if (e.key === 'Tab') {
+      const items = [...rail.querySelectorAll('button:not([disabled]), a[href], [tabindex="0"]')].filter(isShown);
+      const first = items[0], last = items[items.length - 1];
+      if (!rail.contains(document.activeElement) || (!e.shiftKey && document.activeElement === last)) {
+        e.preventDefault(); first?.focus();
+      } else if (e.shiftKey && document.activeElement === first) {
+        e.preventDefault(); last?.focus();
+      }
     }
   });
 
@@ -2621,7 +2776,7 @@ const initLangButtons = () => {
   document.querySelectorAll('.lang-btn').forEach(b => {
     const active = b.dataset.lang === lang;
     b.classList.toggle('active', active);
-    b.setAttribute('aria-pressed', active ? 'true' : 'false');
+    b.setAttribute('aria-checked', active ? 'true' : 'false');
   });
 
   // Tag the .lang-selector with the current code so the mobile dropdown
@@ -2899,28 +3054,7 @@ const Search = (() => {
 
     el.querySelectorAll('.search-result-item').forEach(item => {
       item.addEventListener('click', () => {
-        const chId = parseInt(item.dataset.chapter);
-        const secIdxStr = item.dataset.section;
-        const sectionIdx = secIdxStr === '' || secIdxStr === undefined ? null : parseInt(secIdxStr);
-        close();
-        setTimeout(() => {
-          openChapter(chId);
-          // If the hit was a section, scroll to it and expand it once the
-          // chapter has rendered. Without this the user lands at the
-          // chapter top and has to hunt for the term again.
-          if (sectionIdx !== null && !Number.isNaN(sectionIdx)) {
-            setTimeout(() => {
-              const secId = `ch-sec-${chId}-${sectionIdx}`;
-              const sec = document.getElementById(secId);
-              if (sec) {
-                if (!sec.classList.contains('open') && typeof window.toggleSection === 'function') {
-                  window.toggleSection(secId);
-                }
-                sec.scrollIntoView({ behavior: 'smooth', block: 'start' });
-              }
-            }, 400);
-          }
-        }, 120);
+        activateResult(item);
       });
       item.addEventListener('mouseenter', () => {
         el.querySelectorAll('.search-result-item').forEach(i => { i.classList.remove('active'); i.setAttribute('aria-selected', 'false'); });
@@ -2932,13 +3066,43 @@ const Search = (() => {
     });
   };
 
+  const activateResult = async (item) => {
+    const chapter = parseInt(item.dataset.chapter);
+    const section = item.dataset.section;
+    close();
+    if (!await openChapter(chapter)) return;
+    if (section !== '' && section !== undefined) {
+      const sec = document.getElementById(`ch-sec-${chapter}-${parseInt(section)}`);
+      if (sec) {
+        if (!sec.classList.contains('open')) toggleSection(sec.id);
+        sec.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        sec.querySelector('.section-toggle')?.focus({ preventScroll: true });
+      }
+    }
+  };
+
   let focusTrap = null;
 
   const open = () => {
     const overlay = document.getElementById('search-overlay');
     const input   = document.getElementById('search-input');
-    if (!overlay) return;
+    if (!overlay || !overlay.classList.contains('hidden')) return;
+    // Search takes over from the mobile rail before installing its focus trap.
+    if (document.getElementById('chapter-rail')?.classList.contains('open')) {
+      document.getElementById('chapter-rail').classList.remove('open');
+      const hamburger = document.getElementById('hamburger');
+      hamburger?.classList.remove('open');
+      hamburger?.setAttribute('aria-expanded', 'false');
+      document.getElementById('mobile-overlay')?.classList.remove('visible');
+      hamburger?.focus({ preventScroll: true });
+    }
     buildIndex();
+    _loadFullChapters().then(() => {
+      if (overlay.classList.contains('hidden')) return;
+      buildIndex();
+      const q = input.value.trim();
+      render(query(q), q);
+    });
     overlay.classList.remove('hidden');
     document.body.style.overflow = 'hidden';
     // Defer focus so the overlay is painted first — prevents dropped
@@ -3023,8 +3187,7 @@ const Search = (() => {
         const active = items[idx];
         if (active) {
           e.preventDefault();
-          close();
-          setTimeout(() => openChapter(parseInt(active.dataset.chapter)), 120);
+          activateResult(active);
         }
         return;
       }
@@ -3248,10 +3411,32 @@ const Timeline = (() => {
 
   let completedTasks = safeGetJSON('ankommer_tl_tasks', {});
   let currentPhase = 'week1';
+  // Ticks made while the store refused writes. They are merged over whatever
+  // the store holds, so another tab's progress survives, and are handed back
+  // as soon as a write goes through.
+  let pendingTasks = {};
+  const saveTasks = () => {
+    const saved = safeSetItem('ankommer_tl_tasks', JSON.stringify(completedTasks));
+    if (saved) pendingTasks = {};
+    return saved;
+  };
+  const syncProgress = (handBackXp = true) => {
+    let stored, storedXp;
+    try {
+      stored = safeParseJSON(localStorage.getItem('ankommer_tl_tasks'), {});
+      storedXp = parseInt(localStorage.getItem('ankommer_xp') || '0', 10) || 0;
+    } catch (_) { return; } // unreadable store: the session keeps its own state
+    completedTasks = { ...stored, ...pendingTasks };
+    AppState.xp = Math.max(0, storedXp + unsavedXp);
+    if (Object.keys(pendingTasks).length) saveTasks();
+    // Another tab writes its tasks, then its XP. Held-back XP is handed over on
+    // that XP event (crossTabSync) or on the next tick here, never in between.
+    if (handBackXp && unsavedXp) saveXp(0);
+  };
 
   const saveTask = (id, done) => {
     completedTasks[id] = done;
-    safeSetItem('ankommer_tl_tasks', JSON.stringify(completedTasks));
+    if (!saveTasks()) pendingTasks[id] = done;
   };
 
   const render = (phase) => {
@@ -3299,21 +3484,25 @@ const Timeline = (() => {
       </div>
     `;
 
-    // Add XP when tasks completed via timeline
-    el.querySelectorAll('.tl-check-btn').forEach((btn, i) => {
-      btn.addEventListener('click', () => {
-        const task = data.tasks[i];
-        if (!completedTasks[task.id]) {
-          XPSystem.add(15, `${task.icon} Timeline task`);
-        }
-      });
-    });
   };
 
   const toggle = (id) => {
-    completedTasks[id] = !completedTasks[id];
-    saveTask(id, completedTasks[id]);
+    syncProgress();
+    const done = !completedTasks[id];
+    const focused = document.activeElement?.closest('.tl-task')?.dataset.id;
+    saveTask(id, done);
+    if (done) {
+      const task = TIMELINE_DATA[currentPhase].tasks.find(task => task.id === id);
+      XPSystem.add(15, `${task?.icon || ''} Timeline task`);
+    }
+    else {
+      const before = AppState.xp;
+      AppState.xp = Math.max(0, AppState.xp - 15);
+      saveXp(AppState.xp - before);
+      XPSystem.updateUI();
+    }
     render(currentPhase);
+    if (focused === id) document.querySelector(`.tl-task[data-id="${id}"] .tl-check-btn`)?.focus({ preventScroll: true });
   };
 
   const init = () => {
@@ -3325,6 +3514,13 @@ const Timeline = (() => {
       });
     });
     render('week1');
+    window.addEventListener('storage', (e) => {
+      if (e.key !== 'ankommer_tl_tasks') return;
+      syncProgress(false);
+      const focused = document.activeElement?.closest('.tl-task')?.dataset.id;
+      render(currentPhase);
+      if (focused) document.querySelector(`.tl-task[data-id="${focused}"] .tl-check-btn`)?.focus({ preventScroll: true });
+    });
     // Re-render when user switches language so task texts update immediately
     window.addEventListener('langChange', () => render(currentPhase));
   };
@@ -3338,6 +3534,12 @@ document.addEventListener('DOMContentLoaded', () => {
 
   const _try = (label, fn) => {
     try { fn(); } catch (e) { console.error(`[ANKOMMER] ${label} failed:`, e); }
+  };
+
+  const _homeAfterPaint = (label, fn) => {
+    if (window.matchMedia('(max-width: 600px)').matches && !location.hash) {
+      requestAnimationFrame(() => requestAnimationFrame(() => _try(label, fn)));
+    } else _try(label, fn);
   };
 
   // Core systems
@@ -3358,24 +3560,25 @@ document.addEventListener('DOMContentLoaded', () => {
   _try('initBeginBtn',     () => initBeginBtn());
   _try('initWizardClose',  () => initWizardClose());
   _try('initMobileSidebar',() => initMobileSidebar());
+  _try('initHeroFit',      () => initHeroFit());
   _try('initProgressReset', () => initProgressReset());
 
   // Content
   _try('updateDailyFeed',       () => updateDailyFeed());
   _try('buildRailNav',          () => buildRailNav());
   _try('XPSystem',              () => XPSystem.updateUI());
-  _try('ChaptersPreview',       () => renderChaptersPreview());
+  _homeAfterPaint('ChaptersPreview', () => renderChaptersPreview());
 
   // Search, Roadmap, Timeline
   _try('Search',      () => Search.init());
   _try('Roadmap',     () => RoadmapStrip.init());
-  _try('Timeline',    () => Timeline.init());
+  _homeAfterPaint('Timeline', () => Timeline.init());
 
   // Tools
   _try('Calculators', () => Calculators.init());
 
   // Live APIs (exchange rates, DAWA, weather, transport, jobs)
-  _try('APIs', () => { if (typeof APIs !== 'undefined') APIs.init(); });
+  _homeAfterPaint('APIs', () => { if (typeof APIs !== 'undefined') APIs.init(); });
 
   // Bjørn
   _try('Bjorn', () => {
@@ -3402,8 +3605,9 @@ document.addEventListener('DOMContentLoaded', () => {
         return;
       }
       if (e.key === 'ankommer_xp') {
-        const n = parseInt(e.newValue || '0', 10);
-        AppState.xp = Number.isFinite(n) ? n : 0;
+        const n = parseInt(safeGetItem('ankommer_xp', e.newValue || '0'), 10);
+        AppState.xp = Math.max(0, (Number.isFinite(n) ? n : 0) + unsavedXp);
+        if (unsavedXp) saveXp(0);
         XPSystem.updateUI();
       } else if (e.key === 'ankommer_tasks') {
         try { AppState.completedTasks = JSON.parse(e.newValue || '{}') || {}; } catch { /* keep current */ }

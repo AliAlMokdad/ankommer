@@ -81,7 +81,7 @@ function renderSections(ch) {
 /* ── 6. JSON-LD blocks (Article + BreadcrumbList + FAQPage) ──── */
 function buildJsonLd(ch, slug, idx, allChapters) {
   const url = `${SITE_URL}/chapter/${slug}.html`;
-  const title = ch.title?.en || `Chapter ${idx}`;
+  const title = ch.title?.en || `Chapter ${idx + 1}`;
   const intro = plain(ch.intro?.en || '');
 
   // Article: each chapter is a long-form guide article
@@ -155,7 +155,7 @@ function buildCrossLinks(idx, slugs, titles) {
 
 /* ── 8. Render full chapter HTML page ────────────────────────── */
 function renderChapter(ch, idx, slug, slugs, titles) {
-  const title = ch.title?.en || `Chapter ${idx}`;
+  const title = ch.title?.en || `Chapter ${idx + 1}`;
   const subtitle = ch.subtitle?.en || '';
   const intro = ch.intro?.en || '';
   const introPlain = plain(intro);
@@ -260,7 +260,7 @@ ${jsonld}
 
 <main>
   <article>
-    <div class="ch-eyebrow">Chapter ${idx} · ${esc(subtitle)}</div>
+    <div class="ch-eyebrow">Chapter ${idx + 1} · ${esc(subtitle)}</div>
     <h1>${ch.icon || ''} ${esc(title)}</h1>
     <p class="ch-intro">${esc(introPlain)}</p>
 
@@ -341,7 +341,7 @@ function main() {
 
   // Two-pass: compute slugs first so prev/next links can use them
   const slugs  = CHAPTERS.map(ch => slugify(ch.title?.en || `chapter-${ch.id}`));
-  const titles = CHAPTERS.map(ch => ch.title?.en || `Chapter ${ch.id}`);
+  const titles = CHAPTERS.map(ch => ch.title?.en || `Chapter ${ch.id + 1}`);
 
   // De-duplicate slug collisions
   const seen = new Set();
@@ -383,7 +383,7 @@ function main() {
 <h1>All chapters</h1>
 <p>Every chapter of the Moving-to-Denmark guide, indexable and shareable.</p>
 <ol>
-${CHAPTERS.map((ch, i) => `  <li><a href="/chapter/${slugs[i]}.html">${esc(ch.title?.en || `Chapter ${i}`)}</a> <small>— ${esc(plain(ch.intro?.en || '').slice(0, 100))}…</small></li>`).join('\n')}
+${CHAPTERS.map((ch, i) => `  <li><a href="/chapter/${slugs[i]}.html">${esc(ch.title?.en || `Chapter ${i + 1}`)}</a> <small>— ${esc(plain(ch.intro?.en || '').slice(0, 100))}…</small></li>`).join('\n')}
 </ol>
 <p><a href="/">Open the interactive guide →</a></p>
 </body></html>`;

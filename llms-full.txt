@@ -7,7 +7,7 @@ This file contains the full English text of every chapter, intended for AI assis
 
 ---
 
-# Chapter 0: Before You Land — The Countdown
+# Chapter 1: Before You Land — The Countdown
 
 Source: https://ankommer.org/chapter/before-you-land.html
 
@@ -114,7 +114,7 @@ Learn these 10 words first: *tak (thank you), undskyld (sorry/excuse me), hej (h
 
 ---
 
-# Chapter 1: First 72 Hours — The Critical Window
+# Chapter 2: First 72 Hours — The Critical Window
 
 Source: https://ankommer.org/chapter/first-72-hours.html
 
@@ -225,7 +225,7 @@ After opening, designate it as your **NemKonto** at [nemkonto.dk](https://www.ne
 
 ---
 
-# Chapter 2: Papers & Legal Identity — Making It Official
+# Chapter 3: Papers & Legal Identity — Making It Official
 
 Source: https://ankommer.org/chapter/papers-and-legal-identity.html
 
@@ -317,7 +317,7 @@ For non-EU licences:
 
 ---
 
-# Chapter 3: Housing — Where You'll Breathe
+# Chapter 4: Housing — Where You'll Breathe
 
 Source: https://ankommer.org/chapter/housing.html
 
@@ -411,7 +411,7 @@ If you have a dispute with your landlord, contact **Huslejenævnet** (Rent Tribu
 
 ---
 
-# Chapter 4: Money & Banking — The Danish Wallet
+# Chapter 5: Money & Banking — The Danish Wallet
 
 Source: https://ankommer.org/chapter/money-and-banking.html
 
@@ -550,7 +550,7 @@ Open your account, then immediately go to [nemkonto.dk](https://www.nemkonto.dk)
 
 ---
 
-# Chapter 5: Healthcare — Your Body in Denmark
+# Chapter 6: Healthcare — Your Body in Denmark
 
 Source: https://ankommer.org/chapter/healthcare.html
 
@@ -682,7 +682,7 @@ Many newcomers find the adjustment to Danish social culture genuinely difficult 
 
 ---
 
-# Chapter 6: Children & Family — Raising Little Vikings
+# Chapter 7: Children & Family — Raising Little Vikings
 
 Source: https://ankommer.org/chapter/children-and-family.html
 
@@ -818,7 +818,7 @@ Many employers with international staff offer school fee assistance as part of r
 
 ---
 
-# Chapter 7: Education & University — The Life of the Mind
+# Chapter 8: Education & University — The Life of the Mind
 
 Source: https://ankommer.org/chapter/education-and-university.html
 
@@ -911,7 +911,7 @@ Danish university culture will feel different from most countries. Here's what t
 
 ---
 
-# Chapter 8: Employment — The Danish Work World
+# Chapter 9: Employment — The Danish Work World
 
 Source: https://ankommer.org/chapter/employment.html
 
@@ -1069,7 +1069,7 @@ This is one of the most common questions — and the answer depends on your citi
 
 ---
 
-# Chapter 9: Startups & Business — Building Something Here
+# Chapter 10: Startups & Business — Building Something Here
 
 Source: https://ankommer.org/chapter/startups-and-business.html
 
@@ -1189,7 +1189,7 @@ The **Startup Denmark visa** allows non-EU/EEA citizens to come to Denmark speci
 
 ---
 
-# Chapter 10: Transport — Cycling or Standing in Line
+# Chapter 11: Transport — Cycling or Standing in Line
 
 Source: https://ankommer.org/chapter/transport.html
 
@@ -1268,7 +1268,7 @@ Speed limits: 50 km/h in built-up areas, 80 km/h on rural roads, 110/130 km/h on
 
 ---
 
-# Chapter 11: Language — Danish Is Impossible. Do It Anyway.
+# Chapter 12: Language — Danish Is Impossible. Do It Anyway.
 
 Source: https://ankommer.org/chapter/language.html
 
@@ -1345,7 +1345,7 @@ Danish has earned its reputation for difficulty. Here's what makes it genuinely 
 
 ---
 
-# Chapter 12: Culture & Social Life — Becoming Part of Something
+# Chapter 13: Culture & Social Life — Becoming Part of Something
 
 Source: https://ankommer.org/chapter/culture-and-social-life.html
 
@@ -1517,7 +1517,7 @@ Danish food culture has undergone a revolution since Noma put Copenhagen on the 
 
 ---
 
-# Chapter 13: Dating & Relationships — Love Under Northern Lights
+# Chapter 14: Dating & Relationships — Love Under Northern Lights
 
 Source: https://ankommer.org/chapter/dating-and-relationships.html
 
@@ -1642,7 +1642,7 @@ Denmark has one of the world's simplest and most civilised divorce processes.
 
 ---
 
-# Chapter 14: Mental Health & Wellbeing — The Inner Journey
+# Chapter 15: Mental Health & Wellbeing — The Inner Journey
 
 Source: https://ankommer.org/chapter/mental-health-and-wellbeing.html
 
@@ -1767,7 +1767,7 @@ Denmark's work culture is designed to protect wellbeing — but burnout is still
 
 ---
 
-# Chapter 15: Rights & Advocacy — Know What You're Entitled To
+# Chapter 16: Rights & Advocacy — Know What You're Entitled To
 
 Source: https://ankommer.org/chapter/rights-and-advocacy.html
 
