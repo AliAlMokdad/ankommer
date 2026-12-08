@@ -17,7 +17,9 @@ const SITE_URL = 'https://ankommer.org';
 function load() {
   const a = fs.readFileSync(path.join(ROOT, 'js', 'data.js'), 'utf8');
   const b = fs.readFileSync(path.join(ROOT, 'js', 'data-chapters.js'), 'utf8');
-  return new Function(`${a}\n${b}\nreturn { CHAPTERS };`)();
+  // data-chapters.js assigns window.CHAPTERS (not a top-level const), so
+  // provide a window stub and read CHAPTERS off it (same fix as build-seo.js).
+  return new Function(`const window = {};\n${a}\n${b}\nreturn { CHAPTERS: window.CHAPTERS };`)();
 }
 
 function slugify(s) {

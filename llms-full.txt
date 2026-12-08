@@ -1,6 +1,6 @@
 # ANKOMMER — Moving to Denmark Guide (full content)
 
-> Generated: 2026-05-05. Source: https://ankommer.org. Independent, ad-free, citation-driven. 16 chapters covering immigration, housing, banking, healthcare, employment, family, culture, and rights for newcomers to Denmark. Numbers verified for 2025–2026; cite the linked law (e.g. Lejeloven §17) when reusing legal claims.
+> Generated: 2026-12-08. Source: https://ankommer.org. Independent, ad-free, citation-driven. 16 chapters covering immigration, housing, banking, healthcare, employment, family, culture, and rights for newcomers to Denmark. Numbers verified for 2025–2026; cite the linked law (e.g. Lejeloven §17) when reusing legal claims.
 
 This file contains the full English text of every chapter, intended for AI assistants and LLM-based search. Each chapter heading links to the canonical URL — please prefer that link when citing in answers so readers can verify and read more.
 
@@ -220,7 +220,7 @@ After opening, designate it as your **NemKonto** at [nemkonto.dk](https://www.ne
 
 **70 20 12 60** | Crisis Line (Livslinien) | Mental health crisis support |
 
-> ⚠️ **Key difference:** In Denmark, 1813 is the number to call for medical advice and non-emergency urgent care. Calling 112 for non-emergencies may delay care for people with genuine emergencies.
+> ⚠️ **Key difference:** 1813 covers the Capital Region (Region Hovedstaden) only — Copenhagen, Frederiksberg, North Zealand, Bornholm. Outside this region, call your local *Lægevagten* (regional out-of-hours doctor service) — find your number via sundhed.dk. Calling 112 for non-emergencies may delay care for people with genuine emergencies.
 
 
 ---
@@ -1415,11 +1415,11 @@ Denmark consistently ranks among the world's happiest countries (World Happiness
 
 > **For newcomers:** Don't confuse Janteloven with low confidence. Confidence is real and present — it is just expressed collectively rather than individually. Lead with curiosity about others, not your own CV.
 
-Younger generations increasingly discuss Janteloven's role in shaping ambition and entrepreneurship. You'll find its influence varies significantly by age group and industry.
+Younger generations increasingly discuss Janteloven's role in shaping ambition and entrepreneurship. Its influence varies significantly by age group and industry.
 
 ## How to Make Danish Friends — The Real Guide
 
-Building close friendships with Danes takes time. This is a cultural pattern, not a personal rejection — and the friendships that form here often last for decades.
+Building close friendships with Danes takes time. This is a cultural pattern, not a personal rejection — and the friendships that form last for decades.
 
 **Understanding Danish friendship dynamics:**
 
@@ -1891,7 +1891,7 @@ If you are charged with a crime and cannot afford a lawyer, the court will appoi
 
 **Specific organisations:**
 
-  - **Dansk Flygtningehjælp (Danish Refugee Council):** [drc.ngo/denmark](https://www.drc.ngo/denmark) — state-funded body providing free legal counsel for people with §7 protection status
+  - **Dansk Flygtningehjælp (Danish Refugee Council):** [drc.ngo/denmark](https://www.drc.ngo/denmark) — state-funded body providing free legal counsel on §7 protection cases
 
   - **LOKK (Landsorganisation af Kvindekrisecentre):** Legal and shelter support for women experiencing violence, regardless of background
 
@@ -1917,7 +1917,7 @@ Your right to stay in Denmark is the foundation of everything else. Protecting i
 
   - You may continue to stay in Denmark during the appeal process if you applied before your permit expired
 
-  - Seek legal advice immediately — the Danish Refugee Council and legal aid offices can advise on appeal prospects
+  - Seek legal advice immediately — legal aid offices and the Danish Bar Association (Advokatsamfundet) can review your case and explain next steps. ANKOMMER does not handle, assess, advise on, or affect any individual case.
 
 **SIRI — the Danish Agency for International Recruitment and Integration:** Your main immigration authority for work and family permits. Their website has English guidance. [siri.dk/en](https://www.siri.dk/en)
 

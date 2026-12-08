@@ -2404,17 +2404,25 @@ const StatsTracker = (() => {
      Per-element token cancels prior in-flight animations so back-to-back
      updates can't stomp each other. */
   const _rafTokens = new WeakMap();
+  /* The number currently shown, kept as a number. Re-reading textContent
+     after toLocaleString() fails on locales with non-Latin digits (ar-EG,
+     fa-IR), which made a repeat update count up from 0. The first read
+     is the plain digits shipped in the HTML. */
+  const _shown = new WeakMap();
   const animateTo = (el, target) => {
     if (!el) return;
     const n = parseInt(target);
     if (isNaN(n) || n < 0) return;
-    const fromRaw = parseInt((el.textContent || '').replace(/[^0-9]/g, '')) || 0;
+    const fromRaw = _shown.has(el)
+      ? _shown.get(el)
+      : (parseInt((el.textContent || '').replace(/[^0-9]/g, '')) || 0);
+    _shown.set(el, n);
+    // Cancel any prior animation on this element
+    const prior = _rafTokens.get(el);
+    if (prior) { cancelAnimationFrame(prior); _rafTokens.delete(el); }
     // Synchronous final value FIRST — rAF is icing.
     el.textContent = n.toLocaleString();
     if (fromRaw === n) return;
-    // Cancel any prior animation on this element
-    const prior = _rafTokens.get(el);
-    if (prior) cancelAnimationFrame(prior);
     const dur = 1600;
     const start = performance.now();
     // Reset to start value for the animation if rAF is alive (will overwrite
@@ -2422,7 +2430,9 @@ const StatsTracker = (() => {
     const tick = (now) => {
       const p    = Math.min((now - start) / dur, 1);
       const ease = 1 - Math.pow(1 - p, 3);
-      el.textContent = Math.round(fromRaw + (n - fromRaw) * ease).toLocaleString();
+      const v = Math.round(fromRaw + (n - fromRaw) * ease);
+      _shown.set(el, v);
+      el.textContent = v.toLocaleString();
       if (p < 1) {
         _rafTokens.set(el, requestAnimationFrame(tick));
       } else {
@@ -2435,11 +2445,17 @@ const StatsTracker = (() => {
 
   /* Read the cached count from localStorage (no network needed). */
   const localGet  = (key) => parseInt(safeGetItem(`ankommer_cnt_${key}`)) || 0;
-  const localHit  = (key) => {
-    const v = localGet(key) + 1;
-    safeSetItem(`ankommer_cnt_${key}`, v);
-    return v;
+
+  /* The HTML ships a real snapshot of each counter; never show less.
+     When the API fails (counterapi v1 answers 410 since it was retired),
+     falling back to this browser's own tally showed first-time visitors
+     "1 newcomers helped". Read once in init(), before anything animates. */
+  const snapshot = {};
+  const readSnapshot = (elId, key) => {
+    const el = document.getElementById(elId);
+    snapshot[key] = parseInt((el?.textContent || '').replace(/[^0-9]/g, '')) || 0;
   };
+  const bestKnown = (key) => Math.max(localGet(key), snapshot[key] || 0);
 
   /* Hit /up to increment the counter and return the live backend count
      (or the cached value if that is higher). Caches the result. */
@@ -2459,7 +2475,7 @@ const StatsTracker = (() => {
     const el = document.getElementById(elId);
     if (!el) return;
     const cached = localGet(key);
-    if (cached > 0) animateTo(el, cached);
+    if (cached > (snapshot[key] || 0)) animateTo(el, cached);
   };
 
   /* Count visitor once per browser session */
@@ -2475,7 +2491,7 @@ const StatsTracker = (() => {
       const count = await apiHit('visitors');
       animateTo(el, count);
     } catch (_) {
-      animateTo(el, localHit('visitors'));
+      animateTo(el, bestKnown('visitors'));
     }
   };
 
@@ -2486,7 +2502,7 @@ const StatsTracker = (() => {
       const count = await apiHit('bjorn-questions');
       animateTo(el, count);
     } catch (_) {
-      animateTo(el, localHit('bjorn-questions'));
+      animateTo(el, bestKnown('bjorn-questions'));
     }
   };
 
@@ -2494,6 +2510,8 @@ const StatsTracker = (() => {
     // Show the cached visitor count instantly while the live count loads.
     // The Bjorn stat is a real static snapshot in the HTML; we do NOT
     // overwrite it on load. It updates live only if a question is asked.
+    readSnapshot('stat-visitors', 'visitors');
+    readSnapshot('stat-bjorn',    'bjorn-questions');
     showCached('stat-visitors',  'visitors');
     // Then fire live updates
     trackVisitor();
