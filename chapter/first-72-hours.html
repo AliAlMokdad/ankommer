@@ -126,6 +126,7 @@ try {
   --gutter: var(--s-4);
   --measure: 66ch;
   --wrap: 1200px;
+  --fs-read: 16px; /* chapter reading text; 17px from 1024 */
 }
 
 /* light theme (default) */
@@ -205,9 +206,10 @@ try {
   --font-quote: var(--font-display);
   --r-sm: var(--r-1); --r-md: var(--r-1); --r-lg: var(--r-2); --r-xl: var(--r-2);
   --t-fast: var(--d-1) var(--ease-out); --t-med: var(--d-2) var(--ease-out); --t-slow: var(--d-3) var(--ease-out);
-  --nav-h: calc(var(--bar-h) + var(--sat)); --rail-w: 260px;
+  --nav-h: calc(var(--bar-h) + var(--sat)); --rail-w: 344px;
 }
 :root[data-theme="dark"] { --flag-red: var(--urgent); }
+@media (min-width: 1024px) { :root { --fs-read: 17px; } }
 
 /* Arial width fitted to the Arabic hero corpus. Cairo uses 1303/571 metrics. */
 @font-face {
@@ -217,47 +219,86 @@ try {
 
 
   * { box-sizing: border-box; }
-  body { margin: 0; font-family: var(--font-body); line-height: 1.65; color: var(--text); background: var(--bg); }
+  body { margin: 0; font-family: var(--font-body); font-size: var(--fs-read); line-height: var(--lh-body); color: var(--ink); background: var(--page); overflow-wrap: break-word; }
   a { color: var(--accent); text-decoration: none; }
   a:hover { text-decoration: underline; }
-  .topbar { position: sticky; top: 0; z-index: 10; block-size: calc(var(--bar-h) + var(--sat)); padding-block-start: var(--sat); padding-inline: max(16px, env(safe-area-inset-left)) max(16px, env(safe-area-inset-right)); background: var(--surface); border-bottom: 1px solid var(--border); }
-  .topbar-inner { max-width: 760px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; }
-  .brand { display: inline-flex; align-items: center; min-block-size: 44px; font-weight: 800; font-size: 20px; letter-spacing: 0.05em; color: var(--text); }
+  .topbar { position: sticky; top: 0; z-index: 10; min-block-size: calc(var(--bar-h) + var(--sat)); padding-block-start: var(--sat); padding-inline: max(16px, env(safe-area-inset-left)) max(16px, env(safe-area-inset-right)); background: var(--surface); border-bottom: 1px solid var(--line); }
+  .topbar-inner { max-width: calc(33 * var(--fs-read)); min-block-size: var(--bar-h); margin: 0 auto; display: flex; justify-content: space-between; align-items: center; gap: 4px 16px; flex-wrap: wrap; padding-block: 6px; }
+  @media (max-width: 359px) { .topbar { position: static; } } /* two rows here: let the bar scroll away */
+  .brand { display: inline-flex; align-items: center; min-block-size: 44px; font-weight: 800; font-size: 20px; letter-spacing: 0.05em; color: var(--ink); }
   .brand-a { color: var(--wm-a); }
-  .topbar-cta { display: inline-flex; align-items: center; min-block-size: 44px; background: var(--accent); color: var(--accent-ink) !important; padding: 8px 16px; border-radius: 999px; font-size: 14px; font-weight: 600; }
+  .topbar-cta { display: inline-flex; align-items: center; min-block-size: 44px; background: var(--accent); color: var(--accent-ink) !important; padding: 8px 16px; border-radius: var(--r-pill); font-size: var(--fs-2); font-weight: 600; }
   .topbar-cta:hover { text-decoration: none; opacity: 0.9; }
-  main { max-width: 760px; margin: 0 auto; padding: 32px 20px 64px; }
-  .ch-eyebrow { color: var(--accent); font-size: 14px; font-weight: 700; text-transform: none; letter-spacing: normal; }
-  h1 { font-size: 40px; line-height: 1.15; margin: 8px 0 16px; }
-  .ch-intro { font-size: 16px; color: var(--ink-2); margin: 0 0 32px; }
-  .ch-section { margin: 40px 0; padding-top: 24px; border-top: 1px solid var(--border); }
-  .ch-section h2 { font-size: 20px; margin: 0 0 16px; }
-  .ch-section-body p { margin: 0 0 14px; }
-  .ch-section-body ul, .ch-section-body ol { margin: 0 0 14px; padding-inline-start: 22px; }
-  .ch-section-body li { margin-bottom: 6px; }
-  .ch-section-body a { color: var(--accent); }
-  .ch-section-body strong { color: var(--text); }
-  .ch-section-body .callout-warning, .ch-section-body .callout, .ch-section-body .callout-info { padding: 14px 16px; border-radius: 8px; background: rgba(232,160,32,0.08); border-inline-start: 4px solid var(--accent); margin: 14px 0; }
-  .ch-section-body .step-num { display: inline-block; width: 22px; height: 22px; background: var(--accent); color: var(--accent-ink); border-radius: var(--r-pill); text-align: center; font-size: 14px; line-height: 22px; margin-inline-end: 8px; }
-  .ch-nav { margin: 48px 0 24px; padding-top: 24px; border-top: 1px solid var(--border); display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; font-size: 16px; }
-  .ch-nav a { font-weight: 500; }
-  .ch-nav-home { color: var(--ink-2) !important; }
-  .footer { max-width: 760px; margin: 0 auto; padding: 32px 20px; border-top: 1px solid var(--border); color: var(--ink-2); font-size: 14px; }
-  .footer a { color: var(--ink-2); }
-  .interactive-cta { display: block; margin: 32px 0; padding: 16px 20px; background: var(--accent); color: var(--accent-ink) !important; border-radius: var(--r-2); text-align: center; font-weight: 600; }
-  .interactive-cta:hover { text-decoration: none; opacity: 0.92; }
+  main { max-width: calc(33 * var(--fs-read) + 2 * 16px); margin: 0 auto; padding: var(--s-6) 16px var(--s-8); }
+  .ch-eyebrow { display: flex; align-items: center; gap: var(--s-3); color: var(--ink-2); font-size: var(--fs-2); font-weight: 500; }
+  .ch-eyebrow .ch-icon { width: 40px; height: 40px; flex: 0 0 40px; color: var(--accent); }
   h1, h2 { font-family: var(--font-display); }
-  .ch-section-body { font-size: var(--fs-3); }
+  h1 { margin: var(--s-4) 0 0; font-size: min(var(--fs-6), 11vw); font-weight: 900; line-height: var(--lh-display); letter-spacing: -.015em; text-wrap: balance; }
+  .ch-intro { max-width: 34ch; margin: var(--s-4) 0 0; color: var(--ink); font-size: var(--fs-4); line-height: 1.5; text-wrap: pretty; }
+  .ch-section { margin: 0; border-bottom: 1px solid var(--line); }
+  .ch-intro + .ch-section { margin-top: var(--s-6); border-top: 1px solid var(--line); }
+  .ch-section h2 { margin: 0; padding: var(--s-4) 0 var(--s-2); font-size: var(--fs-4); font-weight: 700; line-height: 1.25; text-wrap: balance; }
+  .ch-section-body { padding: var(--s-1) 0 var(--s-6); }
+  .ch-section-body > * { margin-top: 0; margin-bottom: 0; }
+  .ch-section-body > * + * { margin-top: var(--s-4); }
+  .ch-section-body :is(ul, ol):not(.step-list) { padding-inline-start: var(--s-5); }
+  .ch-section-body li + li { margin-top: var(--s-2); }
+  .ch-section-body li::marker { color: var(--ink-2); }
+  .ch-section-body a { color: var(--accent); font-weight: 500; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+  .ch-section-body strong { color: var(--ink); font-weight: 600; }
   .ch-section-body [style*="font-size"] { font-size: inherit !important; }
-  .ch-section-body { overflow-wrap: anywhere; }
-  .ch-section-body .callout-warning { color: var(--urgent); background: var(--urgent-wash); border-color: var(--urgent); }
-  .ch-section-body table { display: block; max-width: 100%; overflow-x: auto; }
-  .ch-section-body table, .ch-section-body th, .ch-section-body td { overflow-wrap: normal; }
-  .topbar-cta { min-height: 44px; display: inline-flex; align-items: center; }
+  .ch-section-body :is(.callout-warning, .callout-info, .callout-success, .callout) { padding: var(--s-4) var(--s-5); border-inline-start: 3px solid var(--accent); border-start-end-radius: var(--r-1); border-end-end-radius: var(--r-1); background: color-mix(in srgb, var(--accent) 8%, transparent); color: var(--ink); }
+  .ch-section-body .callout-warning { border-inline-start-color: var(--urgent); background: var(--urgent-wash); }
+  .ch-section-body .callout-warning > .icon-leading { margin-inline-end: var(--s-1); color: var(--urgent); }
+  .ch-section-body .step-list { padding: 0; list-style: none; }
+  .ch-section-body .step-list > li { position: relative; padding-inline-start: calc(28px + var(--s-3)); }
+  .ch-section-body .step-list > li + li { margin-top: var(--s-3); }
+  .ch-section-body .step-num { position: absolute; inset-inline-start: 0; top: calc((var(--lh-body) * var(--fs-read) - 28px) / 2); width: 28px; height: 28px; border-radius: var(--r-1); box-shadow: inset 0 0 0 1.5px var(--accent); color: var(--accent); font: 500 var(--fs-2)/28px var(--font-mono); text-align: center; }
+  .ch-section-body table { display: block; max-width: 100%; overflow-x: auto; border-collapse: collapse; font-size: var(--fs-2); line-height: 1.5; }
+  .ch-section-body table:focus-visible { outline-offset: -2px; }
+  .ch-section-body :is(th, td) { padding-block: 10px; padding-inline: 0 var(--s-3); border-bottom: 1px solid var(--line); text-align: start; vertical-align: top; overflow-wrap: normal; }
+  .ch-section-body th { border-bottom-color: var(--line-strong); color: var(--ink-2); font-weight: 600; }
+  .ch-section-body .app-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: var(--s-3); }
+  .ch-section-body .app-card { padding: var(--s-3); border-radius: var(--r-1); box-shadow: inset 0 0 0 1px var(--line); background: var(--surface); font-size: var(--fs-2); }
+  .ch-section-body .app-card-name { font-weight: 700; }
+  .ch-section-body .app-card-desc { color: var(--ink-2); }
+  .interactive-cta { display: block; margin: var(--s-7) 0 0; padding: var(--s-4) var(--s-5); background: var(--accent); color: var(--accent-ink) !important; border-radius: var(--r-2); text-align: center; font-weight: 600; }
+  .interactive-cta:hover { text-decoration: none; opacity: 0.92; }
+  .ch-nav { display: grid; gap: var(--s-3); margin: var(--s-7) 0 0; }
+  .ch-nav-row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s-3); }
+  .ch-nav-row a { display: grid; align-content: start; gap: 2px; min-height: 64px; padding: var(--s-3) var(--s-4); border-radius: var(--r-1); box-shadow: inset 0 0 0 1px var(--line); color: var(--ink); }
+  .ch-nav-row a:hover { box-shadow: inset 0 0 0 1px var(--ink); text-decoration: none; }
+  .ch-nav-row .ch-nav-next { text-align: end; }
+  .ch-nav-row small { display: flex; align-items: center; gap: var(--s-1); color: var(--ink-2); font-size: var(--fs-2); }
+  .ch-nav-row .ch-nav-next small { justify-content: flex-end; }
+  .ch-nav-row b { font: 700 var(--fs-3)/1.3 var(--font-display); }
+  .ch-nav-row .icon { width: 16px; height: 16px; }
+  .ch-nav-home { display: inline-flex; align-items: center; justify-self: start; min-height: 44px; color: var(--ink-2) !important; text-decoration: underline; text-underline-offset: 3px; }
+  .footer { max-width: calc(33 * var(--fs-read) + 2 * 16px); margin: 0 auto; padding: var(--s-6) 16px; border-top: 1px solid var(--line); color: var(--ink-2); font-size: var(--fs-2); }
+  .footer a { color: var(--ink-2); }
   .icon { display: inline-block; width: 24px; height: 24px; vertical-align: middle; }
+  .icon-back { rotate: 180deg; }
   :focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; }
   @media (forced-colors: active) { :focus-visible { outline-color: Highlight; } }
-  @media (min-width: 900px) { h1 { font-size: 72px; } }
+  @media (max-width: 359px) {
+    .ch-nav-row { grid-template-columns: minmax(0, 1fr); }
+    .ch-nav-row .ch-nav-next { text-align: start; }
+    .ch-nav-row .ch-nav-next small { justify-content: flex-start; }
+  }
+  @media (min-width: 600px) {
+    main, .footer { max-width: calc(33 * var(--fs-read) + 2 * 24px); padding-inline: 24px; }
+  }
+  @media (min-width: 769px) {
+    .ch-section-body table { display: table; width: 100%; }
+  }
+  @media (min-width: 1024px) {
+    main { padding-top: var(--s-8); }
+    .ch-eyebrow .ch-icon { width: 48px; height: 48px; flex-basis: 48px; }
+    h1 { font-size: var(--fs-7); }
+    .ch-intro { max-width: 40ch; }
+    .ch-section h2 { padding-top: var(--s-5); font-size: var(--fs-5); }
+    .ch-section-body table { font-size: var(--fs-3); }
+  }
 </style>
 </head>
 <body>
@@ -370,13 +411,13 @@ try {
 
 <main>
   <article>
-    <div class="ch-eyebrow">Chapter 2 · The Critical Window</div>
-    <h1>⚡ First 72 Hours</h1>
+    <div class="ch-eyebrow"><svg class="icon ch-icon" aria-hidden="true" focusable="false"><use href="#c-2"></use></svg><span>Chapter 2 · The Critical Window</span></div>
+    <h1>First 72 Hours</h1>
     <p class="ch-intro">These are the most important tasks for your first days in Denmark. Do them in order.</p>
 
     
       <section class="ch-section">
-        <h2>📍 Step 1: Register Your Address (Folkeregister)</h2>
+        <h2>Step 1: Register Your Address (Folkeregister)</h2>
         <div class="ch-section-body"><p>This is <strong>the very first thing</strong>. Everything else — your CPR number, your MitID, your doctor, your bank account, your tax card — all of it depends on having a registered address.</p>
 <p class="callout-warning">⏰ <strong>Legal deadline: within 5 days of moving</strong> (CPR Act §12). Late registration is a fineable offence. Book your Borgerservice appointment as soon as you have keys.</p>
 <p><strong>How to do it:</strong></p>
@@ -389,7 +430,7 @@ try {
       </section>
 
       <section class="ch-section">
-        <h2>🆔 Step 2: Get Your CPR Number</h2>
+        <h2>Step 2: Get Your CPR Number</h2>
         <div class="ch-section-body"><p>Your CPR number (Civil Personal Registration number) is <strong>the single most important number in your Danish life.</strong> It is required for absolutely everything: doctor visits, tax registration, banking, library cards, gym membership, phone contracts — everything.</p>
 <p><strong>Format:</strong> DDMMYY-XXXX (your birthdate + 4 digits)</p>
 <p><strong>EU citizens:</strong> Register at International Citizen Service (ICS). Often same-day if you have all documents.</p>
@@ -405,14 +446,14 @@ try {
       </section>
 
       <section class="ch-section">
-        <h2>🔐 Step 3: Activate MitID — Your Digital Identity</h2>
+        <h2>Step 3: Activate MitID — Your Digital Identity</h2>
         <div class="ch-section-body"><p>MitID is Denmark's national digital identity system. Think of it as the master key to your entire digital life in Denmark. Without it, you cannot access: borger.dk, SKAT (tax), e-Boks (your official mail), your bank online, Sundhed.dk, and dozens more services.</p>
 <p><strong>Get MitID at:</strong> <a href="https://www.mitid.dk" target="_blank" rel="noopener">mitid.dk</a> or in person at your bank or Borgerservice.</p>
 <p>The MitID app goes on your smartphone and generates 6-digit codes for login. Keep your phone safe — this IS your identity.</p></div>
       </section>
 
       <section class="ch-section">
-        <h2>📬 Step 4: Check e-Boks Every Week</h2>
+        <h2>Step 4: Check e-Boks Every Week</h2>
         <div class="ch-section-body"><p>e-Boks is Denmark's official digital mailbox. Every letter from SKAT, Udbetaling Danmark, your municipality, your bank, and the government goes here. Not to your physical mailbox. Not to your email. Here.</p>
 <p class="callout-warning"><strong>This is critical:</strong> People have missed tax deadlines, permit renewal notices, and benefit payment confirmations because they didn't check e-Boks. Set a weekly calendar reminder right now.</p>
 <p>Download the e-Boks app. Enable push notifications. Set email forwarding in settings so you get an email when something new arrives.</p>
@@ -420,7 +461,7 @@ try {
       </section>
 
       <section class="ch-section">
-        <h2>🏦 Step 5: Open a Danish Bank Account</h2>
+        <h2>Step 5: Open a Danish Bank Account</h2>
         <div class="ch-section-body"><p>You need a Danish bank account for your NemKonto (the account the government sends you money — tax refunds, benefits, etc.). Most banks require a CPR number.</p>
 <table class="info-table">
   <tr><th>Bank</th><th>English?</th><th>Req. CPR?</th><th>Best for</th></tr>
@@ -433,7 +474,7 @@ try {
       </section>
 
       <section class="ch-section">
-        <h2>📱 Step 6: The Essential Danish Apps</h2>
+        <h2>Step 6: The Essential Danish Apps</h2>
         <div class="ch-section-body"><div class="app-grid">
   <div class="app-card"><div class="app-card-icon">💸</div><div class="app-card-name">MobilePay</div><div class="app-card-desc">Denmark's payment app. You NEED this for splitting bills, paying at stalls, etc.</div><div class="app-card-lang">🇬🇧 English</div></div>
   <div class="app-card"><div class="app-card-icon">📬</div><div class="app-card-name">e-Boks</div><div class="app-card-desc">Your official Danish mailbox. Check weekly.</div><div class="app-card-lang">🇬🇧 English</div></div>
@@ -447,7 +488,7 @@ try {
       </section>
 
       <section class="ch-section">
-        <h2>🚨 Emergency Numbers — Save These Now</h2>
+        <h2>Emergency Numbers — Save These Now</h2>
         <div class="ch-section-body"><table class="info-table">
   <tr><th>Number</th><th>For</th><th>Note</th></tr>
   <tr><td><strong>112</strong></td><td>Police, Fire, Ambulance</td><td>Life-threatening emergencies ONLY</td></tr>
@@ -464,9 +505,11 @@ try {
 
     
     <nav class="ch-nav" aria-label="Chapter navigation">
-      <a href="/chapter/before-you-land.html" rel="prev">← Before You Land</a>
+      <div class="ch-nav-row">
+        <a href="/chapter/before-you-land.html" rel="prev"><small><span class="ch-end-arrow" aria-hidden="true">←</span>Previous</small><b>Before You Land</b></a>
+        <a href="/chapter/papers-and-legal-identity.html" rel="next" class="ch-nav-next"><small>Next<span class="ch-end-arrow" aria-hidden="true">→</span></small><b>Papers &amp; Legal Identity</b></a>
+      </div>
       <a href="/" class="ch-nav-home">All chapters</a>
-      <a href="/chapter/papers-and-legal-identity.html" rel="next">Papers &amp; Legal Identity →</a>
     </nav>
   </article>
 </main>
@@ -476,6 +519,18 @@ try {
   <p>Always verify with official Danish authorities. Built by <a href="https://alialmokdad.com/" target="_blank" rel="noopener noreferrer">Ali Al Mokdad</a>.</p>
   <p>© 2026 ANKOMMER · <a href="/">Home</a> · <a href="/sitemap.xml">Sitemap</a></p>
 </footer>
+<script>
+(function () {
+  var tables = document.querySelectorAll('.ch-section-body table');
+  function mark() {
+    tables.forEach(function (t) {
+      if (t.scrollWidth > t.clientWidth + 1) t.setAttribute('tabindex', '0'); else t.removeAttribute('tabindex');
+    });
+  }
+  mark();
+  addEventListener('resize', mark);
+})();
+</script>
 
 </body>
 </html>

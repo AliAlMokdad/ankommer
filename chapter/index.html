@@ -76,6 +76,7 @@
   --gutter: var(--s-4);
   --measure: 66ch;
   --wrap: 1200px;
+  --fs-read: 16px; /* chapter reading text; 17px from 1024 */
 }
 
 /* light theme (default) */
@@ -155,9 +156,10 @@
   --font-quote: var(--font-display);
   --r-sm: var(--r-1); --r-md: var(--r-1); --r-lg: var(--r-2); --r-xl: var(--r-2);
   --t-fast: var(--d-1) var(--ease-out); --t-med: var(--d-2) var(--ease-out); --t-slow: var(--d-3) var(--ease-out);
-  --nav-h: calc(var(--bar-h) + var(--sat)); --rail-w: 260px;
+  --nav-h: calc(var(--bar-h) + var(--sat)); --rail-w: 344px;
 }
 :root[data-theme="dark"] { --flag-red: var(--urgent); }
+@media (min-width: 1024px) { :root { --fs-read: 17px; } }
 
 /* Arial width fitted to the Arabic hero corpus. Cairo uses 1303/571 metrics. */
 @font-face {

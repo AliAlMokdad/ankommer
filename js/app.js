@@ -5,7 +5,7 @@
 
 /* ── GLOBAL LANG ───────────────────────────────────── */
 const MQ_SHELL = 'not all and (min-width: 1024px)';
-const MQ_DRAWER = 'all';
+const MQ_DRAWER = 'not all and (min-width: 1024px)';
 window.isSheetLayout = () => window.matchMedia(MQ_SHELL).matches;
 window.isDrawerRail = () => window.matchMedia(MQ_DRAWER).matches;
 
@@ -1613,8 +1613,8 @@ const buildRailNav = () => {
   const homeBtn = `<button class="rail-item rail-home"
     onclick="goHome()"
     aria-label="${homeLabel}">
-    <span class="rail-icon" aria-hidden="true">🏠</span>
-    <span>${homeLabel}</span>
+    <span class="rail-icon" aria-hidden="true"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-home"></use></svg></span>
+    <span class="rail-title">${homeLabel}</span>
   </button>`;
 
   const chapterButtons = CHAPTERS.map((ch, i) => {
@@ -1632,14 +1632,27 @@ const buildRailNav = () => {
       style="--ch-accent:${ch.color}"
       aria-label="${ch.title[lang] || ch.title.en}"
       aria-current="${isActive ? 'page' : 'false'}">
-      <span class="rail-icon" aria-hidden="true">${ch.icon}</span>
-      <span>${ch.title[lang] || ch.title.en}</span>
+      <span class="rail-num num" aria-hidden="true">${String(i + 1).padStart(2, '0')}</span>
+      <span class="rail-icon" aria-hidden="true"><svg class="icon" aria-hidden="true" focusable="false"><use href="#c-${i + 1}"></use></svg></span>
+      <span class="rail-title">${ch.title[lang] || ch.title.en}</span>
       ${startHint}
       <span class="rail-check" aria-hidden="true">✓</span>
     </button>`;
   }).join('');
 
   nav.innerHTML = homeBtn + chapterButtons;
+};
+
+/* The current row of the chapter list, scrolled into view inside the list only:
+   scrollIntoView would also move the page. */
+const revealRailRow = () => {
+  const rail = document.getElementById('chapter-rail');
+  const row = rail?.querySelector('.rail-item.active');
+  if (!rail || !row) return;
+  const box = rail.getBoundingClientRect();
+  const r = row.getBoundingClientRect();
+  if (r.top < box.top + 8) rail.scrollTop -= box.top + 8 - r.top;
+  else if (r.bottom > box.bottom - 8) rail.scrollTop += r.bottom - box.bottom + 8;
 };
 
 const homeLabelForLang = lang => ({
@@ -1660,23 +1673,17 @@ const _renderChapterEndNav = (index, lang) => {
   const prev  = index > 0 ? CHAPTERS[index - 1] : null;
   const next  = index < total - 1 ? CHAPTERS[index + 1] : null;
   const L = (k) => _CH_NAV_LABELS[k][lang] || _CH_NAV_LABELS[k].en;
-  const titleOf = (ch) => (ch.title[lang] || ch.title.en || '').slice(0, 38);
+  const titleOf = (ch) => ch.title[lang] || ch.title.en || '';
 
   const prevBtn = prev ? `
     <button class="ch-end-btn ch-end-prev" onclick="openChapter(${index - 1})" aria-label="${L('prev')}: ${titleOf(prev)}">
-      <span class="ch-end-arrow" aria-hidden="true">←</span>
-      <span class="ch-end-stack">
-        <span class="ch-end-eyebrow">${L('prev')}</span>
-        <span class="ch-end-title"><span class="ch-end-icon" aria-hidden="true">${prev.icon}</span> ${titleOf(prev)}</span>
-      </span>
+      <small><span class="ch-end-arrow" aria-hidden="true">←</span>${L('prev')}</small>
+      <b>${titleOf(prev)}</b>
     </button>` : `<span class="ch-end-spacer" aria-hidden="true"></span>`;
   const nextBtn = next ? `
     <button class="ch-end-btn ch-end-next" onclick="openChapter(${index + 1})" aria-label="${L('next')}: ${titleOf(next)}">
-      <span class="ch-end-stack">
-        <span class="ch-end-eyebrow">${L('next')}</span>
-        <span class="ch-end-title">${titleOf(next)} <span class="ch-end-icon" aria-hidden="true">${next.icon}</span></span>
-      </span>
-      <span class="ch-end-arrow" aria-hidden="true">→</span>
+      <small>${L('next')}<span class="ch-end-arrow" aria-hidden="true">→</span></small>
+      <b>${titleOf(next)}</b>
     </button>` : `<span class="ch-end-spacer" aria-hidden="true"></span>`;
 
   return `
@@ -1686,7 +1693,7 @@ const _renderChapterEndNav = (index, lang) => {
         ${nextBtn}
       </div>
       <button class="ch-end-all" onclick="event.stopPropagation(); window.openChapterRail?.();">
-        📚 ${L('pickAny')}
+        <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-chapters"></use></svg>${L('pickAny')}
       </button>
     </nav>
   `;
@@ -1741,16 +1748,16 @@ const renderChapter = (index) => {
   `).join('');
 
   const checklistHtml = allTasks.length ? `
-    <div class="mt-lg">
-      <h3 id="ch-checklist-heading" style="margin-bottom:12px">✅ ${t_('yourChecklist', lang)}</h3>
-      <div class="chapter-progress-bar" style="--ch-accent:${ch.color}">
-        <div class="chapter-progress-fill" id="ch-progress-fill" style="width:${pct}%;background:${ch.color}"></div>
+    <div id="ch-checklist-slot"><div class="mt-lg chapter-checklist" id="ch-checklist">
+      <h3 id="ch-checklist-heading">✅ ${t_('yourChecklist', lang)}</h3>
+      <p id="ch-progress-count" class="chapter-progress-count">${t_('tasksComplete', lang, doneTasks, allTasks.length)}</p>
+      <div class="chapter-progress-bar">
+        <div class="chapter-progress-fill" id="ch-progress-fill" style="width:${pct}%"></div>
       </div>
-      <p id="ch-progress-count" style="font-size:14px;color:var(--text-muted);margin-bottom:12px">${t_('tasksComplete', lang, doneTasks, allTasks.length)}</p>
       <div class="checklist" role="group" aria-labelledby="ch-checklist-heading">
         ${allTasks.map(task => `
           <div class="check-item ${AppState.completedTasks[task.id] ? 'done' : ''}"
-              role="checkbox" tabindex="0"
+              role="checkbox" tabindex="0" data-xp="${task.xp || 10}"
               aria-checked="${AppState.completedTasks[task.id] ? 'true' : 'false'}"
               onclick="toggleTask('${task.id}', ${task.xp || 10})"
               onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();this.click();}">
@@ -1762,7 +1769,7 @@ const renderChapter = (index) => {
           </div>
         `).join('')}
       </div>
-    </div>
+    </div></div>
   ` : '';
 
   const bjornTip = ch.bjornTip ? `
@@ -1821,14 +1828,14 @@ const renderChapter = (index) => {
     <div class="chapter-page" style="--ch-accent:${ch.color}">
       <div class="chapter-header">
         <div class="chapter-num">${t_('chapterWord', lang)} ${index + 1} · ${ch.subtitle[lang] || ch.subtitle.en}</div>
-        <div class="chapter-icon">${ch.icon}</div>
+        <div class="chapter-icon" aria-hidden="true"><svg class="icon" aria-hidden="true" focusable="false"><use href="#c-${index + 1}"></use></svg></div>
         <h2 class="chapter-title">${ch.title[lang] || ch.title.en}</h2>
         <p class="chapter-intro">${pickLang(ch.intro, lang)}</p>
         <div class="chapter-meta">
           <span class="chapter-meta-tag">${String(ch.readTime || '10').replace(/\s*min\s*$/i, '').trim()} ${t_('minUnit', lang)}</span>
           <span class="chapter-meta-tag">${allTasks.length} ${t_('tasks', lang)}</span>
-          <span id="ch-complete-badge" class="chapter-meta-tag${pct === 100 ? '' : ' hidden'}" style="background:rgba(106,158,106,0.15);color:var(--sage-text)">${t_('complete', lang)}</span>
-          ${ch.lastUpdated ? `<span class="chapter-meta-tag chapter-meta-updated" title="${ {en:'Last reviewed',fr:'Dernière révision',ar:'آخر مراجعة',es:'Última revisión',da:'Sidst opdateret',de:'Zuletzt geprüft',uk:'Востаннє переглянуто',pl:'Ostatnio sprawdzono',ur:'آخری جائزہ',fa:'آخرین بررسی'}[lang] || 'Last reviewed' }">🛠 ${ch.lastUpdated}</span>` : ''}
+          <span id="ch-complete-badge" class="chapter-meta-tag chapter-meta-done${pct === 100 ? '' : ' hidden'}">${t_('complete', lang)}</span>
+          ${ch.lastUpdated ? `<span class="chapter-meta-tag chapter-meta-updated">${ {en:'Last reviewed',fr:'Dernière révision',ar:'آخر مراجعة',es:'Última revisión',da:'Sidst opdateret',de:'Zuletzt geprüft',uk:'Востаннє переглянуто',pl:'Ostatnio sprawdzono',ur:'آخری جائزہ',fa:'آخرین بررسی'}[lang] || 'Last reviewed' } ${ch.lastUpdated}</span>` : ''}
         </div>
       </div>
       ${fallbackNotice}
@@ -1858,8 +1865,12 @@ const renderChapter = (index) => {
   `;
 
   const main = document.getElementById('main-content');
+  const railHadFocus = !!document.getElementById('rail-nav')?.contains(document.activeElement);
   if (main) {
+    document.getElementById('chapter-aside')?.replaceChildren();
     main.innerHTML = html;
+    _openDefaultSections();
+    placeChecklist();
     main.scrollTop = 0;
     window.scrollTo({ top: 0, behavior: scrollMode() });
   }
@@ -1876,7 +1887,77 @@ const renderChapter = (index) => {
   ChapterProgress.init();
 
   buildRailNav();
+  fitChapterTitle();
+  watchChapterTables();
+  if (!window.isDrawerRail()) {
+    if (railHadFocus) document.querySelector('#rail-nav .rail-item.active')?.focus({ preventScroll: true });
+    revealRailRow();
+  }
 };
+
+/* Laptop: every section open. Phone: the first one and any that carries a warning. */
+const _openDefaultSections = () => {
+  const all = !window.isDrawerRail();
+  document.querySelectorAll('#main-content .chapter-section').forEach((sec, i) => {
+    if (!all && i > 0 && !sec.querySelector('.section-body .callout-warning')) return;
+    sec.classList.add('open');
+    sec.querySelector('.section-toggle')?.setAttribute('aria-expanded', 'true');
+  });
+};
+
+/* From 1280 the checklist sits in the pane beside the text; below that it follows the sections.
+   The same node moves, so ids stay single and a focused task keeps focus. */
+const MQ_PANE = '(min-width: 1280px)';
+const placeChecklist = () => {
+  const list = document.getElementById('ch-checklist');
+  const aside = document.getElementById('chapter-aside');
+  const slot = document.getElementById('ch-checklist-slot');
+  let focused = null;
+  if (list && aside && slot) {
+    const target = window.matchMedia(MQ_PANE).matches ? aside : slot;
+    if (list.parentElement !== target) {
+      focused = list.contains(document.activeElement) ? document.activeElement : null;
+      target.appendChild(list);
+    }
+  }
+  if (aside) aside.hidden = !aside.firstElementChild;
+  // refocus after the pane is shown: a hidden pane cannot take focus
+  focused?.focus({ preventScroll: true });
+};
+window.placeChecklist = placeChecklist;
+window.matchMedia(MQ_PANE).addEventListener?.('change', placeChecklist);
+
+/* A title whose longest word is wider than its column (German "Gesundheitsversorgung") steps down
+   one size instead of breaking inside the word. */
+const _titleRuler = document.createElement('canvas').getContext('2d');
+const fitChapterTitle = () => {
+  const h = document.querySelector('#main-content .chapter-title');
+  if (!h || !_titleRuler) return;
+  h.classList.remove('fit');
+  const cs = getComputedStyle(h);
+  _titleRuler.font = `${cs.fontStyle} ${cs.fontWeight} ${cs.fontSize} ${cs.fontFamily}`;
+  const widest = Math.max(0, ...h.textContent.trim().split(/\s+/).map(w => _titleRuler.measureText(w).width));
+  h.classList.toggle('fit', widest > h.clientWidth);
+};
+window.fitChapterTitle = fitChapterTitle;
+// A table wider than its box scrolls sideways inside it; such a table takes keyboard focus so it can be scrolled.
+const _tableBoxes = typeof ResizeObserver === 'function' ? new ResizeObserver(entries => entries.forEach(({ target: t }) => {
+  if (t.scrollWidth > t.clientWidth + 1) t.setAttribute('tabindex', '0'); else t.removeAttribute('tabindex');
+})) : null;
+const watchChapterTables = () => {
+  if (!_tableBoxes) return;
+  _tableBoxes.disconnect();
+  document.querySelectorAll('#main-content .section-body table').forEach(t => _tableBoxes.observe(t));
+};
+document.fonts?.ready.then(fitChapterTitle);
+document.fonts?.addEventListener?.('loadingdone', fitChapterTitle);
+{
+  let fitFrame = 0;
+  window.addEventListener('resize', () => {
+    if (fitFrame) return;
+    fitFrame = requestAnimationFrame(() => { fitFrame = 0; fitChapterTitle(); });
+  }, { passive: true });
+}
 
 let _chapterNavigation = 0;
 let _chaptersFullLoaded = false;
@@ -2276,6 +2357,8 @@ window.scrollToTop = () => {
   const app  = document.getElementById('app-layout');
   const main = document.getElementById('main-content');
   if (app)  app.classList.add('hidden');
+  const aside = document.getElementById('chapter-aside');
+  if (aside) { aside.replaceChildren(); aside.hidden = true; }
   if (main) main.innerHTML = '';
   // Drop the body.app-active class — CSS handles the hero re-expansion
   // animation back to 100vh.
@@ -2818,7 +2901,14 @@ const initMobileSidebar = () => {
   window.closeChapterRail = closeRail;
 
   window.openChapterRail = () => {
-    if (!rail || rail.classList.contains('open')) return;
+    if (!rail) return;
+    // From 1024 the list is a column beside the text, not a drawer: move focus to the current row.
+    if (!window.isDrawerRail()) {
+      (rail.querySelector('.rail-item.active') || rail.querySelector('.rail-item'))?.focus({ preventScroll: true });
+      revealRailRow();
+      return;
+    }
+    if (rail.classList.contains('open')) return;
     railReturn = document.activeElement;
     window.closeLangMenu?.();
     rail.classList.add('open');
@@ -2831,11 +2921,26 @@ const initMobileSidebar = () => {
     railTrap = FocusTrap(rail, { onEscape: closeRail });
     railTrap.activate(railReturn);
     requestAnimationFrame(() => {
-      rail?.querySelector('.rail-item.active, .rail-item')?.focus({ preventScroll: true });
+      (rail?.querySelector('.rail-item.active') || rail?.querySelector('.rail-item'))?.focus({ preventScroll: true });
       rail?.querySelector('.rail-item.active')?.scrollIntoView({ behavior: scrollMode(), block: 'center' });
     });
   };
   hamburger?.addEventListener('click', () => rail?.classList.contains('open') ? closeRail() : window.openChapterRail());
+  // Crossing 1024: an open drawer closes as the list becomes a column (focus stays on its row);
+  // focus left in the column moves to the text when the column becomes a closed drawer.
+  window.matchMedia(MQ_DRAWER).addEventListener?.('change', e => {
+    if (!e.matches && document.body.classList.contains('app-active')) _openDefaultSections();
+    if (!rail) return;
+    const inRail = rail.contains(document.activeElement) ? document.activeElement : null;
+    if (!e.matches) {
+      if (!rail.classList.contains('open')) return;
+      closeRail();
+      inRail?.focus({ preventScroll: true });
+      revealRailRow();
+    } else if (inRail && !rail.classList.contains('open')) {
+      document.getElementById('main-content')?.focus({ preventScroll: true });
+    }
+  });
 };
 
 /* ══════════════════════════════════════════════════════
