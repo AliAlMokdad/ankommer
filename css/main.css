@@ -6234,3 +6234,47 @@ body.app-active #my-roadmap-strip:not(.hidden) { position: relative; inset-block
   #main-content .chapter-section .section-body { display: block; }
   #main-content .section-toggle-arrow { display: none; }
 }
+
+/* Home sky: deep where the text sits, the warm light kept to the horizon behind the rooftops.
+   Chalk text needs 4.5:1, so nothing lighter than #2a639a may sit behind it.
+   Base (tablets and wide, short screens, where the counters sit over the rooftops):
+   the horizon stays deep until the last 56px. */
+#hero { --hz: 130px; }
+body:not(.app-active) #hero .sky-dawn { background: linear-gradient(180deg, #1a3a6e 0%, #2a639a calc(100% - var(--hz)), #5a4f86 calc(100% - 96px), #7a4a72 calc(100% - 58px), #c8713c calc(100% - 22px), #c47030 100%); }
+body:not(.app-active) #hero .sky-day { background: linear-gradient(180deg, #1a4a7a 0%, #2a639a calc(100% - 56px), #4d8fc2 100%); }
+body:not(.app-active) #hero .sky-dusk { background: linear-gradient(180deg, #1B2A4A 0%, #3A2C55 34%, #8B3A62 calc(100% - var(--hz)), #8e3f58 calc(100% - 58px), #cf7a3a calc(100% - 22px), #C47030 100%); }
+/* Phones (the text ends at least 138px above the hero's end) and laptops (at least 280px): the horizon glows */
+@media (min-width: 1024px) { #hero { --hz: 300px; } }
+@media (max-width: 599px), (min-width: 1024px) {
+  body:not(.app-active) #hero .sky-dawn { background: linear-gradient(180deg, #1a3a6e 0%, #2a639a calc(100% - var(--hz)), #8f7896 calc(100% - var(--hz) * .78), #e8a550 calc(100% - var(--hz) * .5), #c47030 100%); }
+  body:not(.app-active) #hero .sky-day { background: linear-gradient(180deg, #1a4a7a 0%, #2a639a calc(100% - var(--hz)), #5ba0d0 100%); }
+  body:not(.app-active) #hero .sky-dusk { background: linear-gradient(180deg, #1B2A4A 0%, #3A2C55 34%, #8B3A62 calc(100% - var(--hz)), #d98a3c calc(100% - var(--hz) * .5), #C47030 100%); }
+}
+/* Weather over the rooftops. The washes used to start at full strength at the edge of their box, which drew
+   a line (cloudy) or a cut-off square (clear) across the sky, and they lightened the sky behind the counters.
+   They now stay in the part of the box the text never reaches (--wx-top), and are off where it reaches all of it. */
+#hero { --wx-top: 44%; }
+@media (min-width: 1024px) { #hero { --wx-top: 52%; } }
+:root[data-weather="cloudy"] #hero .hero-skyline-wrap::before,
+:root[data-weather="clear"] #hero .hero-skyline-wrap::before,
+:root[data-weather="fog"] #hero .hero-skyline-wrap::after { background: none; }
+@media (max-width: 599px), (min-width: 1024px) {
+  :root[data-weather="cloudy"] #hero .hero-skyline-wrap::before { background: linear-gradient(180deg, rgb(180 200 220 / 0) var(--wx-top), rgb(180 200 220 / .12) 78%, rgb(180 200 220 / 0) 100%); }
+  :root[data-weather="clear"]:not([data-time="night"]) #hero .hero-skyline-wrap::before { background: radial-gradient(46% 70% at 74% 100%, rgb(255 224 150 / .26) 0%, rgb(255 224 150 / .1) 42%, rgb(255 224 150 / 0) 72%); }
+  :root[data-weather="fog"] #hero .hero-skyline-wrap::after { background: linear-gradient(180deg, rgb(220 228 238 / 0) var(--wx-top), rgb(220 228 238 / .22) 70%, rgb(220 228 238 / .32) 86%, rgb(220 228 238 / .18) 100%); }
+}
+/* A phone hero taller than the window (short windows, long languages) scrolls until its last row is in view
+   before it pins, as on the laptop. Pinned at the top, its counters stayed under the bottom bar for good. */
+body:not(.app-active) #hero { inset-block-start: var(--hero-top, 0px); }
+/* Short phone windows (a 375 by 667 phone leaves about 548 once the browser's own bars are up): the text
+   starts under the top bar instead of centring in a hero taller than the window, with tighter spacing,
+   so the newcomers count clears the bottom bar without a scroll where the language allows. */
+@media (max-width: 767px) and (max-height: 620px) {
+  html #hero .hero-content { align-self: flex-start; padding-block-start: calc(var(--nav-h) + 12px); }
+  html #hero .hero-title { margin-block: 8px 12px; }
+  html #hero #hero-stats { margin-block-start: 12px; padding-block-start: 10px; }
+}
+/* Below the laptop layout the counter labels sit over the rooftops on wide, short windows: full chalk, not 82% */
+@media not all and (min-width: 1024px) { #hero #hero-stats .hero-stat span:last-child { color: #fff; } }
+/* Tablets and phones on their side have the bottom bar too: the hero ends clear of it, as on phones */
+@media (min-width: 768px) and (max-width: 1023px) { html #hero .hero-content { padding-block-end: calc(var(--tab-h) + 76px); } }
