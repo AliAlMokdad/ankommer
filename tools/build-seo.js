@@ -69,7 +69,8 @@ function renderSections(ch) {
   if (!Array.isArray(ch.sections)) return '';
   return ch.sections.map(sec => {
     const title = (sec.title?.en) || sec.title || '';
-    const body  = (sec.content?.en) || sec.content || '';
+    // A warning that starts with its own sign is marked so the page does not add a second one.
+    const body  = ((sec.content?.en) || sec.content || '').replace(/class="callout-warning"((?:\s[^>]*)?>(?:\s*<(?:strong|b|em|span)\b[^>]*>)*\s*)(?=\p{Extended_Pictographic})/gu, 'class="callout-warning callout-signed"$1');
     return `
       <section class="ch-section">
         <h2>${esc(title)}</h2>
@@ -265,6 +266,7 @@ ${jsonld}
   .ch-section-body :is(.callout-warning, .callout-info, .callout-success, .callout) { padding: var(--s-4) var(--s-5); border-inline-start: 3px solid var(--accent); border-start-end-radius: var(--r-1); border-end-end-radius: var(--r-1); background: color-mix(in srgb, var(--accent) 8%, transparent); color: var(--ink); }
   .ch-section-body .callout-warning { border-inline-start-color: var(--urgent); background: var(--urgent-wash); }
   .ch-section-body .callout-warning > .icon-leading { margin-inline-end: var(--s-1); color: var(--urgent); }
+  .ch-section-body .callout-signed > .icon-leading { display: none; }
   .ch-section-body .step-list { padding: 0; list-style: none; }
   .ch-section-body .step-list > li { position: relative; padding-inline-start: calc(28px + var(--s-3)); }
   .ch-section-body .step-list > li + li { margin-top: var(--s-3); }

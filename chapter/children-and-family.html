@@ -250,6 +250,7 @@ try {
   .ch-section-body :is(.callout-warning, .callout-info, .callout-success, .callout) { padding: var(--s-4) var(--s-5); border-inline-start: 3px solid var(--accent); border-start-end-radius: var(--r-1); border-end-end-radius: var(--r-1); background: color-mix(in srgb, var(--accent) 8%, transparent); color: var(--ink); }
   .ch-section-body .callout-warning { border-inline-start-color: var(--urgent); background: var(--urgent-wash); }
   .ch-section-body .callout-warning > .icon-leading { margin-inline-end: var(--s-1); color: var(--urgent); }
+  .ch-section-body .callout-signed > .icon-leading { display: none; }
   .ch-section-body .step-list { padding: 0; list-style: none; }
   .ch-section-body .step-list > li { position: relative; padding-inline-start: calc(28px + var(--s-3)); }
   .ch-section-body .step-list > li + li { margin-top: var(--s-3); }
@@ -462,7 +463,7 @@ try {
   <tr><td>15 – 17 years</td><td>DKK 1,099</td><td>DKK 13,188</td><td>Monthly</td></tr>
 </table>
 <p>Quarterly payments arrive on the 20th of January, April, July, October. Monthly payments (15–17 yrs) arrive on the 20th of each month.</p>
-<p class="callout-warning" style="background:rgba(232,160,32,0.08);border-left:4px solid var(--amber);padding:12px 14px;border-radius:8px;margin:14px 0;"><strong>⚠️ The 2-year rule that catches newcomers:</strong> Full børnecheck requires <strong>2 years of residence or employment in Denmark/EEA within the last 10 years</strong>. New arrivals receive a phased percentage:</p>
+<p class="callout-warning callout-signed" style="background:rgba(232,160,32,0.08);border-left:4px solid var(--amber);padding:12px 14px;border-radius:8px;margin:14px 0;"><strong>⚠️ The 2-year rule that catches newcomers:</strong> Full børnecheck requires <strong>2 years of residence or employment in Denmark/EEA within the last 10 years</strong>. New arrivals receive a phased percentage:</p>
 <table class="info-table">
   <tr><th>Time in DK/EEA</th><th>Payment %</th></tr>
   <tr><td>Less than 6 months</td><td>0%</td></tr>

@@ -874,9 +874,11 @@ const Atmosphere = {
   _heroVisible: true,
   _motionPaused: false,
   _starsReady: false,
+  _sun: null,
+  _skyTimer: 0,
 
   init: () => {
-    Atmosphere.setTimeOfDay();
+    Atmosphere.setSky();
     Atmosphere.setSeason();
     const hero = document.getElementById('hero');
     const syncMotion = () => {
@@ -895,7 +897,7 @@ const Atmosphere = {
       new MutationObserver(syncMotion).observe(document.body, { attributes: true, attributeFilter: ['class'] });
     }
     document.addEventListener('visibilitychange', syncMotion);
-    setInterval(Atmosphere.setTimeOfDay, 60 * 1000);
+    document.addEventListener('visibilitychange', () => { if (!document.hidden) Atmosphere.setSky(); });
     // Keep the weather picture static while the forecast loads.
     Atmosphere.applyEffect('cloudy');
     Atmosphere.fetchWeather();
@@ -917,6 +919,28 @@ const Atmosphere = {
     }
   },
 
+  // The sky follows the Copenhagen clock, with the measured sunrise and sunset once the forecast
+  // has them. One timer waits for the next change; there is no polling.
+  setSky: () => {
+    const root = document.documentElement;
+    clearTimeout(Atmosphere._skyTimer);
+    Atmosphere.setTimeOfDay();
+    let now;
+    try { now = window.ankSky(new Date(), Atmosphere._sun); } catch (e) { return; }
+    if (root.dataset.sky !== now.sky) root.dataset.sky = now.sky;
+    if ((now.sky === 'night' || now.sky === 'dusk') && !Atmosphere._starsReady) {
+      Atmosphere.generateStars();
+      Atmosphere._starsReady = true;
+    }
+    if (!root.classList.contains('sky-ready')) requestAnimationFrame(() => root.classList.add('sky-ready'));
+    const marks = [now.rise - .75, now.rise + .75, now.set - .75, now.set + .75, 24 + now.rise - .75].filter(mark => mark > now.hour);
+    const clock = new Date();
+    const local = clock.getHours() + clock.getMinutes() / 60 + clock.getSeconds() / 3600;
+    const hourMark = [6, 10, 17, 21, 30].find(mark => mark > local);
+    const wait = Math.min(Math.min(...marks) - now.hour, hourMark - local) * 36e5;
+    Atmosphere._skyTimer = setTimeout(Atmosphere.setSky, Math.max(1000, Math.ceil(wait) + 1000));
+  },
+
   setSeason: () => {
     const m = new Date().getMonth() + 1;
     let season = 'winter';
@@ -936,13 +960,20 @@ const Atmosphere = {
       const url = 'https://api.open-meteo.com/v1/forecast' +
         '?latitude=55.6761&longitude=12.5683' +
         '&current=weather_code,is_day,temperature_2m' +
-        '&timezone=Europe/Copenhagen';
+        '&daily=sunrise,sunset' +
+        '&timezone=Europe%2FCopenhagen';
       const r = await fetch(url, { cache: 'no-store', signal: controller.signal });
       if (!r.ok) throw new Error('http ' + r.status);
       const j = await r.json();
       const code  = j?.current?.weather_code;
       const isDay = j?.current?.is_day === 1;
       const cond  = Atmosphere.classifyWMO(code);
+      const sunrise = j?.daily?.sunrise?.[0], sunset = j?.daily?.sunset?.[0];
+      const hours = stamp => { const m = /T(\d\d):(\d\d)/.exec(stamp || ''); return m ? +m[1] + m[2] / 60 : NaN; };
+      if (Number.isFinite(hours(sunrise)) && Number.isFinite(hours(sunset))) {
+        Atmosphere._sun = { [sunrise.slice(0, 10)]: [hours(sunrise), hours(sunset)] };
+        Atmosphere.setSky();
+      }
       Atmosphere._condition = cond;
       document.documentElement.setAttribute('data-weather', cond);
       document.documentElement.setAttribute('data-daypart', isDay ? 'day' : 'night');
@@ -989,7 +1020,7 @@ const Atmosphere = {
 
   generateStars: () => {
     const container = document.getElementById('hero-stars');
-    if (!container) return;
+    if (!container || window.ANK_HOME) return;
     const count = 150;
     container.innerHTML = Array.from({ length: count }, () => {
       const x    = Math.random() * 100;
@@ -1870,6 +1901,8 @@ const renderChapter = (index) => {
   if (main) {
     document.getElementById('chapter-aside')?.replaceChildren();
     main.innerHTML = html;
+    // A warning that brings its own sign does not get a second one.
+    main.querySelectorAll('.callout-warning').forEach(c => { if (/^\s*\p{Extended_Pictographic}/u.test(c.textContent)) c.classList.add('callout-signed'); });
     _openDefaultSections();
     placeChecklist();
     main.scrollTop = 0;
@@ -1996,6 +2029,7 @@ const _loadFullChapters = () => {
 };
 
 const _finishOpenChapter = (index) => {
+  document.documentElement.classList.remove('will-enter', 'is-entering');
   Layer.reset();
   showAppLayout();
   renderChapter(index);
@@ -2524,7 +2558,11 @@ const initNavSurface = () => {
   sentinel.setAttribute('aria-hidden', 'true');
   hero.before(sentinel);
   let overHero = true;
-  const sync = () => nav.classList.toggle('over-hero', overHero && !document.body.classList.contains('app-active'));
+  const sync = () => {
+    const over = !window.ANK_HOME && overHero && !document.body.classList.contains('app-active');
+    nav.classList.toggle('over-hero', over);
+    document.documentElement.dataset.bar = over ? 'sky' : 'page';
+  };
   const observer = new IntersectionObserver(([entry]) => {
     overHero = entry.isIntersecting;
     sync();
@@ -2543,40 +2581,79 @@ const initNavSurface = () => {
   sync();
 };
 
-const initNavEdge = () => {
-  const nav = document.getElementById('main-nav');
-  if (!nav) return;
-  const fine = matchMedia('(pointer: fine)');
+/* A thin light along the top edge of the glass bars and the open sheet follows the pointer.
+   Only on a fine pointer, with motion and transparency allowed and effects on. */
+const initEdgeLight = () => {
+  const root = document.documentElement;
+  const fine = matchMedia('(hover: hover) and (pointer: fine)');
   const motion = matchMedia('(prefers-reduced-motion: reduce)');
   const transparency = matchMedia('(prefers-reduced-transparency: reduce)');
-  const supported = CSS.supports('backdrop-filter', 'blur(1px)') || CSS.supports('-webkit-backdrop-filter', 'blur(1px)');
-  let left = 0, width = 1, extent = 1, frame = 0, next = 50, last = 50;
-  const geometry = () => {
-    const bounds = nav.getBoundingClientRect();
-    left = bounds.left; width = bounds.width || 1;
-    extent = Math.max(1, document.documentElement.scrollHeight - innerHeight);
+  const glass = CSS.supports('backdrop-filter', 'blur(1px)') || CSS.supports('-webkit-backdrop-filter', 'blur(1px)');
+  const frames = {
+    nav: document.getElementById('main-nav'),
+    tabbar: document.getElementById('tabbar'),
+    bjorn: document.getElementById('bjorn-panel'),
+    search: document.querySelector('.search-modal'),
+    wizard: document.querySelector('.wizard-modal'),
+    tools: document.getElementById('tools-section')
   };
-  const disabled = () => !supported || motion.matches || transparency.matches;
-  const schedule = value => {
-    if (disabled()) return;
-    next = Math.round(Math.max(0, Math.min(100, value)) * 10) / 10;
-    if (frame || next === last) return;
-    frame = requestAnimationFrame(() => {
-      frame = 0;
-      if (disabled() || next === last) return;
-      last = next; nav.style.setProperty('--lx', next + '%');
+  const last = new Map();
+  let x = 0, frame = 0, on = false;
+  const paint = () => {
+    frame = 0;
+    const list = [frames.nav, frames.tabbar, frames[document.body.dataset.layer]].filter(Boolean);
+    const rects = list.map(el => el.getBoundingClientRect());
+    list.forEach((el, i) => {
+      const r = rects[i];
+      if (!r.width) return;
+      const px = Math.max(-.3 * r.width, Math.min(1.3 * r.width, x - r.left));
+      if (Math.abs(px - (last.get(el) ?? -1e4)) < .5) return;
+      last.set(el, px);
+      el.style.setProperty('--lx', (px / r.width * 100).toFixed(1) + '%');
     });
   };
-  // Reads are cached on resize; interaction frames only write the highlight.
-  geometry();
-  const resize = new ResizeObserver(geometry);
-  resize.observe(nav); resize.observe(document.body);
-  nav.addEventListener('pointermove', event => {
-    if (fine.matches) schedule((event.clientX - left) / width * 100);
-  }, { passive: true });
-  window.addEventListener('scroll', () => {
-    if (!fine.matches) schedule(14 + Math.max(0, Math.min(1, scrollY / extent)) * 72);
-  }, { passive: true });
+  const move = event => {
+    x = event.clientX;
+    if (!frame) frame = requestAnimationFrame(paint);
+  };
+  const sync = () => {
+    const want = glass && fine.matches && !motion.matches && !transparency.matches && root.dataset.effects !== 'off' && !document.hidden;
+    if (want === on) return;
+    on = want;
+    root.classList.toggle('edge-light', on);
+    if (on) addEventListener('pointermove', move, { passive: true });
+    else {
+      removeEventListener('pointermove', move);
+      cancelAnimationFrame(frame);
+      frame = 0;
+    }
+  };
+  [fine, motion, transparency].forEach(query => query.addEventListener?.('change', sync));
+  document.addEventListener('visibilitychange', sync);
+  sync();
+};
+
+/* One entrance for the hero sky on a first visit to the home page. It waits for the fonts
+   (at most 700 ms) and for the visitor's language, then two frames, and never moves text. */
+const initHeroEntrance = () => {
+  const root = document.documentElement;
+  if (!root.classList.contains('will-enter')) return;
+  const fonts = Promise.race([document.fonts?.ready, new Promise(resolve => setTimeout(resolve, 700))]);
+  const language = () => new Promise(resolve => {
+    if (!root.classList.contains('i18n-pending')) { resolve(); return; }
+    const watch = new MutationObserver(() => {
+      if (root.classList.contains('i18n-pending')) return;
+      watch.disconnect();
+      resolve();
+    });
+    watch.observe(root, { attributes: true, attributeFilter: ['class'] });
+  });
+  fonts.then(language).then(() => requestAnimationFrame(() => requestAnimationFrame(() => {
+    if (!root.classList.contains('will-enter')) return;
+    root.classList.add('is-entering');
+    root.classList.remove('will-enter');
+    setTimeout(() => root.classList.remove('is-entering'), 1500);
+  })));
 };
 
 const initVisualViewport = () => {
@@ -2894,9 +2971,9 @@ const initMobileSidebar = () => {
   const closeRail = () => {
     if (!rail) return;
     rail.classList.remove('open');
-    rail.removeAttribute('role');
+    rail.setAttribute('role', 'complementary');
     rail.removeAttribute('aria-modal');
-    rail.removeAttribute('aria-labelledby');
+    rail.setAttribute('aria-labelledby', 'rail-header');
     hamburger?.classList.remove('open');
     hamburger?.setAttribute('aria-expanded', 'false');
     Layer.closed('rail');
@@ -3732,7 +3809,6 @@ const RoadmapStrip = (() => {
     }
 
     strip.classList.remove('hidden');
-    strip.style.animation = 'roadmap-slide-in 0.4s cubic-bezier(0.34,1.56,0.64,1)';
   };
 
   const hide = () => {
@@ -4034,9 +4110,10 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // Core systems
   _try('NavSurface', () => initNavSurface());
-  _homeAfterPaint('NavEdge', () => initNavEdge());
+  _homeAfterPaint('EdgeLight', () => initEdgeLight());
   _try('ThemeManager', () => ThemeManager.init());
   _try('Atmosphere',   () => Atmosphere.init());
+  _try('HeroEntrance', () => initHeroEntrance());
   _try('VisualViewport', () => initVisualViewport());
   _try('i18n',         () => i18n.applyAll());
   // Localize document.title on first paint. applyAll() translates the visible

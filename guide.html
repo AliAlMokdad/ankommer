@@ -34,7 +34,21 @@
       });
     })();
   </script>
-  <style>html[data-guide="boot"] body:not(.app-active) > * { visibility: hidden !important; }</style>
+  <style>
+    html[data-guide="boot"] body:not(.app-active) > * { visibility: hidden !important; }
+    /* While the chapter loads: one line at the top, where the reading progress line then takes over.
+       It waits a quarter of a second, so a fast load never shows it. */
+    html[data-guide="boot"] body:not(.app-active)::after {
+      content: ""; position: fixed; inset: 0 0 auto; block-size: 3px; z-index: 2000;
+      background: var(--accent, #2E6DA4); transform: scaleX(0); transform-origin: 0 50%;
+      animation: guide-boot 4s cubic-bezier(.1, .7, .2, 1) .25s forwards;
+    }
+    html[dir="rtl"][data-guide="boot"] body:not(.app-active)::after { transform-origin: 100% 50%; }
+    @keyframes guide-boot { to { transform: scaleX(.9); } }
+    @media (prefers-reduced-motion: reduce) {
+      html[data-guide="boot"] body:not(.app-active)::after { animation: none !important; transform: scaleX(.3); }
+    }
+  </style>
   <script>
     // Pre-paint theme resolution. Without this, the hardcoded data-theme="dark"
     // above flashes for light-mode users until app.js runs. Read saved
@@ -53,9 +67,46 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 
-  <link rel="preload" href="css/main.css?v=91" as="style" fetchpriority="high" />
+  <link rel="preload" href="css/main.css?v=92" as="style" fetchpriority="high" />
   <link rel="preload" href="js/data.js?v=47" as="script" fetchpriority="high" />
-  <link rel="preload" href="js/app.js?v=90" as="script" fetchpriority="high" />
+  <link rel="preload" href="js/app.js?v=91" as="script" fetchpriority="high" />
+  <!-- The guide always opens on a chapter, so the chapter text starts loading now, behind the files above -->
+  <link rel="preload" href="js/data-chapters.js?v=36" as="script" fetchpriority="low" />
+
+  <script>
+    // Sky, top bar and the one hero entrance are decided before the first paint.
+    try {
+      var root = document.documentElement;
+      if (new URLSearchParams(location.search).get('effects') === 'off') root.setAttribute('data-effects', 'off');
+      var chapterLink = /^#chapter-\d+$/.test(location.hash);
+      root.setAttribute('data-bar', chapterLink ? 'page' : 'sky');
+      // The sky follows the Copenhagen clock. Dawn and dusk run 45 minutes either side of sunrise and sunset.
+      // days: optional measured times, {'YYYY-MM-DD': [sunrise, sunset]} in Copenhagen hours.
+      // Copenhagen is UTC+1, and UTC+2 from 01:00 UTC on the last Sunday of March to 01:00 UTC on the
+      // last Sunday of October. Plain arithmetic: a time zone lookup here would hold up the first paint.
+      window.ankSky = function (now, days) {
+        var y = now.getUTCFullYear();
+        var change = function (month) { var last = new Date(Date.UTC(y, month + 1, 0)); return Date.UTC(y, month, last.getUTCDate() - last.getUTCDay(), 1); };
+        var summer = now.getTime() >= change(2) && now.getTime() < change(9);
+        var c = new Date(now.getTime() + (summer ? 2 : 1) * 36e5);
+        var p = { year: c.getUTCFullYear(), month: c.getUTCMonth() + 1, day: c.getUTCDate(), hour: c.getUTCHours(), minute: c.getUTCMinutes() };
+        var hour = p.hour + p.minute / 60;
+        var date = p.year + '-' + String(p.month).padStart(2, '0') + '-' + String(p.day).padStart(2, '0');
+        var day = (Date.UTC(p.year, p.month - 1, p.day) - Date.UTC(p.year, 0, 0)) / 864e5;
+        var length = 12 + 5.25 * Math.cos(2 * Math.PI * (day - 172) / 365);
+        var noon = 11.9 + (summer ? 1 : 0);
+        var measured = days && days[date];
+        var rise = measured ? measured[0] : noon - length / 2, set = measured ? measured[1] : noon + length / 2;
+        var sky = hour >= rise - .75 && hour < rise + .75 ? 'dawn' : hour >= set - .75 && hour < set + .75 ? 'dusk' : hour >= rise && hour < set ? 'day' : 'night';
+        return { sky: sky, hour: hour, rise: rise, set: set, date: date };
+      };
+      root.setAttribute('data-sky', window.ankSky(new Date()).sky);
+      if (!chapterLink && root.getAttribute('data-effects') !== 'off' && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        root.classList.add('will-enter');
+        setTimeout(function () { root.classList.remove('will-enter'); }, 6000);
+      }
+    } catch (e) {}
+  </script>
 
   <script>
     try {
@@ -353,7 +404,7 @@
   </script>
 
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@400;600;700&family=DM+Mono:wght@400&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/main.css?v=91" />
+  <link rel="stylesheet" href="css/main.css?v=92" />
 </head>
 <body>
 <svg xmlns="http://www.w3.org/2000/svg" class="icon-sprite" aria-hidden="true" focusable="false" style="display:none">
@@ -800,12 +851,13 @@
 <div id="app-layout" class="app-layout hidden">
 
   <!-- Chapter rail / sidebar -->
-  <!-- Outer wrapper is <aside> (complementary landmark) because it holds
-       more than the chapter list: the rail header, the chapter <nav>,
+  <!-- The wrapper is a complementary landmark while it is a column or a closed
+       drawer, and a dialog while it is an open drawer (set by the script). It
+       holds more than the chapter list: the rail header, the chapter <nav>,
        and the XP widget. The inner <nav aria-label="Chapters"> is the
        single navigation landmark, which avoids nested-nav confusion for
        screen-reader users. -->
-  <aside class="chapter-rail" id="chapter-rail" aria-labelledby="rail-header">
+  <div class="chapter-rail" id="chapter-rail" role="complementary" aria-labelledby="rail-header">
     <div class="sheet-handle" aria-hidden="true"></div>
     <div class="rail-header" id="rail-header" data-i18n="rail_header">Your Journey</div>
     <nav class="rail-nav" id="rail-nav" aria-label="Chapters">
@@ -829,7 +881,7 @@
       <div class="xp-rank" id="xp-rank">Nybegynder</div>
       <div class="xp-motivate" id="xp-motivate" style="display:none"></div>
     </div>
-  </aside>
+  </div>
 
   <!-- Main content -->
   <div class="main-content" id="main-content" tabindex="-1">
@@ -1409,10 +1461,10 @@
      some browsers (Firefox especially) that didn't reliably coalesce the
      prefetched response with the script-src request. -->
 
-<script defer src="js/bjorn.js?v=61"></script>
+<script defer src="js/bjorn.js?v=62"></script>
 <script defer src="js/calculators.js?v=41"></script>
 <script defer src="js/apis.js?v=37"></script>
-<script defer src="js/app.js?v=90"></script>
+<script defer src="js/app.js?v=91"></script>
 <!-- Shared backdrop for mobile modals (lang dropdown, Bjørn panel) -->
 <div id="mobile-overlay" class="mobile-overlay" aria-hidden="true"></div>
 </body>

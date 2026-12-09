@@ -250,6 +250,7 @@ try {
   .ch-section-body :is(.callout-warning, .callout-info, .callout-success, .callout) { padding: var(--s-4) var(--s-5); border-inline-start: 3px solid var(--accent); border-start-end-radius: var(--r-1); border-end-end-radius: var(--r-1); background: color-mix(in srgb, var(--accent) 8%, transparent); color: var(--ink); }
   .ch-section-body .callout-warning { border-inline-start-color: var(--urgent); background: var(--urgent-wash); }
   .ch-section-body .callout-warning > .icon-leading { margin-inline-end: var(--s-1); color: var(--urgent); }
+  .ch-section-body .callout-signed > .icon-leading { display: none; }
   .ch-section-body .step-list { padding: 0; list-style: none; }
   .ch-section-body .step-list > li { position: relative; padding-inline-start: calc(28px + var(--s-3)); }
   .ch-section-body .step-list > li + li { margin-top: var(--s-3); }
@@ -419,7 +420,7 @@ try {
       <section class="ch-section">
         <h2>Step 1: Register Your Address (Folkeregister)</h2>
         <div class="ch-section-body"><p>This is <strong>the very first thing</strong>. Everything else — your CPR number, your MitID, your doctor, your bank account, your tax card — all of it depends on having a registered address.</p>
-<p class="callout-warning">⏰ <strong>Legal deadline: within 5 days of moving</strong> (CPR Act §12). Late registration is a fineable offence. Book your Borgerservice appointment as soon as you have keys.</p>
+<p class="callout-warning callout-signed">⏰ <strong>Legal deadline: within 5 days of moving</strong> (CPR Act §12). Late registration is a fineable offence. Book your Borgerservice appointment as soon as you have keys.</p>
 <p><strong>How to do it:</strong></p>
 <ol class="step-list">
   <li><span class="step-num">1</span> Go to <a href="https://www.borger.dk" target="_blank" rel="noopener">borger.dk</a> and search "Flytning til Danmark" OR visit your local Borgerservice (Citizens Service) office in person.</li>

@@ -4,6 +4,9 @@
 ═══════════════════════════════════════════════════════ */
 
 /* ── 1. DESIGN TOKENS ──────────────────────────────── */
+/* The top bar's solidity, faded as one number (release 6) */
+@property --solid { syntax: '<number>'; inherits: true; initial-value: 1; }
+
 :root {
   /* brand */
   --flag-red: #C60C30;
@@ -647,13 +650,13 @@ body.app-active .footer-top {
   transition: background var(--d-2) var(--ease-out);
 }
 /* Day sky */
-[data-time="morning"] .hero-sky {
+[data-sky="dawn"] .hero-sky {
   background: linear-gradient(180deg, #1a3a6e 0%, #2E6DA4 40%, #e8a550 80%, #c47030 100%);
 }
-[data-time="day"] .hero-sky {
+[data-sky="day"] .hero-sky {
   background: linear-gradient(180deg, #1a4a7a 0%, #2E6DA4 50%, #5ba0d0 100%);
 }
-[data-time="evening"] .hero-sky {
+[data-sky="dusk"] .hero-sky {
   background: linear-gradient(180deg, #1B2A4A 0%, #8B3A62 40%, #E8A020 75%, #C47030 100%);
 }
 
@@ -663,18 +666,18 @@ body.app-active .footer-top {
   transition: opacity var(--d-2) var(--ease-out);
   pointer-events: none;
 }
-[data-time="night"] .hero-stars,
-[data-time="evening"] .hero-stars { opacity: 1; }
+[data-sky="night"] .hero-stars,
+[data-sky="dusk"] .hero-stars { opacity: 1; }
 /* Pause the 150 star-twinkle animations when stars are invisible — they
    were running 24/7 even during the day, costing CPU and battery for
    nothing. Same for the 11 window-flicker animations on the skyline,
    which are only visible at night. */
 .hero-stars > div { animation-play-state: paused; }
-[data-time="night"] .hero-stars > div,
-[data-time="evening"] .hero-stars > div { animation-play-state: running; }
+[data-sky="night"] .hero-stars > div,
+[data-sky="dusk"] .hero-stars > div { animation-play-state: running; }
 .sky-window { animation-play-state: paused; }
-[data-time="night"] .sky-window,
-[data-time="evening"] .sky-window { animation-play-state: running; }
+[data-sky="night"] .sky-window,
+[data-sky="dusk"] .sky-window { animation-play-state: running; }
 
 .hero-aurora {
   position: absolute; top: 0; left: 0; right: 0;
@@ -685,7 +688,7 @@ body.app-active .footer-top {
   animation: none;
   transition: opacity var(--d-2) var(--ease-out);
 }
-[data-time="night"][data-season="winter"] .hero-aurora { opacity: 1; }
+[data-sky="night"][data-season="winter"] .hero-aurora { opacity: 1; }
 
 
 /* Skyline */
@@ -740,30 +743,21 @@ body.app-active .footer-top {
   font-family: var(--font-quote);
   font-style: italic;
   margin-bottom: var(--s-2);
-  opacity: 0; transform: translateY(20px);
-  animation: fade-up 0.8s ease forwards;
 }
-.hero-tagline-2 { animation-delay: 0.6s; }
 .hero-title {
   color: white;
   margin: var(--s-4) 0;
   text-shadow: 0 2px 30px rgba(0,0,0,0.5);
-  opacity: 0; transform: translateY(20px);
-  animation: fade-up 0.8s 1.1s ease forwards;
 }
 .hero-sub {
   color: rgba(255,255,255,0.6);
   font-size: var(--fs-3);
   max-width: 600px; margin: var(--s-4) auto 0;
-  opacity: 0; transform: translateY(20px);
-  animation: fade-up 0.8s 1.5s ease forwards;
 }
 
 .hero-ctas {
   display: flex; gap: var(--s-4); justify-content: center; flex-wrap: wrap;
   margin-bottom: var(--s-7);
-  opacity: 0; transform: translateY(20px);
-  animation: fade-up 0.8s 1.9s ease forwards;
 }
 
 /* Stats bar */
@@ -775,8 +769,6 @@ body.app-active .footer-top {
   border: 1px solid rgba(255,255,255,0.1);
   border-radius: var(--r-xl);
   padding: var(--s-4) var(--s-6);
-  opacity: 0; transform: translateY(20px);
-  animation: fade-up 0.8s 2.3s ease forwards;
 }
 .hero-stat {
   display: flex; flex-direction: column; align-items: center;
@@ -798,16 +790,11 @@ body.app-active .footer-top {
   flex-shrink: 0;
 }
 
-@keyframes fade-up {
-  to { opacity: 1; transform: translateY(0); }
-}
-
 /* Scroll indicator */
 .scroll-indicator {
   position: absolute; bottom: 30px; left: 50%; transform: translateX(-50%);
   display: flex; flex-direction: column; align-items: center; gap: var(--s-2);
   color: rgba(255,255,255,0.72); font-size: var(--fs-2); text-shadow: 0 1px 2px rgba(0,0,0,0.4);
-  animation: fade-up 1s 3s ease forwards; opacity: 0;
   z-index: 10;
 }
 .scroll-mouse {
@@ -831,7 +818,6 @@ body.app-active .footer-top {
 
   display: flex; align-items: center; justify-content: center;
   padding: var(--s-4);
-  animation: fade-in 0.3s ease;
 }
 .wizard-overlay.hidden { display: none; }
 
@@ -856,11 +842,6 @@ body.app-active .footer-top {
   overflow: hidden;
   display: flex;
   flex-direction: column;
-  animation: wiz-modal-in 0.42s cubic-bezier(0.34,1.56,0.64,1);
-}
-@keyframes wiz-modal-in {
-  from { opacity: 0; transform: scale(0.90) translateY(24px); }
-  to   { opacity: 1; transform: scale(1) translateY(0); }
 }
 
 .wizard-close {
@@ -930,10 +911,6 @@ body.app-active .footer-top {
   scrollbar-color: var(--border) transparent;
 }
 
-.wizard-q { animation: wiz-slide-in 0.32s cubic-bezier(0.4,0,0.2,1); }
-.wizard-q.wiz-back-dir { animation: wiz-slide-in-back 0.32s cubic-bezier(0.4,0,0.2,1); }
-@keyframes wiz-slide-in      { from { opacity:0; transform:translateX(30px); } to { opacity:1; transform:translateX(0); } }
-@keyframes wiz-slide-in-back { from { opacity:0; transform:translateX(-30px); } to { opacity:1; transform:translateX(0); } }
 
 .wizard-q-icon {
   font-size: var(--fs-6); text-align: center;
@@ -1292,7 +1269,6 @@ body.app-active .footer-top {
   max-width: 860px;
   margin: 0 auto;
   padding: var(--s-7) var(--s-6) var(--s-8);
-  animation: fade-up 0.4s ease;
 }
 
 .chapter-header {
@@ -1565,7 +1541,6 @@ body.app-active .footer-top {
 
 .tool-result {
   margin-top: var(--s-1);
-  animation: fade-up 0.4s ease;
 }
 .tool-result.hidden { display: none; }
 
@@ -1962,19 +1937,9 @@ body.app-active .footer-top {
   display: flex; flex-direction: column;
   overflow: hidden;
   transform-origin: bottom right;
-  animation: panel-open 0.3s cubic-bezier(0.34,1.56,0.64,1);
-}
-@keyframes panel-open {
-  from { transform: scale(0.8); opacity: 0; }
-  to   { transform: scale(1); opacity: 1; }
-}
-@keyframes panel-close {
-  from { transform: scale(1); opacity: 1; }
-  to   { transform: scale(0.85) translateY(8px); opacity: 0; }
 }
 /* Closing state: animate out before display:none */
 .bjorn-widget.closing .bjorn-panel {
-  animation: panel-close 0.2s ease forwards;
   pointer-events: none;
 }
 .bjorn-widget.closed .bjorn-panel { display: none; }
@@ -1983,11 +1948,8 @@ body.app-active .footer-top {
    rule the close animation's `forwards` fill could leave the panel at a
    residual scale that visually shrinks all child controls (audit measured
    children at 35×35 instead of 44×44 because of a stuck transform). The
-   overriding rule has higher specificity (3 classes) and wins.
-   `:not(.fs-animating)` lifts this pin for the ~0.3s of a full-screen toggle
-   so the panel-open zoom (a transform animation) is visible — otherwise this
-   !important rule beats the keyframe in the cascade and the expand snaps. */
-.bjorn-widget:not(.closed):not(.closing):not(.fs-animating) .bjorn-panel {
+   overriding rule has higher specificity (3 classes) and wins. */
+.bjorn-widget:not(.closed):not(.closing) .bjorn-panel {
   transform: scale(1) !important;
 }
 
@@ -2158,7 +2120,6 @@ body:has(.bjorn-widget.fullscreen) .pwa-install-banner { display: none; }
 
 .msg {
   display: flex; align-items: flex-end; gap: var(--s-2);
-  animation: fade-up 0.25s ease;
 }
 .msg.user { flex-direction: row-reverse; }
 .msg-bubble {
@@ -2719,7 +2680,6 @@ body:has(.bjorn-widget.fullscreen) .pwa-install-banner { display: none; }
   border-radius: var(--r-2);
   box-shadow: var(--shadow-1);
   overflow: hidden;
-  animation: wiz-modal-in 0.3s cubic-bezier(0.34,1.56,0.64,1);
 }
 .search-input-wrap {
   display: flex; align-items: center; gap: var(--s-3);
@@ -2808,10 +2768,6 @@ body:has(.bjorn-widget.fullscreen) .pwa-install-banner { display: none; }
 /* ═══════════════════════════════════════════════════════════
    MY ROADMAP STRIP
 ═══════════════════════════════════════════════════════════ */
-@keyframes roadmap-slide-in {
-  from { opacity: 0; transform: translateY(-20px); }
-  to   { opacity: 1; transform: translateY(0); }
-}
 .my-roadmap-strip {
   background: linear-gradient(135deg, var(--nordic-blue) 0%, #1a3a5c 100%);
   border-bottom: 1px solid rgba(255,255,255,0.08);
@@ -4794,7 +4750,6 @@ h3 { letter-spacing: -0.012em; }
   border-radius: var(--r-2);
   box-shadow: var(--shadow-1);
   padding: var(--s-5) var(--s-5) var(--s-4);
-  animation: wiz-modal-in 0.3s cubic-bezier(0.34,1.56,0.64,1);
 }
 .reset-dialog-title {
   margin: 0 0 var(--s-2);
@@ -4909,8 +4864,8 @@ h3 { letter-spacing: -0.012em; }
 .weather-metric-val { white-space: nowrap; }
 /* Inline star animation shorthands otherwise override the early pause rule. */
 .hero-stars > div { animation-play-state: paused !important; }
-[data-time="night"] .hero-stars > div,
-[data-time="evening"] .hero-stars > div { animation-play-state: running !important; }
+[data-sky="night"] .hero-stars > div,
+[data-sky="dusk"] .hero-stars > div { animation-play-state: running !important; }
 #hero.hero-motion-paused *, #hero.hero-motion-paused::before,
 #hero.hero-motion-paused *::before, #hero.hero-motion-paused *::after {
   animation-play-state: paused !important;
@@ -5628,16 +5583,16 @@ html body main > section#tools-section.is-open { position: fixed; z-index: var(-
 #hero-line1, #hero-line2 { display: inline; margin-inline-end: .35em; }
 #hero .hero-sky { background: transparent; }
 #hero .sky-layer { position: absolute; inset: 0; opacity: 0; }
-#hero .sky-dawn { background: linear-gradient(180deg, #edb887 0%, #d57f76 45%, #35556a 100%); }
-#hero .sky-day { background: linear-gradient(180deg, #94c3d1 0%, #c4d2c8 48%, #6f9bad 100%); }
-#hero .sky-dusk { background: linear-gradient(180deg, #463a5e 0%, #b2606d 42%, #354e67 100%); }
-#hero .sky-night { background: linear-gradient(180deg, #091323 0%, #152c45 55%, #214660 100%); }
-:root[data-time="morning"] #hero .sky-dawn,
-:root[data-time="day"] #hero .sky-day,
-:root[data-time="evening"] #hero .sky-dusk,
-:root[data-time="night"] #hero .sky-night { opacity: 1; }
+#hero .sky-dawn { background: linear-gradient(180deg, #1a3a6e 0%, #2E6DA4 62%, #e8a550 92%, #c47030 100%); }
+#hero .sky-day { background: linear-gradient(180deg, #1a4a7a 0%, #2E6DA4 62%, #5ba0d0 100%); }
+#hero .sky-dusk { background: linear-gradient(180deg, #1B2A4A 0%, #3A2C55 34%, #8B3A62 60%, #E8A020 90%, #C47030 100%); }
+#hero .sky-night { background: linear-gradient(180deg, #0a1628 0%, #1B3A5C 55%, #2a4a6e 82%, #1f3854 100%); }
+:root[data-sky="dawn"] #hero .sky-dawn,
+:root[data-sky="day"] #hero .sky-day,
+:root[data-sky="dusk"] #hero .sky-dusk,
+:root[data-sky="night"] #hero .sky-night { opacity: 1; }
 #hero .sky-moon { position: absolute; inset-block-start: 19%; inset-inline-end: 14%; inline-size: 48px; aspect-ratio: 1; border-radius: 50%; background: #f5e9c9; box-shadow: 0 0 36px rgb(245 233 201 / .25); opacity: 0; }
-:root[data-time="evening"] #hero .sky-moon, :root[data-time="night"] #hero .sky-moon { opacity: .8; }
+:root[data-sky="dusk"] #hero .sky-moon, :root[data-sky="night"] #hero .sky-moon { opacity: .8; }
 #hero .hero-skyline-wrap { direction: ltr; inline-size: 145vw; inset-inline-start: 50%; transform: translateX(-50%); inset-block-end: 18px; block-size: 200px; }
 #hero .hero-skyline { inline-size: 100%; block-size: 100%; }
 #hero .hero-water { position: absolute; inset-inline: 0; inset-block-end: 0; z-index: 0; block-size: 28px; background: linear-gradient(180deg, #315c70, #183d53); opacity: .88; }
@@ -5770,7 +5725,7 @@ body.app-active #main-content :is(.ask-bjorn-btn, .rating-btn, .print-chapter-bt
     position: absolute; inset: 0; content: "";
     background: linear-gradient(180deg, rgb(30 60 100 / .80), #0D1A2C 90%);
   }
-  :root[data-time="evening"] #hero .hero-water::before { background: linear-gradient(180deg, #2A2848, #121A30 90%); }
+  :root[data-sky="dusk"] #hero .hero-water::before { background: linear-gradient(180deg, #2A2848, #121A30 90%); }
   @supports (-webkit-box-reflect: below 0) {
     #hero .hero-skyline-wrap {
       -webkit-box-reflect: below calc(-80vw / 14) linear-gradient(transparent 42%, rgb(0 0 0 / .26));
@@ -5778,12 +5733,12 @@ body.app-active #main-content :is(.ask-bjorn-btn, .rating-btn, .print-chapter-bt
     }
   }
   #hero #hero-stars { inset-block-start: var(--nav-h); inset-inline-start: 56%; inset-inline-end: 0; z-index: 0; opacity: 0; pointer-events: none; }
-  :root[data-time="night"] #hero #hero-stars { opacity: .7; }
+  :root[data-sky="night"] #hero #hero-stars { opacity: .7; }
   [dir="rtl"] #hero #hero-stars { inset-inline-start: 0; inset-inline-end: 56%; }
   #hero .hero-aurora { inset-inline-start: 56%; inset-inline-end: 0; opacity: 0; background: radial-gradient(50% 45% at 72% 38%, rgb(220 232 255 / .14), transparent 70%); }
-  :root[data-time="night"] #hero .hero-aurora { opacity: 1; }
+  :root[data-sky="night"] #hero .hero-aurora { opacity: 1; }
   [dir="rtl"] #hero .hero-aurora { transform: scaleX(-1); }
-  :root[data-time="night"] #hero .sky-moon { opacity: .92; }
+  :root[data-sky="night"] #hero .sky-moon { opacity: .92; }
 
   #hero #daily-section {
     position: relative; grid-row: 2; align-self: end; z-index: 3;
@@ -6278,3 +6233,180 @@ body:not(.app-active) #hero { inset-block-start: var(--hero-top, 0px); }
 @media not all and (min-width: 1024px) { #hero #hero-stats .hero-stat span:last-child { color: #fff; } }
 /* Tablets and phones on their side have the bottom bar too: the hero ends clear of it, as on phones */
 @media (min-width: 768px) and (max-width: 1023px) { html #hero .hero-content { padding-block-end: calc(var(--tab-h) + 76px); } }
+/* Release 6: glass and motion finish */
+:root { --ease-in: cubic-bezier(.55, 0, 1, .45); }
+
+/* The top bar: one number, --solid, fades it from clear over the sky to the page surface */
+#main-nav#main-nav { --solid: 1; --glass-rgb: inherit; --glass-edge: inherit; transition: --solid var(--d-2) var(--ease-out); }
+#main-nav#main-nav.over-hero { --solid: 0; }
+:root[data-bar="page"] #main-nav#main-nav.over-hero { --solid: 1; }
+@supports (color: color-mix(in srgb, red calc(50% * 1), blue)) {
+  #main-nav#main-nav {
+    color: color-mix(in srgb, var(--ink) calc(var(--solid) * 100%), #fff);
+    background-color: color-mix(in srgb, var(--surface) calc(var(--solid) * 100%), transparent);
+    box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--glass-edge) calc(var(--solid) * 100%), transparent), 0 1px 2px rgb(15 27 45 / calc(.10 * var(--solid))), 0 12px 32px -16px rgb(15 27 45 / calc(.38 * var(--solid)));
+  }
+  #main-nav#main-nav:not(.over-hero) { border-block-end-color: color-mix(in srgb, var(--line) calc(var(--solid) * 100%), transparent); }
+  #main-nav#main-nav .logo-a { color: color-mix(in srgb, var(--wm-a) calc(var(--solid) * 100%), var(--chalk)); }
+  #main-nav#main-nav .lang-selector { color: inherit; border-color: color-mix(in srgb, currentColor calc(30% + 70% * var(--solid)), transparent); }
+}
+
+/* Glass: only the surfaces that float over content. Solid is the default; blur is the enhancement. */
+@supports ((-webkit-backdrop-filter: blur(1px)) or (backdrop-filter: blur(1px))) and (background-color: rgb(0 0 0 / calc(.5 * 1))) {
+  #main-nav#main-nav { background-color: rgb(var(--glass-rgb) / calc(var(--glass-a-1) * var(--solid))); }
+  #main-nav#main-nav:not(.over-hero) { -webkit-backdrop-filter: blur(var(--glass-blur)) saturate(var(--glass-sat)); backdrop-filter: blur(var(--glass-blur)) saturate(var(--glass-sat)); }
+  #main-nav#main-nav.over-hero { -webkit-backdrop-filter: none; backdrop-filter: none; }
+  #tabbar,
+  #bjorn-widget #bjorn-panel,
+  .search-overlay .search-modal,
+  .wizard-overlay .wizard-modal {
+    background-color: rgb(var(--glass-rgb) / var(--glass-a-2));
+    -webkit-backdrop-filter: blur(var(--glass-blur)) saturate(var(--glass-sat));
+    backdrop-filter: blur(var(--glass-blur)) saturate(var(--glass-sat));
+  }
+  @media not all and (min-width: 1024px) {
+    #tools-section.is-open {
+      background-color: rgb(var(--glass-rgb) / var(--glass-a-2));
+      -webkit-backdrop-filter: blur(var(--glass-blur)) saturate(var(--glass-sat));
+      backdrop-filter: blur(var(--glass-blur)) saturate(var(--glass-sat));
+    }
+    #tools-section.is-open .tools-grid { background-color: var(--surface); }
+  }
+  /* The frame is glass; what is read inside it stays solid */
+  #bjorn-widget #bjorn-panel :is(.bjorn-panel-header, .bjorn-input-area) { background-color: transparent; }
+  #bjorn-widget #bjorn-messages, #search-results, #wizard-questions, #wizard-result { background-color: var(--surface); }
+  /* the red step label falls under 4.5:1 on glass over dark content; ink, as in the design reference */
+  .wizard-overlay .wizard-modal .wiz-step-label { color: var(--ink); }
+  /* Under an open sheet the bars sit below the scrim; only the sheet blurs */
+  body[data-layer] #main-nav#main-nav, body[data-layer] #tabbar { -webkit-backdrop-filter: none; backdrop-filter: none; }
+}
+@media (prefers-reduced-transparency: reduce) {
+  #main-nav#main-nav, #main-nav#main-nav:not(.over-hero), #main-nav#main-nav.over-hero,
+  #tabbar, #bjorn-widget #bjorn-panel, .search-overlay .search-modal, .wizard-overlay .wizard-modal, #tools-section.is-open {
+    -webkit-backdrop-filter: none; backdrop-filter: none;
+  }
+  #tabbar, #bjorn-widget #bjorn-panel, .search-overlay .search-modal, .wizard-overlay .wizard-modal { background-color: var(--surface); }
+  @media not all and (min-width: 1024px) { #tools-section.is-open { background-color: var(--surface); } }
+  #main-nav#main-nav { background-color: var(--surface); }
+  #main-nav#main-nav.over-hero { background-color: #10243a; }
+  @supports (color: color-mix(in srgb, red calc(50% * 1), blue)) {
+    #main-nav#main-nav, #main-nav#main-nav.over-hero { background-color: color-mix(in srgb, var(--surface) calc(var(--solid) * 100%), #10243a); }
+  }
+}
+:root[data-effects="off"] :is(#main-nav#main-nav, #tabbar, #bjorn-widget #bjorn-panel, .search-overlay .search-modal, .wizard-overlay .wizard-modal, #tools-section.is-open) { -webkit-backdrop-filter: none; backdrop-filter: none; }
+:root[data-effects="off"] :is(#tabbar, #bjorn-widget #bjorn-panel, .search-overlay .search-modal, .wizard-overlay .wizard-modal) { background-color: var(--surface); }
+@media not all and (min-width: 1024px) { :root[data-effects="off"] #tools-section.is-open { background-color: var(--surface); } }
+@supports (color: color-mix(in srgb, red calc(50% * 1), blue)) {
+  :root[data-effects="off"] #main-nav#main-nav { background-color: color-mix(in srgb, var(--surface) calc(var(--solid) * 100%), transparent); }
+}
+
+/* Edge light: a 1px line along the top edge that follows the pointer (installed by the script) */
+html.edge-light :is(#main-nav:not(.over-hero), #tabbar, #bjorn-panel)::before,
+html.edge-light .search-modal::before,
+html.edge-light .wizard-modal::before {
+  content: ""; display: block; z-index: 3; block-size: 1px; margin: 0; pointer-events: none;
+  background: linear-gradient(90deg, transparent calc(var(--lx, 50%) - 18%), var(--glass-hi) var(--lx, 50%), transparent calc(var(--lx, 50%) + 18%));
+  -webkit-mask-image: none; mask-image: none;
+}
+html.edge-light :is(#main-nav:not(.over-hero), #tabbar, #bjorn-panel)::before { position: absolute; inset-block-start: 0; inset-inline: 0; inline-size: auto; }
+/* These two scroll, so their line holds to the top of the scrolling box */
+html.edge-light :is(.search-modal, .wizard-modal)::before { position: sticky; inset-block-start: 0; margin-block-end: -1px; }
+@media not all and (min-width: 1024px) {
+  html.edge-light #tools-section.is-open::before {
+    content: ""; display: block; position: absolute; z-index: 3; inset-block-start: 0; inset-inline: 0; inline-size: auto; block-size: 1px; transform: none; pointer-events: none;
+    background: linear-gradient(90deg, transparent calc(var(--lx, 50%) - 18%), var(--glass-hi) var(--lx, 50%), transparent calc(var(--lx, 50%) + 18%));
+  }
+}
+
+/* One hero entrance on a first visit: the sky, the skyline and the water. The text never moves. */
+@media (prefers-reduced-motion: no-preference) {
+  html.will-enter body:not(.app-active) #hero :is(.hero-sky, #hero-stars, #hero-aurora) { opacity: 0; }
+  html.will-enter body:not(.app-active) #hero .hero-sky { scale: 1.04; }
+  html.will-enter body:not(.app-active) #hero :is(.hero-skyline-wrap, .hero-water) { opacity: 0; translate: 0 14px; }
+  html.is-entering body:not(.app-active) #hero :is(.hero-sky, #hero-stars, #hero-aurora) { transition: opacity var(--d-4) var(--ease-out), scale calc(var(--d-4) + var(--d-2)) var(--ease-out); }
+  html.is-entering body:not(.app-active) #hero :is(.hero-skyline-wrap, .hero-water) { transition: opacity var(--d-3) var(--ease-out) var(--d-1), translate var(--d-4) var(--ease-out) var(--d-1); }
+}
+
+/* The sky cross-fades when the Copenhagen clock moves it on, never on the first paint */
+html.sky-ready #hero :is(.sky-layer, .sky-moon, #hero-stars, #hero-aurora) { transition: opacity var(--d-sky) var(--ease-out); }
+/* On phone the counters sit low in the window: the warm horizon starts behind the skyline, under them */
+@media not all and (min-width: 1024px) {
+  #hero .sky-dawn { background: linear-gradient(180deg, #1a3a6e 0%, #2E6DA4 calc(100% - 100px), #e8a550 calc(100% - 30px), #c47030 100%); }
+  #hero .sky-day { background: linear-gradient(180deg, #1a4a7a 0%, #2E6DA4 calc(100% - 100px), #5ba0d0 100%); }
+  #hero .sky-dusk { background: linear-gradient(180deg, #1B2A4A 0%, #3A2C55 34%, #8B3A62 calc(100% - 100px), #E8A020 calc(100% - 30px), #C47030 100%); }
+}
+#hero #hero-stats .hero-stat span:last-child { color: var(--chalk); }
+
+/* Sheets rise on a spring. Bjørn leaves the same way; search, tools and the wizard close at once. */
+@media not all and (min-width: 1024px) {
+  #tools-section.is-open, .search-overlay .search-modal, .wizard-overlay .wizard-modal, #bjorn-widget #bjorn-panel { transition: translate var(--d-3) var(--ease-spring); }
+  @starting-style {
+    #tools-section.is-open, .search-overlay .search-modal, .wizard-overlay .wizard-modal, #bjorn-widget #bjorn-panel { translate: 0 104%; }
+  }
+  #bjorn-widget.closing #bjorn-panel { translate: 0 104%; transition: translate var(--d-1) var(--ease-in); }
+}
+@media (min-width: 1024px) {
+  .search-overlay .search-modal, #bjorn-widget #bjorn-panel { transition: translate var(--d-3) var(--ease-spring); }
+  @starting-style {
+    .search-overlay .search-modal { translate: calc(100% + 40px + var(--search-end, 16px)) 0; }
+    #bjorn-widget #bjorn-panel { translate: calc(100% + 40px) 0; }
+    [dir="rtl"] .search-overlay .search-modal { translate: calc(-100% - 40px - var(--search-end, 16px)) 0; }
+    [dir="rtl"] #bjorn-widget #bjorn-panel { translate: calc(-100% - 40px) 0; }
+  }
+  #bjorn-widget.closing #bjorn-panel { translate: calc(100% + 40px) 0; transition: translate var(--d-1) var(--ease-in); }
+  [dir="rtl"] #bjorn-widget.closing #bjorn-panel { translate: calc(-100% - 40px) 0; }
+  .wizard-overlay .wizard-modal { transition: translate var(--d-3) var(--ease-spring), opacity var(--d-2) var(--ease-out); }
+  @starting-style {
+    .wizard-overlay .wizard-modal { translate: 0 40px; opacity: 0; }
+  }
+}
+
+/* Press: the bottom bar, the tool list and the main button give a little under the finger */
+.tabbar .tab, .dock-tab { transition: scale var(--d-1) var(--ease-out); }
+#hero #begin-btn { transition: background var(--t-fast), transform var(--t-fast), box-shadow var(--t-fast), scale var(--d-1) var(--ease-out); }
+.tabbar .tab:active, .dock-tab:active { scale: .97; }
+#hero #begin-btn:active { transform: none; scale: .97; }
+
+/* Reduced motion: whatever shows by visibility and takes focus appears at once */
+@media (prefers-reduced-motion: reduce) {
+  .search-overlay, .search-overlay.hidden, .chapter-rail, .chapter-rail.open { transition-property: none !important; }
+}
+
+/* Finish: the small "Smart tools" label repeats the heading under it */
+#tools-section .section-header > .section-eyebrow { display: none; }
+/* The chapter list label reads in sentence case, at reading size */
+#chapters-preview-section .section-header > .section-eyebrow { font-size: var(--fs-2); font-weight: 600; letter-spacing: normal; text-transform: lowercase; color: var(--ink-2); }
+#chapters-preview-section .section-header > .section-eyebrow::first-letter { text-transform: uppercase; }
+/* German nouns keep their capitals, so the label keeps the case it is written in */
+:lang(de) #chapters-preview-section .section-header > .section-eyebrow { text-transform: none; }
+
+/* A warning that starts with its own sign does not get the automatic one too */
+.callout-warning.callout-signed > .icon-leading { display: none; }
+
+/* Laptop timeline: the phase is one dark column beside its tasks */
+@media (min-width: 1024px) {
+  .tl-panel { row-gap: 0; padding-block-start: 0; align-items: stretch; }
+  .tl-panel > .tl-phase-header { padding: var(--s-5) var(--s-5) var(--s-3); }
+  .tl-panel > .tl-phase-desc { align-self: stretch; padding: 0 var(--s-5) var(--s-5); background: var(--night); color: #C9D4E1; }
+  .tl-panel > .tasks { align-self: start; padding-block: var(--s-3); padding-inline: 0 var(--s-3); }
+}
+/* Two columns of tasks fill top to bottom, so an odd last task ends the second column */
+@media (min-width: 1280px) {
+  @supports selector(:has(*)) {
+    .tl-panel .tasks { --tl-rows: 1; grid-auto-flow: column; grid-template-rows: repeat(var(--tl-rows), auto); }
+    .tl-panel .tasks:has(> .task:nth-child(3)) { --tl-rows: 2; }
+    .tl-panel .tasks:has(> .task:nth-child(5)) { --tl-rows: 3; }
+    .tl-panel .tasks:has(> .task:nth-child(7)) { --tl-rows: 4; }
+    .tl-panel .tasks:has(> .task:nth-child(9)) { --tl-rows: 5; }
+    .tl-panel .tasks:has(> .task:nth-child(11)) { --tl-rows: 6; }
+    .tl-panel .tasks:has(> .task:nth-child(13)) { --tl-rows: 7; }
+    .tl-panel .task:nth-child(2) { border-block-start: 0; }
+    .tl-panel .tasks:not(:has(> .task:nth-child(3))) > .task:nth-child(2),
+    .tl-panel .tasks:has(> .task:nth-child(3)):not(:has(> .task:nth-child(5))) > .task:nth-child(3),
+    .tl-panel .tasks:has(> .task:nth-child(5)):not(:has(> .task:nth-child(7))) > .task:nth-child(4),
+    .tl-panel .tasks:has(> .task:nth-child(7)):not(:has(> .task:nth-child(9))) > .task:nth-child(5),
+    .tl-panel .tasks:has(> .task:nth-child(9)):not(:has(> .task:nth-child(11))) > .task:nth-child(6),
+    .tl-panel .tasks:has(> .task:nth-child(11)):not(:has(> .task:nth-child(13))) > .task:nth-child(7),
+    .tl-panel .tasks:has(> .task:nth-child(13)) > .task:nth-child(8) { border-block-start: 1px solid var(--line); }
+  }
+}

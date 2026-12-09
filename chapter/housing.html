@@ -250,6 +250,7 @@ try {
   .ch-section-body :is(.callout-warning, .callout-info, .callout-success, .callout) { padding: var(--s-4) var(--s-5); border-inline-start: 3px solid var(--accent); border-start-end-radius: var(--r-1); border-end-end-radius: var(--r-1); background: color-mix(in srgb, var(--accent) 8%, transparent); color: var(--ink); }
   .ch-section-body .callout-warning { border-inline-start-color: var(--urgent); background: var(--urgent-wash); }
   .ch-section-body .callout-warning > .icon-leading { margin-inline-end: var(--s-1); color: var(--urgent); }
+  .ch-section-body .callout-signed > .icon-leading { display: none; }
   .ch-section-body .step-list { padding: 0; list-style: none; }
   .ch-section-body .step-list > li { position: relative; padding-inline-start: calc(28px + var(--s-3)); }
   .ch-section-body .step-list > li + li { margin-top: var(--s-3); }
@@ -418,7 +419,7 @@ try {
     
       <section class="ch-section">
         <h2>Read this first — Avoiding rental scams</h2>
-        <div class="ch-section-body"><p class="callout-warning" style="background:rgba(198,12,48,0.08);border-left:4px solid var(--brand-red);padding:14px 16px;border-radius:8px;margin-bottom:14px;"><strong>⚠️ Housing scams are the #1 financial threat to newcomers in Denmark.</strong> Fake listings on Facebook Marketplace, fake landlords claiming to be abroad, and demands for deposit "to hold the apartment" before viewing have cost newcomers <strong>10,000 to 50,000 DKK</strong> each.</p>
+        <div class="ch-section-body"><p class="callout-warning callout-signed" style="background:rgba(198,12,48,0.08);border-left:4px solid var(--brand-red);padding:14px 16px;border-radius:8px;margin-bottom:14px;"><strong>⚠️ Housing scams are the #1 financial threat to newcomers in Denmark.</strong> Fake listings on Facebook Marketplace, fake landlords claiming to be abroad, and demands for deposit "to hold the apartment" before viewing have cost newcomers <strong>10,000 to 50,000 DKK</strong> each.</p>
 
 <p><strong>Hard rules — never break them:</strong></p>
 <ul>

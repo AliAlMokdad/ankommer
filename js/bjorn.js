@@ -1488,10 +1488,6 @@ I'm currently in offline / fallback mode (no internet, the AI service is unreach
     if (_activeController) { try { _activeController.abort(); } catch (e) {} _activeController = null; }
     setProcessing(false);
     showThinking(false);
-    // Cancel any in-flight full-screen zoom so a lingering .fs-animating class
-    // can't leave the transform-pin disabled after the panel is hidden.
-    clearTimeout(widget._fsAnimTimer);
-    widget.classList.remove('fs-animating');
     window.Layer?.closed('bjorn');
     // Tear down focus trap and restore focus to the opener
     _focusTrap?.deactivate();
@@ -1525,24 +1521,8 @@ I'm currently in offline / fallback mode (no internet, the AI service is unreach
   const toggleFullscreen = () => {
     const widget = document.getElementById('bjorn-widget');
     if (!widget) return;
-    const panel = widget.querySelector('.bjorn-panel');
     const isFull = widget.classList.toggle('fullscreen');
     document.getElementById('bjorn-fullscreen')?.setAttribute('aria-pressed', isFull ? 'true' : 'false');
-    // Smooth zoom on expand AND collapse. The transient `.fs-animating` class
-    // lifts the transform-pin in main.css (an !important rule that otherwise
-    // beats the keyframe and makes the resize snap), and the inline
-    // animation:none -> reflow -> '' restart re-runs the EXISTING panel-open
-    // keyframe. Reusing that keyframe (rather than a new name) is what avoids
-    // the animation-name swap that would replay panel-open and flash the panel.
-    const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    if (panel && !reduce) {
-      widget.classList.add('fs-animating');
-      panel.style.animation = 'none';
-      void panel.offsetWidth; // force reflow so the keyframe restarts
-      panel.style.animation = '';
-      clearTimeout(widget._fsAnimTimer);
-      widget._fsAnimTimer = setTimeout(() => widget.classList.remove('fs-animating'), 320);
-    }
     // Entering full screen puts focus in the now-prominent chat input; exiting
     // returns focus to the toggle button the user just pressed. Don't refocus
     // the input on collapse — it steals focus from a keyboard user and re-pops
