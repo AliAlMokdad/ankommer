@@ -19,9 +19,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 
-  <link rel="preload" href="css/main.css?v=88" as="style" fetchpriority="high" />
+  <link rel="preload" href="css/main.css?v=89" as="style" fetchpriority="high" />
   <link rel="preload" href="js/data.js?v=47" as="script" fetchpriority="high" />
-  <link rel="preload" href="js/app.js?v=87" as="script" fetchpriority="high" />
+  <link rel="preload" href="js/app.js?v=88" as="script" fetchpriority="high" />
 
   <script>
     try {
@@ -319,7 +319,7 @@
   </script>
 
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@400;600;700&family=DM+Mono:wght@400&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/main.css?v=88" />
+  <link rel="stylesheet" href="css/main.css?v=89" />
 </head>
 <body>
 <svg xmlns="http://www.w3.org/2000/svg" class="icon-sprite" aria-hidden="true" focusable="false" style="display:none">
@@ -449,9 +449,15 @@
     <div class="nav-progress-bar"><div class="nav-progress-fill" id="nav-progress-fill"></div></div>
     <div class="nav-progress-pct" id="nav-progress-pct">0%</div>
   </div>
+  <div class="topnav">
+    <button type="button" class="topnav-link" data-nav="chapters"><span data-i18n="footer_chapters">Chapters</span></button>
+    <button type="button" class="topnav-link" data-nav="tools"><span data-i18n="footer_tools">Tools</span></button>
+  </div>
   <div class="nav-right">
     <!-- Language selector -->
-    <div class="lang-selector" id="lang-selector" data-current-lang="EN" role="button" tabindex="0" aria-label="Language selection" aria-haspopup="menu" aria-expanded="false" data-i18n-aria="nav_lang">
+    <div class="lang-selector" id="lang-selector" data-current-lang="EN">
+      <button type="button" class="lang-trigger" data-i18n-aria="nav_lang" aria-labelledby="lang-selector-description lang-current-code" aria-haspopup="menu" aria-expanded="false"><span id="lang-current-code">EN</span></button>
+      <span class="vh" id="lang-selector-description" data-i18n="nav_lang">Language</span>
       <div class="lang-dropdown-menu" role="menu">
         <button class="lang-btn active" role="menuitemradio" data-lang="en" aria-label="English" aria-checked="true">🇬🇧 <span>EN</span></button>
         <button class="lang-btn" role="menuitemradio" data-lang="fr" aria-label="Français" aria-checked="false">🇫🇷 <span>FR</span></button>
@@ -466,8 +472,9 @@
       </div>
     </div>
     <!-- Search -->
-    <button class="icon-btn search-nav-btn" id="search-open-btn" title="Search (Ctrl+K)" aria-label="Search" data-i18n-aria="nav_search" data-i18n-title="nav_search">
+    <button class="icon-btn search-nav-btn" id="search-open-btn" title="Search (Ctrl+K)" aria-label="Search" data-i18n-aria="nav_search" data-i18n-title="nav_search" data-open="search" aria-controls="search-overlay" aria-haspopup="dialog" aria-expanded="false">
       <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-search"></use></svg>
+      <span class="top-search-label" data-i18n="nav_search">Search</span>
     </button>
     <!-- Dark mode -->
     <button class="icon-btn" id="theme-toggle" title="Toggle theme" aria-label="Toggle dark mode" aria-pressed="false" data-i18n-aria="nav_theme" data-i18n-title="nav_theme">
@@ -478,8 +485,8 @@
       <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-telegram"></use></svg>
     </a>
     <!-- Bjørn toggle -->
-    <button class="bjorn-nav-btn" id="bjorn-open-btn" title="Ask Bjørn" aria-label="Open Bjørn" data-i18n-aria="nav_bjorn" data-i18n-title="nav_bjorn">
-      <div class="bjorn-nav-face">🛡️</div>
+    <button class="bjorn-nav-btn" id="bjorn-open-btn" title="Ask Bjørn" aria-label="Open Bjørn" data-i18n-aria="nav_bjorn" data-i18n-title="nav_bjorn" data-open="bjorn" aria-controls="bjorn-panel" aria-haspopup="dialog" aria-expanded="false">
+      <span class="bjorn-nav-face" aria-hidden="true"><svg class="icon"><use href="#i-bjorn"></use></svg></span>
       <span data-i18n="nav_bjorn">Ask Bjørn</span>
     </button>
   </div>
@@ -690,6 +697,7 @@
 
 <!-- ═══════════════════════════════════ DAILY FEED ═══════════════════════════════════ -->
 <section id="daily-section" class="daily-section">
+  <div class="daily-head" id="daily-head"></div>
   <div class="daily-inner">
     <div class="daily-card" id="daily-weather">
       <div class="daily-icon"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-temperature"></use></svg></div>
@@ -721,6 +729,7 @@
     </div>
   </div>
 </section>
+<script>if(matchMedia('(min-width:1024px)').matches){var d=document.getElementById('daily-section'),s=document.getElementById('hero-stats');d.classList.add('tint-night');var h=document.getElementById('daily-head'),l=document.querySelector('#daily-weather .daily-label'),t=document.getElementById('daily-date');if(h&&l)h.appendChild(l);if(h&&t)h.appendChild(t);if(s)d.insertBefore(s,d.firstChild);document.getElementById('hero').appendChild(d)}</script>
 <!-- ═══════════════════════════════════ WIZARD OVERLAY ═══════════════════════════════════ -->
 <div id="wizard-overlay" class="wizard-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="wiz-step-label">
   <div class="wizard-modal">
@@ -1140,16 +1149,17 @@
         </div>
         <div class="footer-col">
           <h4 data-i18n="footer_tools">Tools</h4>
-          <a href="#tools-section" data-i18n="tool_salary_title">Salary Calculator</a>
-          <a href="#tools-section" data-i18n="tool_budget_title">Monthly Budget Estimator</a>
-          <a href="#tools-section" data-i18n="tool_visa_title">Visa Tree</a>
-          <a href="#tools-section" data-i18n="tool_cal_title">Deadline Calendar</a>
+          <a href="#tools-section" data-tool="salary-tool" data-i18n="tool_salary_title">Salary Calculator</a>
+          <a href="#tools-section" data-tool="col-tool" data-i18n="tool_budget_title">Monthly Budget Estimator</a>
+          <a href="#tools-section" data-tool="visa-tool" data-i18n="tool_visa_title">Visa Tree</a>
+          <a href="#tools-section" data-tool="cal-tool" data-i18n="tool_cal_title">Deadline Calendar</a>
         </div>
         <div class="footer-col">
           <h4 data-i18n="footer_bjorn">Bjørn</h4>
           <a href="#bjorn-widget" onclick="event.preventDefault(); openBjorn();" data-i18n="footer_ask">Ask anything</a>
           <a href="#bjorn-widget" onclick="event.preventDefault(); openBjorn();" data-i18n="footer_doc">Translate a document</a>
           <a href="#bjorn-widget" onclick="event.preventDefault(); openBjorn();" data-i18n="footer_form">Navigate a form</a>
+          <a href="https://t.me/AskAnkommerBot" target="_blank" rel="noopener noreferrer" data-i18n="tg_qr_label">Bjørn on Telegram</a>
         </div>
       </nav>
     </div>
@@ -1367,7 +1377,7 @@
 <script defer src="js/bjorn.js?v=61"></script>
 <script defer src="js/calculators.js?v=41"></script>
 <script defer src="js/apis.js?v=37"></script>
-<script defer src="js/app.js?v=87"></script>
+<script defer src="js/app.js?v=88"></script>
 <!-- Shared backdrop for mobile modals (lang dropdown, Bjørn panel) -->
 <div id="mobile-overlay" class="mobile-overlay" aria-hidden="true"></div>
 </body>

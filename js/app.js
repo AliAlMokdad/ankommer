@@ -4,7 +4,7 @@
 ═══════════════════════════════════════════════════════ */
 
 /* ── GLOBAL LANG ───────────────────────────────────── */
-const MQ_SHELL = 'all';
+const MQ_SHELL = 'not all and (min-width: 1024px)';
 const MQ_DRAWER = 'all';
 window.isSheetLayout = () => window.matchMedia(MQ_SHELL).matches;
 window.isDrawerRail = () => window.matchMedia(MQ_DRAWER).matches;
@@ -2849,7 +2849,10 @@ const hideLoader = () => { document.getElementById('loader')?.classList.add('don
 const initLangButtons = () => {
   const syncCurrentLang = () => {
     const selector = document.querySelector('.lang-selector');
-    if (selector) selector.dataset.currentLang = (window.currentLang || 'en').toUpperCase();
+    const currentLang = (window.currentLang || 'en').toUpperCase();
+    if (selector) selector.dataset.currentLang = currentLang;
+    const currentCode = selector?.querySelector('#lang-current-code');
+    if (currentCode) currentCode.textContent = currentLang;
     document.querySelectorAll('.lang-btn').forEach(button => {
       const active = button.dataset.lang === (window.currentLang || 'en');
       button.classList.toggle('active', active);
@@ -2861,15 +2864,16 @@ const initLangButtons = () => {
   window.addEventListener('langChange', syncCurrentLang);
 
   const selector = document.querySelector('.lang-selector');
+  const trigger = selector?.querySelector('.lang-trigger');
   const _closeLang = () => {
     selector?.classList.remove('open');
-    selector?.setAttribute('aria-expanded', 'false');
+    trigger?.setAttribute('aria-expanded', 'false');
     document.querySelectorAll('.lang-btn').forEach(button => { button.tabIndex = -1; });
   };
   const _toggleLang = () => {
     const opening = !selector.classList.contains('open');
     selector.classList.toggle('open', opening);
-    selector.setAttribute('aria-expanded', opening ? 'true' : 'false');
+    trigger?.setAttribute('aria-expanded', opening ? 'true' : 'false');
     if (opening) {
       syncCurrentLang();
       requestAnimationFrame(() => selector.querySelector('.lang-btn[aria-checked="true"]')?.focus({ preventScroll: true }));
@@ -2881,10 +2885,10 @@ const initLangButtons = () => {
       if (e.target.closest('.lang-btn')) {
         i18n.setLang(e.target.closest('.lang-btn').dataset.lang);
         _closeLang();
-      } else _toggleLang();
+      } else if (e.target.closest('.lang-trigger')) _toggleLang();
     });
     selector.addEventListener('keydown', (e) => {
-      if (e.target === selector && ['Enter', ' ', 'Spacebar'].includes(e.key)) {
+      if (e.target === trigger && ['Enter', ' ', 'Spacebar'].includes(e.key)) {
         e.preventDefault();
         _toggleLang();
         return;
@@ -2900,7 +2904,7 @@ const initLangButtons = () => {
       else if (e.key === 'Escape') {
         e.preventDefault();
         _closeLang();
-        selector.focus({ preventScroll: true });
+        trigger?.focus({ preventScroll: true });
         return;
       } else if (e.key === 'Tab') {
         _closeLang();
@@ -3144,6 +3148,8 @@ const Search = (() => {
       render(query(q), q);
     });
     overlay.classList.remove('hidden');
+    place();
+    window.addEventListener('resize', place);
     Layer.open('search', { el: overlay, close, reopen: open });
     focusTrap = FocusTrap(overlay, { onEscape: close });
     focusTrap.activate(trigger);
@@ -3164,9 +3170,19 @@ const Search = (() => {
     render([], '');
   };
 
+  // At 1024 and wider the panel hangs under the search button
+  const place = () => {
+    const modal = document.querySelector('#search-overlay .search-modal');
+    const rect = document.getElementById('search-open-btn')?.getBoundingClientRect();
+    if (!modal || !rect || !rect.width || window.isSheetLayout?.()) return;
+    const endGap = document.documentElement.dir === 'rtl' ? rect.left : window.innerWidth - rect.right;
+    modal.style.setProperty('--search-end', `${Math.max(16, endGap)}px`);
+  };
+
   const close = () => {
     const overlay = document.getElementById('search-overlay');
     if (!overlay || overlay.classList.contains('hidden')) return;
+    window.removeEventListener('resize', place);
     focusFrames.forEach(cancelAnimationFrame);
     focusFrames = [];
     clearTimeout(focusTimer);
@@ -3356,7 +3372,10 @@ const ToolsDock = (() => {
     }
     select(id);
     if (document.body.classList.contains('app-active')) window.goHome();
-    requestAnimationFrame(() => section()?.scrollIntoView({ behavior: scrollMode(), block: 'start' }));
+    requestAnimationFrame(() => {
+      section()?.scrollIntoView({ behavior: scrollMode(), block: 'start' });
+      rows().find(row => row.dataset.tool === id)?.focus({ preventScroll: true });
+    });
   };
 
   const setMode = () => {
@@ -3403,6 +3422,26 @@ const ToolsDock = (() => {
         else select(row.dataset.tool);
       });
     });
+    dockList?.addEventListener('keydown', e => {
+      if (window.isSheetLayout?.()) return;
+      const row = e.target.closest('.dock-tab');
+      if (!row || !dockList.contains(row)) return;
+      const tabs = rows();
+      const index = tabs.indexOf(row);
+      let next = -1;
+      if (e.key === 'ArrowDown') next = (index + 1) % tabs.length;
+      else if (e.key === 'ArrowUp') next = (index - 1 + tabs.length) % tabs.length;
+      else if (e.key === 'Home') next = 0;
+      else if (e.key === 'End') next = tabs.length - 1;
+      if (next >= 0) {
+        e.preventDefault();
+        select(tabs[next].dataset.tool);
+        tabs[next].focus({ preventScroll: true });
+      } else if (e.key === 'Enter' || e.key === ' ' || e.code === 'Space') {
+        e.preventDefault();
+        focusCard(row.dataset.tool);
+      }
+    });
     document.getElementById('tools-close')?.addEventListener('click', close);
     document.getElementById('tools-back')?.addEventListener('click', () => {
       const id = currentId();
@@ -3418,6 +3457,49 @@ const ToolsDock = (() => {
   return { init, open, close, select, show };
 })();
 window.ToolsDock = ToolsDock;
+
+const placeToday = () => {
+  const daily = document.getElementById('daily-section');
+  const hero = document.getElementById('hero');
+  const timeline = document.getElementById('timeline-section');
+  const weather = document.getElementById('daily-weather');
+  const head = document.getElementById('daily-head');
+  const label = document.querySelector('#daily-head .daily-label, #daily-weather .daily-label');
+  const value = document.getElementById('daily-weather-val');
+  const date = document.getElementById('daily-date');
+  const stats = document.getElementById('hero-stats');
+  const ctas = document.getElementById('hero-ctas');
+  if (!daily || !hero || !timeline || !weather || !head) return;
+
+  if (window.matchMedia('(min-width: 1024px)').matches) {
+    hero.appendChild(daily);
+    daily.classList.add('tint-night');
+    if (stats && stats.parentElement !== daily) daily.prepend(stats);
+    if (label && label.parentElement !== head) head.append(label);
+    if (date && date.parentElement !== head) head.append(date);
+  } else {
+    timeline.after(daily);
+    daily.classList.remove('tint-night');
+    if (stats && ctas && stats.parentElement !== ctas.parentElement) ctas.after(stats);
+    if (label && label.parentElement !== weather) weather.insertBefore(label, value);
+    if (date && date.parentElement !== weather) weather.append(date);
+  }
+};
+window.placeToday = placeToday;
+
+// The hero stays behind the page as it scrolls. When it is taller than the window it first
+// scrolls until its last row is in view, so nothing at its foot is ever out of reach.
+const initHeroPin = () => {
+  const hero = document.getElementById('hero');
+  if (!hero || !window.ResizeObserver) return;
+  const set = () => {
+    if (document.body.classList.contains('app-active')) return;
+    hero.style.setProperty('--hero-top', `${Math.min(0, window.innerHeight - hero.offsetHeight)}px`);
+  };
+  new ResizeObserver(set).observe(hero);
+  window.addEventListener('resize', set);
+  set();
+};
 
 const initTabbar = () => {
   const bar = document.getElementById('tabbar');
@@ -3437,7 +3519,7 @@ const initTabbar = () => {
   syncCurrent();
   new MutationObserver(syncCurrent).observe(document.body, { attributes: true, attributeFilter: ['class'] });
   home?.addEventListener('click', () => window.goHome());
-  chapters?.addEventListener('click', e => {
+  const showChapters = e => {
     e.stopPropagation();
     if (document.body.classList.contains('app-active')) {
       window.openChapterRail?.();
@@ -3447,6 +3529,12 @@ const initTabbar = () => {
     if (title && !title.hasAttribute('tabindex')) title.tabIndex = -1;
     document.getElementById('chapters-preview-section')?.scrollIntoView({ behavior: scrollMode(), block: 'start' });
     title?.focus({ preventScroll: true });
+  };
+  chapters?.addEventListener('click', showChapters);
+  document.querySelector('.topnav [data-nav="chapters"]')?.addEventListener('click', showChapters);
+  document.querySelector('.topnav [data-nav="tools"]')?.addEventListener('click', () => {
+    const current = document.querySelector('#tools-section .tool-card.is-current')?.id || 'salary-tool';
+    ToolsDock.show(current);
   });
   bar.querySelectorAll('[data-open]').forEach(button => {
     button.addEventListener('click', () => {
@@ -3855,6 +3943,11 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // Content
   _try('updateDailyFeed',       () => updateDailyFeed());
+  _try('placeToday', () => {
+    placeToday();
+    window.matchMedia('(min-width: 1024px)').addEventListener?.('change', placeToday);
+  });
+  _try('heroPin', initHeroPin);
   window.addEventListener('langChange', updateDailyFeed);
   _try('buildRailNav',          () => buildRailNav());
   _try('XPSystem',              () => XPSystem.updateUI());
@@ -3992,6 +4085,7 @@ document.addEventListener('DOMContentLoaded', () => {
   // Smooth scroll to section when fragment links used
   document.querySelectorAll('a[href^="#"]').forEach(a => {
     a.addEventListener('click', (e) => {
+      if (a.dataset.tool && window.ToolsDock) { e.preventDefault(); return ToolsDock.show(a.dataset.tool); }
       const target = document.querySelector(a.getAttribute('href'));
       if (target) {
         e.preventDefault();
