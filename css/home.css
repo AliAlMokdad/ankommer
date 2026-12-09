@@ -1,0 +1,5347 @@
+/* ═══════════════════════════════════════════════════════
+   ANKOMMER — Main Stylesheet
+   Design System: Nordic Intelligence
+═══════════════════════════════════════════════════════ */
+
+/* ── 1. DESIGN TOKENS ──────────────────────────────── */
+:root {
+  /* Colour palette */
+  --danish-night:   #0F1B2D;
+  --danish-dusk:    #1B3A5C;
+  --nordic-blue:    #2E6DA4;
+  --ice:            #E8F4FD;
+  --chalk:          #F5F2EC;
+  --flag-red:       #C60C30;
+  --brand-red:      #C60C30; /* alias for --flag-red, used by mobile lang pill, founder hover, install BG, reading progress */
+  --nordic-red:     #C60C30; /* alias for --flag-red, used by reading progress + a few legacy rules */
+  --amber:          #E8A020;
+  --rye:            #C8A96E;
+  --sage:           #6A9E6A;
+  --copper:         #B87333;
+  /* Text-safe variants of the accents (WCAG AA 4.5:1 on the light and dark grounds) */
+  --amber-text:       #8A5800;
+  --sage-text:        #3F6B3F;
+  --nordic-blue-text: #245A8A;
+  --nordic-blue-fill: #2E6DA4; /* fill under white text, same in both themes */
+
+  /* Semantic light-mode */
+  --bg:             #F5F2EC;
+  --bg-secondary:   #EDEAE3;
+  --bg-card:        #FFFFFF;
+  --bg-card-hover:  #F9F6F1;
+  --text:           #1A1A2E;
+  --text-muted:     #5C5C78;
+  --text-faint:     #6060A0;
+  --border:         rgba(0,0,0,0.08);
+  --border-strong:  rgba(0,0,0,0.15);
+  --shadow-sm:      0 2px 8px rgba(0,0,0,0.06);
+  --shadow-md:      0 4px 24px rgba(0,0,0,0.10);
+  --shadow-lg:      0 12px 48px rgba(0,0,0,0.14);
+
+  /* Chapter accent (overridden per chapter) */
+  --ch-accent:      var(--nordic-blue);
+
+  /* Typography */
+  --font-display:   'Playfair Display', Georgia, serif;
+  --font-body:      'Inter', system-ui, sans-serif;
+  --font-arabic:    'Cairo', 'Inter', sans-serif;
+  --font-mono:      'DM Mono', monospace;
+  --font-quote:     'Lora', Georgia, serif;
+
+  /* Spacing */
+  --r-sm:   8px;
+  --r-md:   14px;
+  --r-lg:   20px;
+  --r-xl:   28px;
+
+  /* Transitions */
+  --t-fast:  150ms ease;
+  --t-med:   280ms ease;
+  --t-slow:  500ms ease;
+
+  /* Nav height */
+  --nav-h:   64px;
+  --rail-w:  260px;
+}
+
+/* Dark theme */
+[data-theme="dark"] {
+  --bg:             #0F1B2D;
+  --bg-secondary:   #0D1827;
+  --bg-card:        #1A2840;
+  --bg-card-hover:  #1E3050;
+  --text:           #E8E3DC;
+  --text-muted:     #8899AA;
+  --text-faint:     #93A3B0;
+  --nordic-blue:    #5B9BD5;
+  --border:         rgba(255,255,255,0.07);
+  --border-strong:  rgba(255,255,255,0.13);
+  --shadow-sm:      0 2px 8px rgba(0,0,0,0.25);
+  --shadow-md:      0 4px 24px rgba(0,0,0,0.35);
+  --shadow-lg:      0 12px 48px rgba(0,0,0,0.5);
+  /* Brand reds lifted for WCAG AA contrast on dark bg (was #C60C30 = 2.88:1) */
+  --flag-red:       #FF4D6A;
+  --brand-red:      #FF4D6A;
+  --nordic-red:     #FF4D6A;
+  /* Amber lifted for foreground contrast on dark bg */
+  --amber:          #F0B340;
+  --amber-text:       #F0B340;
+  --sage-text:        #7FB27F;
+  --nordic-blue-text: #5B9BD5;
+}
+
+/* RTL support for Arabic */
+[lang="ar"] {
+  font-family: var(--font-arabic);
+  direction: rtl;
+}
+[lang="ar"] .nav-left  { margin-left: auto; margin-right: 0; }
+[lang="ar"] .nav-right { margin-right: auto; margin-left: 0; }
+[lang="ar"] .chapter-rail { right: 0; left: auto; border-left: 1px solid var(--border); border-right: none; }
+[lang="ar"] .main-content { margin-left: 0; margin-right: var(--rail-w); }
+
+/* RTL + typography for Urdu — Noto Nastaliq calligraphic script */
+/* Nastaliq descenders are deep; line-height 2+ is mandatory for readability */
+[lang="ur"] {
+  font-family: 'Noto Nastaliq Urdu', var(--font-arabic), serif;
+  direction: rtl;
+  line-height: 2;
+}
+[lang="ur"] .nav-left  { margin-left: auto; margin-right: 0; }
+[lang="ur"] .nav-right { margin-right: auto; margin-left: 0; }
+[lang="ur"] .chapter-rail { right: 0; left: auto; border-left: 1px solid var(--border); border-right: none; }
+[lang="ur"] .main-content { margin-left: 0; margin-right: var(--rail-w); }
+[lang="ur"] h1, [lang="ur"] h2, [lang="ur"] h3, [lang="ur"] h4 {
+  font-family: 'Noto Nastaliq Urdu', var(--font-arabic), serif;
+  line-height: 2.2;
+}
+[lang="ur"] p, [lang="ur"] li, [lang="ur"] label,
+[lang="ur"] button, [lang="ur"] .check-item, [lang="ur"] .check-label { line-height: 2; }
+
+/* RTL + typography for Farsi/Persian — Vazirmatn modern typeface */
+[lang="fa"] {
+  font-family: 'Vazirmatn', var(--font-arabic), sans-serif;
+  direction: rtl;
+  line-height: 1.75;
+}
+[lang="fa"] .nav-left  { margin-left: auto; margin-right: 0; }
+[lang="fa"] .nav-right { margin-right: auto; margin-left: 0; }
+[lang="fa"] .chapter-rail { right: 0; left: auto; border-left: 1px solid var(--border); border-right: none; }
+[lang="fa"] .main-content { margin-left: 0; margin-right: var(--rail-w); }
+[lang="fa"] h1, [lang="fa"] h2, [lang="fa"] h3, [lang="fa"] h4 {
+  font-family: 'Vazirmatn', var(--font-arabic), sans-serif;
+  font-weight: 700;
+}
+
+/* Shared digit spacing for Urdu/Farsi (Eastern-Arabic numerals render correctly) */
+[lang="ur"] .xp-count, [lang="fa"] .xp-count,
+[lang="ur"] .nav-progress-pct, [lang="fa"] .nav-progress-pct {
+  font-family: 'Inter', system-ui, sans-serif; /* Keep numerics in Latin digits */
+  direction: ltr;
+  display: inline-block;
+}
+
+/* ── 2. RESET & BASE ───────────────────────────────── */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+/* ── Skip to content (accessibility) ────────────────── */
+.skip-to-content {
+  position: absolute;
+  top: -100px;
+  left: 16px;
+  z-index: 99999;
+  background: var(--nordic-blue);
+  color: #fff;
+  padding: 10px 18px;
+  border-radius: 0 0 8px 8px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: top 0.15s;
+}
+.skip-to-content:focus {
+  top: 0;
+  outline: 3px solid var(--flag-red);
+  outline-offset: 2px;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+  /* Match body's overflow-x: hidden so iOS Safari doesn't get into
+     stuck-horizontal-scroll states when the body lock is briefly
+     released (e.g. between a modal closing and the next opening). */
+  overflow-x: hidden;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-body);
+  line-height: 1.65;
+  transition: background var(--t-slow), color var(--t-slow);
+  overflow-x: hidden;
+}
+
+a { color: var(--nordic-blue); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+img, svg { display: block; max-width: 100%; }
+
+button { cursor: pointer; font-family: inherit; border: none; background: none; }
+
+input, select, textarea {
+  font-family: inherit;
+  font-size: 1rem;
+  color: var(--text);
+  background: var(--bg-card);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--r-md);
+  padding: 10px 14px;
+  width: 100%;
+  transition: border-color var(--t-fast), box-shadow var(--t-fast);
+  outline: none;
+}
+input:focus, select:focus, textarea:focus {
+  border-color: var(--nordic-blue);
+  box-shadow: 0 0 0 3px rgba(46,109,164,0.18);
+}
+
+/* ── 3. TYPOGRAPHY ─────────────────────────────────── */
+h1, h2, h3, h4 { font-family: var(--font-display); line-height: 1.2; }
+h1 { font-size: clamp(2rem, 5vw, 3.5rem); font-weight: 900; }
+h2 { font-size: clamp(1.6rem, 3vw, 2.4rem); font-weight: 700; }
+h3 { font-size: clamp(1.1rem, 2vw, 1.4rem); font-weight: 700; }
+h4 { font-size: 1rem; font-weight: 600; }
+
+.section-header {
+  text-align: center;
+  padding: 80px 24px 48px;
+  max-width: 700px;
+  margin: 0 auto;
+}
+.section-header p {
+  color: var(--text-muted);
+  font-size: 1.1rem;
+  margin-top: 12px;
+}
+.section-header .section-explainer {
+  font-size: 0.85rem;
+  color: var(--text-faint);
+  line-height: 1.55;
+  margin: 14px auto 0;
+  max-width: 640px;
+  padding: 12px 18px;
+  background: rgba(0, 0, 0, 0.04);
+  background: color-mix(in srgb, var(--text-muted) 6%, transparent);
+  border-radius: 10px;
+  border: 1px solid var(--border);
+}
+[data-theme="dark"] .section-header .section-explainer {
+  background: rgba(255, 255, 255, 0.05);
+  background: color-mix(in srgb, var(--text-muted) 8%, transparent);
+}
+
+/* ── 4. BUTTONS ────────────────────────────────────── */
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background: var(--flag-red);
+  color: #fff;
+  font-weight: 600;
+  font-size: 1rem;
+  padding: 12px 28px;
+  border-radius: var(--r-lg);
+  transition: background var(--t-fast), transform var(--t-fast), box-shadow var(--t-fast);
+  box-shadow: 0 4px 16px rgba(198,12,48,0.3);
+  cursor: pointer;
+  border: none;
+}
+.btn-primary:hover {
+  background: #a80a28;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(198,12,48,0.4);
+}
+.btn-primary:active { transform: translateY(0); }
+
+.btn-ghost {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background: transparent;
+  color: var(--text);
+  font-weight: 600;
+  font-size: 1rem;
+  padding: 11px 27px;
+  border-radius: var(--r-lg);
+  border: 2px solid rgba(255,255,255,0.35);
+  transition: all var(--t-fast);
+  cursor: pointer;
+}
+.btn-ghost:hover {
+  background: rgba(255,255,255,0.12);
+  border-color: rgba(255,255,255,0.6);
+}
+
+.btn-xl { padding: 16px 36px; font-size: 1.1rem; border-radius: var(--r-xl); }
+
+.icon-btn {
+  width: 40px; height: 40px;
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  color: var(--text);
+  border: 1px solid var(--border);
+  transition: background var(--t-fast), color var(--t-fast);
+  cursor: pointer;
+  background: var(--bg-card);
+}
+.icon-btn svg { width: 18px; height: 18px; }
+.icon-btn:hover { background: var(--bg-secondary); }
+/* Telegram link in the nav: a plain <a> styled exactly like the other icon-btns
+   (monochrome, matches search/theme). It is an external link to the Bjørn bot. */
+.telegram-nav-link { text-decoration: none; }
+
+/* ── 5. LOADING SCREEN ─────────────────────────────── */
+#loader {
+  position: fixed; inset: 0;
+  z-index: 9999;
+  background: var(--danish-night);
+  display: flex; flex-direction: column;
+  align-items: center; justify-content: center;
+  gap: 20px;
+  transition: opacity 0.6s ease, visibility 0.6s ease;
+}
+#loader.done {
+  opacity: 0; visibility: hidden; pointer-events: none;
+}
+/* Reload navigations (SW auto-update or user F5) skip the brand-intro
+   splash — set by an inline script in <head> before first paint. The
+   user has already seen the loader on the original visit. */
+html.skip-loader #loader { display: none; }
+
+.loader-wordmark {
+  font-family: var(--font-display);
+  font-size: clamp(2.5rem, 6vw, 4rem);
+  font-weight: 900;
+  color: white;
+  letter-spacing: 0.08em;
+  /* Force LTR rendering so the ™ stays AFTER ANKOMMER in RTL languages
+     (ar, ur, fa). Without this, the bidi algorithm treats ™ as a neutral
+     character and renders it on the leading edge, producing ™ANKOMMER. */
+  direction: ltr;
+  unicode-bidi: isolate;
+}
+.loader-a { color: var(--flag-red); }
+.loader-rest {
+  opacity: 0;
+  animation: loader-reveal 1s 0.3s ease forwards;
+}
+@keyframes loader-reveal {
+  from { opacity: 0; transform: translateX(-10px); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+.loader-sub {
+  color: rgba(255,255,255,0.5);
+  font-size: 0.95rem;
+  letter-spacing: 0.05em;
+}
+.loader-bar {
+  width: 200px; height: 2px;
+  background: rgba(255,255,255,0.15);
+  border-radius: 2px;
+  overflow: hidden;
+}
+.loader-fill {
+  height: 100%;
+  background: var(--flag-red);
+  border-radius: 2px;
+  animation: loader-fill 1.5s ease forwards;
+}
+@keyframes loader-fill {
+  from { width: 0; }
+  to   { width: 100%; }
+}
+
+/* ── 6. NAVIGATION ─────────────────────────────────── */
+#main-nav {
+  position: fixed; top: 0; left: 0; right: 0;
+  height: var(--nav-h);
+  z-index: 1000;
+  display: flex; align-items: center; gap: 16px;
+  padding: 0 24px;
+  background: rgba(15,27,45,0.85);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-bottom: 1px solid rgba(255,255,255,0.06);
+  transition: background var(--t-slow);
+}
+[data-theme="light"] #main-nav {
+  background: rgba(245,242,236,0.92);
+  border-bottom: 1px solid var(--border);
+}
+
+.nav-logo {
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+  font-weight: 900;
+  color: white;
+  letter-spacing: 0.06em;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: color var(--t-fast);
+  /* Reset button styles */
+  background: none;
+  border: none;
+  padding: 0;
+  line-height: inherit;
+  /* Force LTR rendering — brand is "ANKOMMER™", the ™ must stay AFTER the
+     name in RTL languages. unicode-bidi: isolate keeps the wordmark its
+     own bidi context so surrounding Arabic/Urdu/Persian text never flips it. */
+  direction: ltr;
+  unicode-bidi: isolate;
+}
+[data-theme="light"] .nav-logo { color: var(--text); }
+.logo-a { color: var(--flag-red); }
+
+/* Trademark superscript — scales with parent font-size so it looks
+   proportional on the small nav wordmark and the large loader wordmark. */
+.brand-tm {
+  font-size: 0.42em;
+  font-weight: 700;
+  vertical-align: super;
+  letter-spacing: 0;
+  margin-left: 0.08em;
+  opacity: 0.85;
+}
+
+.nav-center {
+  flex: 1;
+  display: flex; align-items: center; gap: 12px;
+  justify-content: center;
+  max-width: 360px;
+  margin: 0 auto;
+}
+.nav-progress-label {
+  font-size: 0.75rem;
+  color: rgba(255,255,255,0.5);
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+[data-theme="light"] .nav-progress-label { color: var(--text-muted); }
+.nav-progress-bar {
+  flex: 1; height: 4px;
+  background: rgba(255,255,255,0.12);
+  border-radius: 4px; overflow: hidden;
+}
+[data-theme="light"] .nav-progress-bar { background: var(--border); }
+.nav-progress-fill {
+  height: 100%; width: 0;
+  background: var(--flag-red);
+  border-radius: 4px;
+  transition: width 0.5s ease;
+}
+.nav-progress-pct {
+  font-size: 0.75rem; font-family: var(--font-mono);
+  color: rgba(255,255,255,0.5); flex-shrink: 0;
+}
+[data-theme="light"] .nav-progress-pct { color: var(--text-muted); }
+
+.nav-right {
+  display: flex; align-items: center; gap: 10px;
+  flex-shrink: 0; margin-left: auto;
+}
+
+/* ───────────────────────────────────────────────────────────────────
+   LANGUAGE SELECTOR — pill button that opens a dropdown menu.
+   Same pattern at all viewport sizes (was previously inline buttons on
+   desktop, dropdown on phone). The dropdown anchors below the pill on
+   desktop/tablet; on phone it anchors to the viewport corner.
+─────────────────────────────────────────────────────────────────── */
+.lang-selector {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+/* The visible pill — uses CSS attr() so it tracks data-current-lang */
+.lang-selector::before {
+  content: attr(data-current-lang);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 6px 14px;
+  border-radius: 999px;
+  background: var(--brand-red);
+  color: #fff;
+  font-weight: 700;
+  font-size: 0.85rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+.lang-selector:hover::before,
+.lang-selector:focus-visible::before {
+  transform: scale(1.04);
+  box-shadow: 0 4px 14px rgba(198,12,48,0.32);
+}
+.lang-selector.open::before {
+  opacity: 0.7;  /* subtle dim — dropdown is the focus now */
+}
+
+.lang-dropdown-menu {
+  display: none;
+  position: absolute;
+  top: calc(100% + 10px);
+  right: 0;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 200px;
+  background: var(--bg-card);
+  border: 1px solid var(--border-strong);
+  border-radius: 14px;
+  padding: 8px;
+  box-shadow: 0 12px 36px rgba(0,0,0,0.22);
+  z-index: 1001;
+  animation: lang-drop-in 0.18s cubic-bezier(0.22, 1, 0.36, 1) both;
+  transform-origin: top right;
+}
+.lang-selector.open .lang-dropdown-menu { display: flex; }
+
+.lang-dropdown-menu .lang-btn {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  justify-content: flex-start;
+  gap: 10px;
+  padding: 10px 14px;
+  font-size: 0.92rem;
+  font-weight: 500;
+  border-radius: 10px;
+  border: none;
+  background: transparent;
+  color: var(--text);
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background 0.12s ease;
+}
+.lang-dropdown-menu .lang-btn span {
+  display: inline;
+  font-weight: 500;
+}
+.lang-dropdown-menu .lang-btn:hover,
+.lang-dropdown-menu .lang-btn:focus-visible {
+  background: var(--bg-secondary);
+}
+.lang-dropdown-menu .lang-btn.active {
+  background: var(--flag-red);
+  color: #fff;
+}
+
+/* RTL: anchor dropdown to the left edge instead of right */
+[dir="rtl"] .lang-dropdown-menu {
+  right: auto;
+  left: 0;
+  transform-origin: top left;
+}
+
+@keyframes lang-drop-in {
+  from { opacity: 0; transform: translateY(-6px) scale(0.96); }
+  to   { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+/* Bjørn nav button */
+.bjorn-nav-btn {
+  display: flex; align-items: center; gap: 7px;
+  padding: 7px 14px;
+  border-radius: var(--r-lg);
+  background: var(--nordic-blue-fill);
+  color: white;
+  font-size: 0.82rem; font-weight: 600;
+  transition: background var(--t-fast), transform var(--t-fast);
+  cursor: pointer; border: none;
+}
+.bjorn-nav-btn:hover { background: #246094; transform: translateY(-1px); }
+.bjorn-nav-face { font-size: 1.1rem; }
+
+/* Hamburger */
+.hamburger {
+  display: none;
+  flex-direction: column; gap: 5px;
+  width: 36px; height: 36px;
+  align-items: center; justify-content: center;
+  cursor: pointer; border: none; background: none;
+  padding: 4px;
+}
+.hamburger span {
+  display: block; width: 22px; height: 2px;
+  background: white; border-radius: 2px;
+  transition: transform var(--t-med), opacity var(--t-med);
+}
+[data-theme="light"] .hamburger span { background: var(--text); }
+.hamburger.open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+.hamburger.open span:nth-child(2) { opacity: 0; }
+.hamburger.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+/* ── 7. HERO ───────────────────────────────────────── */
+#hero {
+  position: relative;
+  height: 100vh; min-height: 600px;
+  overflow: hidden;
+  display: flex; align-items: center; justify-content: center;
+  /* Smooth collapse when user enters a chapter (hero shrinks to 64px),
+     and smooth re-expand when they tap Home / the logo. */
+  transition: height 0.32s cubic-bezier(0.22, 1, 0.36, 1),
+              min-height 0.32s cubic-bezier(0.22, 1, 0.36, 1);
+}
+/* When the user is in app/chapter mode, body.app-active is set by JS.
+   The hero collapses via CSS class (lets the transition fire cleanly,
+   without inline-style writes racing the chapter-content render). */
+body.app-active #hero {
+  height: var(--nav-h);
+  min-height: var(--nav-h);
+}
+/* Pause the perpetual hero animations once collapsed — they're behind
+   overflow:hidden anyway, so they're just GPU work for nothing,
+   noticeable on phone batteries. */
+body.app-active .hero-aurora,
+body.app-active .hero-sky,
+body.app-active .sky-water-shimmer,
+body.app-active .hero-skyline-wrap::before {
+  animation-play-state: paused;
+}
+/* Hide the marketing sections while reading a chapter so scrolling up from
+   the chapter view doesn't reveal "Your First Year" / preview grid / tools
+   / daily / footer-top above and below the chapter content. The simplified
+   minimal footer (#main-footer .footer-inner) stays visible at the bottom. */
+body.app-active #timeline-section,
+body.app-active #chapters-preview-section,
+body.app-active #tools-section,
+body.app-active #daily-section,
+body.app-active .footer-top {
+  display: none !important;
+}
+
+.hero-sky {
+  position: absolute; inset: 0;
+  background: linear-gradient(180deg, #0a1628 0%, #1B3A5C 50%, #2a4a6e 75%, #1f3854 100%);
+  transition: background 1s ease;
+}
+/* Day sky */
+[data-time="morning"] .hero-sky {
+  background: linear-gradient(180deg, #1a3a6e 0%, #2E6DA4 40%, #e8a550 80%, #c47030 100%);
+}
+[data-time="day"] .hero-sky {
+  background: linear-gradient(180deg, #1a4a7a 0%, #2E6DA4 50%, #5ba0d0 100%);
+}
+[data-time="evening"] .hero-sky {
+  background: linear-gradient(180deg, #1B2A4A 0%, #8B3A62 40%, #E8A020 75%, #C47030 100%);
+}
+
+.hero-stars {
+  position: absolute; inset: 0;
+  opacity: 0;
+  transition: opacity 1s ease;
+  pointer-events: none;
+}
+[data-time="night"] .hero-stars,
+[data-time="evening"] .hero-stars { opacity: 1; }
+/* Pause the 150 star-twinkle animations when stars are invisible — they
+   were running 24/7 even during the day, costing CPU and battery for
+   nothing. Same for the 11 window-flicker animations on the skyline,
+   which are only visible at night. */
+.hero-stars > div { animation-play-state: paused; }
+[data-time="night"] .hero-stars > div,
+[data-time="evening"] .hero-stars > div { animation-play-state: running; }
+.sky-window { animation-play-state: paused; }
+[data-time="night"] .sky-window,
+[data-time="evening"] .sky-window { animation-play-state: running; }
+
+.hero-aurora {
+  position: absolute; top: 0; left: 0; right: 0;
+  height: 60%;
+  opacity: 0;
+  pointer-events: none;
+  background: linear-gradient(120deg, transparent 20%, rgba(0,255,150,0.07) 40%, rgba(100,200,255,0.05) 60%, transparent 80%);
+  animation: aurora-shift 8s ease-in-out infinite alternate;
+  transition: opacity 1s ease;
+}
+[data-time="night"][data-season="winter"] .hero-aurora { opacity: 1; }
+@keyframes aurora-shift {
+  0%   { transform: skewX(-5deg) translateX(-5%); opacity: 0.6; }
+  100% { transform: skewX(5deg)  translateX(5%);  opacity: 0.9; }
+}
+
+/* Skyline */
+.hero-skyline-wrap {
+  position: absolute; bottom: 0; left: 0; right: 0;
+  pointer-events: none;
+}
+.hero-skyline {
+  width: 100%; height: auto;
+  display: block;
+}
+
+/* SVG classes for skyline */
+.sky-water        { fill: rgba(30,60,100,0.8); }
+.sky-water-shimmer{ fill: rgba(100,160,220,0.15); animation: shimmer 3s ease-in-out infinite alternate; }
+@keyframes shimmer { from { opacity: 0.3; } to { opacity: 0.7; } }
+.sky-building      { fill: rgba(10,22,42,0.95); }
+.sky-building-dark { fill: rgba(6,14,28,0.98); }
+.sky-house-red    { fill: #7a3333; }
+.sky-house-yellow { fill: #8a7030; }
+.sky-house-blue   { fill: #2a4a6a; }
+.sky-roof-red     { fill: #5a2020; }
+.sky-roof-yellow  { fill: #6a5520; }
+.sky-roof-blue    { fill: #1e3855; }
+.sky-spire        { fill: rgba(8,16,32,0.98); }
+.sky-window       { fill: rgba(232,160,32,0.5); animation: window-flicker 4s ease-in-out infinite; }
+.sky-window:nth-child(odd) { animation-delay: 1.3s; }
+.sky-window:nth-child(3n) { animation-delay: 2.7s; }
+@keyframes window-flicker {
+  0%,100% { opacity: 0.5; }
+  50%      { opacity: 0.9; }
+}
+
+/* Rain canvas */
+.rain-canvas {
+  position: absolute; inset: 0;
+  width: 100%; height: 100%;
+  pointer-events: none;
+  opacity: 0.55;
+}
+
+/* Hero content */
+.hero-content {
+  position: relative; z-index: 10;
+  text-align: center;
+  padding: 0 24px;
+  max-width: 900px;
+}
+
+.hero-tagline-wrap { margin-bottom: 36px; }
+
+.hero-tagline {
+  font-size: clamp(1rem, 2.5vw, 1.25rem);
+  color: rgba(255,255,255,0.65);
+  font-family: var(--font-quote);
+  font-style: italic;
+  margin-bottom: 8px;
+  opacity: 0; transform: translateY(20px);
+  animation: fade-up 0.8s ease forwards;
+}
+.hero-tagline-2 { animation-delay: 0.6s; }
+.hero-title {
+  color: white;
+  margin: 16px 0;
+  text-shadow: 0 2px 30px rgba(0,0,0,0.5);
+  opacity: 0; transform: translateY(20px);
+  animation: fade-up 0.8s 1.1s ease forwards;
+}
+.hero-sub {
+  color: rgba(255,255,255,0.6);
+  font-size: clamp(0.95rem, 1.8vw, 1.1rem);
+  max-width: 600px; margin: 16px auto 0;
+  opacity: 0; transform: translateY(20px);
+  animation: fade-up 0.8s 1.5s ease forwards;
+}
+
+.hero-ctas {
+  display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;
+  margin-bottom: 48px;
+  opacity: 0; transform: translateY(20px);
+  animation: fade-up 0.8s 1.9s ease forwards;
+}
+
+/* Stats bar */
+.hero-stats {
+  display: flex; gap: 0; align-items: center; justify-content: center;
+  flex-wrap: wrap;
+  background: rgba(255,255,255,0.06);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255,255,255,0.1);
+  border-radius: var(--r-xl);
+  padding: 16px 32px;
+  opacity: 0; transform: translateY(20px);
+  animation: fade-up 0.8s 2.3s ease forwards;
+}
+.hero-stat {
+  display: flex; flex-direction: column; align-items: center;
+  padding: 0 24px;
+}
+.hero-stat-num {
+  font-family: var(--font-mono);
+  font-size: 1.5rem; font-weight: 700;
+  color: white;
+}
+.hero-stat span:last-child {
+  font-size: 0.72rem; color: rgba(255,255,255,0.82);
+  text-transform: uppercase; letter-spacing: 0.05em;
+  text-shadow: 0 1px 2px rgba(0,0,0,0.45);
+}
+.hero-stat-divider {
+  width: 1px; height: 36px;
+  background: rgba(255,255,255,0.12);
+  flex-shrink: 0;
+}
+
+@keyframes fade-up {
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Scroll indicator */
+.scroll-indicator {
+  position: absolute; bottom: 30px; left: 50%; transform: translateX(-50%);
+  display: flex; flex-direction: column; align-items: center; gap: 8px;
+  color: rgba(255,255,255,0.72); font-size: 0.75rem; text-shadow: 0 1px 2px rgba(0,0,0,0.4);
+  animation: fade-up 1s 3s ease forwards; opacity: 0;
+  z-index: 10;
+}
+.scroll-mouse {
+  width: 22px; height: 36px;
+  border: 2px solid rgba(255,255,255,0.3);
+  border-radius: 11px;
+  display: flex; justify-content: center; padding-top: 6px;
+}
+.scroll-wheel {
+  width: 3px; height: 6px;
+  background: rgba(255,255,255,0.5);
+  border-radius: 3px;
+  animation: scroll-wheel 1.8s ease-in-out infinite;
+}
+@keyframes scroll-wheel {
+  0%,100% { transform: translateY(0); opacity: 1; }
+  50%       { transform: translateY(8px); opacity: 0.3; }
+}
+
+/* ── 8. WIZARD ─────────────────────────────────────── */
+.wizard-overlay {
+  position: fixed; inset: 0; z-index: 2000;
+  background: rgba(0,10,30,0.88);
+  backdrop-filter: blur(14px);
+  display: flex; align-items: center; justify-content: center;
+  padding: 20px;
+  animation: fade-in 0.3s ease;
+}
+.wizard-overlay.hidden { display: none; }
+
+@keyframes fade-in  { from { opacity: 0; } to { opacity: 1; } }
+@keyframes fade-out { from { opacity: 1; } to { opacity: 0; } }
+/* Wizard close animation — applied via JS before adding .hidden */
+.wizard-overlay.closing { animation: fade-out 0.25s ease forwards; pointer-events: none; }
+/* Same fix as the Bjørn panel: when the wizard is open (overlay not
+   hidden, not closing), force the modal's transform to identity so any
+   residual animation transform doesn't leave children at 91% size. */
+.wizard-overlay:not(.hidden):not(.closing) .wizard-modal {
+  transform: scale(1) translateY(0) !important;
+}
+
+.wizard-modal {
+  background: var(--bg-card);
+  border-radius: 24px;
+  width: 100%; max-width: 640px;
+  position: relative;
+  box-shadow: 0 40px 100px rgba(0,0,0,0.45), 0 0 0 1px rgba(255,255,255,0.05);
+  max-height: 95vh;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  animation: wiz-modal-in 0.42s cubic-bezier(0.34,1.56,0.64,1);
+}
+@keyframes wiz-modal-in {
+  from { opacity: 0; transform: scale(0.90) translateY(24px); }
+  to   { opacity: 1; transform: scale(1) translateY(0); }
+}
+
+.wizard-close {
+  position: absolute; top: 14px; right: 14px; z-index: 20;
+  width: 34px; height: 34px; border-radius: 50%;
+  background: var(--bg-secondary);
+  color: var(--text-muted);
+  font-size: 0.82rem;
+  display: flex; align-items: center; justify-content: center;
+  cursor: pointer; border: 1px solid var(--border);
+  transition: all var(--t-fast);
+}
+.wizard-close:hover { background: var(--flag-red); color: white; border-color: var(--flag-red); }
+
+/* ── Progress header ── */
+.wiz-progress-wrap {
+  /* Right padding bumped from 36 → 72 so the "% complete" label can't
+     run under the absolute-positioned .wizard-close (right:14, width:44
+     ⇒ occupies right-58 to right-14). Audit caught this — visible
+     output was "17% comple" with the "te" hidden behind the ✕. */
+  padding: 26px 72px 12px 36px;
+  flex-shrink: 0;
+  border-bottom: 1px solid var(--border);
+}
+.wiz-progress-top {
+  display: flex; justify-content: space-between; align-items: center;
+  margin-bottom: 10px;
+  gap: 8px;
+}
+.wiz-step-label {
+  font-size: 0.75rem; font-weight: 800;
+  text-transform: uppercase; letter-spacing: 0.09em;
+  color: var(--flag-red);
+}
+.wiz-pct-label { font-size: 0.75rem; color: var(--text-faint); font-weight: 500; }
+
+.wiz-bar-track {
+  height: 5px; background: var(--border);
+  border-radius: 3px; overflow: hidden; margin-bottom: 14px;
+}
+.wiz-bar-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #C60C30, #e84563);
+  border-radius: 3px;
+  transition: width 0.55s cubic-bezier(0.4,0,0.2,1);
+}
+
+.wizard-dots {
+  display: flex; gap: 6px; align-items: center; justify-content: center;
+  padding-bottom: 2px;
+}
+.wdot {
+  width: 8px; height: 8px; border-radius: 50%;
+  background: var(--border-strong);
+  transition: all 0.35s cubic-bezier(0.4,0,0.2,1);
+  flex-shrink: 0;
+}
+.wdot.active { width: 28px; border-radius: 4px; background: var(--flag-red); }
+.wdot.done   { background: var(--sage); }
+
+/* ── Questions area ── */
+#wizard-questions {
+  overflow-y: auto;
+  padding: 24px 36px 32px;
+  flex: 1;
+  scrollbar-width: thin;
+  scrollbar-color: var(--border) transparent;
+}
+
+.wizard-q { animation: wiz-slide-in 0.32s cubic-bezier(0.4,0,0.2,1); }
+.wizard-q.wiz-back-dir { animation: wiz-slide-in-back 0.32s cubic-bezier(0.4,0,0.2,1); }
+@keyframes wiz-slide-in      { from { opacity:0; transform:translateX(30px); } to { opacity:1; transform:translateX(0); } }
+@keyframes wiz-slide-in-back { from { opacity:0; transform:translateX(-30px); } to { opacity:1; transform:translateX(0); } }
+
+.wizard-q-icon {
+  font-size: 3rem; text-align: center;
+  margin-bottom: 10px; line-height: 1;
+  animation: icon-drop 0.4s cubic-bezier(0.34,1.56,0.64,1);
+}
+@keyframes icon-drop { from { opacity:0; transform:translateY(-12px) scale(0.7); } }
+
+.wizard-q-title {
+  font-family: var(--font-display);
+  font-size: 1.45rem; font-weight: 800;
+  text-align: center; margin-bottom: 6px; line-height: 1.2;
+}
+.wizard-q-sub {
+  color: var(--text-muted); font-size: 0.87rem;
+  text-align: center; margin-bottom: 22px; line-height: 1.55;
+}
+.wizard-multi-hint {
+  display: flex; align-items: center; justify-content: center; gap: 6px;
+  background: rgba(198,12,48,0.07);
+  border: 1px solid rgba(198,12,48,0.18);
+  border-radius: 20px; padding: 5px 14px;
+  font-size: 0.77rem; font-weight: 700; color: var(--flag-red);
+  width: fit-content; margin: 0 auto 18px;
+}
+
+/* ── Option cards ── */
+.wizard-options {
+  display: grid; gap: 10px;
+  grid-template-columns: repeat(2, 1fr);
+}
+.wizard-options.single-col { grid-template-columns: 1fr; }
+
+.wiz-opt {
+  display: flex; align-items: center; gap: 12px;
+  padding: 13px 15px;
+  border: 2px solid var(--border);
+  border-radius: 14px;
+  cursor: pointer;
+  transition: border-color 0.18s, box-shadow 0.18s, transform 0.18s, background 0.18s;
+  background: var(--bg-card);
+  color: var(--text);
+  text-align: left;
+  font-size: 0.87rem; font-weight: 500;
+  position: relative; overflow: hidden;
+  user-select: none;
+}
+.wiz-opt:hover {
+  border-color: var(--nordic-blue);
+  box-shadow: 0 4px 14px rgba(46,109,164,0.15);
+  transform: translateY(-1px);
+}
+.wiz-opt:active { transform: translateY(0) scale(0.99); }
+.wiz-opt.selected {
+  border-color: var(--flag-red);
+  background: rgba(198,12,48,0.05);
+  box-shadow: 0 0 0 3px rgba(198,12,48,0.10), 0 4px 14px rgba(198,12,48,0.12);
+}
+.wiz-opt.selected::after {
+  content: '✓';
+  position: absolute; top: 7px; right: 9px;
+  width: 19px; height: 19px; border-radius: 50%;
+  background: var(--flag-red); color: white;
+  font-size: 0.68rem; font-weight: 900;
+  display: flex; align-items: center; justify-content: center;
+  animation: check-pop 0.25s cubic-bezier(0.34,1.56,0.64,1);
+  line-height: 19px; text-align: center;
+}
+@keyframes check-pop { from { transform:scale(0); } to { transform:scale(1); } }
+
+.wiz-opt-icon { font-size: 1.35rem; flex-shrink: 0; }
+.wiz-opt-text { flex: 1; line-height: 1.3; }
+
+/* ── Selection counter ── */
+.wiz-select-counter {
+  text-align: center; margin-top: 10px;
+  font-size: 0.8rem; color: var(--text-muted);
+}
+.wiz-select-counter strong { color: var(--flag-red); }
+
+/* ── Nav row ── */
+.wizard-nav {
+  display: flex; justify-content: space-between; align-items: center;
+  margin-top: 22px; gap: 10px;
+}
+.wiz-back-btn {
+  display: flex; align-items: center; gap: 5px;
+  font-size: 0.83rem; font-weight: 500; color: var(--text-muted);
+  background: none; border: 1px solid var(--border); border-radius: 10px;
+  padding: 8px 14px; cursor: pointer;
+  transition: all var(--t-fast); flex-shrink: 0;
+}
+.wiz-back-btn:hover { border-color: var(--nordic-blue); color: var(--nordic-blue); }
+.wizard-skip {
+  font-size: 0.8rem; color: var(--text-faint); cursor: pointer;
+  text-decoration: underline; transition: color var(--t-fast); flex-shrink: 0;
+}
+.wizard-skip:hover { color: var(--text-muted); }
+.wiz-next-btn {
+  display: flex; align-items: center; gap: 7px;
+  background: var(--flag-red); color: white;
+  border: none; border-radius: 10px; padding: 10px 18px;
+  font-size: 0.87rem; font-weight: 700; cursor: pointer;
+  transition: all var(--t-fast); flex-shrink: 0;
+}
+.wiz-next-btn:hover:not(:disabled) { background: #a50a28; transform: translateY(-1px); box-shadow: 0 4px 12px rgba(198,12,48,0.4); }
+.wiz-next-btn:disabled { opacity: 0.38; cursor: not-allowed; }
+
+/* ── RESULT SCREEN ─────────────────────────────── */
+.wizard-result { animation: fade-in 0.45s ease; overflow-y: auto; flex: 1; }
+.wizard-result.hidden { display: none; }
+
+.result-hero {
+  background: linear-gradient(135deg, #B50028 0%, #1a4f80 100%);
+  padding: 32px 36px 26px; text-align: center; color: white;
+  position: relative; overflow: hidden;
+}
+.result-hero::after {
+  content: '';
+  position: absolute; inset: 0;
+  background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.04'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+}
+.result-hero-emoji {
+  font-size: 3rem; margin-bottom: 10px; line-height: 1;
+  position: relative; z-index: 1;
+  animation: icon-drop 0.5s cubic-bezier(0.34,1.56,0.64,1);
+}
+.result-hero-title {
+  font-family: var(--font-display); font-size: 1.65rem; font-weight: 900;
+  margin-bottom: 5px; position: relative; z-index: 1; line-height: 1.2;
+}
+.result-hero-sub { font-size: 0.88rem; opacity: 0.82; position: relative; z-index: 1; }
+
+/* Profile chips */
+.result-chips {
+  display: flex; flex-wrap: wrap; gap: 7px;
+  justify-content: center; padding: 18px 36px 0;
+}
+.result-chip {
+  display: inline-flex; align-items: center; gap: 5px;
+  background: var(--bg-secondary); border: 1px solid var(--border);
+  border-radius: 20px; padding: 4px 11px;
+  font-size: 0.78rem; font-weight: 600; color: var(--text-muted);
+  animation: chip-in 0.3s ease both;
+}
+@keyframes chip-in { from { opacity:0; transform:scale(0.85); } }
+.result-chip:nth-child(2) { animation-delay: 0.05s; }
+.result-chip:nth-child(3) { animation-delay: 0.10s; }
+.result-chip:nth-child(4) { animation-delay: 0.15s; }
+.result-chip:nth-child(5) { animation-delay: 0.20s; }
+
+/* Priority list */
+.result-priorities-wrap { padding: 18px 36px 0; }
+.result-priorities-heading {
+  font-size: 0.72rem; font-weight: 800; text-transform: uppercase;
+  letter-spacing: 0.11em; color: var(--text-faint); margin-bottom: 10px;
+}
+.result-priority-item {
+  display: flex; align-items: flex-start; gap: 13px;
+  padding: 13px 0; border-bottom: 1px solid var(--border);
+  transition: padding-left 0.15s, background 0.15s;
+  border-radius: 8px;
+}
+.result-priority-item.clickable { cursor: pointer; }
+.result-priority-item.clickable:hover {
+  padding-left: 6px;
+  background: var(--bg-secondary);
+  margin: 0 -8px; padding-left: 14px; padding-right: 8px;
+}
+.result-priority-item:last-child { border-bottom: none; }
+.result-priority-arrow {
+  font-size: 1.4rem; color: var(--border-strong);
+  margin-left: auto; flex-shrink: 0;
+  align-self: center; transition: transform 0.15s, color 0.15s;
+}
+.result-priority-item.clickable:hover .result-priority-arrow {
+  transform: translateX(3px); color: var(--flag-red);
+}
+.priority-badge {
+  width: 26px; height: 26px; border-radius: 50%;
+  background: var(--flag-red); color: white;
+  font-size: 0.72rem; font-weight: 800;
+  display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0; margin-top: 2px;
+}
+.priority-badge.p2 { background: #c97d00; }
+.priority-badge.p3 { background: var(--nordic-blue); }
+.priority-badge.p4 { background: var(--sage); }
+.priority-badge.p5 { background: var(--text-muted); }
+.result-priority-body { flex: 1; }
+.result-priority-name { font-weight: 700; font-size: 0.87rem; color: var(--text); line-height: 1.3; }
+.result-priority-desc { font-size: 0.78rem; color: var(--text-muted); margin-top: 2px; line-height: 1.45; }
+.result-priority-chapter {
+  font-size: 0.74rem; color: var(--flag-red); font-weight: 700;
+  margin-top: 5px; display: flex; align-items: center; gap: 3px;
+}
+
+/* Bjørn card */
+.result-bjorn-card {
+  margin: 18px 36px;
+  background: linear-gradient(135deg, rgba(46,109,164,0.06), rgba(46,109,164,0.11));
+  border: 1px solid rgba(46,109,164,0.22);
+  border-radius: 16px; padding: 16px 18px;
+  display: flex; gap: 13px; align-items: flex-start;
+}
+.result-bjorn-avatar {
+  width: 42px; height: 42px; border-radius: 50%;
+  background: linear-gradient(135deg, var(--nordic-blue), #1a4f80);
+  color: white; font-size: 1.25rem;
+  display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0; box-shadow: 0 2px 8px rgba(46,109,164,0.3);
+}
+.result-bjorn-label {
+  font-size: 0.73rem; font-weight: 800; color: var(--nordic-blue);
+  text-transform: uppercase; letter-spacing: 0.06em;
+  margin-bottom: 5px; display: block;
+}
+.result-bjorn-text { font-size: 0.87rem; color: var(--text); line-height: 1.6; margin: 0; }
+
+/* XP award strip */
+.result-xp-strip {
+  display: flex; align-items: center; justify-content: center; gap: 8px;
+  padding: 10px 36px;
+  background: rgba(106,158,106,0.08); border-top: 1px solid rgba(106,158,106,0.15);
+  font-size: 0.82rem; font-weight: 700; color: var(--sage);
+}
+
+/* CTAs */
+.result-ctas {
+  padding: 14px 36px 32px;
+  display: flex; gap: 10px; flex-wrap: wrap;
+}
+.result-ctas .btn-primary {
+  flex: 1; min-width: 150px;
+  display: flex; align-items: center; justify-content: center; gap: 6px;
+  font-size: 0.9rem;
+}
+.result-bjorn-btn {
+  flex: 1; min-width: 130px;
+  display: flex; align-items: center; justify-content: center; gap: 7px;
+  padding: 12px 18px;
+  border: 2px solid var(--nordic-blue);
+  border-radius: 12px; background: rgba(46,109,164,0.07);
+  color: var(--nordic-blue); font-size: 0.88rem; font-weight: 700;
+  cursor: pointer; transition: all var(--t-fast);
+}
+.result-bjorn-btn:hover { background: rgba(46,109,164,0.14); transform: translateY(-1px); }
+
+/* ── 9. APP LAYOUT ─────────────────────────────────── */
+.app-layout {
+  display: flex;
+  min-height: 100vh;
+  padding-top: var(--nav-h);
+}
+.app-layout.hidden { display: none; }
+
+/* CRITICAL: when the user opens the chapter rail from the simplified phone
+   home page, the rail itself lives INSIDE #app-layout. If app-layout is
+   .hidden (display:none), the rail can't render no matter what its own
+   styles say — it inherits its parent's visibility. Force the parent
+   visible while the rail is open so the slide-in actually shows.
+
+   But do NOT let app-layout occupy normal-flow space — the chapter rail
+   is position:fixed so it doesn't need its parent to have any height,
+   and main-content is empty in this state, so leaving the parent at its
+   default min-height: 100vh would add a blank 812px below the hero
+   that the user can scroll into. Collapse it to 0×0 in flow. */
+.app-layout.hidden:has(.chapter-rail.open) {
+  display: block !important;
+  min-height: 0 !important;
+  height: 0 !important;
+  padding: 0 !important;
+}
+.app-layout.hidden:has(.chapter-rail.open) .main-content {
+  display: none !important;
+}
+
+/* Pulse-attention animation — fired on the rail when the user clicks
+   "Pick another chapter" on desktop (where the rail is already visible
+   as a sidebar). Briefly outlines the rail to draw the eye there
+   instead of leaving the click feeling like a no-op. */
+.chapter-rail.pulse-attn {
+  animation: pulse-attn 1.4s ease-out;
+}
+@keyframes pulse-attn {
+  0%   { box-shadow: 0 0 0 0 rgba(198, 12, 48, 0.6); }
+  35%  { box-shadow: 0 0 0 8px rgba(198, 12, 48, 0.0); }
+  100% { box-shadow: 0 0 0 0 rgba(198, 12, 48, 0); }
+}
+
+/* Chapter rail */
+.chapter-rail {
+  position: fixed;
+  top: var(--nav-h); left: 0;
+  width: var(--rail-w);
+  /* dvh tracks the visible viewport (iOS Safari URL bar collapse) so the
+     rail's bottom doesn't get cut off when the URL bar shrinks; vh
+     fallback for older browsers. */
+  height: calc(100vh - var(--nav-h));
+  height: calc(100dvh - var(--nav-h));
+  overflow-y: auto;
+  background: var(--bg-card);
+  border-right: 1px solid var(--border);
+  padding: 20px 0;
+  z-index: 100;
+  scrollbar-width: thin;
+  scrollbar-color: var(--border) transparent;
+  transition: transform var(--t-med);
+}
+.rail-header {
+  font-size: 0.7rem; font-weight: 700;
+  text-transform: uppercase; letter-spacing: 0.1em;
+  color: var(--text-faint);
+  padding: 0 20px 12px;
+}
+.rail-nav { padding-bottom: 12px; }
+.rail-item {
+  display: flex; align-items: center; gap: 10px;
+  padding: 12px 20px;
+  cursor: pointer;
+  /* All rail items use full --text colour (not --text-muted) so the
+     rail reads as a uniform list of available chapters, not a mix of
+     "available" and "faded out". The active row still pops via the
+     accent border + accent colour + bold weight, but the bg stays
+     transparent — earlier the cream bg on home + active vs white bg
+     on everything else created visible "bands" against the dimmed
+     mobile-overlay backdrop. */
+  color: var(--text);
+  font-size: 0.92rem; font-weight: 500;
+  transition: all var(--t-fast);
+  border-left: 3px solid transparent;
+  border-top: none; border-right: none; border-bottom: none;
+  background: none;
+  width: 100%;
+  text-align: left;
+  font-family: inherit;
+  line-height: inherit;
+  position: relative;
+}
+.rail-item:hover { background: var(--bg-secondary); }
+.rail-item.active {
+  color: var(--ch-accent);
+  border-left-color: var(--ch-accent);
+  background: linear-gradient(90deg, color-mix(in srgb, var(--ch-accent) 8%, transparent) 0%, transparent 100%);
+  font-weight: 700;
+}
+/* RTL: rail sits on the right edge of the screen, so the active-chapter
+   accent bar should land on the right (screen edge), not on the inside
+   left edge. Mirror the border declarations. */
+[dir="rtl"] .rail-item {
+  border-left: none;
+  border-right: 3px solid transparent;
+  text-align: right;
+}
+[dir="rtl"] .rail-item.active {
+  border-left-color: transparent;
+  border-right-color: var(--ch-accent);
+}
+.rail-item.completed { color: var(--sage-text); }
+.rail-item.completed .rail-check { opacity: 1; }
+.rail-icon { font-size: 1rem; flex-shrink: 0; width: 20px; text-align: center; }
+.rail-check {
+  margin-left: auto; font-size: 0.75rem;
+  color: var(--sage-text); opacity: 0;
+  transition: opacity var(--t-fast);
+}
+.rail-xp {
+  padding: 16px 20px;
+  border-top: 1px solid var(--border);
+  margin-top: 8px;
+}
+.xp-label {
+  display: flex; justify-content: space-between;
+  font-size: 0.75rem; color: var(--text-muted);
+  margin-bottom: 6px; font-weight: 600;
+}
+.xp-bar {
+  height: 6px; border-radius: 6px;
+  background: var(--bg-secondary);
+  overflow: hidden; margin-bottom: 6px;
+}
+.xp-fill {
+  height: 100%; width: 0;
+  background: linear-gradient(90deg, var(--amber), var(--flag-red));
+  border-radius: 6px;
+  transition: width 0.5s ease;
+}
+.xp-rank {
+  font-size: 0.72rem; color: var(--amber-text);
+  font-weight: 700; text-align: center;
+}
+
+/* Main content */
+.main-content {
+  margin-left: var(--rail-w);
+  flex: 1;
+  min-width: 0;
+  padding: 0;
+}
+
+/* ── 10. CHAPTERS ──────────────────────────────────── */
+.chapter-page {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 48px 40px 80px;
+  animation: fade-up 0.4s ease;
+}
+
+.chapter-header {
+  margin-bottom: 40px;
+}
+.chapter-num {
+  font-size: 0.72rem; font-weight: 700;
+  text-transform: uppercase; letter-spacing: 0.1em;
+  color: var(--text);
+  color: color-mix(in srgb, var(--ch-accent) 55%, var(--text)); margin-bottom: 8px;
+  display: flex; align-items: center; gap: 8px;
+}
+.chapter-num::after {
+  content: ''; flex: 1; height: 1px;
+  background: var(--ch-accent); opacity: 0.25;
+  max-width: 80px;
+}
+.chapter-icon { font-size: 3rem; margin-bottom: 16px; }
+.chapter-title {
+  font-family: var(--font-display);
+  font-size: clamp(1.8rem, 4vw, 2.6rem);
+  font-weight: 900; margin-bottom: 12px;
+}
+.chapter-intro {
+  font-size: 1.1rem; color: var(--text-muted);
+  line-height: 1.7; max-width: 680px;
+  font-family: var(--font-quote); font-style: italic;
+}
+.chapter-meta {
+  display: flex; gap: 16px; margin-top: 16px;
+  flex-wrap: wrap;
+}
+.chapter-meta-tag {
+  font-size: 0.75rem; padding: 4px 12px;
+  border-radius: 20px; border: 1px solid var(--border);
+  color: var(--text-muted); background: var(--bg-secondary);
+}
+
+/* Bjørn tip callout */
+.bjorn-tip {
+  display: flex; gap: 16px; align-items: flex-start;
+  background: rgba(46,109,164,0.08);
+  border: 1px solid rgba(46,109,164,0.18);
+  border-radius: var(--r-lg);
+  padding: 20px; margin: 28px 0;
+}
+.bjorn-tip-avatar { font-size: 1.8rem; flex-shrink: 0; }
+.bjorn-tip-body strong {
+  display: block; font-size: 0.75rem; font-weight: 700;
+  text-transform: uppercase; letter-spacing: 0.06em;
+  color: var(--nordic-blue-text); margin-bottom: 4px;
+}
+.bjorn-tip-body p { font-size: 0.92rem; color: var(--text-muted); line-height: 1.6; }
+
+/* Warning callout */
+.callout-warning {
+  background: rgba(232,160,32,0.08);
+  border: 1px solid rgba(232,160,32,0.25);
+  border-radius: var(--r-md);
+  padding: 16px 20px; margin: 20px 0;
+  font-size: 0.9rem;
+}
+.callout-warning::before { content: '⚠️ '; }
+
+/* Success callout */
+.callout-success {
+  background: rgba(106,158,106,0.08);
+  border: 1px solid rgba(106,158,106,0.25);
+  border-radius: var(--r-md);
+  padding: 16px 20px; margin: 20px 0;
+  font-size: 0.9rem;
+}
+
+/* Section accordion */
+.chapter-section {
+  border: 1px solid var(--border);
+  border-radius: var(--r-lg);
+  margin-bottom: 12px;
+  overflow: hidden;
+  /* Fade-in when chapter content is rendered (initial open + rail switch) */
+  animation: chapter-section-in 0.28s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+@keyframes chapter-section-in {
+  from { opacity: 0; transform: translateY(6px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+.chapter-section {
+  transition: box-shadow var(--t-fast);
+}
+.chapter-section:hover { box-shadow: var(--shadow-sm); }
+.chapter-section.open { box-shadow: var(--shadow-md); }
+
+/* Section heading wraps the button in <h3> for proper heading semantics
+   without changing the visual layout. Strip the default heading styles
+   so the button continues to render as the toggle. */
+.section-heading {
+  margin: 0; padding: 0;
+  font-size: inherit; font-weight: inherit; line-height: inherit;
+}
+.section-toggle {
+  width: 100%;
+  display: flex; align-items: center; gap: 14px;
+  padding: 18px 20px;
+  cursor: pointer; border: none;
+  background: var(--bg-card);
+  color: var(--text);
+  text-align: left; font-size: 1rem; font-weight: 600;
+  transition: background var(--t-fast);
+  font-family: inherit;
+}
+.section-toggle:hover { background: var(--bg-secondary); }
+.section-toggle-icon { font-size: 1.2rem; flex-shrink: 0; }
+.section-toggle-arrow {
+  margin-left: auto; font-size: 0.8rem;
+  color: var(--text-muted);
+  transition: transform var(--t-med);
+}
+.chapter-section.open .section-toggle-arrow { transform: rotate(180deg); }
+
+.section-body {
+  display: none; padding: 0 20px 20px;
+  border-top: 1px solid var(--border);
+  /* Match the header background so an opened section reads as a single
+     coherent card. Without this the body falls through to the cream
+     page background, making the opened section look two-toned (white
+     header / cream body). */
+  background: var(--bg-card);
+}
+.chapter-section.open .section-body {
+  display: block;
+  animation: section-expand 0.28s ease;
+}
+@keyframes section-expand {
+  from { opacity: 0; transform: translateY(-6px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.section-body p { font-size: 0.92rem; line-height: 1.7; margin-bottom: 12px; color: var(--text-muted); }
+.section-body ul, .section-body ol { padding-left: 20px; margin-bottom: 12px; }
+.section-body li { font-size: 0.92rem; line-height: 1.7; color: var(--text-muted); margin-bottom: 4px; }
+.section-body strong { color: var(--text); }
+.section-body a { color: var(--nordic-blue); }
+
+/* Checklist items */
+.checklist { list-style: none; padding: 0; margin: 16px 0; }
+.check-item {
+  display: flex; align-items: flex-start; gap: 12px;
+  padding: 14px 16px;
+  border: 1px solid var(--border);
+  border-radius: var(--r-md);
+  margin-bottom: 8px;
+  background: var(--bg-card);
+  transition: all var(--t-fast);
+  cursor: pointer;
+}
+.check-item:hover { background: var(--bg-secondary); }
+.check-item.done {
+  background: rgba(106,158,106,0.06);
+  border-color: rgba(106,158,106,0.3);
+}
+.check-item.done .check-label { text-decoration: line-through; color: var(--text-muted); }
+.check-box {
+  width: 22px; height: 22px; border-radius: 6px;
+  border: 2px solid var(--border-strong);
+  flex-shrink: 0; display: flex; align-items: center; justify-content: center;
+  transition: all var(--t-fast); margin-top: 1px;
+}
+.check-item.done .check-box {
+  background: var(--sage); border-color: var(--sage);
+  color: white; font-size: 0.8rem;
+}
+.check-label { font-size: 0.92rem; font-weight: 500; }
+.check-sub { font-size: 0.8rem; color: var(--text-muted); margin-top: 2px; }
+.check-xp {
+  margin-left: auto; font-size: 0.7rem;
+  color: var(--amber-text); font-weight: 700;
+  flex-shrink: 0; white-space: nowrap;
+}
+
+/* Chapter progress */
+.chapter-progress-bar {
+  height: 6px; background: var(--bg-secondary);
+  border-radius: 6px; overflow: hidden; margin: 20px 0;
+}
+.chapter-progress-fill {
+  height: 100%; background: var(--ch-accent);
+  border-radius: 6px; transition: width 0.5s ease;
+}
+
+/* Ask Bjørn shortcut */
+.ask-bjorn-btn {
+  display: inline-flex; align-items: center; gap: 8px;
+  padding: 8px 18px; border-radius: var(--r-lg);
+  background: rgba(46,109,164,0.1);
+  border: 1px solid rgba(46,109,164,0.2);
+  color: var(--nordic-blue-text);
+  font-size: 0.85rem; font-weight: 600;
+  cursor: pointer; transition: all var(--t-fast);
+  margin-top: 16px;
+}
+.ask-bjorn-btn:hover { background: rgba(46,109,164,0.18); }
+
+/* Link list */
+.link-list { list-style: none; padding: 0; }
+.link-list li {
+  display: flex; align-items: center; gap: 10px;
+  padding: 10px 0; border-bottom: 1px solid var(--border);
+  font-size: 0.9rem;
+}
+.link-list li:last-child { border-bottom: none; }
+.link-list a { color: var(--nordic-blue); font-weight: 500; }
+.link-list .link-desc { color: var(--text-muted); font-size: 0.82rem; }
+
+/* Step list */
+.step-list { list-style: none; padding: 0; counter-reset: step; }
+.step-list li {
+  display: flex; align-items: flex-start; gap: 14px;
+  margin-bottom: 16px; counter-increment: step;
+  font-size: 0.92rem;
+}
+.step-num {
+  width: 28px; height: 28px; border-radius: 50%;
+  background: var(--ch-accent); color: white;
+  font-size: 0.8rem; font-weight: 700;
+  display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0;
+}
+
+/* Info table */
+.info-table { width: 100%; border-collapse: collapse; font-size: 0.88rem; margin: 16px 0; }
+.info-table th {
+  background: var(--bg-secondary); color: var(--text-muted);
+  font-size: 0.72rem; font-weight: 700;
+  text-transform: uppercase; letter-spacing: 0.06em;
+  padding: 10px 12px; text-align: left;
+}
+.info-table td {
+  padding: 10px 12px; border-bottom: 1px solid var(--border);
+  color: var(--text-muted);
+}
+.info-table td strong { color: var(--text); }
+.info-table tr:last-child td { border-bottom: none; }
+.info-table tr:hover td { background: var(--bg-secondary); }
+
+/* App grid */
+.app-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+  gap: 12px; margin: 16px 0;
+}
+.app-card {
+  background: var(--bg-secondary);
+  border-radius: var(--r-md);
+  padding: 14px 12px;
+  text-align: center;
+  border: 1px solid var(--border);
+  transition: all var(--t-fast);
+}
+.app-card:hover { transform: translateY(-2px); box-shadow: var(--shadow-sm); }
+.app-card-icon { font-size: 1.8rem; margin-bottom: 6px; }
+.app-card-name { font-size: 0.78rem; font-weight: 700; margin-bottom: 2px; }
+.app-card-desc { font-size: 0.7rem; color: var(--text-muted); line-height: 1.3; }
+.app-card-lang { font-size: 0.65rem; color: var(--sage); margin-top: 4px; }
+
+/* ── 11. MAP SECTION ───────────────────────────────── */
+.map-section {
+  background: var(--bg-secondary);
+  padding-bottom: 60px;
+}
+.map-layers {
+  display: flex; flex-wrap: wrap; gap: 8px; justify-content: center;
+  padding: 0 24px 24px;
+  max-width: 900px; margin: 0 auto;
+}
+.layer-btn {
+  padding: 8px 16px; border-radius: var(--r-lg);
+  border: 1px solid var(--border-strong);
+  background: var(--bg-card); color: var(--text-muted);
+  font-size: 0.82rem; font-weight: 600;
+  cursor: pointer; transition: all var(--t-fast);
+}
+.layer-btn:hover { color: var(--text); border-color: var(--nordic-blue); }
+.layer-btn.active {
+  background: var(--nordic-blue); color: white;
+  border-color: var(--nordic-blue);
+}
+.denmark-map {
+  height: 500px;
+  max-width: 1200px;
+  margin: 0 24px;
+  border-radius: var(--r-xl);
+  overflow: hidden;
+  box-shadow: var(--shadow-lg);
+  border: 1px solid var(--border);
+}
+/* Override Leaflet dark */
+[data-theme="dark"] .leaflet-tile { filter: brightness(0.75) saturate(0.8); }
+[data-theme="dark"] .leaflet-control-zoom a { background: var(--bg-card); color: var(--text); border-color: var(--border); }
+.map-popup h4 { font-family: var(--font-display); font-size: 1rem; margin-bottom: 4px; }
+.map-popup p { font-size: 0.82rem; color: var(--text-muted); margin: 2px 0; }
+.map-popup a { color: var(--nordic-blue); font-size: 0.82rem; }
+.map-popup-tag {
+  display: inline-block; font-size: 0.68rem; padding: 2px 8px;
+  border-radius: 10px; background: var(--bg-secondary);
+  color: var(--text-muted); margin-bottom: 6px;
+}
+
+/* ── 12. TOOLS SECTION ─────────────────────────────── */
+.tools-section { padding: 0 0 80px; }
+.tools-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(420px, 1fr));
+  gap: 16px;
+  padding: 0 40px;
+  max-width: 1200px; margin: 0 auto;
+  align-items: start;
+}
+.tool-card {
+  background: var(--bg-card);
+  border-radius: var(--r-xl);
+  padding: 28px;
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-sm);
+  transition: box-shadow var(--t-fast), transform var(--t-fast);
+}
+.tool-card:hover { box-shadow: var(--shadow-md); transform: translateY(-2px); }
+.tool-icon { font-size: 2rem; margin-bottom: 12px; }
+.tool-card h3 { margin-bottom: 6px; }
+.tool-card > p { color: var(--text-muted); font-size: 0.88rem; margin-bottom: 20px; }
+.tool-body { display: flex; flex-direction: column; gap: 14px; }
+.tool-field { display: flex; flex-direction: column; gap: 6px; }
+.tool-field label { font-size: 0.8rem; font-weight: 600; color: var(--text-muted); }
+
+.tool-result {
+  margin-top: 4px;
+  animation: fade-up 0.4s ease;
+}
+.tool-result.hidden { display: none; }
+
+/* Salary donut */
+.result-donut-wrap {
+  position: relative; width: 180px; height: 180px;
+  margin: 0 auto 16px;
+}
+.donut-center {
+  position: absolute; inset: 0;
+  display: flex; flex-direction: column;
+  align-items: center; justify-content: center;
+}
+.donut-label { font-size: 0.72rem; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.05em; }
+.donut-value { font-family: var(--font-mono); font-size: 1.1rem; font-weight: 700; color: var(--sage); }
+
+.result-breakdown { display: flex; flex-direction: column; gap: 8px; }
+.breakdown-row {
+  display: flex; justify-content: space-between; align-items: center;
+  font-size: 0.85rem; padding: 8px 12px;
+  background: var(--bg-secondary); border-radius: var(--r-sm);
+}
+.breakdown-label { color: var(--text-muted); }
+.breakdown-val { font-family: var(--font-mono); font-weight: 600; }
+.breakdown-val.green { color: var(--sage); }
+.breakdown-val.red { color: var(--flag-red); }
+
+.result-context {
+  margin-top: 12px; padding: 12px 14px;
+  background: rgba(46,109,164,0.08);
+  border-radius: var(--r-md); font-size: 0.82rem;
+  color: var(--text-muted); line-height: 1.6;
+}
+
+/* Monthly Budget Estimator */
+.col-city-tabs {
+  display: flex; gap: 6px; flex-wrap: wrap;
+}
+.col-city-tab {
+  flex: 1 1 auto; min-width: 70px;
+  padding: 8px 10px; border-radius: var(--r-md);
+  border: 1.5px solid var(--border-strong);
+  background: var(--bg-secondary); color: var(--text-muted);
+  font-size: 0.78rem; font-weight: 600;
+  cursor: pointer; transition: all var(--t-fast); text-align: center;
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+.col-city-tab:hover { border-color: var(--nordic-blue); color: var(--nordic-blue); }
+.col-city-tab.active {
+  background: var(--nordic-blue); color: white;
+  border-color: var(--nordic-blue);
+}
+/* Result breakdown */
+.col-breakdown { display: flex; flex-direction: column; gap: 10px; margin-bottom: 16px; }
+.col-item { display: flex; flex-direction: column; gap: 4px; }
+.col-item-header { display: flex; justify-content: space-between; align-items: center; }
+.col-item-label { font-size: 0.82rem; color: var(--text-muted); }
+.col-item-amount { font-family: var(--font-mono); font-size: 0.88rem; font-weight: 700; color: var(--text); }
+.col-item-bar {
+  height: 6px; background: var(--border); border-radius: 99px; overflow: hidden;
+}
+.col-item-fill {
+  height: 100%; border-radius: 99px;
+  transition: width 0.6s cubic-bezier(.16,1,.3,1);
+}
+.col-fill-rent       { background: var(--nordic-blue); }
+.col-fill-groceries  { background: #2e9e5a; }
+.col-fill-dining     { background: #f0a500; }
+.col-fill-transport  { background: #8b5cf6; }
+.col-fill-subs       { background: #e85d04; }
+.col-fill-utilities  { background: #64748b; }
+
+.col-total-bar {
+  border-top: 2px solid var(--border-strong);
+  padding-top: 14px; margin-bottom: 12px;
+}
+.col-total-row {
+  display: flex; justify-content: space-between; align-items: baseline;
+}
+.col-total-row span:first-child { font-size: 0.85rem; font-weight: 600; color: var(--text-muted); }
+.col-total-amount {
+  font-family: var(--font-mono); font-size: 1.6rem; font-weight: 800; color: var(--text);
+}
+.col-total-amount small { font-size: 0.75rem; font-weight: 500; color: var(--text-muted); }
+.col-total-note { font-size: 0.75rem; color: var(--text-faint); margin-top: 2px; text-align: right; }
+.col-context { margin-top: 4px; }
+.col-ctx-salary { font-size: 0.82rem; color: var(--text-muted); line-height: 1.5; margin-bottom: 6px; }
+.col-ctx-salary strong { color: var(--nordic-blue); }
+.col-ctx-tip {
+  font-size: 0.8rem; color: var(--text-muted);
+  background: rgba(46,109,164,0.08);
+  padding: 8px 10px; border-radius: var(--r-md); line-height: 1.5;
+}
+
+/* Visa tree */
+.visa-node {
+  background: var(--bg-secondary); border-radius: var(--r-md);
+  padding: 16px; margin-bottom: 12px;
+}
+.visa-question { font-weight: 600; margin-bottom: 10px; }
+.visa-options { display: flex; flex-wrap: wrap; gap: 8px; }
+.visa-opt-btn {
+  padding: 7px 14px; border-radius: var(--r-md);
+  border: 1px solid var(--border-strong);
+  background: var(--bg-card); color: var(--text);
+  font-size: 0.82rem; cursor: pointer;
+  transition: all var(--t-fast);
+}
+.visa-opt-btn:hover { border-color: var(--nordic-blue); color: var(--nordic-blue); }
+.visa-result {
+  background: rgba(106,158,106,0.1);
+  border: 1px solid rgba(106,158,106,0.3);
+  border-radius: var(--r-md); padding: 16px;
+}
+.visa-result h4 { color: var(--sage); margin-bottom: 6px; }
+.visa-result p { font-size: 0.88rem; color: var(--text-muted); line-height: 1.6; }
+.visa-result a { color: var(--nordic-blue); }
+/* Now a <button> (was <span>) so keyboard users can Tab to it. Reset
+   the default button chrome to keep the existing link-style appearance. */
+.visa-reset { font-size: 0.8rem; color: var(--text-muted); cursor: pointer; text-decoration: underline; margin-top: 10px; display: inline-block; background: none; border: none; padding: 0; font-family: inherit; }
+.visa-reset:hover { color: var(--text); }
+
+/* Residency result */
+.res-timeline {
+  display: flex; flex-direction: column; gap: 0;
+  margin-top: 12px; position: relative;
+}
+.res-timeline::before {
+  content: ''; position: absolute;
+  left: 14px; top: 0; bottom: 0; width: 2px;
+  background: var(--border);
+}
+.res-milestone {
+  display: flex; align-items: flex-start; gap: 14px;
+  padding: 12px 0; position: relative;
+}
+.res-dot {
+  width: 30px; height: 30px; border-radius: 50%;
+  background: var(--bg-secondary); border: 2px solid var(--border-strong);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 0.8rem; flex-shrink: 0; z-index: 1;
+}
+.res-dot.reached { background: var(--sage); border-color: var(--sage); color: white; }
+.res-dot.next { background: var(--flag-red); border-color: var(--flag-red); color: white; animation: pulse-dot 1.5s ease-in-out infinite; }
+@keyframes pulse-dot {
+  0%,100% { box-shadow: 0 0 0 0 rgba(198,12,48,0.3); }
+  50%      { box-shadow: 0 0 0 8px rgba(198,12,48,0); }
+}
+.res-text strong { display: block; font-size: 0.9rem; }
+.res-text span { font-size: 0.8rem; color: var(--text-muted); }
+
+/* ── 12b. CHAPTERS PREVIEW SECTION ─────────────────── */
+.chapters-preview-section { padding: 0 0 80px; background: var(--bg-secondary); }
+.chapters-preview-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
+  gap: 14px;
+  padding: 0 40px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+.ch-preview-card {
+  background: var(--bg-card);
+  border-radius: var(--r-lg);
+  padding: 20px 16px 16px;
+  border: 1px solid var(--border);
+  border-top: 3px solid var(--ch-color, var(--nordic-blue));
+  box-shadow: var(--shadow-sm);
+  cursor: pointer;
+  transition: box-shadow var(--t-fast), transform var(--t-fast);
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  width: 100%;
+  color: var(--text);
+}
+.ch-preview-card:hover {
+  box-shadow: var(--shadow-md);
+  transform: translateY(-3px);
+}
+.ch-preview-icon { font-size: 1.65rem; line-height: 1; margin-bottom: 4px; }
+.ch-preview-num {
+  font-family: var(--font-mono);
+  font-size: 0.62rem; font-weight: 700;
+  color: var(--text-faint); letter-spacing: 0.07em;
+  text-transform: uppercase;
+}
+.ch-preview-title {
+  font-family: var(--font-display);
+  font-weight: 700; font-size: 0.88rem;
+  color: var(--text); line-height: 1.25;
+}
+.ch-preview-sub {
+  font-size: 0.73rem;
+  color: var(--text-muted);
+  line-height: 1.3;
+}
+.ch-preview-time {
+  font-size: 0.68rem;
+  color: var(--text-faint);
+  margin-top: auto;
+  padding-top: 10px;
+  border-top: 1px solid var(--border);
+}
+.ch-preview-time::before { content: "📖 "; }
+
+/* Bjørn on Telegram QR tile (sits in the chapters grid, matches the card look) */
+.ch-qr-card {
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 10px;
+  border-top-color: var(--nordic-blue);
+}
+.ch-qr-chip {
+  background: #fff;                 /* stays light in both themes so the QR always scans */
+  border-radius: 14px;
+  padding: 9px;
+  box-shadow: 0 3px 14px rgba(0,0,0,0.18);   /* seats the white chip on both light and dark cards */
+  width: 100%;
+  max-width: 172px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.ch-qr-img { width: 100%; height: auto; display: block; aspect-ratio: 1 / 1; }
+.ch-qr-label {
+  font-family: var(--font-display);  /* match the chapter-card title voice, so the tile is a true sibling */
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--text);
+  line-height: 1.25;
+}
+.ch-qr-tap { display: none; }       /* pointer devices use the QR; the tap button is for touch screens */
+/* Touch devices cannot scan their own screen: hide the QR, show a tap-to-open button instead.
+   (The chapters preview itself is hidden under 600px, so this targets touch tablets where it still shows.) */
+@media (hover: none) and (pointer: coarse) {
+  .ch-qr-chip { display: none; }
+  .ch-qr-tap {
+    display: flex;
+    width: 100%;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    background: var(--nordic-blue);
+    color: #fff;
+    padding: 11px 14px;
+    border-radius: 999px;
+    font-weight: 600;
+    font-size: 0.88rem;
+  }
+}
+
+/* Responsive chapters preview */
+@media (max-width: 1100px) {
+  .chapters-preview-grid { padding: 0 24px; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); }
+}
+@media (max-width: 600px) {
+  .chapters-preview-grid { grid-template-columns: repeat(2, 1fr); padding: 0 16px; gap: 10px; }
+  .ch-preview-card { padding: 14px 12px; }
+}
+
+/* Weather tool spans full row — rich content avoids blank gaps beside it */
+#weather-tool {
+  grid-column: 1 / -1;
+}
+/* 2-column layout inside weather card when full-width */
+#weather-tool .weather-card {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0 32px;
+  align-items: start;
+}
+#weather-tool .weather-hero-bar     { grid-column: 1 / -1; }
+#weather-tool .weather-grid         { grid-column: 1; }
+#weather-tool .weather-bars         { grid-column: 1; }
+#weather-tool .weather-source-note  { grid-column: 1; }
+#weather-tool .weather-bjorn-quote  { grid-column: 2; grid-row: 2; }
+#weather-tool .weather-packing-section { grid-column: 2; grid-row: 3; }
+#weather-tool .tool-chapter-link    { grid-column: 2; grid-row: 4; }
+@media (max-width: 768px) {
+  #weather-tool { grid-column: span 1; }
+  #weather-tool .weather-card { display: block; }
+}
+
+/* ── 13. STORIES SECTION ───────────────────────────── */
+.stories-section { padding: 0 0 80px; background: var(--bg-secondary); }
+.stories-filter,
+.stories-filters {
+  display: flex; gap: 8px; justify-content: center;
+  padding: 0 24px 32px; flex-wrap: wrap;
+}
+.filter-btn {
+  padding: 8px 20px; border-radius: 20px;
+  border: 1px solid var(--border-strong);
+  background: var(--bg-card); color: var(--text-muted);
+  font-size: 0.82rem; cursor: pointer; transition: all var(--t-fast);
+}
+.filter-btn:hover { color: var(--text); }
+.filter-btn.active { background: var(--danish-dusk); color: white; border-color: var(--danish-dusk); }
+.stories-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 20px; padding: 0 40px;
+  max-width: 1200px; margin: 0 auto;
+}
+.story-card {
+  border-radius: var(--r-xl); padding: 24px;
+  position: relative; overflow: hidden;
+  min-height: 200px;
+  display: flex; flex-direction: column; justify-content: flex-end;
+  box-shadow: var(--shadow-md);
+  transition: transform var(--t-med), box-shadow var(--t-med);
+  cursor: default;
+}
+.story-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-lg); }
+.story-bg {
+  position: absolute; inset: 0; border-radius: var(--r-xl);
+  opacity: 0.9;
+}
+.story-content { position: relative; z-index: 1; }
+.story-quote {
+  font-family: var(--font-quote); font-style: italic;
+  font-size: 1rem; color: white;
+  line-height: 1.5; margin-bottom: 14px;
+  text-shadow: 0 1px 4px rgba(0,0,0,0.4);
+}
+.story-meta { display: flex; gap: 8px; flex-wrap: wrap; }
+.story-tag {
+  font-size: 0.7rem; padding: 3px 10px;
+  border-radius: 10px;
+  background: rgba(255,255,255,0.2);
+  color: rgba(255,255,255,0.9);
+  font-weight: 600;
+}
+
+/* ── 14. DAILY FEED ────────────────────────────────── */
+.daily-section {
+  padding: 40px 40px;
+}
+.daily-inner {
+  display: grid; gap: 16px;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  max-width: 1200px; margin: 0 auto;
+}
+.daily-card {
+  background: var(--bg-card); border-radius: var(--r-lg);
+  padding: 20px; border: 1px solid var(--border);
+  box-shadow: var(--shadow-sm);
+}
+.daily-icon { font-size: 1.5rem; margin-bottom: 6px; }
+.daily-label { font-size: 0.7rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: var(--text-faint); margin-bottom: 6px; }
+.daily-value { font-size: 1rem; font-weight: 600; color: var(--text); line-height: 1.4; }
+.daily-sub { font-size: 0.8rem; color: var(--text-muted); margin-top: 4px; }
+
+/* ── 15. FOOTER ────────────────────────────────────── */
+#main-footer {
+  background: var(--danish-night);
+  color: rgba(255,255,255,0.7);
+  padding: 60px 40px 40px;
+}
+.footer-inner {
+  max-width: 1200px; margin: 0 auto;
+  display: grid; grid-template-columns: 1fr auto; gap: 40px;
+}
+.footer-logo {
+  font-family: var(--font-display);
+  font-size: 1.8rem; font-weight: 900; color: white;
+  margin-bottom: 8px;
+}
+.footer-logo p {
+  font-family: var(--font-body); font-size: 0.85rem;
+  color: rgba(255,255,255,0.4); font-weight: 400; margin-top: 6px;
+}
+.footer-links { display: flex; gap: 40px; flex-wrap: wrap; }
+.footer-col { display: flex; flex-direction: column; gap: 8px; }
+.footer-col h4 { color: rgba(255,255,255,0.5); font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 4px; }
+.footer-col a { color: rgba(255,255,255,0.5); font-size: 0.85rem; transition: color var(--t-fast); }
+.footer-col a:hover { color: white; text-decoration: none; }
+.footer-bottom {
+  grid-column: 1 / -1;
+  border-top: 1px solid rgba(255,255,255,0.08);
+  padding-top: 24px; margin-top: 20px;
+  display: flex; gap: 16px; flex-wrap: wrap; justify-content: space-between;
+}
+.footer-bottom p { font-size: 0.82rem; }
+.footer-legal { color: rgba(255,255,255,0.25) !important; font-size: 0.75rem !important; }
+.footer-who { color: rgba(255,255,255,0.55); font-size: 0.78rem; margin-top: 4px; } /* 0.55 clears WCAG AA (>4.5:1) on the dark footer while staying muted; matches the footer-legal contrast fix */
+.footer-who a { color: rgba(255,255,255,0.62); text-decoration: underline; text-underline-offset: 2px; text-decoration-thickness: 1px; }
+.footer-who a:hover, .footer-who a:focus-visible { color: #fff; }
+
+/* ── 16. BJÖRN CHAT WIDGET ─────────────────────────── */
+.bjorn-widget {
+  position: fixed; bottom: 28px; right: 28px; z-index: 500;
+}
+
+.bjorn-toggle {
+  width: 64px; height: 64px; border-radius: 50%;
+  background: var(--danish-dusk);
+  box-shadow: 0 4px 20px rgba(0,0,0,0.35);
+  display: flex; align-items: center; justify-content: center;
+  cursor: pointer; border: none;
+  position: relative;
+  transition: transform var(--t-fast), box-shadow var(--t-fast), animation 0s;
+  animation: bjorn-breathe 4s ease-in-out infinite;
+}
+/* On hover/focus the declarative transform should take over from the
+   infinite breathe animation. CSS animations beat declarative
+   transforms — explicitly pause the keyframe so the hover lift fires.
+   Also pauses while the panel is open (no point breathing the closed-
+   state pulse when the chat is already open) and when tab is hidden
+   (battery on phones). */
+.bjorn-toggle:hover,
+.bjorn-toggle:focus-visible,
+.bjorn-widget:not(.closed) .bjorn-toggle {
+  animation-play-state: paused;
+}
+.bjorn-toggle:hover,
+.bjorn-toggle:focus-visible {
+  transform: scale(1.08);
+  box-shadow: 0 8px 28px rgba(46,109,164,0.45);
+  outline: 3px solid var(--flag-red);
+  outline-offset: 4px;
+}
+.bjorn-toggle:active { transform: scale(0.97); }
+@keyframes bjorn-breathe {
+  0%,100% { transform: scale(1); }
+  50%      { transform: scale(1.03); }
+}
+.bjorn-avatar-sm { width: 44px; height: 44px; }
+.bjorn-svg-sm, .bjorn-svg-lg { width: 100%; height: 100%; }
+
+.bjorn-badge {
+  position: absolute; top: -2px; right: -2px;
+  width: 20px; height: 20px; border-radius: 50%;
+  background: var(--flag-red); color: white;
+  font-size: 0.7rem; font-weight: 700;
+  display: flex; align-items: center; justify-content: center;
+  border: 2px solid var(--bg);
+  transition: opacity var(--t-fast);
+}
+.bjorn-badge.hidden { opacity: 0; pointer-events: none; }
+
+.bjorn-panel {
+  position: absolute; bottom: 76px; right: 0;
+  width: 380px; max-height: 600px;
+  background: var(--bg-card);
+  border-radius: var(--r-xl);
+  box-shadow: var(--shadow-lg);
+  border: 1px solid var(--border);
+  display: flex; flex-direction: column;
+  overflow: hidden;
+  transform-origin: bottom right;
+  animation: panel-open 0.3s cubic-bezier(0.34,1.56,0.64,1);
+}
+@keyframes panel-open {
+  from { transform: scale(0.8); opacity: 0; }
+  to   { transform: scale(1); opacity: 1; }
+}
+@keyframes panel-close {
+  from { transform: scale(1); opacity: 1; }
+  to   { transform: scale(0.85) translateY(8px); opacity: 0; }
+}
+/* Closing state: animate out before display:none */
+.bjorn-widget.closing .bjorn-panel {
+  animation: panel-close 0.2s ease forwards;
+  pointer-events: none;
+}
+.bjorn-widget.closed .bjorn-panel { display: none; }
+/* Phone QA round 2: when the panel is OPEN (not closing, not closed), the
+   transform from any prior animation must reset to identity. Without this
+   rule the close animation's `forwards` fill could leave the panel at a
+   residual scale that visually shrinks all child controls (audit measured
+   children at 35×35 instead of 44×44 because of a stuck transform). The
+   overriding rule has higher specificity (3 classes) and wins.
+   `:not(.fs-animating)` lifts this pin for the ~0.3s of a full-screen toggle
+   so the panel-open zoom (a transform animation) is visible — otherwise this
+   !important rule beats the keyframe in the cascade and the expand snaps. */
+.bjorn-widget:not(.closed):not(.closing):not(.fs-animating) .bjorn-panel {
+  transform: scale(1) !important;
+}
+
+/* Expanded / full-screen Bjorn panel (toggled by the header button). */
+.bjorn-widget.fullscreen { z-index: 100000; }
+.bjorn-widget.fullscreen .bjorn-panel {
+  position: fixed; inset: 0; margin: auto;
+  width: min(760px, 94vw); height: min(90vh, 880px); max-height: 90vh;
+  z-index: 1100;
+  /* The card opens from the bottom-right corner; the full-screen modal is
+     centred, so it should zoom from its centre, not a corner. */
+  transform-origin: center;
+}
+/* Dim + focus backdrop behind the centred modal so it reads as an intentional
+   overlay rather than a panel floating over the live page. Sits inside the
+   widget's stacking context (z 100000) just under the panel (z 1100), so it
+   covers the nav and page. On phones the panel fills the viewport, so the
+   backdrop is simply hidden behind it (harmless). */
+.bjorn-widget.fullscreen::before {
+  content: '';
+  position: fixed; inset: 0;
+  background: rgba(10, 14, 28, 0.55);
+  z-index: 1099;
+  animation: bjorn-fs-fade 0.26s ease;
+}
+@keyframes bjorn-fs-fade { from { opacity: 0; } to { opacity: 1; } }
+/* The floating toggle button is redundant while the panel is expanded (and on
+   phones it would overlap the panel), so hide it in full screen. */
+.bjorn-widget.fullscreen .bjorn-toggle { display: none; }
+/* While Bjorn is full screen, hide the PWA install banner so it cannot
+   overlap the panel's input area on phones (the banner is z-index 8000). */
+body:has(.bjorn-widget.fullscreen) .pwa-install-banner { display: none; }
+#bjorn-fullscreen { display: inline-flex; align-items: center; justify-content: center; }
+#bjorn-fullscreen .bjorn-fs-exit { display: none; }
+.bjorn-widget.fullscreen #bjorn-fullscreen .bjorn-fs-expand { display: none; }
+.bjorn-widget.fullscreen #bjorn-fullscreen .bjorn-fs-exit { display: inline-flex; }
+@media (max-width: 768px) {
+  .bjorn-widget.fullscreen .bjorn-panel {
+    width: 100vw; height: 100vh; max-height: none; margin: 0; border-radius: 0;
+  }
+  /* Keep the header (close/shrink) clear of the phone status bar / notch. */
+  .bjorn-widget.fullscreen .bjorn-panel-header {
+    padding-top: calc(10px + env(safe-area-inset-top));
+  }
+}
+@supports (height: 100dvh) {
+  @media (max-width: 768px) {
+    .bjorn-widget.fullscreen .bjorn-panel { width: 100dvw; height: 100dvh; }
+  }
+}
+
+.bjorn-panel-header {
+  display: flex; align-items: center; gap: 10px;
+  padding: 10px 14px; background: var(--danish-dusk);
+  flex-shrink: 0;
+}
+.bjorn-panel-avatar { width: 38px; height: 38px; flex-shrink: 0; }
+.bjorn-svg-lg { width: 100%; height: 100%; }
+.bjorn-panel-info { flex: 1; min-width: 0; }
+.bjorn-panel-info h3 { color: white; font-size: 0.92rem; margin-bottom: 0; line-height: 1.15; }
+.bjorn-status {
+  font-size: 0.66rem; color: rgba(255,255,255,0.55);
+  display: block; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+
+/* When the user has sent at least one message, collapse the starter chips
+   down to only the "Translate a document" affordance. Starter prompts are
+   noise once a conversation is underway. */
+.bjorn-quick.collapsed .quick-btn:not(.quick-btn-translate) {
+  display: none;
+}
+.bjorn-header-actions {
+  display: flex; align-items: center; gap: 2px; margin-left: auto;
+}
+
+.bjorn-icon-btn {
+  color: rgba(255,255,255,0.6); font-size: 0.95rem;
+  cursor: pointer; padding: 5px 7px; background: none; border: none;
+  border-radius: 6px; transition: color var(--t-fast), background var(--t-fast);
+  line-height: 1;
+}
+.bjorn-icon-btn:hover { color: white; background: rgba(255,255,255,0.1); }
+
+.bjorn-close-btn {
+  color: rgba(255,255,255,0.6); font-size: 1rem;
+  cursor: pointer; padding: 4px 6px; background: none; border: none;
+  border-radius: 6px; transition: color var(--t-fast), background var(--t-fast);
+}
+.bjorn-close-btn:hover { color: white; background: rgba(255,255,255,0.1); }
+
+/* ── Document Translator Panel ────────────────────── */
+.bjorn-translate-panel {
+  margin: 0 12px 8px;
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-strong);
+  border-radius: 12px;
+  padding: 14px;
+  display: flex; flex-direction: column; gap: 10px;
+  flex-shrink: 0;
+}
+.bjorn-translate-panel.hidden { display: none; }
+
+.bjorn-translate-header {
+  display: flex; align-items: center; justify-content: space-between;
+  font-size: 0.84rem; font-weight: 600; color: var(--text);
+}
+.bjorn-translate-header .bjorn-icon-btn {
+  color: var(--text-faint);
+  font-size: 0.8rem; padding: 2px 5px;
+}
+.bjorn-translate-header .bjorn-icon-btn:hover { color: var(--text); }
+
+.bjorn-translate-hint {
+  font-size: 0.78rem; color: var(--text-muted); margin: 0; line-height: 1.5;
+}
+
+.bjorn-doc-textarea {
+  width: 100%; resize: vertical;
+  padding: 10px 12px;
+  border: 1.5px solid var(--border-strong);
+  border-radius: 8px; background: var(--bg-card); color: var(--text);
+  font-size: 0.84rem; font-family: inherit; line-height: 1.5;
+  transition: border-color .18s;
+  box-sizing: border-box;
+  min-height: 80px;
+}
+.bjorn-doc-textarea:focus {
+  outline: none; border-color: var(--nordic-blue);
+  box-shadow: 0 0 0 3px rgba(46,109,164,.12);
+}
+
+.bjorn-translate-send {
+  width: 100%; padding: 9px 14px;
+  background: var(--nordic-blue); color: white;
+  border: none; border-radius: 8px;
+  font-size: 0.84rem; font-weight: 600; cursor: pointer;
+  transition: opacity .18s;
+}
+.bjorn-translate-send:hover { opacity: 0.88; }
+
+/* ── Quick translate button ───────────────────────── */
+.quick-btn-translate {
+  background: rgba(46,109,164,.1);
+  border-color: rgba(46,109,164,.3);
+  color: var(--nordic-blue);
+}
+.quick-btn-translate:hover {
+  background: var(--nordic-blue);
+  color: white;
+  border-color: var(--nordic-blue);
+}
+
+.bjorn-api-setup {
+  padding: 20px;
+  display: flex; flex-direction: column; gap: 10px;
+  border-bottom: 1px solid var(--border);
+}
+.bjorn-api-setup p { font-size: 0.85rem; color: var(--text-muted); line-height: 1.5; }
+.bjorn-api-info { font-size: 0.85rem; color: var(--text-muted); line-height: 1.5; margin-bottom: 4px; }
+.bjorn-api-note { font-size: 0.72rem !important; color: var(--text-faint) !important; }
+.bjorn-api-setup.hidden { display: none; }
+
+.bjorn-messages {
+  flex: 1; overflow-y: auto; padding: 16px;
+  display: flex; flex-direction: column; gap: 12px;
+  scrollbar-width: thin;
+}
+
+.msg {
+  display: flex; align-items: flex-end; gap: 8px;
+  animation: fade-up 0.25s ease;
+}
+.msg.user { flex-direction: row-reverse; }
+.msg-bubble {
+  max-width: 80%; padding: 10px 14px;
+  border-radius: 16px; font-size: 0.875rem; line-height: 1.55;
+}
+.msg.bjorn .msg-bubble {
+  background: var(--bg-secondary);
+  color: var(--text);
+  border-bottom-left-radius: 4px;
+}
+.msg.user .msg-bubble {
+  background: var(--nordic-blue); color: white;
+  border-bottom-right-radius: 4px;
+}
+.msg-avatar { width: 28px; height: 28px; border-radius: 50%; font-size: 1rem; flex-shrink: 0; }
+
+.bjorn-thinking {
+  display: flex; align-items: center; gap: 5px;
+  padding: 0 16px 8px;
+}
+.bjorn-thinking.hidden { display: none; }
+.bjorn-thinking span {
+  width: 7px; height: 7px; border-radius: 50%;
+  background: var(--text-muted);
+  animation: thinking-bounce 1.2s ease-in-out infinite;
+}
+.bjorn-thinking span:nth-child(2) { animation-delay: 0.2s; }
+.bjorn-thinking span:nth-child(3) { animation-delay: 0.4s; }
+@keyframes thinking-bounce {
+  0%,100% { transform: translateY(0); opacity: 0.4; }
+  50%      { transform: translateY(-5px); opacity: 1; }
+}
+
+.bjorn-quick {
+  display: flex; gap: 6px; flex-wrap: wrap;
+  padding: 8px 12px; border-top: 1px solid var(--border);
+  flex-shrink: 0;
+}
+.quick-btn {
+  padding: 5px 11px; border-radius: 14px;
+  border: 1px solid var(--border-strong);
+  background: var(--bg-secondary); color: var(--text-muted);
+  font-size: 0.74rem; cursor: pointer; transition: all var(--t-fast);
+  white-space: nowrap;
+}
+.quick-btn:hover { border-color: var(--nordic-blue); color: var(--nordic-blue); }
+
+.bjorn-input-area {
+  display: flex; align-items: flex-end; gap: 8px;
+  padding: 10px 12px; border-top: 1px solid var(--border);
+  flex-shrink: 0;
+}
+.bjorn-input-area textarea {
+  flex: 1; resize: none; padding: 8px 12px;
+  border-radius: 14px; font-size: 0.875rem;
+  max-height: 100px; overflow-y: auto;
+  line-height: 1.5; border: 1px solid var(--border-strong);
+}
+.bjorn-send {
+  width: 36px; height: 36px; border-radius: 50%;
+  background: var(--nordic-blue); color: white;
+  display: flex; align-items: center; justify-content: center;
+  cursor: pointer; flex-shrink: 0;
+  border: none; transition: background var(--t-fast), transform var(--t-fast);
+}
+.bjorn-send:hover { background: #246094; transform: scale(1.05); }
+.bjorn-send svg { width: 16px; height: 16px; }
+
+/* ── 17. TOAST ─────────────────────────────────────── */
+.toast-container {
+  position: fixed; bottom: 100px; left: 50%; transform: translateX(-50%);
+  z-index: 3000; display: flex; flex-direction: column; gap: 8px; pointer-events: none;
+}
+.toast {
+  background: var(--danish-dusk); color: white;
+  padding: 12px 24px; border-radius: var(--r-lg);
+  font-size: 0.88rem; font-weight: 500;
+  box-shadow: var(--shadow-md);
+  animation: toast-in 0.3s ease;
+  text-align: center;
+}
+/* Sage at #6A9E6A vs white = 3.1:1 contrast (fails WCAG AA at 4.5:1).
+   Toast success uses a darker shade #3F7A3F → ~5.0:1 vs white. The
+   base sage token stays unchanged for everything else. */
+.toast.success { background: #3F7A3F; }
+.toast.warning { background: var(--amber); color: #1a1a2e; }
+@keyframes toast-in { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes toast-out { to { opacity: 0; transform: translateY(-20px); } }
+
+/* ── 18. UTILITIES ─────────────────────────────────── */
+.hidden { display: none !important; }
+
+.text-muted { color: var(--text-muted); }
+.text-red   { color: var(--flag-red); }
+.text-sage  { color: var(--sage); }
+.text-amber { color: var(--amber); }
+.text-blue  { color: var(--nordic-blue); }
+
+.mt-sm { margin-top: 8px; }
+.mt-md { margin-top: 16px; }
+.mt-lg { margin-top: 28px; }
+.mb-md { margin-bottom: 16px; }
+
+.tag {
+  display: inline-block; font-size: 0.72rem; padding: 3px 10px;
+  border-radius: 12px; font-weight: 600;
+}
+/* Two-line declarations: the rgba() fallback wins on older browsers
+   (Safari ≤16.1, Firefox ≤112, Chrome ≤110); color-mix() wins on modern. */
+.tag-blue { background: rgba(46, 109, 164, 0.12); background: color-mix(in srgb, var(--nordic-blue) 12%, transparent); color: var(--nordic-blue); }
+.tag-red  { background: rgba(198, 12, 48, 0.10); background: color-mix(in srgb, var(--flag-red) 10%, transparent); color: var(--flag-red); }
+.tag-sage { background: rgba(106, 158, 106, 0.12); background: color-mix(in srgb, var(--sage) 12%, transparent); color: var(--sage); }
+.tag-amber{ background: rgba(217, 138, 0, 0.12); background: color-mix(in srgb, var(--amber) 12%, transparent); color: var(--amber); }
+
+/* ── 19. RESPONSIVE ────────────────────────────────── */
+@media (max-width: 1100px) {
+  .tools-grid { padding: 0 24px; grid-template-columns: repeat(auto-fill, minmax(420px, 1fr)); }
+  .stories-grid { padding: 0 24px; }
+  .daily-inner { padding: 0; }
+}
+
+@media (max-width: 900px) {
+  :root { --rail-w: 220px; }
+  .chapter-page { padding: 32px 24px 60px; }
+  .footer-inner { grid-template-columns: 1fr; }
+  .footer-links { gap: 24px; }
+}
+
+@media (max-width: 768px) {
+  :root { --rail-w: 100%; }
+  .chapter-rail {
+    transform: translateX(-100%);
+    width: 280px;
+    box-shadow: var(--shadow-lg);
+    z-index: 600; /* above the .mobile-overlay backdrop (498) */
+  }
+  .chapter-rail.open { transform: translateX(0); }
+  .main-content { margin-left: 0; }
+  [lang="ar"] .main-content { margin-right: 0; }
+  .hamburger { display: flex; }
+  .nav-center { display: none; }
+  /* Lang selector is now a pill+dropdown at all sizes — no inline-chip
+     overrides needed below 768px. */
+  .bjorn-nav-btn span { display: none; }
+  /* Tighten the nav so all items fit inside a 375px viewport. Audit
+     measured the hamburger sitting ~50–100px past the right edge with
+     the original gaps + full-width icon buttons. */
+  #main-nav { gap: 4px; padding-left: max(8px, env(safe-area-inset-left));
+              padding-right: max(8px, env(safe-area-inset-right)); }
+  .nav-right { gap: 2px; }
+}
+/* The Bjørn nav button is redundant on phones — the floating Bjørn FAB
+   in the bottom-right corner already opens the same panel. Hiding it
+   reclaims ~54px of horizontal nav space and lets the hamburger fit. */
+@media (max-width: 600px) {
+  /* !important needed because the 44×44 tap-target rule below at L3608
+     re-asserts `display: inline-flex` on .bjorn-nav-btn to enforce
+     touch sizing — and that rule's @media (max-width: 768px) ALSO
+     matches at phone widths, so its later source order would otherwise
+     win. Using !important here documents the intent: on phones, the
+     Bjørn nav button is hidden, period. */
+  .bjorn-nav-btn { display: none !important; }
+  .bjorn-panel { width: calc(100vw - 32px); right: 0; }
+  .tools-grid { grid-template-columns: 1fr; padding: 0 16px; }
+  .stories-grid { grid-template-columns: 1fr; padding: 0 16px; }
+  .denmark-map { height: 360px; margin: 0 16px; border-radius: var(--r-lg); }
+  .map-layers { padding: 0 16px 20px; }
+  .daily-section { padding: 40px 16px; }
+  .hero-stats { gap: 0; padding: 12px 16px; }
+  .hero-stat { padding: 0 12px; }
+  .hero-stat-num { font-size: 1.1rem; }
+  .hero-ctas { flex-direction: column; align-items: center; }
+  .footer-inner { padding: 40px 20px 30px; }
+  .section-header { padding: 60px 16px 32px; }
+  .bjorn-widget { bottom: 16px; right: 16px; }
+  .wizard-modal { border-radius: 20px 20px 0 0; align-self: flex-end; max-height: 92vh; }
+  .wizard-overlay { align-items: flex-end; padding: 0; }
+  .wiz-progress-wrap { padding: 20px 22px 10px; }
+  #wizard-questions { padding: 18px 22px max(26px, calc(env(safe-area-inset-bottom) + 18px)); }
+  .wizard-options { grid-template-columns: 1fr; }
+  .result-hero { padding: 24px 22px 20px; }
+  .result-chips { padding: 14px 22px 0; }
+  .result-priorities-wrap { padding: 14px 22px 0; }
+  .result-bjorn-card { margin: 14px 22px; }
+  .result-xp-strip { padding: 8px 22px; }
+  .result-ctas { padding: 12px 22px 28px; }
+}
+
+@media (max-width: 480px) {
+  .hero-stats { display: none; }
+  .nav-center { display: none; }
+  .hero-title { font-size: 1.8rem; }
+}
+
+/* ── 20. ACCESSIBILITY ─────────────────────────────── */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; animation-delay: 0s !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; transition-delay: 0s !important; }
+}
+
+:focus-visible {
+  outline: 2px solid var(--nordic-blue);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+/* ── 21. SCROLLBAR ─────────────────────────────────── */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--border-strong); border-radius: 6px; }
+::-webkit-scrollbar-thumb:hover { background: var(--text-faint); }
+
+/* ═══════════════════════════════════════════════════════
+   22. API INTEGRATIONS — DAWA · Weather · Journey · Jobs
+═══════════════════════════════════════════════════════ */
+
+/* ── Exchange Rate note ─────────────────────────────── */
+.col-total-note {
+  display: flex; align-items: center; gap: 6px; flex-wrap: wrap;
+  font-size: 0.82rem; color: var(--text-muted); margin-top: 4px;
+}
+.col-total-note .rate-label { color: var(--text-faint); font-size: 0.76rem; }
+.rate-dot { color: var(--text-faint); }
+.daily-exchange-val .rate-pair { display: block; font-size: 0.88rem; line-height: 1.5; }
+
+/* ── DAWA Address Autocomplete ──────────────────────── */
+.dawa-input-wrap { position: relative; }
+.dawa-input-wrap input {
+  width: 100%; padding: 10px 14px; border: 1.5px solid var(--border-strong);
+  border-radius: 10px; background: var(--bg-secondary); color: var(--text);
+  font-size: 0.92rem; transition: border-color .2s;
+}
+.dawa-input-wrap input:focus {
+  outline: none; border-color: var(--nordic-blue);
+  box-shadow: 0 0 0 3px rgba(46,109,164,.12);
+}
+.dawa-suggestions {
+  position: absolute; top: calc(100% + 4px); left: 0; right: 0; z-index: 200;
+  background: var(--bg-card); border: 1.5px solid var(--border-strong);
+  border-radius: 12px; box-shadow: 0 8px 24px rgba(0,0,0,.12);
+  max-height: 240px; overflow-y: auto;
+}
+.dawa-item {
+  padding: 10px 14px; cursor: pointer; transition: background .15s;
+  border-bottom: 1px solid var(--border); font-size: 0.88rem;
+}
+.dawa-item:last-child { border-bottom: none; }
+.dawa-item:hover, .dawa-item.active { background: var(--bg-secondary); }
+.dawa-street { color: var(--text); }
+.dawa-no-results { padding: 12px 14px; color: var(--text-muted); font-size: 0.84rem; }
+
+/* ── DAWA Kommune Result ────────────────────────────── */
+.dawa-result-card {
+  background: var(--bg-secondary); border-radius: 14px;
+  padding: 16px; margin-top: 12px;
+  border: 1px solid var(--border);
+}
+.dawa-result-header {
+  display: flex; align-items: center; justify-content: space-between;
+  flex-wrap: wrap; gap: 8px; margin-bottom: 14px;
+}
+.dawa-kommune-badge {
+  display: flex; align-items: center; gap: 8px;
+  font-size: 1rem; font-weight: 700; color: var(--text);
+}
+.dawa-postnr-badge {
+  font-size: 0.8rem; background: var(--nordic-blue); color: #fff;
+  padding: 3px 10px; border-radius: 20px; font-weight: 500;
+}
+.dawa-stats-grid {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 12px;
+}
+.dawa-stat-card {
+  background: var(--bg-card); border-radius: 10px; padding: 12px;
+  border: 1px solid var(--border);
+}
+.dawa-stat-label { font-size: 0.72rem; color: var(--text-faint); text-transform: uppercase; letter-spacing: .04em; margin-bottom: 4px; }
+.dawa-stat-val { font-size: 1rem; font-weight: 700; color: var(--text); line-height: 1.3; }
+.dawa-stat-sub { font-size: 0.76rem; margin-top: 2px; font-weight: 500; }
+.dawa-stat-tax .dawa-stat-val { font-size: 1.4rem; color: var(--nordic-blue); }
+.dawa-tip {
+  font-size: 0.78rem; color: var(--text-muted); background: rgba(46,109,164,.07);
+  border-radius: 8px; padding: 8px 12px; margin-bottom: 12px;
+}
+.dawa-use-rate-btn {
+  width: 100%; padding: 10px; border: 1.5px solid var(--nordic-blue);
+  border-radius: 10px; background: transparent; color: var(--nordic-blue);
+  font-size: 0.85rem; font-weight: 600; cursor: pointer; transition: all .2s;
+}
+.dawa-use-rate-btn:hover { background: var(--nordic-blue); color: #fff; }
+
+/* ── Weather Planner ────────────────────────────────── */
+
+/* Date row */
+.weather-date-row {
+  display: flex; flex-direction: column; gap: 8px;
+}
+.weather-date-row input[type="date"] {
+  width: 100%; padding: 9px 12px; border-radius: 10px;
+  border: 1.5px solid var(--border-strong); background: var(--bg-secondary);
+  color: var(--text); font-size: 0.92rem; font-family: inherit;
+  cursor: pointer; transition: border-color .18s;
+}
+.weather-date-row input[type="date"]:focus {
+  outline: none; border-color: var(--nordic-blue);
+}
+
+/* Quick buttons */
+.weather-quick-btns {
+  display: flex; gap: 6px; flex-wrap: wrap;
+}
+.weather-quick-btn {
+  padding: 5px 12px; border: 1.5px solid var(--border-strong); border-radius: 20px;
+  background: var(--bg-secondary); color: var(--text-muted);
+  font-size: 0.78rem; font-weight: 600; cursor: pointer;
+  transition: all .18s; white-space: nowrap;
+}
+.weather-quick-btn:hover { border-color: var(--nordic-blue); color: var(--nordic-blue); }
+.weather-quick-btn.active {
+  background: var(--nordic-blue); color: #fff; border-color: var(--nordic-blue);
+}
+
+/* Loading state */
+.weather-loading {
+  display: flex; align-items: center; gap: 10px;
+  padding: 20px; color: var(--text-muted); font-size: 0.88rem;
+}
+.weather-spinner {
+  width: 18px; height: 18px; border-radius: 50%;
+  border: 2px solid var(--border-strong); border-top-color: var(--nordic-blue);
+  animation: spin 0.7s linear infinite; flex-shrink: 0;
+}
+@keyframes spin { to { transform: rotate(360deg); } }
+
+/* Source badges */
+.weather-source-badge {
+  display: inline-block; padding: 3px 9px; border-radius: 12px;
+  font-size: 0.7rem; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase;
+}
+.weather-badge-live    { background: #d4edda; color: #1a7a4a; }
+.weather-badge-history { background: #d0e4f7; color: #1a5f9a; }
+.weather-badge-normals { background: var(--bg-card); color: var(--text-muted); border: 1px solid var(--border-strong); }
+
+/* Hero bar */
+.weather-date-header {
+  display: flex; align-items: center; justify-content: center;
+  gap: 8px; flex-wrap: wrap; margin-bottom: 2px;
+}
+.weather-date-label { font-size: 0.82rem; color: var(--text-muted); font-weight: 600; }
+.weather-city-sub   { font-size: 0.75rem; color: var(--text-faint); margin-bottom: 4px; }
+
+/* Source note at bottom of card */
+.weather-source-note {
+  font-size: 0.7rem; color: var(--text-faint); line-height: 1.4;
+  padding-top: 10px; border-top: 1px solid var(--border); margin-top: 2px;
+}
+
+.weather-card {
+  background: var(--bg-secondary); border-radius: 16px;
+  padding: 18px; border: 1px solid var(--border); margin-top: 6px;
+}
+.weather-hero-bar {
+  text-align: center; padding-bottom: 14px;
+  border-bottom: 1px solid var(--border); margin-bottom: 14px;
+}
+.weather-month-label { font-size: 0.8rem; color: var(--text-faint); text-transform: uppercase; letter-spacing: .08em; margin-bottom: 4px; }
+.weather-temp-display { font-size: 2.4rem; font-weight: 800; line-height: 1; margin-bottom: 4px; }
+.weather-range { font-size: 0.82rem; color: var(--text-muted); }
+.weather-grid {
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-bottom: 14px;
+}
+.weather-metric {
+  background: var(--bg-card); border-radius: 10px; padding: 10px 6px;
+  text-align: center; border: 1px solid var(--border);
+}
+.weather-metric-icon { font-size: 1.2rem; margin-bottom: 3px; }
+.weather-metric-val { font-size: 0.95rem; font-weight: 700; color: var(--text); }
+.weather-metric-lbl { font-size: 0.68rem; color: var(--text-faint); text-transform: uppercase; letter-spacing: .04em; margin-top: 2px; }
+.weather-bars { margin-bottom: 14px; }
+.weather-bar-row {
+  display: flex; align-items: center; gap: 10px;
+  font-size: 0.76rem; color: var(--text-muted); margin-bottom: 6px;
+}
+.weather-bar-row span:first-child { width: 60px; flex-shrink: 0; }
+.weather-bar-row span:last-child { width: 40px; text-align: right; flex-shrink: 0; color: var(--text); font-weight: 600; }
+.weather-bar-track {
+  flex: 1; height: 7px; background: var(--border-strong); border-radius: 4px; overflow: hidden;
+}
+.weather-bar-fill { height: 100%; border-radius: 4px; transition: width .6s ease; }
+.weather-bar-daylight { background: linear-gradient(90deg, #2E6DA4, #7BBCE2); }
+.weather-bar-sun      { background: linear-gradient(90deg, #E8A020, #F5C842); }
+.weather-bjorn-quote {
+  display: flex; gap: 12px; align-items: flex-start;
+  background: rgba(46,109,164,.07); border-radius: 12px; padding: 12px;
+  margin-bottom: 14px;
+}
+.weather-bjorn-face { font-size: 1.5rem; flex-shrink: 0; line-height: 1; }
+.weather-bjorn-quote blockquote {
+  margin: 0; font-size: 0.84rem; color: var(--text-muted); font-style: italic; line-height: 1.5;
+}
+.weather-packing-section { }
+.weather-packing-title { font-size: 0.76rem; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; color: var(--text-faint); margin-bottom: 8px; }
+.weather-packing-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.weather-pack-chip {
+  font-size: 0.78rem; padding: 4px 10px; border-radius: 20px;
+  background: var(--bg-card); border: 1px solid var(--border);
+  color: var(--text-muted); white-space: nowrap;
+}
+
+/* ── Rejseplanen Journey Planner ────────────────────── */
+.journey-card {
+  background: var(--bg-secondary); border-radius: 16px;
+  padding: 18px; margin-top: 12px; border: 1px solid var(--border);
+}
+.journey-route-display {
+  display: flex; flex-direction: column; gap: 0;
+  margin-bottom: 12px;
+}
+.journey-stop {
+  display: flex; align-items: center; gap: 10px;
+  font-size: 0.92rem; font-weight: 600; color: var(--text); padding: 4px 0;
+}
+.journey-stop-dot {
+  width: 12px; height: 12px; border-radius: 50%; flex-shrink: 0;
+}
+.journey-dot-from { background: var(--nordic-blue); }
+.journey-dot-to   { background: var(--flag-red); }
+.journey-line-connector {
+  width: 2px; height: 20px; background: var(--border-strong);
+  margin-left: 5px;
+}
+.journey-time-display { font-size: 0.8rem; color: var(--text-muted); margin-bottom: 14px; }
+.journey-cta-btn {
+  display: flex; align-items: center; justify-content: center; gap: 8px;
+  width: 100%; padding: 13px; border-radius: 12px;
+  background: var(--nordic-blue); color: #fff;
+  font-size: 0.9rem; font-weight: 700; text-decoration: none;
+  transition: opacity .2s; margin-bottom: 16px;
+}
+.journey-cta-btn:hover { opacity: .88; }
+.journey-info-grid {
+  display: flex; flex-direction: column; gap: 10px; margin-bottom: 14px;
+}
+.journey-info-item {
+  display: flex; gap: 12px; align-items: flex-start;
+  background: var(--bg-card); border-radius: 10px;
+  padding: 12px; border: 1px solid var(--border);
+}
+.journey-info-icon { font-size: 1.4rem; flex-shrink: 0; line-height: 1; }
+.journey-info-item strong { font-size: 0.85rem; display: block; margin-bottom: 2px; color: var(--text); }
+.journey-info-item p { margin: 0; font-size: 0.78rem; color: var(--text-muted); line-height: 1.4; }
+.journey-links {
+  display: flex; flex-wrap: wrap; gap: 8px;
+}
+.journey-links a {
+  font-size: 0.78rem; padding: 5px 12px; border-radius: 20px;
+  border: 1px solid var(--border-strong); color: var(--nordic-blue);
+  text-decoration: none; transition: all .18s; font-weight: 500;
+}
+.journey-links a:hover { background: var(--nordic-blue); color: #fff; border-color: var(--nordic-blue); }
+
+/* ── Job Search ─────────────────────────────────────── */
+.job-chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0 14px; }
+.job-chip {
+  font-size: 0.78rem; padding: 5px 12px; border-radius: 20px;
+  border: 1px solid var(--border-strong); background: var(--bg-secondary);
+  color: var(--text-muted); cursor: pointer; transition: all .18s;
+}
+.job-chip:hover { border-color: var(--nordic-blue); color: var(--nordic-blue); background: var(--bg-card); }
+.job-chip.active { background: var(--nordic-blue); color: #fff; border-color: var(--nordic-blue); }
+.job-type-tabs { display: flex; gap: 6px; flex-wrap: wrap; }
+.job-type-tab {
+  padding: 6px 14px; border-radius: 20px; border: 1.5px solid var(--border-strong);
+  background: transparent; color: var(--text-muted); font-size: 0.8rem; font-weight: 600;
+  cursor: pointer; transition: all .18s;
+}
+.job-type-tab.active { background: var(--nordic-blue); color: #fff; border-color: var(--nordic-blue); }
+.job-type-tab:hover:not(.active) { border-color: var(--nordic-blue); color: var(--nordic-blue); }
+.jobs-result-wrap {
+  background: var(--bg-secondary); border-radius: 16px;
+  padding: 18px; margin-top: 12px; border: 1px solid var(--border);
+}
+.jobs-result-header {
+  font-size: 0.85rem; color: var(--text-muted); margin-bottom: 14px;
+}
+.jobs-boards-grid {
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-bottom: 18px;
+}
+@media (max-width: 480px) { .jobs-boards-grid { grid-template-columns: repeat(2, 1fr); } }
+.job-board-card {
+  border-radius: 12px; padding: 14px 10px;
+  background: var(--bg-card); border: 2px solid var(--border);
+  text-decoration: none; display: flex; flex-direction: column; gap: 4px;
+  transition: all .2s; cursor: pointer;
+}
+.job-board-card:hover {
+  border-color: var(--board-color, var(--nordic-blue));
+  transform: translateY(-2px); box-shadow: 0 6px 20px rgba(0,0,0,.1);
+}
+.job-board-top { display: flex; align-items: center; gap: 6px; }
+.job-board-icon { font-size: 1.3rem; }
+.job-board-name { font-size: 0.85rem; font-weight: 700; color: var(--text); }
+.job-board-desc { font-size: 0.72rem; color: var(--text-faint); line-height: 1.3; }
+.job-board-cta {
+  font-size: 0.76rem; font-weight: 700; margin-top: auto;
+  color: var(--board-color, var(--nordic-blue));
+}
+.jobs-tips-box {
+  background: var(--bg-card); border-radius: 12px; padding: 14px;
+  border: 1px solid var(--border); margin-bottom: 14px;
+}
+.jobs-tips-title { font-size: 0.82rem; font-weight: 700; color: var(--text); margin-bottom: 8px; }
+.jobs-tips-box ul { margin: 0; padding-left: 16px; }
+.jobs-tips-box li { font-size: 0.8rem; color: var(--text-muted); margin-bottom: 5px; line-height: 1.4; }
+.jobs-tips-box li strong { color: var(--text); }
+.jobs-resources-row { display: flex; flex-wrap: wrap; gap: 8px; }
+.jobs-res-link {
+  font-size: 0.78rem; padding: 5px 12px; border-radius: 20px;
+  border: 1px solid var(--border-strong); color: var(--nordic-blue);
+  text-decoration: none; font-weight: 500; transition: all .18s;
+}
+.jobs-res-link:hover { background: var(--nordic-blue); color: #fff; border-color: var(--nordic-blue); }
+
+/* ── Dark mode overrides for all new components ─────── */
+[data-theme="dark"] .dawa-input-wrap input { background: rgba(255,255,255,.06); }
+[data-theme="dark"] .dawa-result-card,
+[data-theme="dark"] .weather-card,
+[data-theme="dark"] .journey-card,
+[data-theme="dark"] .jobs-result-wrap { background: rgba(255,255,255,.04); }
+[data-theme="dark"] .dawa-stat-card,
+[data-theme="dark"] .weather-metric,
+[data-theme="dark"] .journey-info-item,
+[data-theme="dark"] .job-board-card,
+[data-theme="dark"] .jobs-tips-box { background: rgba(255,255,255,.06); }
+[data-theme="dark"] .dawa-suggestions { background: #1B3A5C; border-color: rgba(255,255,255,.12); }
+[data-theme="dark"] .dawa-item:hover,
+[data-theme="dark"] .dawa-item.active { background: rgba(255,255,255,.08); }
+[data-theme="dark"] .month-btn { background: rgba(255,255,255,.06); }
+[data-theme="dark"] .weather-date-row input[type="date"] { background: rgba(255,255,255,.06); color: var(--text); }
+[data-theme="dark"] .weather-quick-btn { background: rgba(255,255,255,.06); }
+[data-theme="dark"] .weather-badge-live    { background: rgba(26,122,74,.25); color: #5ecf91; }
+[data-theme="dark"] .weather-badge-history { background: rgba(26,95,154,.25); color: #7ab8e8; }
+[data-theme="dark"] .weather-badge-normals { background: rgba(255,255,255,.06); }
+[data-theme="dark"] .weather-bjorn-quote { background: rgba(46,109,164,.15); }
+[data-theme="dark"] .weather-pack-chip,
+[data-theme="dark"] .job-chip { background: rgba(255,255,255,.07); }
+
+/* ═══════════════════════════════════════════════════════════
+   GLOBAL SEARCH OVERLAY
+═══════════════════════════════════════════════════════════ */
+.search-nav-btn { position: relative; }
+
+.search-overlay {
+  position: fixed; inset: 0; z-index: 9000;
+  display: flex; align-items: flex-start; justify-content: center;
+  padding-top: 10vh;
+  opacity: 1;
+  visibility: visible;
+  transition: opacity 0.18s ease, visibility 0s linear 0s;
+}
+.search-overlay.hidden {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: opacity 0.18s ease, visibility 0s linear 0.18s;
+}
+.search-backdrop {
+  position: absolute; inset: 0;
+  background: rgba(0,0,0,0.55); backdrop-filter: blur(4px);
+}
+.search-modal {
+  position: relative; z-index: 1;
+  width: min(640px, 95vw);
+  background: var(--bg-card);
+  border: 1px solid var(--border-strong);
+  border-radius: 18px;
+  box-shadow: 0 24px 80px rgba(0,0,0,0.35);
+  overflow: hidden;
+  animation: wiz-modal-in 0.3s cubic-bezier(0.34,1.56,0.64,1);
+}
+.search-input-wrap {
+  display: flex; align-items: center; gap: 12px;
+  padding: 16px 20px;
+  border-bottom: 1px solid var(--border);
+}
+.search-icon { width: 20px; height: 20px; color: var(--text-faint); flex-shrink: 0; }
+.search-input-wrap input {
+  flex: 1; border: none; background: transparent;
+  font-size: 1.05rem; color: var(--text);
+  font-family: inherit; outline: none;
+}
+.search-input-wrap input::placeholder { color: var(--text-faint); }
+.search-esc-hint {
+  font-size: 0.68rem; color: var(--text-faint);
+  background: var(--bg-secondary); border: 1px solid var(--border-strong);
+  border-radius: 5px; padding: 2px 6px; font-family: monospace;
+  cursor: pointer; flex-shrink: 0;
+}
+/* Search close button: visible on touch/mobile (where the ESC kbd hint
+   is hidden because phones have no Escape key). On desktop the kbd ESC
+   serves as both the keyboard hint and the click target. */
+.search-close {
+  display: none;
+  align-items: center; justify-content: center;
+  width: 32px; height: 32px;
+  background: transparent; border: none;
+  color: var(--text-muted); cursor: pointer;
+  border-radius: 8px; flex-shrink: 0;
+  transition: background var(--t-fast), color var(--t-fast);
+}
+.search-close:hover,
+.search-close:focus-visible { background: var(--bg-secondary); color: var(--text); }
+.search-close svg { width: 20px; height: 20px; }
+@media (max-width: 768px) {
+  /* Visible on phone where the ESC kbd hint is hidden. Force 44x44 to
+     meet WCAG 2.5.5 touch target minimum; the base width/height above
+     is for the desktop hidden state and would otherwise win. */
+  .search-close { display: inline-flex; width: 44px !important; height: 44px !important; }
+}
+.search-results { max-height: min(58vh, 50dvh); overflow-y: auto; }
+.search-empty {
+  display: flex; flex-direction: column; align-items: center;
+  padding: 36px 24px; gap: 10px; text-align: center;
+}
+.search-empty-icon { font-size: 2rem; }
+.search-empty-text { font-size: 0.85rem; color: var(--text-muted); line-height: 1.5; max-width: 340px; }
+.search-result-list { list-style: none; margin: 0; padding: 8px; }
+.search-result-item {
+  display: flex; align-items: center; gap: 12px;
+  padding: 10px 12px; border-radius: 10px; cursor: pointer;
+  transition: background 0.12s;
+}
+.search-result-item:hover,
+.search-result-item.active { background: var(--bg-secondary); }
+.sri-icon {
+  width: 36px; height: 36px; border-radius: 10px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1.1rem; flex-shrink: 0;
+}
+.sri-body { flex: 1; min-width: 0; }
+.sri-title {
+  font-size: 0.88rem; font-weight: 600; color: var(--text);
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+.sri-title mark { background: rgba(198, 12, 48, 0.15); background: color-mix(in srgb, var(--flag-red) 15%, transparent); color: var(--flag-red); border-radius: 2px; }
+.sri-sub {
+  font-size: 0.72rem; color: var(--text-muted); margin-top: 1px;
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+.sri-type {
+  display: inline-block; font-size: 0.62rem; font-weight: 700;
+  text-transform: uppercase; letter-spacing: 0.05em;
+  background: var(--bg-secondary); color: var(--text-faint);
+  border-radius: 4px; padding: 1px 5px; margin-left: 4px;
+}
+.sri-arrow { color: var(--text-faint); font-size: 0.85rem; flex-shrink: 0; transition: transform .15s; }
+.search-result-item:hover .sri-arrow,
+.search-result-item.active .sri-arrow { transform: translateX(3px); color: var(--flag-red); }
+.search-footer {
+  display: flex; gap: 16px; padding: 10px 20px;
+  border-top: 1px solid var(--border); font-size: 0.7rem; color: var(--text-faint);
+}
+@media (max-width: 600px) { .search-footer { display: none; } }
+
+/* ═══════════════════════════════════════════════════════════
+   MY ROADMAP STRIP
+═══════════════════════════════════════════════════════════ */
+@keyframes roadmap-slide-in {
+  from { opacity: 0; transform: translateY(-20px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+.my-roadmap-strip {
+  background: linear-gradient(135deg, var(--nordic-blue) 0%, #1a3a5c 100%);
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+  padding: 10px 20px;
+  position: sticky; top: var(--nav-h); z-index: 800;
+}
+.my-roadmap-strip.hidden { display: none; }
+.roadmap-strip-inner {
+  max-width: 1100px; margin: 0 auto;
+  display: flex; align-items: center; gap: 14px; flex-wrap: wrap;
+}
+.roadmap-strip-left {
+  display: flex; align-items: center; gap: 10px; flex-shrink: 0;
+}
+.roadmap-strip-avatar { font-size: 1.4rem; }
+.roadmap-strip-title {
+  font-size: 0.82rem; font-weight: 700; color: #fff; white-space: nowrap;
+}
+.roadmap-strip-sub {
+  font-size: 0.7rem; color: rgba(255,255,255,.65);
+}
+.roadmap-strip-priorities {
+  flex: 1; display: flex; gap: 8px; flex-wrap: wrap; align-items: center;
+}
+.roadmap-prio-chip {
+  display: inline-flex; align-items: center; gap: 5px;
+  padding: 4px 12px; border-radius: 20px;
+  background: rgba(255,255,255,0.12); color: #fff;
+  font-size: 0.76rem; font-weight: 600; border: 1px solid rgba(255,255,255,0.18);
+  cursor: pointer; transition: all .18s; white-space: nowrap;
+}
+.roadmap-prio-chip:hover { background: rgba(255,255,255,0.22); transform: translateY(-1px); }
+.roadmap-prio-chip.urgent { background: rgba(198,12,48,0.3); border-color: rgba(198,12,48,0.5); }
+.roadmap-prio-chip.urgent:hover { background: rgba(198,12,48,0.45); }
+.prio-dot {
+  width: 6px; height: 6px; background: #ff6b6b; border-radius: 50%;
+  animation: pulse 1.5s ease-in-out infinite;
+}
+.roadmap-strip-actions { display: flex; gap: 6px; flex-shrink: 0; }
+.roadmap-edit-btn,
+.roadmap-dismiss-btn {
+  background: rgba(255,255,255,0.1); color: rgba(255,255,255,0.8);
+  border: 1px solid rgba(255,255,255,0.15); border-radius: 8px;
+  padding: 4px 10px; font-size: 0.75rem; cursor: pointer;
+  transition: all .18s;
+}
+.roadmap-edit-btn:hover,
+.roadmap-dismiss-btn:hover { background: rgba(255,255,255,0.2); }
+
+/* ═══════════════════════════════════════════════════════════
+   TIMELINE SECTION
+═══════════════════════════════════════════════════════════ */
+.timeline-section {
+  padding: 60px 20px;
+  max-width: 860px; margin: 0 auto;
+}
+.timeline-tabs {
+  display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 24px;
+}
+.tl-tab {
+  padding: 8px 20px; border-radius: 24px;
+  border: 2px solid var(--border-strong);
+  background: var(--bg-secondary); color: var(--text-muted);
+  font-size: 0.82rem; font-weight: 700; cursor: pointer;
+  transition: all .18s;
+}
+.tl-tab:hover { border-color: var(--nordic-blue); color: var(--nordic-blue); }
+.tl-tab.active {
+  background: var(--nordic-blue-fill); color: #fff;
+  border-color: var(--nordic-blue-fill); box-shadow: 0 3px 12px rgba(46,109,164,.3);
+}
+.tl-phase-card {
+  background: var(--bg-card); border-radius: 18px;
+  border: 1px solid var(--border); overflow: hidden;
+}
+.tl-phase-header {
+  background: linear-gradient(135deg, var(--phase-color, var(--nordic-blue)) 0%, rgba(0,0,0,0.2) 100%);
+  padding: 18px 20px; display: flex; align-items: center; justify-content: space-between;
+  gap: 16px; flex-wrap: wrap;
+}
+.tl-phase-title { font-size: 1rem; font-weight: 800; color: #fff; }
+.tl-phase-progress { display: flex; align-items: center; gap: 10px; }
+.tl-progress-bar {
+  width: 120px; height: 6px; background: rgba(255,255,255,0.2);
+  border-radius: 4px; overflow: hidden;
+}
+.tl-progress-fill { height: 100%; border-radius: 4px; transition: width 0.4s ease; }
+.tl-progress-label { font-size: 0.75rem; color: rgba(255,255,255,0.8); font-weight: 600; white-space: nowrap; }
+.tl-phase-desc { font-size: 0.83rem; color: var(--text-muted); padding: 14px 20px 8px; margin: 0; }
+.tl-task-list { list-style: none; margin: 0; padding: 8px 12px 16px; display: flex; flex-direction: column; gap: 4px; }
+.tl-task {
+  display: flex; align-items: center; gap: 10px;
+  padding: 10px 12px; border-radius: 10px;
+  border: 1px solid transparent; transition: all .18s;
+}
+.tl-task:hover { background: var(--bg-secondary); border-color: var(--border); }
+.tl-task.done { opacity: 0.55; }
+.tl-task.done .tl-task-text { text-decoration: line-through; }
+.tl-task.urgent { border-left: 3px solid var(--flag-red) !important; padding-left: 10px; }
+.tl-check-btn {
+  width: 22px; height: 22px; border-radius: 50%;
+  border: 2px solid var(--border-strong); background: var(--bg-secondary);
+  color: var(--sage); font-size: 0.75rem; font-weight: 700;
+  cursor: pointer; transition: all .18s; flex-shrink: 0;
+  display: flex; align-items: center; justify-content: center;
+}
+.tl-task.done .tl-check-btn {
+  background: var(--sage); border-color: var(--sage); color: #fff;
+}
+.tl-task-body { flex: 1; display: flex; align-items: center; gap: 8px; min-width: 0; }
+.tl-task-icon { font-size: 1rem; flex-shrink: 0; }
+.tl-task-text { font-size: 0.84rem; color: var(--text-muted); line-height: 1.4; }
+.tl-urgent-badge {
+  display: inline-block; font-size: 0.62rem; font-weight: 700;
+  text-transform: uppercase; letter-spacing: 0.06em;
+  background: rgba(198,12,48,0.12); color: var(--flag-red);
+  border-radius: 4px; padding: 1px 6px; flex-shrink: 0;
+}
+[data-theme="dark"] .tl-urgent-badge { color: #FF7088; }
+.tl-chapter-btn {
+  color: var(--text-faint); background: none; border: none; cursor: pointer;
+  font-size: 0.85rem; padding: 4px 6px; border-radius: 6px;
+  transition: all .15s; flex-shrink: 0;
+}
+.tl-chapter-btn:hover { background: var(--bg-secondary); color: var(--flag-red); }
+
+@media (max-width: 600px) {
+  .tl-phase-header { flex-direction: column; align-items: flex-start; }
+  .roadmap-strip-inner { flex-direction: column; align-items: flex-start; }
+  .search-overlay { padding-top: 0; align-items: flex-end; }
+  .search-modal { border-radius: 18px 18px 0 0; }
+}
+
+/* ═══════════════════════════════════════════════════════════
+   TOOL → CHAPTER LINKS
+═══════════════════════════════════════════════════════════ */
+.tool-chapter-link {
+  margin-top: 16px;
+  padding: 12px 16px;
+  background: rgba(46,109,164,.08);
+  border: 1px solid rgba(46,109,164,.18);
+  border-radius: 10px;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  display: flex; align-items: center; gap: 10px; flex-wrap: wrap;
+}
+.tool-chapter-btn {
+  background: var(--flag-red); color: #fff;
+  border: none; border-radius: 6px;
+  padding: 5px 12px; font-size: 0.8rem; font-weight: 600;
+  cursor: pointer; white-space: nowrap;
+  transition: opacity .15s;
+}
+.tool-chapter-btn:hover { opacity: .85; }
+[data-theme="dark"] .tool-chapter-link { background: rgba(46,109,164,.14); border-color: rgba(46,109,164,.28); }
+
+/* ═══════════════════════════════════════════════════════════
+   DARK MODE — Chapter content elements
+═══════════════════════════════════════════════════════════ */
+[data-theme="dark"] .info-table {
+  border-color: rgba(255,255,255,.1);
+}
+[data-theme="dark"] .info-table th {
+  background: rgba(255,255,255,.07);
+  color: var(--text);
+  border-color: rgba(255,255,255,.1);
+}
+[data-theme="dark"] .info-table td {
+  border-color: rgba(255,255,255,.07);
+  color: var(--text);
+}
+[data-theme="dark"] .info-table tr:nth-child(even) td {
+  background: rgba(255,255,255,.03);
+}
+[data-theme="dark"] .callout-warning {
+  background: rgba(232,160,32,.12);
+  border-color: rgba(232,160,32,.3);
+  color: #f0c86a;
+}
+[data-theme="dark"] .callout-info {
+  background: rgba(46,109,164,.15);
+  border-color: rgba(46,109,164,.35);
+  color: #8ec4f0;
+}
+[data-theme="dark"] .tl-task {
+  background: rgba(255,255,255,.03);
+  border-color: rgba(255,255,255,.08);
+}
+[data-theme="dark"] .tl-task.tl-done {
+  background: rgba(106,158,106,.08);
+}
+[data-theme="dark"] .tl-phase-card {
+  background: var(--bg-card);
+  border-color: rgba(255,255,255,.07);
+}
+[data-theme="dark"] .search-modal {
+  background: #1a2535;
+  border-color: rgba(255,255,255,.12);
+}
+[data-theme="dark"] .search-result-item:hover,
+[data-theme="dark"] .search-result-item.active {
+  background: rgba(255,255,255,.06);
+}
+[data-theme="dark"] .search-result-item {
+  border-color: rgba(255,255,255,.07);
+}
+[data-theme="dark"] .sri-body { color: var(--text-muted); }
+[data-theme="dark"] .search-footer { border-color: rgba(255,255,255,.08); color: var(--text-faint); }
+[data-theme="dark"] .roadmap-prio-chip { background: rgba(255,255,255,.08); border-color: rgba(255,255,255,.12); }
+[data-theme="dark"] .roadmap-prio-chip.urgent { background: rgba(198,12,48,.2); border-color: rgba(198,12,48,.35); }
+[data-theme="dark"] .my-roadmap-strip { background: linear-gradient(135deg, rgba(26,44,70,.98) 0%, rgba(22,38,60,.98) 100%); border-color: rgba(255,255,255,.08); }
+
+/* ═══════════════════════════════════════════════════════════
+   MOBILE — Chapter content tables & callouts
+═══════════════════════════════════════════════════════════ */
+@media (max-width: 768px) {
+  /* Tables scroll horizontally on small screens */
+  .info-table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; font-size: 0.8rem; }
+  .info-table th, .info-table td { padding: 8px 10px; min-width: 100px; }
+
+  /* Callout boxes full-width */
+  .callout-warning, .callout-info { font-size: 0.85rem; padding: 12px 14px; }
+
+  /* Weather card mobile */
+  .weather-card { padding: 16px; }
+  .weather-grid { grid-template-columns: repeat(2, 1fr); gap: 8px; }
+  .weather-metric { padding: 10px 8px; }
+  .weather-metric-val { font-size: 1.1rem; }
+  .weather-temp-display { font-size: 2.5rem; }
+  .weather-packing-chips { gap: 6px; }
+  .weather-pack-chip { font-size: 0.75rem; padding: 4px 10px; }
+
+  /* Timeline mobile */
+  .tl-task { padding: 10px 12px; gap: 10px; }
+  .tl-task-text { font-size: 0.85rem; }
+  .timeline-tabs { gap: 6px; flex-wrap: wrap; }
+  .tl-tab { padding: 6px 12px; font-size: 0.8rem; }
+
+  /* Tool chapter link mobile */
+  .tool-chapter-link { flex-direction: column; align-items: flex-start; gap: 8px; }
+  .tool-chapter-btn { width: 100%; text-align: center; padding: 8px; }
+
+  /* Roadmap strip mobile improvements */
+  .roadmap-strip-priorities { gap: 6px; }
+  .roadmap-prio-chip { font-size: 0.75rem; padding: 4px 8px; }
+
+  /* Section content on mobile */
+  .section-body { font-size: 0.9rem; }
+  .section-body ul, .section-body ol { padding-left: 18px; }
+}
+
+@media (max-width: 480px) {
+  .weather-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+/* ═══════════════════════════════════════════════════════════
+   CHAPTER READING PROGRESS BAR
+═══════════════════════════════════════════════════════════ */
+.chapter-read-bar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 3px;
+  width: 0%;
+  background: linear-gradient(90deg, var(--nordic-red) 0%, #ff6b6b 100%);
+  z-index: 9999;
+  transition: width 0.1s linear;
+  border-radius: 0 2px 2px 0;
+}
+
+/* ═══════════════════════════════════════════════════════════
+   CHAPTER RATING — "Was this helpful?"
+═══════════════════════════════════════════════════════════ */
+.rating-prompt {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 18px;
+  background: var(--bg-secondary);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  margin-top: 32px;
+  flex-wrap: wrap;
+}
+
+.rating-label {
+  font-size: 0.88rem;
+  color: var(--text-muted);
+  flex: 1;
+  min-width: 160px;
+}
+
+.rating-btn {
+  background: var(--bg-card);
+  border: 1.5px solid var(--border-strong);
+  border-radius: 8px;
+  padding: 6px 14px;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: all .18s;
+  line-height: 1;
+}
+
+.rating-btn:hover {
+  background: var(--nordic-blue);
+  border-color: var(--nordic-blue);
+  transform: scale(1.08);
+}
+
+.rating-thanks {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 14px 18px;
+  background: var(--bg-secondary);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  margin-top: 32px;
+  font-size: 0.88rem;
+  color: var(--text-muted);
+}
+
+[data-theme="dark"] .rating-prompt,
+[data-theme="dark"] .rating-thanks {
+  background: rgba(255,255,255,.04);
+  border-color: rgba(255,255,255,.1);
+}
+
+[data-theme="dark"] .rating-btn {
+  background: rgba(255,255,255,.06);
+  border-color: rgba(255,255,255,.14);
+  color: var(--text);
+}
+
+/* ═══════════════════════════════════════════════════════════
+   PRINT CHAPTER BUTTON
+═══════════════════════════════════════════════════════════ */
+.print-chapter-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 20px;
+  padding: 8px 16px;
+  border: 1.5px solid var(--border-strong);
+  border-radius: 8px;
+  background: transparent;
+  color: var(--text-muted);
+  font-size: 0.82rem;
+  cursor: pointer;
+  transition: all .18s;
+}
+
+.print-chapter-btn:hover {
+  border-color: var(--nordic-blue);
+  color: var(--nordic-blue);
+}
+
+/* Chapter action row wrapping print + checklist buttons */
+.chapter-actions-row {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+.chapter-actions-row .print-chapter-btn { margin-top: 0; }
+
+/* Copy result button on tool cards */
+.tool-copy-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 12px;
+  padding: 7px 14px;
+  border: 1.5px solid var(--border-strong);
+  border-radius: 8px;
+  background: transparent;
+  color: var(--text-muted);
+  font-size: 0.8rem;
+  cursor: pointer;
+  transition: all .18s;
+}
+.tool-copy-btn:hover {
+  border-color: var(--nordic-blue);
+  color: var(--nordic-blue);
+  background: rgba(46,109,164,0.06);
+}
+
+/* Rail "Start here →" badge for first-time visitors */
+.rail-start-hint {
+  margin-left: auto;
+  font-size: 0.65rem;
+  font-weight: 700;
+  color: var(--nordic-red, #C60C30);
+  background: rgba(198,12,48,0.1);
+  padding: 2px 8px;
+  border-radius: 10px;
+  letter-spacing: 0.01em;
+  animation: pulse-hint 2s ease-in-out infinite;
+}
+@keyframes pulse-hint {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0.5; }
+}
+
+/* XP rank badge tooltip cursor */
+#xp-rank { cursor: help; }
+
+/* ═══════════════════════════════════════════════════════════
+   XP MOTIVATE — "X XP → Next Rank"
+═══════════════════════════════════════════════════════════ */
+.xp-motivate {
+  font-size: 0.72rem;
+  color: var(--text-faint);
+  text-align: center;
+  margin-top: 4px;
+  letter-spacing: 0.02em;
+  padding: 0 8px;
+  line-height: 1.3;
+}
+
+/* ═══════════════════════════════════════════════════════════
+   PWA INSTALL BANNER
+═══════════════════════════════════════════════════════════ */
+.pwa-install-banner {
+  position: fixed;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: var(--bg-card);
+  border: 1.5px solid var(--border-strong);
+  border-radius: 16px;
+  padding: 14px 18px;
+  box-shadow: 0 8px 32px rgba(0,0,0,.18);
+  z-index: 8000;
+  min-width: 280px;
+  max-width: 420px;
+  transition: opacity .3s, transform .3s;
+}
+
+.pwa-install-banner.hidden {
+  opacity: 0;
+  pointer-events: none;
+  transform: translateX(-50%) translateY(20px);
+}
+
+.pwa-banner-icon {
+  font-size: 1.8rem;
+  flex-shrink: 0;
+}
+
+.pwa-banner-text {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  flex: 1;
+}
+
+.pwa-banner-text strong {
+  font-size: 0.9rem;
+  color: var(--text);
+}
+
+.pwa-banner-text span {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+}
+
+.pwa-install-btn {
+  background: var(--nordic-red);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 16px;
+  font-size: 0.84rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity .18s;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.pwa-install-btn:hover { opacity: 0.88; }
+
+.pwa-dismiss-btn {
+  background: none;
+  border: none;
+  color: var(--text-faint);
+  font-size: 1rem;
+  cursor: pointer;
+  padding: 4px;
+  flex-shrink: 0;
+  transition: color .15s;
+}
+
+.pwa-dismiss-btn:hover { color: var(--text); }
+
+[data-theme="dark"] .pwa-install-banner {
+  background: rgba(22,38,60,.98);
+  border-color: rgba(255,255,255,.12);
+  box-shadow: 0 8px 32px rgba(0,0,0,.4);
+}
+
+@media (max-width: 480px) {
+  .pwa-install-banner {
+    bottom: 0;
+    left: 0;
+    right: 0;
+    transform: none;
+    border-radius: 16px 16px 0 0;
+    max-width: 100%;
+    width: 100%;
+  }
+  .pwa-install-banner.hidden {
+    transform: translateY(100%);
+  }
+}
+
+/* When the install banner is visible on a phone it docks at the bottom and
+   collides with the Bjørn FAB: the banner (z-index 8000) paints over the FAB
+   (z-index 500), hiding its lower half and the dismiss/install controls under
+   it. Raising/lowering z-index only swaps which element gets buried, so lift
+   the FAB clear of the banner instead — Material's snackbar+FAB pattern. The
+   banner only ever appears on Chromium (beforeinstallprompt), which supports
+   :has(); iOS Safari never fires that event so this rule is inert there. */
+@media (max-width: 600px) {
+  body:has(.pwa-install-banner:not(.hidden)) .bjorn-widget {
+    bottom: calc(env(safe-area-inset-bottom) + 88px);
+  }
+}
+
+/* ═══════════════════════════════════════════════════════════
+   PRINT STYLES — Clean chapter print layout
+═══════════════════════════════════════════════════════════ */
+@media print {
+  /* Hide everything except main content. IDs that no longer exist
+     (#stories-section, #map-section, #footer) were removed in favor of
+     the actual ones (#main-footer, #chapters-preview-section) so a
+     printed chapter doesn't end with the entire footer or the 16-card
+     preview grid stapled to it. */
+  #main-nav, #hero, #tools-section, #timeline-section,
+  #daily-section, #main-footer, #chapters-preview-section,
+  .chapter-rail, .hamburger, .bjorn-widget, .bjorn-panel,
+  .wizard-overlay, .search-overlay, .my-roadmap-strip,
+  #pwa-install-banner, .chapter-read-bar,
+  .rating-prompt, .print-chapter-btn { display: none !important; }
+
+  #app-layout { display: block !important; }
+  .main-content { margin: 0 !important; padding: 0 !important; max-width: 100% !important; }
+
+  body { font-size: 11pt; color: #000; background: #fff; }
+
+  h1, h2, h3 { color: #000; page-break-after: avoid; }
+  .chapter-num { color: #1A1A2E; color: color-mix(in srgb, var(--ch-accent) 55%, #1A1A2E); }
+  p, li, .check-item { line-height: 1.6; orphans: 3; widows: 3; }
+
+  .chapter-title { font-size: 22pt; margin-bottom: 12pt; }
+  .chapter-intro { font-size: 12pt; color: #444; margin-bottom: 16pt; }
+
+  .info-table { width: 100%; border-collapse: collapse; }
+  .info-table th, .info-table td {
+    border: 1px solid #ccc;
+    padding: 6pt 8pt;
+    font-size: 10pt;
+  }
+
+  a::after { content: " (" attr(href) ")"; font-size: 9pt; color: #666; }
+
+  /* Print header with ANKOMMER branding */
+  body::before {
+    content: "ANKOMMER — The Complete Guide to Moving to Denmark";
+    display: block;
+    font-size: 9pt;
+    color: #888;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 6pt;
+    margin-bottom: 16pt;
+  }
+}
+
+/* ═══════════════════════════════════════════════════════════
+   RTL FIXES — Arabic and other RTL languages
+═══════════════════════════════════════════════════════════ */
+
+/* Bjørn widget — move from bottom-right to bottom-left for RTL */
+[dir="rtl"] .bjorn-widget {
+  right: auto;
+  left: 28px;
+}
+/* Bjørn panel — anchor to the left side in RTL */
+[dir="rtl"] .bjorn-panel {
+  right: auto;
+  left: 0;
+  transform-origin: bottom left;
+}
+
+/* Skip-to-content link — mirror for RTL */
+[dir="rtl"] .skip-to-content {
+  left: auto;
+  right: 16px;
+}
+
+/* Section toggle arrow — flip direction for RTL */
+[dir="rtl"] .section-toggle-arrow {
+  margin-left: 0;
+  margin-right: auto;
+}
+
+/* Rail nav items — ensure text reads correctly in RTL */
+[dir="rtl"] .rail-item {
+  text-align: right;
+}
+[dir="rtl"] .rail-start-hint {
+  margin-left: 0;
+  margin-right: auto;
+}
+
+/* Search result arrow — flip for RTL */
+[dir="rtl"] .sri-arrow { transform: scaleX(-1); }
+
+/* Tool selects with English option text — keep LTR so "1-bedroom" doesn't render as "bedroom-1" */
+[dir="rtl"] .tool-field select { direction: ltr; text-align: left; }
+
+/* ═══════════════════════════════════════════════════════════
+   PREFERS REDUCED MOTION — Respect user accessibility settings
+═══════════════════════════════════════════════════════════ */
+@media (prefers-reduced-motion: reduce) {
+  /* Disable all decorative animations */
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  /* Keep functional transitions (focus, hover states) at reduced speed */
+  .lang-btn,
+  .btn-primary,
+  .rail-item,
+  .check-item,
+  .section-toggle,
+  .layer-btn {
+    transition-duration: 100ms !important;
+  }
+
+  /* Disable breathing animation on Bjørn toggle */
+  .bjorn-toggle { animation: none !important; }
+
+  /* Disable rail start hint pulse */
+  .rail-start-hint { animation: none !important; opacity: 0.9; }
+
+  /* Disable hero text cycling */
+  .hero-line-cycle { animation: none !important; }
+}
+
+/* ════════════════════════════════════════════════════════════════
+   ACCESSIBILITY & MOBILE POLISH (audit fixes)
+   ──────────────────────────────────────────────────────────────
+   Added in v5: iOS safe-area, 44×44 touch targets, mobile lang
+   dropdown, Bjørn panel mobile width, touch :active feedback,
+   RTL chapter rail slide direction.
+══════════════════════════════════════════════════════════════ */
+
+/* ── iOS safe-area (notch + home indicator) ───────────────────── */
+#main-nav {
+  padding-top: max(8px, env(safe-area-inset-top));
+  padding-left:  max(16px, env(safe-area-inset-left));
+  padding-right: max(16px, env(safe-area-inset-right));
+}
+.bjorn-widget {
+  bottom: max(16px, calc(env(safe-area-inset-bottom) + 8px));
+  right:  max(16px, env(safe-area-inset-right));
+}
+.pwa-install-banner {
+  padding-bottom: max(12px, env(safe-area-inset-bottom));
+}
+.chapter-rail {
+  padding-top: env(safe-area-inset-top);
+  padding-bottom: env(safe-area-inset-bottom);
+}
+/* Input bar must sit above the iPhone home-indicator swipe area */
+.bjorn-input-area {
+  padding-bottom: max(10px, env(safe-area-inset-bottom));
+}
+
+/* ── Touch :active feedback (replaces hover-only states) ──────── */
+@media (hover: none) {
+  .tool-card:active,
+  .ch-preview-card:active,
+  .story-card:active,
+  .lang-btn:active,
+  .icon-btn:active,
+  .btn-primary:active,
+  .btn-secondary:active {
+    transform: scale(0.98);
+    transition: transform 80ms ease-out;
+  }
+}
+
+/* ── 44×44 minimum touch targets on mobile ────────────────────── */
+@media (max-width: 768px) {
+  .icon-btn,
+  .lang-btn,
+  .bjorn-icon-btn,
+  .bjorn-close-btn,
+  .pwa-dismiss-btn,
+  .weather-quick-btn,
+  .col-city-tab,
+  .filter-chip,
+  .tl-chapter-btn,
+  .nav-logo,
+  .bjorn-nav-btn,
+  .hamburger,
+  .rating-btn,
+  .print-chapter-btn,
+  .ask-bjorn-btn,
+  .rail-item,
+  .ch-end-btn,
+  .wizard-skip,
+  /* Phone QA round 2: bump every Bjørn / Wizard control that the audit
+     measured under 44px. They live inside modals so their original sizes
+     were tuned for desktop visual density. */
+  .bjorn-icon-btn,
+  .bjorn-close-btn,
+  .quick-btn,
+  .wiz-back-btn,
+  .wizard-close,
+  .hero-browse-btn,
+  /* Phone QA round 3: hero CTAs (.btn-xl / .btn-ghost) and the new
+     search-close button were just below 44px on tiny phones (360x640
+     Galaxy class). Bump them too. */
+  .btn-xl,
+  .btn-ghost,
+  .search-close,
+  .lang-btn {
+    min-width: 44px;
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    /* Inside flex containers (Bjørn header is `display: flex`), children
+     with min-height alone can still shrink below 44 because the parent's
+     auto cross-size + `align-items: center` lets browsers ignore the
+     min-height constraint when squeezing for space. flex-shrink:0 +
+     explicit height forces 44px. */
+    flex-shrink: 0;
+  }
+  /* The Bjørn icon row needs items to be EXACTLY 44 tall so the header
+     row sizes correctly around them. Use !important to beat the L2013
+     base rule that tightens padding. */
+  .bjorn-icon-btn,
+  .bjorn-close-btn { width: 44px !important; height: 44px !important; padding: 0 !important; }
+  /* Bjørn input textarea — single-line, was 31px. Bump to 44 so it's
+     tappable. line-height keeps text vertically centred. */
+  .bjorn-input-area textarea { min-height: 44px !important; line-height: 1.5; padding: 12px 14px; font-size: 16px !important; }
+  /* 16px minimum kills iOS Safari's auto-zoom-on-focus, which was zooming the
+     whole page and reflowing the panel the instant the chat box was tapped. */
+  .bjorn-doc-textarea { font-size: 16px !important; }
+  /* Quick-prompt chips: white-space:nowrap + tight padding meant a 21px
+     tall pill. Force a comfortable hit area. */
+  .quick-btn { padding: 12px 14px !important; min-height: 44px !important; }
+  /* Send button was 36px, under the 44px minimum tap target on phones. */
+  .bjorn-send { width: 44px !important; height: 44px !important; }
+  /* Wizard close button — explicit 44 not just min, since it's in an
+     absolute position context. */
+  .wizard-close { width: 44px !important; height: 44px !important; }
+  /* Wizard back/skip — add vertical padding since they're text buttons. */
+  .wiz-back-btn { padding: 12px 14px !important; }
+  .wizard-skip { padding: 12px 14px !important; min-height: 44px; }
+  /* Footer "Ali Al Mokdad" credit link — measured 104×24 in audit, well
+     below the 44 px tap minimum. Bump padding to give a comfortable hit
+     area without changing the visual line-height of the surrounding text. */
+  .footer-founder-link { display: inline-flex; align-items: center;
+                         min-height: 44px; padding: 10px 4px; }
+  /* Footer privacy <details> widget — make the summary a 44 px tap
+     target on phone too. */
+  .footer-privacy summary { min-height: 44px; padding: 10px 0; }
+  /* Lang chips need a bit more breathing room when forced to 44px */
+  .lang-btn { padding: 6px 10px; }
+  /* Logo: keep its natural width but bump height to a 44px tap target */
+  .nav-logo { min-width: 0; padding: 0 8px; }
+  /* Hamburger sits as a flex container of bars — keep child centring */
+  .hamburger { padding: 12px; flex-direction: column; gap: 4px; }
+}
+
+/* Footer privacy notice — collapsible <details> below the legal line.
+   Audit caught the absence of a privacy disclosure; users with
+   localStorage state deserve to know it's there. */
+.footer-privacy {
+  margin-top: 8px;
+  font-size: 0.78rem;
+  color: var(--text-faint);
+}
+.footer-privacy summary {
+  cursor: pointer;
+  display: inline-block;
+  padding: 4px 0;
+  color: var(--text-muted);
+  font-weight: 500;
+  list-style: none;
+}
+.footer-privacy summary::-webkit-details-marker { display: none; }
+.footer-privacy summary::before {
+  content: '▸';
+  display: inline-block;
+  margin-right: 6px;
+  transition: transform var(--t-fast);
+}
+.footer-privacy[open] summary::before { transform: rotate(90deg); }
+.footer-privacy p {
+  margin-top: 8px;
+  max-width: 70ch;
+  line-height: 1.55;
+}
+[dir="rtl"] .footer-privacy summary::before { content: '◂'; margin-right: 0; margin-left: 6px; }
+[dir="rtl"] .footer-privacy[open] summary::before { transform: rotate(-90deg); }
+
+/* ── Universal press feedback ──────────────────────────────────────
+   Subtle scale-down on :active for primary interactive elements. The
+   audit found these were missing tap feedback, making the phone feel
+   less responsive than the few buttons that already had it
+   (.btn-primary, .ch-end-btn, .ch-end-all, .hero-browse-btn).
+   Applied via a single rule so adding new buttons is one selector. */
+.section-toggle:active,
+.bjorn-nav-btn:active,
+.search-nav-btn:active,
+.icon-btn:active,
+.lang-selector:active::before,
+.print-chapter-btn:active,
+.rating-btn:active,
+.ask-bjorn-btn:active,
+.rail-item:active,
+.roadmap-prio-chip:active,
+.tl-chapter-btn:active,
+.footer-progress-btn:active,
+.wiz-opt:active,
+.wiz-back-btn:active,
+.wiz-next-btn:active,
+.wizard-skip:active {
+  transform: scale(0.97);
+}
+
+/* ── Shared mobile backdrop (lang dropdown + Bjørn panel) ─────── */
+.mobile-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.55);
+  z-index: 498;
+  touch-action: none;
+  -webkit-tap-highlight-color: transparent;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.2s ease, visibility 0s linear 0.2s;
+  -webkit-backdrop-filter: blur(2px);
+  backdrop-filter: blur(2px);
+}
+.mobile-overlay.visible {
+  opacity: 1;
+  visibility: visible;
+  transition: opacity 0.2s ease, visibility 0s linear 0s;
+}
+
+/* ── Phone: anchor dropdown to viewport corner with backdrop ───── */
+@media (max-width: 600px) {
+  /* Hide the pill behind the open dropdown when it floats over the
+     viewport corner — they'd otherwise overlap visually. */
+  .lang-selector.open::before { display: none; opacity: 1; }
+  .lang-selector.open .lang-dropdown-menu {
+    position: fixed;
+    top: 64px;
+    right: 12px;
+    max-width: calc(100vw - 24px);
+    min-width: 180px;
+  }
+  [dir="rtl"] .lang-selector.open .lang-dropdown-menu {
+    left: 12px;
+    right: auto;
+  }
+}
+
+/* ── Bjørn panel — keep inside viewport on small phones ───────── */
+@media (max-width: 480px) {
+  .bjorn-panel {
+    position: fixed;
+    right: 12px;
+    left: 12px;
+    /* Clear the toggle FAB (64px) + its safe-area offset (≥16px) + 8px gap */
+    bottom: max(88px, calc(env(safe-area-inset-bottom) + 76px));
+    width: auto;
+    max-width: none;
+    /* 100dvh shrinks when the virtual keyboard opens (unlike 100vh) */
+    max-height: min(560px, calc(100dvh - env(safe-area-inset-bottom) - env(safe-area-inset-top) - 184px));
+  }
+}
+
+/* ── Tool cards: stress-cap weather donut on tiny screens ─────── */
+@media (max-width: 360px) {
+  .result-donut-wrap { width: min(180px, 60vw); height: min(180px, 60vw); }
+}
+
+/* ── RTL chapter rail — slide in from right side ────────────────
+   IMPORTANT: only apply the off-screen translate on phones (where the
+   rail is a slide-in drawer). On tablets/desktops the rail is a
+   permanent sidebar — translating it 100% off the right would hide it
+   completely from AR/UR/FA users. Wrapping in the same breakpoint as
+   the LTR slide-in rule keeps both surfaces consistent. */
+@media (max-width: 768px) {
+  [dir="rtl"] .chapter-rail {
+    transform: translateX(100%);
+  }
+  [dir="rtl"] .chapter-rail.open {
+    transform: translateX(0);
+  }
+}
+
+/* ── Decorative skyline shouldn't steal screen reader attention ─ */
+.hero-skyline { speak: none; }
+
+/* ── Stronger focus indicator across the board for keyboard use ─ */
+:focus-visible {
+  outline: 2px solid var(--nordic-blue, #2E6DA4);
+  outline-offset: 2px;
+}
+
+/* ── Footer save/restore row (round 5: progress export/import) ─── */
+.footer-progress-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+  justify-content: center;
+  padding: 18px 20px;
+  margin-top: 24px;
+  border-top: 1px solid rgba(255,255,255,0.08);
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+  font-size: 0.85rem;
+}
+.footer-progress-label {
+  color: var(--text-muted);
+  margin-right: 4px;
+}
+.footer-progress-btn {
+  background: rgba(255,255,255,0.08);
+  color: var(--text);
+  border: 1px solid rgba(255,255,255,0.12);
+  padding: 8px 14px;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: background 120ms ease, border-color 120ms ease;
+  min-height: 36px;
+}
+.footer-progress-btn:hover {
+  background: rgba(255,255,255,0.16);
+  border-color: rgba(255,255,255,0.24);
+}
+@media (max-width: 600px) {
+  .footer-progress-row { flex-direction: column; align-items: stretch; }
+  .footer-progress-label { text-align: center; margin-bottom: 4px; }
+  .footer-progress-btn { width: 100%; min-height: 44px; }
+}
+
+/* ── Footer founder line (round 10) ────────────────────────────── */
+.footer-founder {
+  margin: 6px 0 4px;
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  justify-content: center;
+  align-items: center;
+}
+.footer-founder-link {
+  color: var(--text);
+  text-decoration: none;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  border-bottom: 1px solid transparent;
+  transition: border-color 120ms ease, color 120ms ease;
+}
+.footer-founder-link:hover,
+.footer-founder-link:focus-visible {
+  color: var(--brand-red);
+  border-bottom-color: var(--brand-red);
+}
+
+/* ════════════════════════════════════════════════════════════════
+   MOBILE EXCELLENCE PASS (round 9)
+   ──────────────────────────────────────────────────────────────
+   Fixes from a 2-source audit (code review + dedicated agent).
+   Addresses: hero overflow, Arabic mobile margin bug, tools-grid
+   tablet overflow, weather card layout, hero stat dividers, Bjørn
+   panel 100vw bug, chapter padding on small phones, long-word
+   wrapping, lang dropdown, <360px (Galaxy Fold) coverage.
+══════════════════════════════════════════════════════════════ */
+
+/* Long compound words (Danish: forældreorlovsdagpenge) and long URLs
+   were causing horizontal scroll in chapter prose, info-tables, and
+   Bjørn replies. */
+body { overflow-wrap: break-word; }
+.info-table td, .info-table th,
+.section-body p, .section-body li, .section-body a,
+.bjorn-tip-body p,
+.breakdown-row, .breakdown-val,
+.dawa-stat-val, .check-label,
+.col-ctx-salary, .col-ctx-tip,
+.weather-source-note,
+.msg-bubble {
+  overflow-wrap: anywhere;
+}
+
+/* Footer columns: ensure long translated headings can shrink */
+.footer-col { min-width: 0; }
+
+/* Toast container: clear of Bjørn floating toggle (with safe-area) */
+.toast-container {
+  bottom: max(100px, calc(env(safe-area-inset-bottom) + 100px));
+}
+
+/* Tools-grid on tablets: stay at 2 columns so the Weather card (which
+   spans 1 / -1) does not leave an empty cell beside Salary + Budget.
+   The minmax floor matches the 1100px / desktop floor so the grid
+   never silently flips to 3-col anywhere between 601px and the
+   simplified phone experience at <=600px (which hides the section). */
+@media (max-width: 900px) {
+  .tools-grid { grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); }
+  /* Weather card 2-column internal layout collapses earlier too */
+  #weather-tool { grid-column: 1 / -1; }
+  #weather-tool .weather-card { display: block; }
+}
+
+/* Hero: the big "doesn't fit" complaint. iOS 100vh includes URL bar
+   so content gets clipped. Use 100svh + drop the 600px floor on
+   mobile — let content size naturally. */
+@media (max-width: 768px) {
+  #hero {
+    height: auto;
+    min-height: 100svh;
+    min-height: -webkit-fill-available;          /* iOS Safari fallback */
+  }
+  .hero-content { padding: calc(var(--nav-h) + 24px) 20px 40px; }
+}
+@media (max-height: 700px) and (max-width: 900px) {
+  #hero { min-height: auto; }
+  .scroll-indicator { display: none; }
+  .hero-content { padding: calc(var(--nav-h) + 12px) 20px 20px; }
+}
+
+/* On phones, the absolutely-positioned scroll indicator collides with the
+   bottom-anchored hero-stats grid. Hide it — the stats themselves invite
+   scrolling. */
+@media (max-width: 600px) {
+  .scroll-indicator { display: none; }
+}
+
+/* ═══════════════════════════════════════════════════════════════════
+   SIMPLIFIED PHONE EXPERIENCE
+   On phones we strip all the marketing/scroll sections so the page is:
+     • Home          → top nav + hero + minimal footer
+     • Chapter view  → top nav + chapter content + minimal footer
+   Users navigate via the in-hero CTAs ("Start My Journey", "Ask Bjørn"),
+   the search icon in the nav, the Bjørn FAB, or the chapter-rail (which
+   slides in from the hamburger when in app mode). Desktop is untouched.
+═══════════════════════════════════════════════════════════════════ */
+@media (max-width: 600px) {
+  .footer-top { display: none !important; }
+  /* Tighten the now-standalone footer so it doesn't look orphaned */
+  #main-footer .footer-inner {
+    padding-top: 24px;
+    gap: 20px;
+  }
+  .footer-progress-row {
+    margin-top: 0;
+    border-top: none;
+    padding-top: 0;
+  }
+}
+
+/* "Browse all 16 chapters" — third path on the simplified phone home.
+   Primary  = "Start My Journey →"   (filled red)
+   Secondary= "Ask Bjørn Anything"   (ghost outline)
+   Tertiary = "📚 Browse all 16 chapters"  (this — pill chip)
+   The pill style keeps it discoverable without competing with the
+   bigger CTAs above. Only shown on phone — desktop already has the
+   full 16-chapter preview grid below the hero. */
+.hero-browse-btn {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  background: rgba(255,255,255,0.10);
+  color: rgba(255,255,255,0.92);
+  border: 1px solid rgba(255,255,255,0.22);
+  font-size: 0.92rem;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+  padding: 10px 18px;
+  border-radius: 999px;
+  margin-top: 4px;
+  cursor: pointer;
+  transition: background 0.18s ease, border-color 0.18s ease, transform 0.15s ease;
+  -webkit-backdrop-filter: blur(6px);
+  backdrop-filter: blur(6px);
+}
+.hero-browse-btn:hover,
+.hero-browse-btn:focus-visible {
+  background: rgba(255,255,255,0.18);
+  border-color: rgba(255,255,255,0.45);
+}
+.hero-browse-btn:active { transform: scale(0.97); }
+@media (max-width: 600px) { .hero-browse-btn { display: inline-flex; } }
+
+/* ═══════════════════════════════════════════════════════════════════
+   END-OF-CHAPTER NAVIGATOR
+   Sits at the bottom of every chapter so users can move forward, back,
+   or jump to any chapter without having to find the hamburger menu.
+═══════════════════════════════════════════════════════════════════ */
+.chapter-end-nav {
+  margin: 32px 0 12px;
+  padding-top: 24px;
+  border-top: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.ch-end-row {
+  display: flex;
+  gap: 10px;
+  align-items: stretch;
+}
+.ch-end-btn {
+  flex: 1 1 0;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 14px;
+  background: var(--bg-card);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--r-lg);
+  cursor: pointer;
+  text-align: start;
+  color: var(--text);
+  transition: transform 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+}
+.ch-end-btn:hover {
+  border-color: var(--nordic-blue);
+  box-shadow: var(--shadow-sm);
+}
+.ch-end-btn:active { transform: scale(0.98); }
+.ch-end-prev { justify-content: flex-start; }
+.ch-end-next { justify-content: flex-end; text-align: end; }
+.ch-end-arrow {
+  font-size: 1.25rem;
+  color: var(--nordic-blue);
+  font-weight: 700;
+  flex-shrink: 0;
+}
+.ch-end-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+.ch-end-eyebrow {
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+.ch-end-title {
+  font-size: 0.95rem;
+  font-weight: 600;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.ch-end-icon { font-size: 1rem; }
+.ch-end-spacer {
+  flex: 1 1 0;
+  visibility: hidden;
+}
+.ch-end-all {
+  width: 100%;
+  padding: 14px 18px;
+  font-size: 1rem;
+  font-weight: 600;
+  background: #C60C30; /* brand red in both themes: white on the lifted dark red was 3.2:1 */
+  color: #fff;
+  border: none;
+  border-radius: var(--r-lg);
+  cursor: pointer;
+  transition: transform 0.15s ease, background 0.15s ease;
+}
+.ch-end-all:hover { background: #C60C30; transform: translateY(-1px); }
+.ch-end-all:active { transform: translateY(0); }
+
+/* On phones: stack the prev/next vertically so each gets full width and
+   long chapter titles never truncate awkwardly. */
+@media (max-width: 600px) {
+  .ch-end-row { flex-direction: column; }
+  .ch-end-btn { padding: 12px 14px; }
+  .ch-end-title { white-space: normal; }
+}
+
+/* RTL: flip the arrows so they keep their semantic direction in the
+   reading order (← becomes → and vice versa). */
+[dir="rtl"] .ch-end-arrow { transform: scaleX(-1); }
+
+/* Home button at the top of the chapter rail — distinct via a bottom
+   divider + bold weight, but no different background so it doesn't
+   create a "band" against the dimmed mobile-overlay backdrop on phone.
+   Audit: the cream bg on home + active rows looked inconsistent with
+   the white bg on the other 15 chapters. */
+.rail-item.rail-home {
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 6px;
+  font-weight: 700;
+  color: var(--text);
+}
+.rail-item.rail-home:hover,
+.rail-item.rail-home:focus-visible {
+  background: var(--flag-red);
+  color: #fff;
+}
+.rail-item.rail-home .rail-icon { font-size: 1.1rem; }
+
+/* Hero stats: orphan dividers wrap awkwardly between 481-600px.
+   Hide dividers below 600px and tighten the grid. */
+@media (max-width: 600px) {
+  .hero-stats {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 8px 20px;
+    padding: 14px 18px;
+  }
+  .hero-stat-divider { display: none; }
+  .hero-stat { padding: 4px; }
+  /* On phone we drop the fade-up animation entirely and apply the
+     translate statically. Two reasons: (1) the base .hero-stats has
+     opacity: 0 + a 2.3s animation delay, which left the stats
+     invisible for the first 2.3s on every page load and was
+     particularly noticeable on phone; (2) under
+     prefers-reduced-motion the animation was suppressed and the
+     stats stayed at opacity 0 permanently. Static + visible from
+     first paint is the right answer here. */
+  .hero-stats {
+    opacity: 1 !important;
+    animation: none !important;
+    transform: translateY(-40px) !important;
+  }
+}
+/* On smallest phones, stats are visible (don't hide them — they're useful) */
+@media (max-width: 480px) {
+  .hero-stats { display: grid; }                /* override the prior `display:none` */
+  .hero-stats { grid-template-columns: repeat(2, 1fr); padding: 12px 14px; }
+  .hero-stat-num { font-size: 1rem; }
+  .hero-stat span:last-child { font-size: 0.65rem; }
+}
+
+/* RTL bug: [lang=ar] .main-content has margin-right: var(--rail-w)
+   which becomes 100% on mobile, pushing all content off-screen.
+   The 768px override only neutralizes margin-left. Also affects
+   Urdu and Persian (RTL languages). */
+@media (max-width: 768px) {
+  [lang="ar"] .main-content,
+  [lang="ur"] .main-content,
+  [lang="fa"] .main-content {
+    margin-right: 0;
+  }
+}
+
+/* Bjørn panel sizing on mobile. Using calc(100% - 32px) was wrong: the
+   panel's parent is `.bjorn-widget` which is just 64px wide (the FAB),
+   so 100% resolved to 64px and the panel rendered at 32px wide — only
+   the icon column visible on the right edge. Use 100vw for the
+   intended "fill the viewport minus 32px" sizing, OR 100dvw on
+   browsers that support it (excludes mobile URL-bar collapse jitter). */
+@media (max-width: 768px) {
+  .bjorn-panel { width: calc(100vw - 32px); right: 16px; left: auto; }
+}
+@supports (width: 100dvw) {
+  @media (max-width: 768px) {
+    .bjorn-panel { width: calc(100dvw - 32px); }
+  }
+}
+
+/* Chapter page: 40px horizontal padding on a 360px viewport leaves
+   only 280px for content. Tighten on small phones. */
+@media (max-width: 480px) {
+  .chapter-page { padding: 24px 14px 48px; }
+  .tool-card { padding: 18px; }
+  .section-toggle { padding: 12px 14px; font-size: 0.95rem; }
+  .daily-section { padding: 28px 14px; }
+}
+
+/* Wizard: result CTAs need to stack on tiny screens (each had min-width 150px,
+   two won't fit at 320px). */
+@media (max-width: 480px) {
+  .result-ctas { flex-direction: column; gap: 10px; padding: 12px 18px 24px; }
+  .result-ctas > * { flex: 1 1 100% !important; min-width: 0 !important; }
+  .result-hero { padding: 22px 18px 18px; }
+  .result-priorities-wrap, .result-chips, .result-xp-strip { padding-left: 18px; padding-right: 18px; }
+  .result-bjorn-card { margin: 14px 18px; }
+}
+
+/* Lang dropdown: expanded menu can overflow on Galaxy Fold (280px wide). */
+@media (max-width: 600px) {
+  .lang-selector.open .lang-dropdown-menu {
+    max-width: calc(100vw - 24px);
+    min-width: min(180px, calc(100vw - 24px));
+  }
+  /* Hide search-modal Esc hint on mobile (no physical Esc key) */
+  .search-esc-hint { display: none; }
+  /* DAWA suggestions: don't extend past viewport */
+  .dawa-suggestions { max-height: min(240px, 35vh); }
+}
+
+/* Mobile chapter rail: not full-width on tiny phones */
+@media (max-width: 768px) {
+  .chapter-rail { width: min(280px, 90vw); }
+  /* Removed an old `.chapter-rail.open::before` scrim with rgba(0,0,0,0.5).
+     It was supposed to dim the area BEHIND the rail, but the rail has
+     `transform: translateX(...)` which makes a containing block for
+     position:fixed children — so the ::before positioned itself
+     relative to the rail and dimmed the rail's OWN content area
+     (visible bug: rail-nav portion looked dim, rail-xp portion looked
+     clean white, with a sharp horizontal split). The `#mobile-overlay`
+     element already provides the proper full-viewport backdrop. */
+}
+
+/* Galaxy Fold (280px when open inner) and other ultra-narrow screens */
+@media (max-width: 360px) {
+  :root { --nav-h: 56px; }
+  .chapter-page    { padding: 18px 10px 40px; }
+  .tool-card       { padding: 14px; }
+  .tools-grid      { padding: 0 10px; gap: 12px; }
+  .chapters-preview-grid { padding: 0 10px; gap: 8px; }
+  .daily-section   { padding: 22px 10px; }
+  .footer-inner    { padding: 24px 12px 20px; }
+  .btn-xl          { padding: 14px 22px; font-size: 1rem; }
+  .hero-title      { font-size: 1.55rem; }
+  .nav-logo        { font-size: 1.1rem; }
+  .info-table th, .info-table td { font-size: 0.75rem; padding: 6px 8px; }
+  /* Audit found the checkbox itself is only 22×22 — too small to feel
+     tappable. The whole <li> is the click target via onclick, so just
+     ensure the row has at least a 44px-tall tap area on phones. */
+  .check-item      { padding: 14px 12px; min-height: 44px; }
+  .check-box       { width: 26px; height: 26px; }
+  .col-city-tab    { min-width: 60px; font-size: 0.72rem; padding: 6px 8px; }
+  .weather-grid    { grid-template-columns: 1fr 1fr; }
+  .jobs-boards-grid{ grid-template-columns: 1fr; }
+  .pwa-install-banner { padding: 10px 12px; gap: 8px; }
+  .hero-stats { padding: 10px 12px; }
+}
+
+/* Animation reuse for backdrop fade */
+@keyframes fade-in {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+/* ════════════════════════════════════════════════════════════════
+   VISUAL POLISH PASS (round 11)
+   ──────────────────────────────────────────────────────────────
+   CSS-only additive overrides. No HTML, no JS, no content
+   touched. Combined audit (my code review + design agent) found
+   8 high-impact upgrades that elevate the design without changing
+   information architecture. All rules respect light/dark theme,
+   LTR/RTL, and mobile breakpoints already in place.
+══════════════════════════════════════════════════════════════ */
+
+/* ── 1. Section headings: eyebrow + 2px hairline accent ─────── */
+.section-header { padding-top: 96px; padding-bottom: 40px; position: relative; }
+.section-header > h2 {
+  letter-spacing: -0.022em;
+  font-weight: 800;
+  position: relative;
+  display: inline-block;
+}
+/* Eyebrow label above section h2. Moved out of CSS ::before content
+   so the text can be translated by the data-i18n system. The previous
+   ::before pseudo-elements left these labels frozen in English for
+   all 10 languages. */
+.section-header > .section-eyebrow {
+  display: block;
+  font-family: var(--font-body);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--flag-red);
+  margin-bottom: 14px;
+  opacity: 0.85;
+}
+.section-header > h2::after {
+  content: ""; display: block;
+  width: 48px; height: 2px;
+  background: var(--flag-red);
+  margin: 18px auto 0;
+  border-radius: 2px;
+  opacity: 0.85;
+}
+/* Timeline section uses .section-title; same treatment */
+#timeline-section .section-title {
+  letter-spacing: -0.022em;
+  position: relative;
+  display: inline-block;
+}
+#timeline-section .section-title::before {
+  content: "YOUR FIRST YEAR";
+  display: block;
+  font-family: var(--font-body);
+  font-size: 0.72rem; font-weight: 700;
+  letter-spacing: 0.22em; text-transform: uppercase;
+  color: var(--flag-red); opacity: 0.85;
+  margin-bottom: 14px;
+}
+#timeline-section .section-title::after {
+  content: ""; display: block;
+  width: 48px; height: 2px;
+  background: var(--flag-red);
+  margin: 18px auto 0;
+  border-radius: 2px;
+  opacity: 0.85;
+}
+
+/* ── 2. Tool cards: per-tool accent, depth, premium hover ──── */
+#salary-tool      { --tool-accent: #2e9e5a; }
+#col-tool         { --tool-accent: var(--nordic-blue); }
+#weather-tool     { --tool-accent: var(--amber); }
+#dawa-tool        { --tool-accent: #8b5cf6; }
+#journey-tool     { --tool-accent: #0ea5e9; }
+#jobs-tool        { --tool-accent: var(--copper); }
+#visa-tool        { --tool-accent: var(--danish-dusk); }
+#residency-tool   { --tool-accent: var(--sage); }
+#cal-tool         { --tool-accent: #e85d04; }
+
+.tool-card {
+  position: relative;
+  border-radius: 22px;
+  padding: 32px 28px 28px;
+  background: linear-gradient(180deg,
+    color-mix(in srgb, var(--tool-accent, var(--nordic-blue)) 4%, var(--bg-card)) 0%,
+    var(--bg-card) 60%);
+  box-shadow:
+    0 1px 0 rgba(255,255,255,0.04) inset,
+    0 1px 2px rgba(0,0,0,0.04),
+    0 8px 24px -12px rgba(0,0,0,0.10);
+  transition:
+    box-shadow 320ms cubic-bezier(.16,1,.3,1),
+    transform  320ms cubic-bezier(.16,1,.3,1),
+    border-color var(--t-fast);
+  overflow: hidden;
+}
+.tool-card .tool-disclaimer {
+  font-size: 0.72rem;
+  color: var(--text-faint);
+  line-height: 1.5;
+  margin: 14px 0 0;
+  padding-top: 10px;
+  border-top: 1px solid var(--border);
+  font-style: italic;
+}
+.tool-card::before {
+  content: "";
+  position: absolute; inset: 0 0 auto 0;
+  height: 3px;
+  background: linear-gradient(90deg,
+    var(--tool-accent, var(--nordic-blue)) 0%,
+    color-mix(in srgb, var(--tool-accent, var(--nordic-blue)) 40%, transparent) 100%);
+}
+.tool-card:hover {
+  transform: translateY(-4px);
+  border-color: color-mix(in srgb, var(--tool-accent, var(--nordic-blue)) 35%, var(--border));
+  box-shadow:
+    0 1px 0 rgba(255,255,255,0.04) inset,
+    0 24px 48px -20px color-mix(in srgb, var(--tool-accent, var(--nordic-blue)) 30%, rgba(0,0,0,0.25));
+}
+.tool-icon {
+  width: 48px; height: 48px;
+  display: inline-flex; align-items: center; justify-content: center;
+  font-size: 1.5rem;
+  border-radius: 14px;
+  background: color-mix(in srgb, var(--tool-accent, var(--nordic-blue)) 14%, transparent);
+  border: 1px solid color-mix(in srgb, var(--tool-accent, var(--nordic-blue)) 22%, transparent);
+  margin-bottom: 16px;
+}
+.tool-card h3 { letter-spacing: -0.015em; margin-bottom: 4px; }
+.tool-card > p { font-size: 0.9rem; line-height: 1.5; margin-bottom: 22px; }
+
+/* Tool inputs/selects feel premium */
+.tool-card input,
+.tool-card select,
+.tool-card textarea {
+  /* Use page bg (not card bg) so inputs read as inset within the card.
+     bg is darker than bg-card in dark mode and lighter-cream vs white in
+     light mode — both directions give visible contrast against the card
+     surface and keep inputs distinguishable. */
+  background: var(--bg);
+  border: 1px solid var(--border-strong);
+  border-radius: 12px;
+  padding: 11px 14px;
+  transition: border-color var(--t-fast), box-shadow var(--t-fast), background var(--t-fast);
+}
+.tool-card input:hover,
+.tool-card select:hover {
+  border-color: color-mix(in srgb, var(--tool-accent, var(--nordic-blue)) 40%, var(--border-strong));
+}
+.tool-card input:focus,
+.tool-card select:focus,
+.tool-card textarea:focus {
+  border-color: var(--tool-accent, var(--nordic-blue));
+  box-shadow: 0 0 0 4px color-mix(in srgb, var(--tool-accent, var(--nordic-blue)) 18%, transparent);
+  outline: none;
+}
+.tool-field label {
+  font-size: 0.74rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+/* Per-tool primary button */
+.tool-card .btn-primary {
+  background: var(--tool-accent, var(--flag-red));
+  box-shadow: 0 6px 18px -6px color-mix(in srgb, var(--tool-accent, var(--flag-red)) 70%, transparent);
+}
+.tool-card .btn-primary:hover {
+  background: color-mix(in srgb, var(--tool-accent, var(--flag-red)) 85%, black);
+}
+
+/* Donut + tool result typography polish */
+.donut-value { font-size: 1.35rem; letter-spacing: -0.01em; }
+.donut-label { font-size: 0.66rem; letter-spacing: 0.12em; }
+
+/* ── 3. Hero CTAs: layered shadow, real depth ───────────────── */
+.hero-ctas .btn-primary {
+  background: linear-gradient(180deg, #d6122f 0%, #ad0a26 100%);
+  box-shadow:
+    0 1px 0 rgba(255,255,255,0.18) inset,
+    0 0 0 1px rgba(255,255,255,0.06),
+    0 12px 28px -10px rgba(198,12,48,0.65),
+    0 24px 48px -20px rgba(198,12,48,0.45);
+  letter-spacing: 0.005em;
+  transition: transform 240ms cubic-bezier(.16,1,.3,1),
+              box-shadow 240ms cubic-bezier(.16,1,.3,1);
+}
+.hero-ctas .btn-primary:hover {
+  transform: translateY(-3px);
+  box-shadow:
+    0 1px 0 rgba(255,255,255,0.22) inset,
+    0 0 0 1px rgba(255,255,255,0.08),
+    0 18px 36px -10px rgba(198,12,48,0.75),
+    0 32px 64px -24px rgba(198,12,48,0.55);
+}
+.hero-ctas .btn-ghost {
+  background: rgba(255,255,255,0.06);
+  border: 1px solid rgba(255,255,255,0.22);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  transition: background 200ms cubic-bezier(.16,1,.3,1),
+              border-color 200ms cubic-bezier(.16,1,.3,1),
+              transform 200ms cubic-bezier(.16,1,.3,1);
+}
+.hero-ctas .btn-ghost:hover {
+  background: rgba(255,255,255,0.12);
+  border-color: rgba(255,255,255,0.45);
+  transform: translateY(-3px);
+}
+
+/* Hero stats: actually visible divider + tabular numbers */
+.hero-stat-divider { background: rgba(255,255,255,0.22); height: 28px; }
+.hero-stat-num { letter-spacing: -0.01em; font-size: 1.65rem; }
+.hero-stats {
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(255,255,255,0.14);
+  box-shadow: 0 12px 32px -16px rgba(0,0,0,0.5);
+}
+
+/* ── 4. Section rhythm: alternating bg + top hairline ────── */
+#chapters-preview-section,
+#daily-section { background: var(--bg-secondary); }
+#tools-section,
+#timeline-section { background: var(--bg); }
+
+#chapters-preview-section,
+#tools-section,
+#daily-section,
+#timeline-section { position: relative; }
+
+#chapters-preview-section::before,
+#tools-section::before,
+#daily-section::before {
+  content: "";
+  position: absolute; left: 50%; top: 0;
+  width: min(80%, 720px); height: 1px;
+  transform: translateX(-50%);
+  background: linear-gradient(90deg,
+    transparent 0%,
+    var(--border-strong) 50%,
+    transparent 100%);
+}
+
+/* More breathing room at section bottoms */
+.tools-section,
+.chapters-preview-section { padding-bottom: 112px; }
+.daily-section { padding-bottom: 88px; }
+
+/* ── 5. Type refinement: tighter display, tabular nums ─── */
+:root { --leading-display: 1.08; }
+h1 { letter-spacing: -0.025em; line-height: var(--leading-display); }
+h2 { letter-spacing: -0.018em; line-height: 1.12; }
+h3 { letter-spacing: -0.012em; }
+.hero-title { letter-spacing: -0.028em; line-height: 1.05; }
+.hero-tagline { letter-spacing: 0.005em; }
+
+.hero-stat-num,
+.donut-value,
+.col-total-amount,
+.breakdown-val,
+.nav-progress-pct {
+  font-feature-settings: "tnum" 1, "ss01" 1;
+  font-variant-numeric: tabular-nums;
+}
+
+/* ── 6. Chapter preview cards: looser, hover with character ─── */
+.chapters-preview-grid { gap: 18px; }
+.ch-preview-card {
+  border-top-width: 4px;
+  padding: 22px 18px 18px;
+  transition:
+    transform 320ms cubic-bezier(.16,1,.3,1),
+    box-shadow 320ms cubic-bezier(.16,1,.3,1),
+    border-color 320ms ease;
+}
+.ch-preview-card:hover {
+  transform: translateY(-5px);
+  border-color: color-mix(in srgb, var(--ch-color, var(--nordic-blue)) 30%, var(--border));
+  box-shadow:
+    0 1px 0 rgba(255,255,255,0.04) inset,
+    0 18px 36px -16px color-mix(in srgb, var(--ch-color, var(--nordic-blue)) 35%, rgba(0,0,0,0.20));
+}
+.ch-preview-num {
+  color: color-mix(in srgb, var(--ch-color, var(--nordic-blue)) 70%, var(--text-muted));
+  font-size: 0.66rem;
+}
+.ch-preview-icon {
+  width: 36px; height: 36px;
+  display: inline-flex; align-items: center; justify-content: center;
+  border-radius: 10px;
+  background: color-mix(in srgb, var(--ch-color, var(--nordic-blue)) 12%, transparent);
+}
+
+/* ── 7. Daily feed strip ────────────────────────────────── */
+.daily-inner { gap: 14px; }
+.daily-card {
+  padding: 22px 20px;
+  border-radius: 18px;
+  background:
+    linear-gradient(180deg, var(--bg-card) 0%,
+      color-mix(in srgb, var(--bg-card) 92%, var(--nordic-blue)) 100%);
+  transition: transform 240ms cubic-bezier(.16,1,.3,1),
+              box-shadow 240ms cubic-bezier(.16,1,.3,1);
+}
+.daily-card:hover { transform: translateY(-2px); box-shadow: var(--shadow-md); }
+.daily-icon { font-size: 1.65rem; filter: drop-shadow(0 2px 6px rgba(0,0,0,0.12)); }
+.daily-label { color: var(--flag-red); font-size: 0.66rem; letter-spacing: 0.14em; }
+.daily-value { font-size: 1.05rem; line-height: 1.35; }
+
+/* ── 8. Microinteractions: cubic-bezier ease-out everywhere ─── */
+@media (prefers-reduced-motion: no-preference) {
+  .tool-card,
+  .ch-preview-card,
+  .daily-card,
+  .btn-primary,
+  .btn-ghost {
+    transition-timing-function: cubic-bezier(.16,1,.3,1);
+  }
+  .btn-primary { will-change: transform; }
+  .btn-primary:active { transform: translateY(-1px) scale(0.98); transition-duration: 80ms; }
+}
+
+/* ── 9. Footer: signature feel for the founder line ───── */
+#main-footer {
+  background:
+    radial-gradient(ellipse 80% 60% at 50% 0%, rgba(46,109,164,0.12) 0%, transparent 60%),
+    var(--danish-night);
+  padding-top: 80px;
+}
+.footer-bottom { align-items: center; gap: 12px 20px; }
+.footer-founder {
+  margin-top: 10px;
+  margin-bottom: 8px;
+  padding: 12px 20px;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: rgba(255,255,255,0.04);
+  border: 1px solid rgba(255,255,255,0.10);
+  border-radius: 999px;
+  font-family: var(--font-quote);
+  font-style: italic;
+  font-size: 0.92rem;
+  color: rgba(255,255,255,0.78);
+  width: max-content;
+  max-width: 100%;
+}
+.footer-founder-link {
+  font-family: var(--font-display);
+  font-style: normal;
+  font-weight: 700;
+  color: #fff;
+  letter-spacing: -0.005em;
+  border-bottom: 1px solid rgba(255,255,255,0.25);
+  padding-bottom: 1px;
+  transition: border-color var(--t-fast), color var(--t-fast);
+}
+.footer-founder-link:hover,
+.footer-founder-link:focus-visible {
+  border-color: var(--flag-red);
+  color: var(--flag-red);
+}
+[lang="ar"] .footer-founder,
+[lang="ur"] .footer-founder,
+[lang="fa"] .footer-founder { font-family: inherit; font-style: normal; }
+@media (max-width: 600px) {
+  .footer-founder { width: 100%; justify-content: center; flex-wrap: wrap; }
+}
+
+/* ── 10. Light-mode footer parity ────────────────────────── */
+[data-theme="light"] #main-footer {
+  background:
+    radial-gradient(ellipse 80% 60% at 50% 0%, rgba(46,109,164,0.20) 0%, transparent 60%),
+    var(--danish-night);
+}
+
+/* ════════════════════════════════════════════════════════════════
+   FOOTER REDESIGN (round 12)
+   ──────────────────────────────────────────────────────────────
+   3-tier vertical structure with clear visual identity:
+   Tier 1: Brand block + Sitemap nav
+   Tier 2: Save/Restore band (its own visual region)
+   Tier 3: Signature row (made + legal | founder)
+══════════════════════════════════════════════════════════════ */
+
+/* Footer container — top accent line + atmospheric glow */
+#main-footer {
+  background:
+    radial-gradient(ellipse 80% 60% at 50% 0%, rgba(46,109,164,0.18) 0%, transparent 65%),
+    var(--danish-night);
+  /* Bottom padding reserves a Bjorn FAB-free zone so the FAB (64px
+     wide + 16px right offset = 80px) cannot float over the founder
+     pill in the footer-bottom row when the user scrolls all the way
+     down. The <=600px override below stretches this to 96px to also
+     clear the stacked Download/Restore plan buttons. */
+  padding: 0 24px 88px;
+  margin-top: 64px;
+  position: relative;
+}
+#main-footer::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 50%;
+  transform: translateX(-50%);
+  width: min(80%, 720px);
+  height: 1px;
+  background: linear-gradient(90deg,
+    transparent 0%,
+    rgba(198,12,48,0.6) 50%,
+    transparent 100%);
+}
+.footer-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 72px 0 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+}
+
+/* ── Tier 1: brand + sitemap nav ─────────────────────────── */
+.footer-top {
+  display: grid;
+  grid-template-columns: minmax(220px, 1fr) auto;
+  gap: 64px;
+  align-items: start;
+}
+.footer-brand { max-width: 360px; }
+.footer-logo {
+  font-family: var(--font-display);
+  font-size: 2rem;
+  font-weight: 900;
+  color: white;
+  letter-spacing: -0.01em;
+  line-height: 1;
+}
+.footer-logo .logo-a { color: var(--flag-red); }
+.footer-tagline {
+  font-family: var(--font-quote);
+  font-style: italic;
+  font-size: 1rem;
+  color: rgba(255,255,255,0.62);
+  margin-top: 12px;
+  line-height: 1.4;
+}
+.footer-meta {
+  font-size: 0.78rem;
+  color: rgba(255,255,255,0.38);
+  margin-top: 14px;
+  line-height: 1.55;
+  max-width: 320px;
+}
+
+.footer-links {
+  display: flex;
+  gap: 56px;
+  flex-wrap: wrap;
+}
+.footer-col {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-width: 0;
+}
+.footer-col h4 {
+  color: var(--flag-red);
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  font-weight: 700;
+  font-family: var(--font-body);
+  margin-bottom: 8px;
+  opacity: 0.92;
+}
+.footer-col a {
+  color: rgba(255,255,255,0.78); /* WCAG: ~4.7:1 on --danish-night */
+  font-size: 0.88rem;
+  transition: color 180ms ease, transform 180ms cubic-bezier(.16,1,.3,1);
+  text-decoration: none;
+  display: inline-block;
+}
+.footer-col a:hover,
+.footer-col a:focus-visible {
+  color: white;
+  transform: translateX(2px);
+}
+[lang="ar"] .footer-col a:hover,
+[lang="ur"] .footer-col a:hover,
+[lang="fa"] .footer-col a:hover { transform: translateX(-2px); }
+
+/* ── Tier 2: Save / Restore band ───────────────────────── */
+.footer-progress-row {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 16px 24px;
+  align-items: center;
+  padding: 18px 24px;
+  margin: 0;
+  background:
+    linear-gradient(180deg,
+      rgba(255,255,255,0.04) 0%,
+      rgba(255,255,255,0.02) 100%);
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 16px;
+  font-size: 0.85rem;
+}
+.footer-progress-text {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.footer-progress-icon {
+  font-size: 1.3rem;
+  filter: drop-shadow(0 2px 6px rgba(0,0,0,0.2));
+}
+.footer-progress-label {
+  color: rgba(255,255,255,0.78);
+  margin: 0;
+}
+.footer-progress-actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.footer-progress-btn {
+  background: rgba(255,255,255,0.06);
+  color: rgba(255,255,255,0.92);
+  border: 1px solid rgba(255,255,255,0.14);
+  padding: 9px 16px;
+  border-radius: 999px;
+  font-size: 0.84rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 200ms ease, border-color 200ms ease, transform 200ms cubic-bezier(.16,1,.3,1);
+  min-height: 38px;
+  white-space: nowrap;
+}
+.footer-progress-btn:hover {
+  background: rgba(255,255,255,0.14);
+  border-color: rgba(255,255,255,0.28);
+  transform: translateY(-1px);
+}
+
+/* ── Tier 3: Signature row ─────────────────────────────── */
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 24px;
+  padding-top: 24px;
+  margin: 0;
+  border-top: 1px solid rgba(255,255,255,0.08);
+  flex-wrap: wrap;
+}
+.footer-bottom-left { flex: 1; min-width: 0; max-width: 540px; }
+.footer-bottom-right { flex-shrink: 0; }
+.footer-made {
+  font-size: 0.85rem;
+  color: rgba(255,255,255,0.72); /* WCAG: ~4.4:1 on --danish-night */
+  margin: 0 0 6px;
+  line-height: 1.5;
+}
+.footer-legal {
+  font-size: 0.72rem !important;
+  color: rgba(255,255,255,0.7) !important; /* WCAG: ~4.3:1 — was 0.32 (1.9:1, severe fail) */
+  margin: 0;
+  line-height: 1.55;
+}
+
+/* Founder pill — refined sizing for new footer */
+.footer-founder {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 10px 18px;
+  background: rgba(255,255,255,0.04);
+  border: 1px solid rgba(255,255,255,0.10);
+  border-radius: 999px;
+  font-family: var(--font-quote);
+  font-style: italic;
+  font-size: 0.85rem;
+  color: rgba(255,255,255,0.72);
+  margin: 0;
+  width: max-content;
+  max-width: 100%;
+  transition: background 200ms ease, border-color 200ms ease;
+}
+.footer-founder:hover {
+  background: rgba(255,255,255,0.07);
+  border-color: rgba(255,255,255,0.18);
+}
+.footer-founder-link {
+  font-family: var(--font-display);
+  font-style: normal;
+  font-weight: 700;
+  color: #fff;
+  letter-spacing: -0.005em;
+  border-bottom: 1px solid rgba(255,255,255,0.25);
+  padding-bottom: 1px;
+  display: inline-flex;
+  align-items: center;
+  text-decoration: none;
+  transition: border-color 180ms ease, color 180ms ease;
+}
+.footer-founder-link:hover,
+.footer-founder-link:focus-visible {
+  border-color: var(--flag-red);
+  color: var(--flag-red);
+}
+
+/* Mobile: stack everything cleanly */
+@media (max-width: 900px) {
+  .footer-top {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+  .footer-links { gap: 40px; }
+  .footer-progress-row {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+  .footer-progress-text { justify-content: center; }
+  .footer-progress-actions { justify-content: center; }
+  .footer-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 18px;
+  }
+}
+@media (max-width: 600px) {
+  /* Bottom padding reserves a FAB-free zone (Bjørn FAB is 64px + 16px
+     offset = ~80px footprint at bottom-right). Without this, the FAB
+     overlaps the right edge of the full-width "Download my plan" /
+     "Restore from file" buttons that this layout stacks below. */
+  #main-footer { padding: 0 18px max(96px, calc(env(safe-area-inset-bottom) + 80px)); }
+  /* footer-inner bottom padding goes to 0 because the parent
+     #main-footer already reserves the FAB-clear zone. Without this,
+     the user saw 124px of dead space (28 + 96) below the last footer
+     text on iPhone SE, reading as a broken layout. */
+  .footer-inner { padding: 56px 0 0; gap: 36px; }
+  .footer-logo { font-size: 1.7rem; }
+  .footer-links {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 28px 24px;
+  }
+  .footer-progress-actions {
+    flex-direction: column;
+    width: 100%;
+  }
+  .footer-progress-btn {
+    width: 100%;
+    min-height: 44px;
+  }
+  .footer-bottom {
+    align-items: stretch;
+  }
+  .footer-founder {
+    width: 100%;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+  /* "Who is behind this?" is a laptop-only touch. On phones the
+     "Built by Ali — say hi" founder pill above already covers it,
+     so hide the extra line to keep the phone footer clean. */
+  .footer-who { display: none; }
+}
+
+/* RTL languages — swap nav-shift direction already handled, plus
+   founder font fallback for Nastaliq/Arabic */
+[lang="ar"] .footer-tagline,
+[lang="ur"] .footer-tagline,
+[lang="fa"] .footer-tagline { font-family: inherit; font-style: normal; }
+[lang="ar"] .footer-founder,
+[lang="ur"] .footer-founder,
+[lang="fa"] .footer-founder { font-family: inherit; font-style: normal; }
+
+
+/* ── Round 2 a11y: Windows High Contrast / forced-colors mode ──
+   When the OS forces its own palette, custom colours collapse and
+   key UI can become invisible. Force visible borders on essentials. */
+@media (forced-colors: active) {
+  .btn-primary, .btn-secondary, .visa-opt-btn, .footer-progress-btn,
+  .ask-bjorn-btn, .col-city-tab, .lang-btn, .footer-founder-link {
+    border: 1px solid CanvasText !important;
+  }
+  .tool-result, .res-milestone, .col-item, .breakdown-row {
+    border: 1px solid CanvasText;
+  }
+  :focus-visible { outline: 2px solid Highlight !important; outline-offset: 2px; }
+  /* Donut: native drawing falls back to currentColor when forced */
+  #salary-donut { forced-color-adjust: none; }
+}
+
+/* Round 2A: chapter "Last reviewed" tag — small, dim, never shouts */
+.chapter-meta-updated {
+  background: rgba(106,158,106,0.08) !important;
+  color: var(--sage-text) !important;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.02em;
+}
+
+/* ── Round 13: weather-driven hero atmosphere ──
+   The rain canvas runs only when weather='rain' or 'snow'. For clear/
+   cloudy/fog we use lightweight CSS overlays so the hero looks right
+   without burning a rAF loop. data-weather is set by Atmosphere.fetchWeather()
+   from Open-Meteo's current weather code for Copenhagen. */
+
+/* Sunny: warm sun-glow in the upper-right of the hero */
+:root[data-weather="clear"] .hero-skyline-wrap::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(circle at 80% 18%, rgba(255,224,150,0.28) 0%, rgba(255,224,150,0.10) 18%, transparent 36%),
+    radial-gradient(circle at 80% 18%, rgba(255,255,255,0.20) 0%, transparent 8%);
+  mix-blend-mode: screen;
+  z-index: 1;
+}
+
+/* Fog: low-contrast horizontal mist over the skyline */
+:root[data-weather="fog"] .hero-skyline-wrap::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background:
+    linear-gradient(180deg, transparent 0%, rgba(220,228,238,0.0) 30%,
+                            rgba(220,228,238,0.22) 55%, rgba(220,228,238,0.32) 80%,
+                            rgba(220,228,238,0.18) 100%);
+  z-index: 2;
+  filter: blur(0.4px);
+}
+
+/* Cloudy: subtle cool wash, reads as overcast vs the clear sunny gradient */
+:root[data-weather="cloudy"] .hero-skyline-wrap::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(180deg, rgba(180,200,220,0.10) 0%, transparent 60%);
+  z-index: 1;
+}
+
+/* Mobile: tone the gradients down a touch so they don't dominate small screens */
+@media (max-width: 600px) {
+  :root[data-weather="clear"] .hero-skyline-wrap::before,
+  :root[data-weather="cloudy"] .hero-skyline-wrap::before {
+    background-size: 100% 100%;
+    opacity: 0.85;
+  }
+  :root[data-weather="fog"] .hero-skyline-wrap::after { opacity: 0.85; }
+}
+
+/* Reduced-motion users get only the static look — no canvas animation */
+@media (prefers-reduced-motion: reduce) {
+  #rain-canvas { display: none !important; }
+}
+
+/* ── "Start over" confirm dialog ─────────────────────────────
+   Reuses the site's modal language (see .search-overlay). Fully
+   theme-aware via tokens, centered, RTL-safe (flex mirrors with
+   dir), and keyboard/screen-reader friendly. */
+.reset-overlay {
+  position: fixed; inset: 0; z-index: 9500;
+  display: flex; align-items: center; justify-content: center;
+  padding: 20px;
+}
+.reset-backdrop {
+  position: absolute; inset: 0;
+  background: rgba(0,0,0,0.55);
+  -webkit-backdrop-filter: blur(4px); backdrop-filter: blur(4px);
+}
+.reset-dialog {
+  position: relative; z-index: 1;
+  width: min(440px, 100%);
+  background: var(--bg-card);
+  color: var(--text);
+  border: 1px solid var(--border-strong);
+  border-radius: 18px;
+  box-shadow: 0 24px 80px rgba(0,0,0,0.35);
+  padding: 24px 24px 20px;
+  animation: wiz-modal-in 0.3s cubic-bezier(0.34,1.56,0.64,1);
+}
+.reset-dialog-title {
+  margin: 0 0 10px;
+  font-size: 1.2rem; font-weight: 700; line-height: 1.25;
+  color: var(--text);
+}
+.reset-dialog-body {
+  margin: 0 0 20px;
+  font-size: 0.95rem; line-height: 1.55;
+  color: var(--text-muted);
+}
+.reset-dialog-actions {
+  display: flex; gap: 10px; justify-content: flex-end; flex-wrap: wrap;
+}
+.reset-btn {
+  padding: 10px 18px; border-radius: 999px;
+  font-size: 0.9rem; font-weight: 600; font-family: inherit;
+  cursor: pointer; min-height: 44px;
+  border: 1px solid var(--border-strong);
+  transition: background 200ms ease, border-color 200ms ease,
+              color 200ms ease, transform 200ms ease;
+}
+.reset-btn-cancel {
+  background: var(--bg-secondary); color: var(--text);
+}
+.reset-btn-cancel:hover { border-color: var(--text-faint); transform: translateY(-1px); }
+.reset-btn-confirm {
+  background: transparent; color: var(--brand-red);
+  border-color: var(--brand-red);
+}
+.reset-btn-confirm:hover {
+  /* Fixed #C60C30, not the token: dark theme lifts --brand-red to #FF4D6A,
+     where white text is only ~3.2:1 (below AA). #C60C30 keeps white text at
+     ~6:1 in both themes. Light --brand-red already equals #C60C30. */
+  background: #C60C30; color: #fff;
+  transform: translateY(-1px);
+}
+.reset-btn:disabled { opacity: 0.55; cursor: default; transform: none; }
+.reset-btn:focus-visible { outline: 2px solid var(--nordic-blue); outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) {
+  .reset-dialog { animation: none; }
+  .reset-btn:hover { transform: none; }
+}
+
+/* ── Telegram nav link fit on phones ──────────────────────────────────────────
+   The nav bar has room for the language pill, search, the Telegram link and the
+   hamburger, but not also the theme toggle at phone widths. So on phones the
+   theme toggle moves into the hamburger drawer (see .rail-settings) and the
+   standalone nav toggle is hidden; the (oversized) wordmark is right-sized a
+   little so everything sits comfortably with 44px tap targets intact. */
+@media (max-width: 600px) {
+  .nav-right #theme-toggle { display: none; }   /* moves into the drawer on phones */
+}
+@media (max-width: 412px) { .nav-logo { font-size: 1.14rem; } }
+@media (max-width: 360px) { .nav-logo { font-size: 1.02rem; } }
+@media (max-width: 340px) { .nav-logo { font-size: 0.82rem; } .nav-right { gap: 1px; } }
+
+/* Theme toggle relocated into the hamburger drawer on phones (see above). Hidden
+   on desktop, where the nav toggle is used. Styled as a settings row at the
+   bottom of the rail, below the XP block. */
+.rail-settings { display: none; }
+@media (max-width: 600px) {
+  .rail-settings {
+    display: block;
+    margin: 12px 12px 10px;
+    padding-top: 12px;
+    border-top: 1px solid var(--border);
+  }
+  .rail-theme-btn {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    min-height: 44px;
+    padding: 10px 12px;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    background: var(--bg-card);
+    color: var(--text);
+    font-family: var(--font-body);
+    font-size: 0.95rem;
+    cursor: pointer;
+    transition: background var(--t-fast);
+  }
+  .rail-theme-btn svg { width: 20px; height: 20px; flex-shrink: 0; }
+  .rail-theme-btn:hover { background: var(--bg-secondary); }
+}
+
+/* Release 1: retain the existing layout with room for its contents. */
+@media (min-width: 769px) {
+  body.app-active #main-footer { margin-inline-start: var(--rail-w); }
+}
+@media (min-width: 601px) {
+  body:not(.app-active) #hero.hero-crowded {
+    height: auto;
+    min-height: 100svh;
+    padding-block: calc(var(--nav-h) + 24px) calc(var(--hero-skyline-height) + 12px);
+  }
+  .hero-crowded .hero-content { padding-block: 0; }
+  .hero-crowded .hero-stats { flex-wrap: nowrap; }
+  .hero-crowded .hero-stat { min-width: 0; flex: 1; padding-inline: clamp(8px, 2vw, 24px); }
+}
+.ch-preview-title, .chapter-title, .section-toggle, .tool-title {
+  overflow-wrap: normal;
+  word-break: normal;
+  -webkit-hyphens: auto;
+  hyphens: auto;
+  min-width: 0;
+}
+.weather-bar-row span:last-child {
+  width: auto;
+  min-width: 40px;
+  white-space: nowrap;
+}
+.weather-metric-val { white-space: nowrap; }
+/* Inline star animation shorthands otherwise override the early pause rule. */
+.hero-stars > div { animation-play-state: paused !important; }
+[data-time="night"] .hero-stars > div,
+[data-time="evening"] .hero-stars > div { animation-play-state: running !important; }
+#hero.hero-motion-paused *, #hero.hero-motion-paused::before,
+#hero.hero-motion-paused *::before, #hero.hero-motion-paused *::after {
+  animation-play-state: paused !important;
+}
+/* The install banner stays below every active modal. */
+.pwa-install-banner { z-index: 850; }
+@media (max-width: 768px) {
+  .tl-check-btn, .tl-tab, .roadmap-prio-chip, .roadmap-edit-btn,
+  .roadmap-dismiss-btn, #tools-section button, #tools-section input,
+  #tools-section select, #daily-section button {
+    min-width: 44px;
+    min-height: 44px;
+  }
+  .tl-task-body { display: grid; grid-template-columns: auto minmax(0, 1fr); column-gap: 6px; row-gap: 2px; align-items: start; }
+  .tl-task-icon { line-height: 1.4; }
+  .tl-task-text { overflow-wrap: break-word; -webkit-hyphens: auto; hyphens: auto; hyphenate-limit-chars: 10 4 4; -webkit-hyphenate-limit-before: 4; -webkit-hyphenate-limit-after: 4; }
+  .tl-urgent-badge { grid-column: 2; justify-self: start; }
+  .roadmap-strip-left { flex-shrink: 1; min-width: 0; }
+  .roadmap-strip-title, .roadmap-prio-chip { white-space: normal; }
+  .roadmap-strip-priorities { min-width: 0; }
+}
+@media (max-width: 600px) {
+  .tools-grid { grid-template-columns: minmax(0, 1fr); }
+  .tool-card { min-width: 0; }
+  .hero-content { padding-bottom: calc(20vw + 24px); }
+  .hero-stats { transform: none !important; }
+  .hero-stat { min-width: 0; }
+  .hero-stat span:last-child { overflow-wrap: normal; hyphens: auto; }
+  .bjorn-panel-header { flex-wrap: wrap; }
+  .bjorn-panel-info { flex-basis: calc(100% - 58px); }
+  .bjorn-header-actions { margin-left: 0; margin-inline-start: auto; }
+  .tl-task { padding-inline: 4px; gap: 6px; }
+  .tl-task-list { padding-inline: 6px; }
+  .tl-progress-bar { width: min(120px, 30vw); }
+  .roadmap-strip-actions { flex-wrap: wrap; }
+  body:not(.app-active) .my-roadmap-strip { position: relative; top: auto; }
+}
+
+@media (max-width: 600px) {
+  .ch-preview-num { color: var(--text-muted); }
+  .ch-qr-tap { background: var(--nordic-blue-fill); }
+}
+
+@media (max-width: 768px) {
+  .tool-chapter-btn { white-space: normal; hyphens: auto; max-width: 100%; }
+}
+
+@media (max-width: 768px) {
+  .footer-progress-btn { min-height: 44px; min-width: 44px; }
+}
+
+@media (max-width: 600px) {
+  .weather-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .weather-metric { min-width: 0; }
+  .weather-metric-lbl, .weather-pack-chip { hyphens: auto; overflow-wrap: normal; }
+  .weather-pack-chip { white-space: normal; max-width: 100%; }
+  .ch-preview-card { overflow-wrap: normal; hyphens: auto; }
+}
+
+@media (max-width: 360px) {
+  .weather-grid { grid-template-columns: minmax(0, 1fr); }
+}
+
+/* Text contrast in the sections restored on phones. */
+@media (max-width: 600px) {
+  .section-header > .section-eyebrow { opacity: 1; }
+  #salary-calc-btn { background: #237A45; }
+  #col-calc-btn, .col-city-tab.active { background: var(--nordic-blue-fill); }
+  #journey-search-btn { background: #0077A8; }
+  #jobs-search-btn { background: #995A2B; }
+  #res-calc-btn { background: #3F6B3F; }
+  #cal-download-btn { background: #B84800; }
+  .tool-chapter-btn { background: #C60C30; }
+  .weather-temp-display { color: var(--nordic-blue-text) !important; }
+}
+
+/* Reduced motion turns every style change into a 0.01ms transition (see the rule above). The hero measures
+   its numbers row while that row lays out, and read it mid-change: now and then the four numbers ended up
+   on top of each other. The row is left out of that transition; nothing changes for anyone else. */
+@media (prefers-reduced-motion: reduce) {
+  #hero .hero-stat { transition: none !important; }
+}

@@ -159,7 +159,7 @@ function buildCrossLinks(idx, slugs, titles) {
 function renderChapter(ch, idx, slug, slugs, titles) {
   const stylesheet = fs.readFileSync(path.join(ROOT, 'css/main.css'), 'utf8');
   const tokens = stylesheet.slice(stylesheet.indexOf(':root {'), stylesheet.indexOf('/* RTL support'));
-  const shell = fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8');
+  const shell = fs.readFileSync(path.join(ROOT, 'guide.html'), 'utf8');
   const sprite = shell.match(/<svg xmlns="http:\/\/www.w3.org\/2000\/svg" class="icon-sprite"[\s\S]*?<\/svg>/)[0];
   const fontUrl = shell.match(/<link href="(https:\/\/fonts.googleapis.com\/css2[^"]+)"/)[1];
 
@@ -322,7 +322,7 @@ ${sprite}
 <header class="topbar">
   <div class="topbar-inner">
     <a href="/" class="brand"><span class="brand-a">A</span>NKOMMER</a>
-    <a href="/#chapter-${idx}" class="topbar-cta">Open interactive guide →</a>
+    <a href="/guide.html#chapter-${idx}" class="topbar-cta">Open interactive guide →</a>
   </div>
 </header>
 
@@ -334,7 +334,7 @@ ${sprite}
 
     ${sectionsHtml}
 
-    <a class="interactive-cta" href="/#chapter-${idx}">Read this chapter in the interactive guide — with checklists, tools, and Bjørn AI →</a>
+    <a class="interactive-cta" href="/guide.html#chapter-${idx}">Read this chapter in the interactive guide — with checklists, tools, and Bjørn AI →</a>
 
     ${crosslinks}
   </article>

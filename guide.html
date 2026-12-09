@@ -1,0 +1,1419 @@
+<!DOCTYPE html>
+<html class="skip-loader" lang="en" data-theme="dark" data-time="day" data-season="spring">
+<head>
+  <script>
+    // The guide opens on a chapter. Anything else belongs to the main page.
+    (function () {
+      if (!/(^|\/)guide(\.html)?$/.test(location.pathname)) return;
+      window.ANK_HOME = './';
+      if (!/^#chapter-\d+$/.test(location.hash)) { location.replace('./' + location.search); return; }
+      // Nothing of this page shows until its chapter is in: the main page is another document.
+      var d = document.documentElement; d.setAttribute('data-guide', 'boot');
+      setTimeout(function () { d.removeAttribute('data-guide'); }, 6000);
+    })();
+    // The main page and the guide are two documents. A language or theme chosen in one holds in the other
+    // when the reader steps back with the browser.
+    (function () {
+      function target() {
+        try {
+          var now = sessionStorage.getItem('ankommer_lang_now'); if (!now) return null;
+          var u = new URL(location.href); if (u.searchParams.get('lang') === now) return null;
+          u.searchParams.set('lang', now); return u;
+        } catch (e) { return null; }
+      }
+      try {
+        var nav = performance.getEntriesByType('navigation')[0];
+        if (nav && nav.type === 'back_forward') { var u = target(); if (u) history.replaceState(history.state, '', u); }
+      } catch (e) {}
+      addEventListener('pageshow', function (e) {
+        // Brought back from the browser's page cache: language, theme and progress may have moved on
+        // in the other document, so load afresh.
+        if (!e.persisted) return;
+        var u = target();
+        if (u) location.replace(u); else location.reload();
+      });
+    })();
+  </script>
+  <style>html[data-guide="boot"] body:not(.app-active) > * { visibility: hidden !important; }</style>
+  <script>
+    // Pre-paint theme resolution. Without this, the hardcoded data-theme="dark"
+    // above flashes for light-mode users until app.js runs. Read saved
+    // preference first, then prefers-color-scheme, fall back to dark.
+    try {
+      // ThemeManager.set writes to 'ankommer_theme' (underscore). Read the
+      // canonical key first, fall back to the legacy hyphen key for users
+      // whose preference was saved before the alignment fix. Without this,
+      // returning visitors saw a dark flash before the real preference loaded.
+      var t = localStorage.getItem('ankommer_theme') || localStorage.getItem('ankommer-theme');
+      if (!t) t = matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+      document.documentElement.setAttribute('data-theme', t);
+    } catch (e) {}
+  </script>
+  <meta charset="UTF-8" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+  <link rel="preload" href="css/main.css?v=91" as="style" fetchpriority="high" />
+  <link rel="preload" href="js/data.js?v=47" as="script" fetchpriority="high" />
+  <link rel="preload" href="js/app.js?v=90" as="script" fetchpriority="high" />
+
+  <script>
+    try {
+      var supportedLanguages = ['en','fr','ar','es','da','de','uk','pl','ur','fa'];
+      var savedLanguage = null;
+      try { savedLanguage = localStorage.getItem('ankommer_lang'); } catch (e) {}
+      var urlLanguage = new URLSearchParams(location.search).get('lang')?.toLowerCase();
+      if (!supportedLanguages.includes(urlLanguage)) urlLanguage = null;
+      var browserLanguage = navigator.language?.slice(0,2).toLowerCase();
+      var language = urlLanguage || savedLanguage || (supportedLanguages.includes(browserLanguage) ? browserLanguage : 'en');
+      if (!supportedLanguages.includes(language)) language = 'en';
+      document.documentElement.lang = language;
+      document.documentElement.dir = ['ar','ur','fa'].includes(language) ? 'rtl' : 'ltr';
+      // Labels are written in English in the page and swapped by the data file.
+      // Until that runs, hold the labels back so nobody reads the wrong language.
+      if (language !== 'en') {
+        document.documentElement.classList.add('i18n-pending');
+        setTimeout(function () { document.documentElement.classList.remove('i18n-pending'); }, 5000);
+      }
+      var scriptFonts = {ar:'Cairo:wght@400;600;700', fa:'Vazirmatn:wght@400;600;700', ur:'Noto+Nastaliq+Urdu:wght@400;700'};
+      if (scriptFonts[language]) {
+        var face = document.createElement('link');
+        face.rel = 'stylesheet'; face.href = 'https://fonts.googleapis.com/css2?family=' + scriptFonts[language] + '&display=swap';
+        face.id = 'script-font'; document.head.appendChild(face);
+      }
+    } catch (e) {}
+  </script>
+  <meta http-equiv="content-language" content="en" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+
+  <!-- ─── Security headers via <meta http-equiv> ────────────────────────
+       GitHub Pages doesn't serve custom HTTP headers, so these are the
+       only headers we can set. Covers ~60% of the security-header
+       protection (CSP + Referrer-Policy + Permissions-Policy). The
+       remaining 3 (HSTS, X-Frame-Options, X-Content-Type-Options) need
+       real HTTP headers — added later via Cloudflare DNS in front.
+
+       CSP notes:
+       - 'unsafe-inline' is required for scripts because the pre-paint
+         theme script above is inline, plus the chapter pages use
+         onclick="..." attributes. Acceptable trade for now; tighten
+         with nonces/hashes later.
+       - connect-src lists every API the site actually calls today:
+         Open-Meteo (weather), exchange-rate, the site's own visitor
+         counter, and the Cloudflare Worker that proxies Bjørn.
+       - frame-ancestors 'none' is in here for completeness but browsers
+         ignore it when set via meta — it must be an HTTP header to
+         work. Listed for reference.
+  ─────────────────────────────────────────────────────────────────── -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self' https://api.open-meteo.com https://archive-api.open-meteo.com https://open.er-api.com https://ankommer-counter.ankommer.workers.dev https://api.dataforsyningen.dk https://api.allorigins.win https://ankommer-bjorn-proxy.ankommer.workers.dev; base-uri 'self'; form-action 'self'; object-src 'none';" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=(), payment=(), usb=(), magnetometer=(), accelerometer=(), gyroscope=()" />
+  <title>Moving to Denmark in 2026 — The Complete Guide | ANKOMMER</title>
+  <meta name="description" content="The complete guide to moving to Denmark — CPR, MitID, housing, banking, healthcare, taxes, work permits, family reunification. 16 chapters, 10 languages. Free." />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+
+  <!-- Open Graph -->
+  <meta property="og:type"        content="website" />
+  <meta property="og:url"         content="https://ankommer.org/" />
+  <meta property="og:title"       content="Moving to Denmark in 2026 — The Complete Guide | ANKOMMER" />
+  <meta property="og:description" content="The complete guide to moving to Denmark — CPR, MitID, housing, banking, healthcare, taxes, work permits. 16 chapters, 10 languages, free. With AI guide Bjørn." />
+  <meta property="og:image"       content="https://ankommer.org/og-image.png" />
+  <meta property="og:image:width"  content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:type"   content="image/png" />
+  <meta property="og:locale"      content="en_US" />
+  <meta property="og:site_name"   content="ANKOMMER" />
+
+  <!-- Twitter / X -->
+  <meta name="twitter:card"        content="summary_large_image" />
+  <meta name="twitter:url"         content="https://ankommer.org/" />
+  <meta name="twitter:title"       content="Moving to Denmark in 2026 — The Complete Guide | ANKOMMER" />
+  <meta name="twitter:description" content="The complete guide to moving to Denmark. CPR, MitID, housing, banking, healthcare, jobs, culture — 16 deep chapters, 10 languages, free." />
+  <meta name="twitter:image"       content="https://ankommer.org/og-image.png" />
+
+  <!-- Additional SEO -->
+  <meta name="keywords" content="moving to Denmark, living in Denmark, Denmark expat guide, CPR number Denmark, work in Denmark, Denmark immigration, Denmark visa 2026, Pay Limit Scheme, family reunification Denmark, NemKonto, MitID, Danish housing, Lejeloven, deposit cap Denmark, healthcare Denmark, sundhedskort, work permit Denmark, Denmark guide" />
+  <link rel="canonical" href="https://ankommer.org/" />
+
+  <!-- All 10 supported languages — same URL, language picked client-side -->
+  <link rel="alternate" hreflang="en" href="https://ankommer.org/" />
+  <link rel="alternate" hreflang="fr" href="https://ankommer.org/?lang=fr" />
+  <link rel="alternate" hreflang="ar" href="https://ankommer.org/?lang=ar" />
+  <link rel="alternate" hreflang="es" href="https://ankommer.org/?lang=es" />
+  <link rel="alternate" hreflang="da" href="https://ankommer.org/?lang=da" />
+  <link rel="alternate" hreflang="de" href="https://ankommer.org/?lang=de" />
+  <link rel="alternate" hreflang="uk" href="https://ankommer.org/?lang=uk" />
+  <link rel="alternate" hreflang="pl" href="https://ankommer.org/?lang=pl" />
+  <link rel="alternate" hreflang="ur" href="https://ankommer.org/?lang=ur" />
+  <link rel="alternate" hreflang="fa" href="https://ankommer.org/?lang=fa" />
+  <link rel="alternate" hreflang="x-default" href="https://ankommer.org/" />
+
+  <!-- PWA -->
+  <link rel="manifest" href="manifest.json" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="ANKOMMER" />
+  <link rel="apple-touch-icon" href="/icons/icon-192.png" />
+  <!-- Browsers fall back to /favicon.ico when no rel="icon" is declared.
+       Audit caught a 404 on /favicon.ico (still hit by RSS readers, some
+       social platforms, default Chromium tab refresh). These rel="icon"
+       links point browsers at the existing PNG icons so the default-
+       favicon fetch never happens. -->
+  <link rel="icon" type="image/png" sizes="192x192" href="/icons/icon-192.png" />
+  <link rel="icon" type="image/png" sizes="512x512" href="/icons/icon-512.png" />
+  <meta name="theme-color" content="#C60C30" />
+  <script>
+    // Preserve stored update flags while the shell paints immediately.
+    try {
+      var hasController = !!(navigator.serviceWorker && navigator.serviceWorker.controller);
+      var flag = false;
+      try { flag = sessionStorage.getItem('ankommer_sw_reloading') === '1'; } catch (e) {}
+      if (hasController || flag) document.documentElement.classList.add('skip-loader');
+      if (flag) { try { sessionStorage.removeItem('ankommer_sw_reloading'); } catch (e) {} }
+    } catch (e) {}
+  </script>
+  <script>
+    // Register service worker and prompt user when a new version is ready.
+    // Avoids the silent v→v+1 swap that can leave a tab running stale JS
+    // while the SW already controls newer fetch responses.
+    //
+    // ──────────────────────────────────────────────────────────────────────
+    // CHAIN-RELOAD GUARD (added 2026-05-25)
+    // Previous bug: if a returning visitor had multiple SW versions queued
+    // (e.g. v91 controller + v92 waiting + v93 just deployed), the page
+    // would auto-reload once per version step — v91 → v92 → v93 = two
+    // sequential reloads, each showing the brand splash. Cap auto-reload
+    // at ONE per browser session. After the first SW-triggered reload,
+    // subsequent SW updates activate silently and the user picks them up
+    // on their next manual navigation.
+    // ──────────────────────────────────────────────────────────────────────
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', () => {
+        navigator.serviceWorker.register('/sw.js').then(reg => {
+          // A waiting worker means a new version downloaded but didn't activate
+          var alreadyReloaded = false;
+          try { alreadyReloaded = sessionStorage.getItem('ankommer_sw_session_reloaded') === '1'; } catch (e) {}
+
+          const promptUpdate = (waiting) => {
+            if (!waiting) return;
+            // If we've already done our one auto-reload this session, just
+            // tell the new SW to activate silently. No second splash, no
+            // jarring page swap. The user gets the new version on their
+            // next manual navigation / tab open.
+            if (alreadyReloaded) {
+              waiting.postMessage({ type: 'SKIP_WAITING' });
+              return;
+            }
+            // Reload once the new SW takes control to swap to fresh assets.
+            // sessionStorage flags tell (a) the pre-paint script in <head>
+            // to suppress the brand-intro splash on the reload navigation,
+            // and (b) future promptUpdate calls in this session to skip the
+            // reload entirely (chain-reload guard above).
+            let reloaded = false;
+            navigator.serviceWorker.addEventListener('controllerchange', () => {
+              if (reloaded) return;
+              reloaded = true;
+              alreadyReloaded = true;
+              try {
+                sessionStorage.setItem('ankommer_sw_reloading', '1');
+                sessionStorage.setItem('ankommer_sw_session_reloaded', '1');
+              } catch (e) {}
+              window.location.reload();
+            });
+            waiting.postMessage({ type: 'SKIP_WAITING' });
+          };
+          if (reg.waiting) promptUpdate(reg.waiting);
+          reg.addEventListener('updatefound', () => {
+            const sw = reg.installing;
+            if (!sw) return;
+            sw.addEventListener('statechange', () => {
+              if (sw.state === 'installed' && navigator.serviceWorker.controller) {
+                promptUpdate(sw);
+              }
+            });
+          });
+        }).catch(() => {});
+      });
+    }
+  </script>
+
+  <!-- Schema.org structured data — WebSite + Organization + BreadcrumbList + FAQPage -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://ankommer.org/#website",
+        "name": "ANKOMMER",
+        "alternateName": "Moving to Denmark Guide",
+        "url": "https://ankommer.org/",
+        "description": "The complete guide for internationals moving to Denmark. 16 chapters covering CPR, MitID, housing, banking, healthcare, employment, family reunification, culture and more.",
+        "inLanguage": ["en", "fr", "ar", "es", "da", "de", "uk", "pl", "ur", "fa"],
+        "publisher": { "@id": "https://ankommer.org/#organization" },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": { "@type": "EntryPoint", "urlTemplate": "https://ankommer.org/#search?q={search_term_string}" },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://ankommer.org/#organization",
+        "name": "ANKOMMER",
+        "url": "https://ankommer.org/",
+        "logo": { "@type": "ImageObject", "url": "https://ankommer.org/icons/icon-512.png", "width": 512, "height": 512 },
+        "founder": { "@type": "Person", "name": "Ali Al Mokdad", "sameAs": "https://www.linkedin.com/in/ali-al-mokdad/" },
+        "description": "Independent, ad-free guide for newcomers to Denmark."
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://ankommer.org/" }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How long do I have to register my address in Denmark after moving?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Five days. Under CPR Act §12, your folkeregister address must be registered within 5 days of moving in. Late registration is a fineable offence. The CPR number is then issued automatically once the address is registered." }
+          },
+          {
+            "@type": "Question",
+            "name": "How many years of residence do I need for permanent residency in Denmark?",
+            "acceptedAnswer": { "@type": "Answer", "text": "8 years on a regular work permit, student or family-reunification path (Udlændingeloven §11). EU/EEA citizens qualify after 5 years. The fast-track at 4 years is only available if you meet all 4 supplementary requirements (Danish at PD2/B1, 3.5 years employment, citizenship test, income threshold)." }
+          },
+          {
+            "@type": "Question",
+            "name": "What is the rent deposit cap in Denmark?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Three months' rent (Lejeloven §17), plus up to three months' prepaid rent — so up to six months upfront is legal. Anything above six months is illegal." }
+          },
+          {
+            "@type": "Question",
+            "name": "Is MitID still NemID?",
+            "acceptedAnswer": { "@type": "Answer", "text": "No. MitID has fully replaced NemID since 31 October 2023. NemID is no longer in use for new logins." }
+          },
+          {
+            "@type": "Question",
+            "name": "What is the Pay Limit Scheme threshold for Denmark in 2026?",
+            "acceptedAnswer": { "@type": "Answer", "text": "DKK 552,000 per year in 2026 for the standard Pay Limit Scheme; DKK 446,000 for the supplementary scheme. Both are regulated annually on 1 January; see nyidanmark.dk for the current figure." }
+          },
+          {
+            "@type": "Question",
+            "name": "Do I need a CPR number to open a bank account in Denmark?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Yes, most Danish banks require a CPR number to open a full NemKonto account. However, some banks (e.g. Lunar, Wise, or certain local branches) offer limited accounts to new arrivals before a CPR number is issued. A NemKonto is required to receive salary, tax refunds, and government payments in Denmark." }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I get a yellow health card (sundhedskort) in Denmark?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Once you have a CPR number and a registered address, you are automatically assigned a GP (praktiserende læge) and a yellow health card (sundhedskort) is mailed to you within 2–4 weeks. You can also change your GP at sundhed.dk. The card is required for free access to the public healthcare system." }
+          },
+          {
+            "@type": "Question",
+            "name": "Can EU citizens work in Denmark without a work permit?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Yes. EU, EEA, and Swiss citizens have the right to live and work in Denmark without a work permit under EU free movement rules. You must register with the EU Citizen Registration Certificate (EU-opholdsdokument) within 3 months if staying longer than 3 months." }
+          },
+          {
+            "@type": "Question",
+            "name": "What is MitID and how do I get it?",
+            "acceptedAnswer": { "@type": "Answer", "text": "MitID is Denmark's digital identity solution used to log into public services (tax, SKAT, borger.dk), banks, and private portals. To get MitID you need a CPR number. You can activate it at a MitID activation point (e.g. Borgerservice, certain libraries, or post offices) with valid photo ID." }
+          },
+          {
+            "@type": "Question",
+            "name": "How much income tax do you pay in Denmark?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Denmark's effective income tax rate for most workers is around 37–42% including municipal tax (kommuneskat, averaging ~25%) and state taxes. Top earners pay up to ~52% (skatteloft cap, ~56% with church tax). Topskat applies to income above DKK 611,800 in 2025. The 2026 threshold and bracket structure may change under the ongoing income-tax reform — verify the current figure at skat.dk before relying on it. New arrivals may qualify for the researcher tax scheme: 27% plus 8% AM-bidrag (~32.84% effective) for up to 84 months, with a minimum monthly salary threshold published annually by SIRI." }
+          },
+          {
+            "@type": "Question",
+            "name": "What documents do I need to rent an apartment in Denmark?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Landlords typically require: valid ID or passport, proof of income (payslips, employment contract), CPR number, MitID for signing the lease digitally, and a deposit of up to 3 months' rent plus up to 3 months' prepaid rent. The lease must be in writing and comply with Lejeloven (Danish Rent Act)." }
+          },
+          {
+            "@type": "Question",
+            "name": "How long does a Danish family reunification visa take?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Processing times for family reunification (familiesammenføring) in Denmark typically range from 3 to 12 months, depending on complexity. The Danish Immigration Service (SIRI) publishes current processing times. You must meet attachment requirements and the Danish spouse/resident must meet housing and income conditions." }
+          },
+          {
+            "@type": "Question",
+            "name": "Is Danish hard to learn for English speakers?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Danish is considered moderately difficult for English speakers. The grammar is relatively simple but pronunciation ('stød', silent letters, vowel sounds) is notoriously challenging. Most Danes speak excellent English, which makes daily life easy but can slow active language learning. Danish courses are free for new residents under the Danskuddannelse programme (up to 5 years)." }
+          },
+          {
+            "@type": "Question",
+            "name": "What is the cheapest way to move money to Denmark from abroad?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Specialist transfer services like Wise (formerly TransferWise) or Revolut typically offer mid-market exchange rates with low fees — much cheaper than bank wire transfers. Once you have a Danish bank account and NemKonto, you can receive salary and send/receive international transfers. Avoid airport or hotel exchange booths." }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@400;600;700&family=DM+Mono:wght@400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/main.css?v=91" />
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" class="icon-sprite" aria-hidden="true" focusable="false" style="display:none">
+<symbol id="i-home" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m3 10 9-7 9 7M5 9v12h14V9M10 21v-7h4v7"/></g></symbol>
+<symbol id="i-chapters" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M8 3v18M12 7h5M12 12h5M12 17h5"/></g></symbol>
+<symbol id="i-tools" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></g></symbol>
+<symbol id="i-search" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 5 5"/></g></symbol>
+<symbol id="i-language" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></g></symbol>
+<symbol id="i-theme" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 13A8.5 8.5 0 0 1 11 3.5 8.5 8.5 0 1 0 20.5 13Z"/></g></symbol>
+<symbol id="i-menu" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></g></symbol>
+<symbol id="i-close" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m5 5 14 14M19 5 5 19"/></g></symbol>
+<symbol id="i-chevron" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></g></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12 5 5L20 6"/></g></symbol>
+<symbol id="i-arrow" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h18m-7-7 7 7-7 7"/></g></symbol>
+<symbol id="i-telegram" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m22 3-7 18-4-8-9-4 20-6-11 10"/></g></symbol>
+<symbol id="i-info" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7h.01"/></g></symbol>
+<symbol id="i-warning" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 2 21h20ZM12 9v5M12 18h.01"/></g></symbol>
+<symbol id="i-star" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 2.8 5.7 6.2.9-4.5 4.4 1.1 6.2-5.6-3-5.6 3 1.1-6.2L3 9.6l6.2-.9Z"/></g></symbol>
+<symbol id="i-edit" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m15 4 5 5M4 20l5-1L21 7l-4-4L5 15Z"/></g></symbol>
+<symbol id="i-save" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 3h13l4 4v14H3V3ZM7 3v6h10V3M7 21v-8h10v8"/></g></symbol>
+<symbol id="i-trash" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M9 6V3h6v3M5 6l1 15h12l1-15M10 10v7M14 10v7"/></g></symbol>
+<symbol id="i-print" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8V3h12v5M6 17H3V8h18v9h-3M6 13h12v8H6ZM17 10h1"/></g></symbol>
+<symbol id="i-copy" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="5" width="15" height="16" rx="2"/><path d="M17 5V2H3v16h3M10 10h7M10 14h7"/></g></symbol>
+<symbol id="i-lock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M7 10V7a5 5 0 0 1 10 0v3M12 14v3"/></g></symbol>
+<symbol id="i-phone" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M10 5h4M11 19h2"/></g></symbol>
+<symbol id="i-mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 6 10 7L22 6"/></g></symbol>
+<symbol id="i-person" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="7" r="4"/><path d="M4 21v-2a8 8 0 0 1 16 0v2"/></g></symbol>
+<symbol id="i-target" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><path d="M12 12h.01"/></g></symbol>
+<symbol id="i-clock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 6v6l4 2"/></g></symbol>
+<symbol id="i-download" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/></g></symbol>
+<symbol id="i-sun" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1 1M18 18l1 1M5 19l1-1M18 6l1-1"/></g></symbol>
+<symbol id="i-cloud" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M6 19a4 4 0 0 1-1-8 7 7 0 0 1 13-1 4.5 4.5 0 1 1 0 9Z"/></g></symbol>
+<symbol id="i-rain" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M6 15a4 4 0 0 1-1-8 6 6 0 0 1 11-1 4.5 4.5 0 1 1 2 9M6 18l-1 3M12 18l-1 3M18 18l-1 3"/></g></symbol>
+<symbol id="i-wind" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h12a3 3 0 1 0-3-3M2 12h17a3 3 0 1 1-3 3M3 17h6a2 2 0 1 1-2 2"/></g></symbol>
+<symbol id="i-temperature" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M9 14V5a3 3 0 0 1 6 0v9a5 5 0 1 1-6 0ZM12 7v11M18 6h3M18 10h2"/></g></symbol>
+<symbol id="i-exchange" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h18m-4-4 4 4-4 4M21 17H3m4-4-4 4 4 4"/></g></symbol>
+<symbol id="i-train" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="17" rx="3"/><path d="M5 6h14M5 12h14M8 16h.01M16 16h.01M8 19l-2 3M16 19l2 3"/></g></symbol>
+<symbol id="i-calendar" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 2v6M17 2v6M3 11h18M7 15h3M14 15h3M7 18h3"/></g></symbol>
+<symbol id="i-food" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 2v7a3 3 0 0 0 6 0V2M8 2v20M20 2c-4 0-5 8-5 11h5ZM20 13v9"/></g></symbol>
+<symbol id="i-media" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="m10 8 6 4-6 4Z"/></g></symbol>
+<symbol id="i-like" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M8 10 12 3c3 0 2 5 2 6h6l1 3-3 9H8ZM3 10h5v11H3Z"/></g></symbol>
+<symbol id="i-dislike" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m8 14 4 7c3 0 2-5 2-6h6l1-3-3-9H8ZM3 3h5v11H3Z"/></g></symbol>
+<symbol id="i-flag" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 22V2M5 3h15v11H5M10 3v11M5 8h15"/></g></symbol>
+<symbol id="c-1" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m3 13 6 2 8-8c3-3 5-4 5-2s-1 3-4 6l-7 8-2-1 1-4-5 1ZM9 8 6 3l2-1 6 6M16 13l5 4-1 2-6-2M2 22h20"/></g></symbol>
+<symbol id="c-2" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2M9 2h6M12 2v3M18 6l2-2"/></g></symbol>
+<symbol id="c-3" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"/><circle cx="8" cy="11" r="2"/><path d="M5 16a3 3 0 0 1 6 0M14 10h5M14 14h4"/></g></symbol>
+<symbol id="c-4" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m2 10 5-5 5 5M4 9v12h7V9M12 8l5-5 5 5M14 7v14h6V7M7 15v2M17 11v2"/></g></symbol>
+<symbol id="c-5" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m2 7 10-4 10 4ZM4 8v10M9 8v10M15 8v10M20 8v10M2 21h20M3 18h18"/></g></symbol>
+<symbol id="c-6" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M10 7h4v3h3v4h-3v3h-4v-3H7v-4h3Z"/></g></symbol>
+<symbol id="c-7" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h16a7 7 0 0 1-7 6h-2a7 7 0 0 1-7-6ZM3 12V5a7 7 0 0 1 7 7M19 12l2-6h2"/><circle cx="7" cy="21" r="1"/><circle cx="16" cy="21" r="1"/></g></symbol>
+<symbol id="c-8" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m2 8 10-5 10 5-10 5ZM6 10v7c3 3 9 3 12 0v-7M22 8v9"/></g></symbol>
+<symbol id="c-9" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="14" rx="2"/><path d="M8 7V3h8v4M3 12h18M10 12v3h4v-3"/></g></symbol>
+<symbol id="c-10" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21v-6h4v6M10 21V10h4v11M17 21V5h4v16M3 10l7-5 4 1 7-4"/></g></symbol>
+<symbol id="c-11" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="5" cy="17" r="4"/><circle cx="19" cy="17" r="4"/><path d="m5 17 5-9 5 9H5M9 5h4M10 8h8l1 9M17 3h3v3"/></g></symbol>
+<symbol id="c-12" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h14v11H8l-4 4v-4H2ZM16 8h6v12h-3l-3 3v-3h-5v-6"/></g></symbol>
+<symbol id="c-13" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M9 12h6v9H9ZM6 21h12M12 2c-5 5-2 8 0 8s5-3 0-8Z"/></g></symbol>
+<symbol id="c-14" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21 3 12a5.5 5.5 0 0 1 9-6 5.5 5.5 0 0 1 9 6Z"/></g></symbol>
+<symbol id="c-15" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20C1 7 10 3 21 3c0 11-4 19-17 17ZM4 20 16 8"/></g></symbol>
+<symbol id="c-16" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v19M7 22h10M3 6h18M6 6l-4 9h8ZM18 6l-4 9h8ZM2 15c1 4 7 4 8 0M14 15c1 4 7 4 8 0"/></g></symbol>
+<symbol id="t-salary" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M7 5h10v4H7ZM7 13h1M12 13h1M17 13h.01M7 17h1M12 17h1M17 17v2"/></g></symbol>
+<symbol id="t-budget" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M10 3a9 9 0 1 0 11 11H10ZM14 2v8h8a9 9 0 0 0-8-8Z"/></g></symbol>
+<symbol id="t-visa" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="2" width="6" height="5" rx="1"/><rect x="2" y="17" width="6" height="5" rx="1"/><rect x="16" y="17" width="6" height="5" rx="1"/><path d="M12 7v5M5 17v-5h14v5"/></g></symbol>
+<symbol id="t-residency" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 2h14M5 22h14M7 2c0 5 2 7 5 10-3 3-5 5-5 10M17 2c0 5-2 7-5 10 3 3 5 5 5 10M9 18h6"/></g></symbol>
+<symbol id="t-kommune" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M19 9c0 6-7 13-7 13S5 15 5 9a7 7 0 1 1 14 0Z"/><circle cx="12" cy="9" r="2.5"/></g></symbol>
+<symbol id="t-weather" viewBox="0 0 24 24"><use href="#i-cloud"/></symbol>
+<symbol id="t-journey" viewBox="0 0 24 24"><use href="#i-train"/></symbol>
+<symbol id="t-jobs" viewBox="0 0 24 24"><use href="#c-9"/></symbol>
+<symbol id="t-calendar" viewBox="0 0 24 24"><use href="#i-calendar"/></symbol>
+<symbol id="i-bjorn" viewBox="0 0 60 60">
+  <circle cx="30" cy="28" r="18" fill="#C8A96E"/>
+  <ellipse cx="30" cy="12" rx="18" ry="8" fill="#4a3728"/>
+  <ellipse cx="12" cy="10" rx="4" ry="7" fill="#e8e0d0" transform="rotate(-20,12,10)"/>
+  <ellipse cx="48" cy="10" rx="4" ry="7" fill="#e8e0d0" transform="rotate(20,48,10)"/>
+  <circle cx="23" cy="27" r="2.5" fill="#2d1f0e"/>
+  <circle cx="37" cy="27" r="2.5" fill="#2d1f0e"/>
+  <circle cx="24" cy="26" r="0.8" fill="#fff"/>
+  <circle cx="38" cy="26" r="0.8" fill="#fff"/>
+  <path d="M18 34 Q20 44 30 46 Q40 44 42 34" fill="#7a5c3a"/>
+  <line x1="26" y1="42" x2="26" y2="52" stroke="#5a3c1e" stroke-width="2"/>
+  <line x1="34" y1="42" x2="34" y2="52" stroke="#5a3c1e" stroke-width="2"/>
+  <path d="M24 32 Q30 36 36 32" stroke="#5a3c1e" stroke-width="1.5" fill="none"/>
+  <rect x="14" y="44" width="32" height="16" rx="4" fill="#2E6DA4"/>
+</symbol>
+<symbol id="i-help" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M9 8a3 3 0 1 1 4 3c-1 1-1 1-1 3M12 18h.01"/></g></symbol>
+<symbol id="i-flower" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 10C4 0 2 11 8 12c-10 5 1 12 4 4 3 8 14 1 4-4 6-1 4-12-4-2Z"/><circle cx="12" cy="12" r="2"/></g></symbol>
+<symbol id="i-family" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="3"/><circle cx="18" cy="6" r="3"/><circle cx="12" cy="13" r="2.5"/><path d="M1 20v-4a5 5 0 0 1 8-4M23 20v-4a5 5 0 0 0-8-4M7 22v-2a5 5 0 0 1 10 0v2"/></g></symbol>
+<symbol id="i-bag" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="6" width="14" height="16" rx="3"/><path d="M9 6V3h6v3M5 11H3v8h2M19 11h2v8h-2M8 14h8v5H8Z"/></g></symbol>
+<symbol id="i-map" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m2 5 6-3 8 3 6-3v17l-6 3-8-3-6 3ZM8 2v17M16 5v17"/></g></symbol>
+<symbol id="i-tooth" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5C3-1 0 7 4 13c1 2 1 9 4 9 2 0 1-8 4-8s2 8 4 8c3 0 3-7 4-9 4-6 1-14-8-8ZM9 4l5 3"/></g></symbol>
+<symbol id="i-mind" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5c-1-4-7-3-6 1-4 0-5 5-2 7-3 4 0 8 4 7 2 3 4 2 4-1ZM12 5c1-4 7-3 6 1 4 0 5 5 2 7 3 4 0 8-4 7-2 3-4 2-4-1M6 6l2 3M4 13h4M16 9l2-3M16 13h4M8 17l-1 3M16 17l1 3"/></g></symbol>
+<symbol id="i-bottle" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6V4a3 3 0 0 1 6 0v2M7 6h10v4H7ZM8 10l-2 4v7h12v-7l-2-4M6 15h4M6 18h4"/></g></symbol>
+<symbol id="i-handshake" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m2 9 5-5 4 1 3-1 8 6-5 10-4 1-7-5-4-7ZM11 5l-4 5 3 2 3-3 6 6M2 9l4 4M22 10l-4 3M9 18l3-3M12 20l3-3"/></g></symbol>
+<symbol id="i-volume" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9h4l5-5v16l-5-5H3ZM16 8a6 6 0 0 1 0 8M19 5a10 10 0 0 1 0 14"/></g></symbol>
+<symbol id="i-tent" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m2 10 10-7 10 7ZM4 10v11h16V10M8 21l4-11 4 11M12 3V1l5 1-5 1"/></g></symbol>
+<symbol id="i-rainbow" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M2 21V13a10 10 0 0 1 20 0v8M6 21v-8a6 6 0 0 1 12 0v8M10 21v-8a2 2 0 0 1 4 0v8"/></g></symbol>
+<symbol id="i-waves" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6c3-4 7 4 10 0s7 4 10 0M2 12c3-4 7 4 10 0s7 4 10 0M2 18c3-4 7 4 10 0s7 4 10 0"/></g></symbol>
+<symbol id="i-ball" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m12 7 5 4-2 6H9l-2-6ZM12 7V2M17 11l4-3M15 17l2 4M9 17l-2 4M7 11 3 8"/></g></symbol>
+<symbol id="i-tree" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M10 22v-6c-8 1-8-9-3-10-1-7 11-7 10 0 5 1 5 11-3 10v6M7 22h10"/></g></symbol>
+<symbol id="i-refresh" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10a9 9 0 0 1 16-5l2 3M21 3v5h-5M21 14a9 9 0 0 1-16 5l-2-3M3 21v-5h5"/></g></symbol>
+<symbol id="i-shield" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2 9 4v6c0 5-9 10-9 10S3 17 3 12V6ZM8 12l3 3 5-6"/></g></symbol>
+</svg>
+
+<a href="#main-content" class="skip-to-content" data-i18n="skip_to_content">Skip to content</a>
+
+<!-- ═══════════════════════════════════ LOADING SCREEN ═══════════════════════════════════ -->
+<div id="loader">
+  <div class="loader-wordmark">
+    <span class="loader-a">A</span><span class="loader-rest">NKOMMER<sup class="brand-tm" aria-hidden="true">™</sup></span>
+  </div>
+  <div class="loader-sub" data-i18n="loader_sub">Preparing your Denmark…</div>
+  <div class="loader-bar"><div class="loader-fill"></div></div>
+</div>
+
+<!-- ═══════════════════════════════════ HEADER WITH PRIMARY NAVIGATION ═══════════════════════════════════ -->
+<!-- <header> wraps the primary nav so the page exposes a proper "banner"
+     landmark (WCAG 1.3.1). CSS selectors targeting #main-nav (line ~349 in
+     main.css) are ID-based and continue to work unchanged inside <header>. -->
+<header>
+<nav class="over-hero" id="main-nav" aria-label="Main navigation">
+  <div class="nav-left">
+    <button class="nav-logo" onclick="scrollToTop()">
+      <span class="logo-a">A</span>NKOMMER<sup class="brand-tm" aria-hidden="true">™</sup>
+    </button>
+  </div>
+  <div class="nav-center" id="nav-progress-wrap">
+    <div class="nav-progress-label" data-i18n="nav_progress">Your journey</div>
+    <div class="nav-progress-bar"><div class="nav-progress-fill" id="nav-progress-fill"></div></div>
+    <div class="nav-progress-pct" id="nav-progress-pct">0%</div>
+  </div>
+  <div class="topnav">
+    <button type="button" class="topnav-link" data-nav="chapters"><span data-i18n="footer_chapters">Chapters</span></button>
+    <button type="button" class="topnav-link" data-nav="tools"><span data-i18n="footer_tools">Tools</span></button>
+  </div>
+  <div class="nav-right">
+    <!-- Language selector -->
+    <div class="lang-selector" id="lang-selector" data-current-lang="EN">
+      <button type="button" class="lang-trigger" data-i18n-aria="nav_lang" aria-labelledby="lang-selector-description lang-current-code" aria-haspopup="menu" aria-expanded="false"><span id="lang-current-code">EN</span></button>
+      <span class="vh" id="lang-selector-description" data-i18n="nav_lang">Language</span>
+      <div class="lang-dropdown-menu" role="menu">
+        <button class="lang-btn active" role="menuitemradio" data-lang="en" aria-label="English" aria-checked="true">🇬🇧 <span>EN</span></button>
+        <button class="lang-btn" role="menuitemradio" data-lang="fr" aria-label="Français" aria-checked="false">🇫🇷 <span>FR</span></button>
+        <button class="lang-btn" role="menuitemradio" data-lang="ar" aria-label="العربية" aria-checked="false">🇸🇦 <span>AR</span></button>
+        <button class="lang-btn" role="menuitemradio" data-lang="es" aria-label="Español" aria-checked="false">🇪🇸 <span>ES</span></button>
+        <button class="lang-btn" role="menuitemradio" data-lang="da" aria-label="Dansk" aria-checked="false">🇩🇰 <span>DA</span></button>
+        <button class="lang-btn" role="menuitemradio" data-lang="de" aria-label="Deutsch" aria-checked="false">🇩🇪 <span>DE</span></button>
+        <button class="lang-btn" role="menuitemradio" data-lang="uk" aria-label="Українська" aria-checked="false">🇺🇦 <span>UA</span></button>
+        <button class="lang-btn" role="menuitemradio" data-lang="pl" aria-label="Polski" aria-checked="false">🇵🇱 <span>PL</span></button>
+        <button class="lang-btn" role="menuitemradio" data-lang="ur" aria-label="اردو" aria-checked="false">🇵🇰 <span>UR</span></button>
+        <button class="lang-btn" role="menuitemradio" data-lang="fa" aria-label="فارسی" aria-checked="false">🇮🇷 <span>FA</span></button>
+      </div>
+    </div>
+    <!-- Search -->
+    <button class="icon-btn search-nav-btn" id="search-open-btn" title="Search (Ctrl+K)" aria-label="Search" data-i18n-aria="nav_search" data-i18n-title="nav_search" data-open="search" aria-controls="search-overlay" aria-haspopup="dialog" aria-expanded="false">
+      <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-search"></use></svg>
+      <span class="top-search-label" data-i18n="nav_search">Search</span>
+    </button>
+    <!-- Dark mode -->
+    <button class="icon-btn" id="theme-toggle" title="Toggle theme" aria-label="Toggle dark mode" aria-pressed="false" data-i18n-aria="nav_theme" data-i18n-title="nav_theme">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+    </button>
+    <!-- Bjørn on Telegram (external link to the bot) -->
+    <a class="icon-btn telegram-nav-link" id="telegram-nav-link" href="https://t.me/AskAnkommerBot" target="_blank" rel="noopener noreferrer" title="Bjørn on Telegram" aria-label="Bjørn on Telegram" data-i18n-aria="tg_qr_aria" data-i18n-title="tg_qr_label">
+      <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-telegram"></use></svg>
+    </a>
+    <!-- Bjørn toggle -->
+    <button class="bjorn-nav-btn" id="bjorn-open-btn" title="Ask Bjørn" aria-label="Open Bjørn" data-i18n-aria="nav_bjorn" data-i18n-title="nav_bjorn" data-open="bjorn" aria-controls="bjorn-panel" aria-haspopup="dialog" aria-expanded="false">
+      <span class="bjorn-nav-face" aria-hidden="true"><svg class="icon"><use href="#i-bjorn"></use></svg></span>
+      <span data-i18n="nav_bjorn">Ask Bjørn</span>
+    </button>
+  </div>
+  <!-- Mobile hamburger -->
+  <button class="hamburger" id="hamburger" aria-label="Menu" aria-expanded="false" aria-controls="chapter-rail" data-i18n-aria="nav_menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+</header>
+
+<main>
+
+<!-- ═══════════════════════════════════ HERO SECTION ═══════════════════════════════════ -->
+<!-- aria-labelledby ties this landmark to the H1 inside it so SR users
+     hear "Either way — we've got you. region" instead of just "region". -->
+<section id="hero" aria-labelledby="hero-line3">
+  <!-- Animated sky gradient -->
+  <div class="hero-sky" id="hero-sky" aria-hidden="true">
+    <div class="sky-layer sky-dawn"></div>
+    <div class="sky-layer sky-day"></div>
+    <div class="sky-layer sky-dusk"></div>
+    <div class="sky-layer sky-night"></div>
+    <div class="sky-moon"></div>
+  </div>
+
+  <!-- Stars (night mode) -->
+  <div class="hero-stars" id="hero-stars"></div>
+
+  <!-- Aurora (night / winter) -->
+  <div class="hero-aurora" id="hero-aurora"></div>
+
+  <!-- Copenhagen skyline SVG -->
+  <div class="hero-skyline-wrap">
+    <svg class="hero-skyline" viewBox="0 0 1400 280" preserveAspectRatio="xMidYMax meet" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" role="presentation">
+      <!-- Water -->
+      <rect x="0" y="240" width="1400" height="40" class="sky-water"/>
+      <!-- Water shimmer -->
+      <rect x="0" y="240" width="1400" height="8" class="sky-water-shimmer"/>
+      <!-- Building group left -->
+      <rect x="20" y="180" width="60" height="60" class="sky-building"/>
+      <rect x="30" y="160" width="40" height="20" class="sky-building-dark"/>
+      <rect x="90" y="160" width="80" height="80" class="sky-building"/>
+      <rect x="100" y="140" width="60" height="22" class="sky-building-dark"/>
+      <!-- Nyhavn houses -->
+      <rect x="180" y="170" width="38" height="70" class="sky-house-red"/>
+      <rect x="220" y="160" width="36" height="80" class="sky-house-yellow"/>
+      <rect x="258" y="172" width="36" height="68" class="sky-house-blue"/>
+      <rect x="296" y="165" width="38" height="75" class="sky-house-red"/>
+      <rect x="336" y="170" width="34" height="70" class="sky-house-yellow"/>
+      <!-- Peaked rooftops for Nyhavn -->
+      <polygon points="180,170 199,148 218,170" class="sky-roof-red"/>
+      <polygon points="220,160 238,136 256,160" class="sky-roof-yellow"/>
+      <polygon points="258,172 276,150 294,172" class="sky-roof-blue"/>
+      <polygon points="296,165 315,140 334,165" class="sky-roof-red"/>
+      <polygon points="336,170 353,148 370,170" class="sky-roof-yellow"/>
+      <!-- Round Tower (Rundetårn) — wider cylinder, domed observatory cap, banded -->
+      <rect x="408" y="120" width="68" height="120" rx="6" class="sky-building"/>
+      <rect x="408" y="200" width="68" height="6" class="sky-building-dark"/>
+      <rect x="408" y="170" width="68" height="4" class="sky-building-dark"/>
+      <rect x="402" y="112" width="80" height="10" rx="3" class="sky-building-dark"/>
+      <ellipse cx="442" cy="110" rx="34" ry="10" class="sky-building"/>
+      <path d="M 410 110 Q 442 86 474 110 Z" class="sky-building-dark"/>
+      <rect x="439" y="92" width="6" height="10" class="sky-building-dark"/>
+      <line x1="442" y1="92" x2="442" y2="80" stroke="var(--amber)" stroke-width="1.6"/>
+      <polygon points="442,80 452,84 442,88" fill="var(--amber)"/>
+      <!-- Cathedral (Vor Frue) — wider, twin gables, cross on top -->
+      <rect x="510" y="150" width="80" height="90" class="sky-building"/>
+      <polygon points="510,150 530,116 550,150" class="sky-building-dark"/>
+      <polygon points="550,150 570,116 590,150" class="sky-building-dark"/>
+      <rect x="544" y="96" width="12" height="20" class="sky-building"/>
+      <polygon points="544,96 550,72 556,96" class="sky-spire"/>
+      <line x1="550" y1="80" x2="550" y2="68" stroke="var(--amber)" stroke-width="1.6"/>
+      <line x1="546" y1="74" x2="554" y2="74" stroke="var(--amber)" stroke-width="1.6"/>
+      <!-- Buildings center -->
+      <rect x="600" y="150" width="90" height="90" class="sky-building"/>
+      <rect x="615" y="130" width="60" height="22" class="sky-building-dark"/>
+      <rect x="700" y="140" width="120" height="100" class="sky-building"/>
+      <rect x="715" y="115" width="90" height="27" class="sky-building-dark"/>
+      <!-- Frelsers Kirke (Church of our Saviour) — wider base, helix spiral wraps around tapered spire -->
+      <rect x="838" y="140" width="64" height="100" class="sky-building"/>
+      <rect x="836" y="132" width="68" height="10" class="sky-building-dark"/>
+      <polygon points="848,132 870,76 892,132" class="sky-building"/>
+      <path d="M 854 124 L 884 124 M 858 112 L 880 112 M 862 100 L 876 100 M 866 90 L 872 90" stroke="var(--amber)" stroke-width="1.4" fill="none" opacity="0.85"/>
+      <rect x="867" y="60" width="6" height="18" class="sky-building-dark"/>
+      <line x1="870" y1="60" x2="870" y2="42" stroke="var(--amber)" stroke-width="1.6"/>
+      <circle cx="870" cy="40" r="3" fill="var(--amber)"/>
+      <!-- Buildings right -->
+      <rect x="920" y="160" width="80" height="80" class="sky-building"/>
+      <rect x="1010" y="145" width="100" height="95" class="sky-building"/>
+      <rect x="1025" y="125" width="70" height="22" class="sky-building-dark"/>
+      <rect x="1120" y="170" width="70" height="70" class="sky-building"/>
+      <rect x="1200" y="155" width="85" height="85" class="sky-building"/>
+      <rect x="1295" y="165" width="100" height="75" class="sky-building"/>
+      <!-- Windows scattered -->
+      <rect x="95" y="175" width="8" height="8" class="sky-window"/>
+      <rect x="110" y="175" width="8" height="8" class="sky-window"/>
+      <rect x="95" y="190" width="8" height="8" class="sky-window"/>
+      <rect x="705" y="160" width="10" height="10" class="sky-window"/>
+      <rect x="722" y="160" width="10" height="10" class="sky-window"/>
+      <rect x="740" y="160" width="10" height="10" class="sky-window"/>
+      <rect x="705" y="178" width="10" height="10" class="sky-window"/>
+      <rect x="722" y="178" width="10" height="10" class="sky-window"/>
+      <rect x="1015" y="162" width="10" height="10" class="sky-window"/>
+      <rect x="1032" y="162" width="10" height="10" class="sky-window"/>
+      <rect x="1050" y="162" width="10" height="10" class="sky-window"/>
+    </svg>
+  </div>
+
+  <div class="hero-water" aria-hidden="true"></div>
+
+  <!-- Rain canvas -->
+  <canvas id="rain-canvas" class="rain-canvas"></canvas>
+
+  <!-- Hero content -->
+  <div class="hero-content">
+    <div class="hero-tagline-wrap">
+      <p class="hero-tagline" id="hero-line1" data-i18n="hero_line1">You just landed.</p>
+      <p class="hero-tagline hero-tagline-2" id="hero-line2" data-i18n="hero_line2">Or you're about to.</p>
+      <h1 class="hero-title" id="hero-line3" data-i18n="hero_title">Either way — we've got you.</h1>
+      <p class="hero-sub" id="hero-line4" data-i18n="hero_sub">A free, multilingual guide to building your life in Denmark. Chapter by chapter, in your language.</p>
+    </div>
+    <div class="hero-ctas" id="hero-ctas">
+      <button class="btn-primary btn-xl" id="begin-btn" data-i18n="hero_cta_begin">Start My Journey →</button>
+      <button class="btn-ghost btn-xl" id="bjorn-hero-btn" data-i18n="hero_cta_bjorn">💬 Ask Bjørn Anything</button>
+      <!-- Mobile-only: a third path for users who want to pick a chapter
+           directly without going through the wizard or AI chat. The
+           desktop hero already exposes the 16-chapter grid below it. -->
+      <button class="hero-browse-btn" id="hero-browse-btn"
+        onclick="event.stopPropagation(); window.openChapterRail?.();"
+        data-i18n="hero_cta_browse">📚 Browse all 16 chapters</button>
+    </div>
+    <!-- Live stats bar. The visitor and Bjorn figures are a snapshot of the site's own counter. The live totals replace them on load. -->
+    <div class="hero-stats" id="hero-stats">
+      <div class="hero-stat"><span class="hero-stat-num" id="stat-visitors">2245</span><span data-i18n="stat_users">newcomers helped</span></div>
+      <div class="hero-stat-divider"></div>
+      <div class="hero-stat"><span class="hero-stat-num">16</span><span data-i18n="stat_chapters">life chapters</span></div>
+      <div class="hero-stat-divider"></div>
+      <div class="hero-stat"><span class="hero-stat-num" id="stat-bjorn">345</span><span data-i18n="stat_bjorn">questions answered by Bjørn</span></div>
+      <div class="hero-stat-divider"></div>
+      <div class="hero-stat"><span class="hero-stat-num">10</span><span data-i18n="stat_langs">languages</span></div>
+    </div>
+  </div>
+
+  <!-- Scroll indicator -->
+  <div class="scroll-indicator">
+    <div class="scroll-mouse"><div class="scroll-wheel"></div></div>
+    <span data-i18n="scroll_hint">Scroll to explore</span>
+  </div>
+</section>
+<div class="nav-sentinel" id="nav-sentinel" aria-hidden="true"></div>
+
+<!-- ═══════════════════════════════════ SEARCH OVERLAY ═══════════════════════════════════ -->
+<div id="search-overlay" class="search-overlay hidden" role="dialog" aria-modal="true" aria-label="Search" data-i18n-aria="nav_search">
+  <div class="search-backdrop" id="search-backdrop"></div>
+  <div class="search-modal">
+    <span class="sheet-handle" aria-hidden="true"></span>
+    <div class="search-input-wrap">
+      <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+      <input type="text" id="search-input" placeholder="Search chapters, topics, tasks…" data-i18n-placeholder="search_placeholder" aria-label="Search the guide" autocomplete="off" spellcheck="false" role="combobox" aria-expanded="false" aria-controls="search-listbox" aria-autocomplete="list" aria-haspopup="listbox" />
+      <kbd class="search-esc-hint">ESC</kbd>
+      <button class="search-close" id="search-close" aria-label="Dismiss" data-i18n-aria="pwa_dismiss_aria" type="button">
+        <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-close"></use></svg>
+      </button>
+    </div>
+    <div id="search-results" class="search-results"></div>
+    <div class="search-footer">
+      <span>↑↓ navigate</span>
+      <span>↵ open chapter</span>
+      <span>ESC close</span>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════ MY ROADMAP STRIP ═══════════════════════════════════ -->
+<div id="my-roadmap-strip" class="my-roadmap-strip hidden">
+  <div class="roadmap-strip-inner">
+    <div class="roadmap-strip-left">
+      <div class="roadmap-strip-avatar">🛡️</div>
+      <div class="roadmap-strip-text">
+        <div class="roadmap-strip-title" id="roadmap-strip-title">Your Denmark Roadmap</div>
+        <div class="roadmap-strip-sub" id="roadmap-strip-sub">Your personalised next steps</div>
+      </div>
+    </div>
+    <div class="roadmap-strip-priorities" id="roadmap-strip-priorities"></div>
+    <div class="roadmap-strip-actions">
+      <button class="roadmap-edit-btn" id="roadmap-edit-btn" title="Edit your profile">✏️ Update</button>
+      <button class="roadmap-dismiss-btn" id="roadmap-dismiss-btn" title="Hide">✕</button>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════ TIMELINE SECTION ═══════════════════════════════════ -->
+<section id="timeline-section" class="timeline-section" aria-labelledby="timeline-title">
+  <div class="section-header">
+    <h2 class="section-title vh" id="timeline-title" tabindex="-1" data-i18n="timeline_title">Your First Year — Week by Week</h2>
+    <p class="section-sub" data-i18n="timeline_sub">What to do and when. Tap any task to mark it done.</p>
+  </div>
+  <div class="timeline-tabs" id="timeline-tabs" role="tablist" aria-label="Your first year timeline">
+    <button class="tl-tab active" id="tl-tab-week1" data-phase="week1" data-i18n="tl_tab_week1" role="tab" aria-selected="true" aria-controls="timeline-content" tabindex="0">Week 1</button>
+    <button class="tl-tab" id="tl-tab-month1" data-phase="month1" data-i18n="tl_tab_month1" role="tab" aria-selected="false" aria-controls="timeline-content" tabindex="-1">Month 1</button>
+    <button class="tl-tab" id="tl-tab-month3" data-phase="month3" data-i18n="tl_tab_month3" role="tab" aria-selected="false" aria-controls="timeline-content" tabindex="-1">Month 3</button>
+    <button class="tl-tab" id="tl-tab-month6" data-phase="month6" data-i18n="tl_tab_month6" role="tab" aria-selected="false" aria-controls="timeline-content" tabindex="-1">Month 6</button>
+    <button class="tl-tab" id="tl-tab-year1" data-phase="year1" data-i18n="tl_tab_year1" role="tab" aria-selected="false" aria-controls="timeline-content" tabindex="-1">Year 1</button>
+  </div>
+  <div id="timeline-content" class="timeline-content" role="tabpanel" aria-live="polite"></div>
+</section>
+
+
+<!-- ═══════════════════════════════════ DAILY FEED ═══════════════════════════════════ -->
+<section id="daily-section" class="daily-section">
+  <div class="daily-head" id="daily-head"></div>
+  <div class="daily-inner">
+    <div class="daily-card" id="daily-weather">
+      <div class="daily-icon"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-temperature"></use></svg></div>
+      <div class="daily-label" data-i18n="daily_dk">Today in Denmark</div>
+      <div class="daily-value" id="daily-weather-val">Fetching…</div>
+      <div class="daily-sub" id="daily-date"></div>
+    </div>
+    <div class="daily-card" id="daily-light">
+      <div class="daily-icon"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-sun"></use></svg></div>
+      <div class="daily-label" data-i18n="daily_light">Daylight today</div>
+      <div class="daily-value" id="daily-light-val">—</div>
+      <div class="daily-sub" id="daily-light-sub">—</div>
+    </div>
+    <div class="daily-card" id="daily-phrase">
+      <div class="daily-icon"><svg class="icon" aria-hidden="true" focusable="false"><use href="#c-12"></use></svg></div>
+      <div class="daily-label" data-i18n="daily_phrase">Danish phrase of the day</div>
+      <div class="daily-value" id="daily-phrase-val" lang="da">—</div>
+      <div class="daily-sub" id="daily-phrase-sub">—</div>
+    </div>
+    <div class="daily-card" id="daily-exchange">
+      <div class="daily-icon"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-exchange"></use></svg></div>
+      <div class="daily-label" data-i18n="daily_exchange">Live exchange rate</div>
+      <div class="daily-value" id="daily-exchange-val">Fetching…</div>
+    </div>
+    <div class="daily-card hidden" id="daily-fact">
+      <div class="daily-icon"><svg class="icon" aria-hidden="true" focusable="false"><use href="#c-13"></use></svg></div>
+      <div class="daily-label" data-i18n="daily_fact">Culture fact</div>
+      <div class="daily-value" id="daily-fact-val">—</div>
+    </div>
+  </div>
+</section>
+<script>if(matchMedia('(min-width:1024px)').matches){var d=document.getElementById('daily-section'),s=document.getElementById('hero-stats');d.classList.add('tint-night');var h=document.getElementById('daily-head'),l=document.querySelector('#daily-weather .daily-label'),t=document.getElementById('daily-date');if(h&&l)h.appendChild(l);if(h&&t)h.appendChild(t);if(s)d.insertBefore(s,d.firstChild);document.getElementById('hero').appendChild(d)}</script>
+<!-- ═══════════════════════════════════ WIZARD OVERLAY ═══════════════════════════════════ -->
+<div id="wizard-overlay" class="wizard-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="wiz-step-label">
+  <div class="wizard-modal">
+    <span class="sheet-handle" aria-hidden="true"></span>
+    <button class="wizard-close" id="wizard-close" aria-label="Dismiss" data-i18n-aria="pwa_dismiss_aria"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-close"></use></svg></button>
+
+    <!-- Progress Header -->
+    <div class="wiz-progress-wrap" id="wiz-progress-wrap">
+      <div class="wiz-progress-top">
+        <span class="wiz-step-label" id="wiz-step-label">Step 1 of 6 · Timeline</span>
+        <span class="wiz-pct-label" id="wiz-pct-label"></span>
+      </div>
+      <div class="wiz-bar-track">
+        <div class="wiz-bar-fill" id="wiz-bar-fill" style="width:0%"></div>
+      </div>
+      <div class="wizard-dots" id="wizard-dots">
+        <span class="wdot active" data-step="0"></span>
+        <span class="wdot" data-step="1"></span>
+        <span class="wdot" data-step="2"></span>
+        <span class="wdot" data-step="3"></span>
+        <span class="wdot" data-step="4"></span>
+        <span class="wdot" data-step="5"></span>
+      </div>
+    </div>
+
+    <!-- Questions container -->
+    <div id="wizard-questions"></div>
+    <!-- Result screen -->
+  <div class="wizard-result hidden" id="wizard-result" lang="en" dir="ltr"></div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════ MAIN APP LAYOUT ═══════════════════════════════════ -->
+<div id="app-layout" class="app-layout hidden">
+
+  <!-- Chapter rail / sidebar -->
+  <!-- Outer wrapper is <aside> (complementary landmark) because it holds
+       more than the chapter list: the rail header, the chapter <nav>,
+       and the XP widget. The inner <nav aria-label="Chapters"> is the
+       single navigation landmark, which avoids nested-nav confusion for
+       screen-reader users. -->
+  <aside class="chapter-rail" id="chapter-rail" aria-labelledby="rail-header">
+    <div class="sheet-handle" aria-hidden="true"></div>
+    <div class="rail-header" id="rail-header" data-i18n="rail_header">Your Journey</div>
+    <nav class="rail-nav" id="rail-nav" aria-label="Chapters">
+      <!-- Populated by JS -->
+    </nav>
+    <!-- Theme toggle: shown in the drawer on phones only (the nav bar has no room
+         for it once the Telegram link is added). It proxies the real nav toggle,
+         which stays in the DOM (hidden on phones); desktop keeps the nav toggle.
+         Placed ABOVE the XP block so the bottom-pinned PWA install banner can
+         never occlude this interactive control (it overlaps the XP display only). -->
+    <div class="rail-settings">
+      <button class="rail-theme-btn" type="button" aria-pressed="false" onclick="document.getElementById('theme-toggle').click()">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        <span data-i18n="nav_theme">Toggle dark mode</span>
+      </button>
+    </div>
+    <!-- XP display -->
+    <div class="rail-xp">
+      <div class="xp-label"><span data-i18n="xp_label">Viking Points</span> <span id="xp-display">0</span></div>
+      <div class="xp-bar"><div class="xp-fill" id="xp-fill"></div></div>
+      <div class="xp-rank" id="xp-rank">Nybegynder</div>
+      <div class="xp-motivate" id="xp-motivate" style="display:none"></div>
+    </div>
+  </aside>
+
+  <!-- Main content -->
+  <div class="main-content" id="main-content" tabindex="-1">
+    <!-- tabindex="-1" makes the chapter container programmatically focusable so the
+         skip-to-content link actually moves keyboard focus there
+         (browser default: clicking an in-page anchor scrolls but
+         doesn't move focus to non-focusable targets). -->
+    <!-- Chapter content injected here by JS -->
+  </div>
+  <aside id="chapter-aside" class="chapter-aside" aria-labelledby="ch-checklist-heading" hidden></aside>
+
+</div>
+
+<!-- ═══════════════════════════════════ CHAPTERS PREVIEW ═══════════════════════════════════ -->
+<section id="chapters-preview-section" class="chapters-preview-section" aria-labelledby="chapters-preview-title">
+  <div class="section-header">
+    <span class="section-eyebrow" data-i18n="eyebrow_guide">THE GUIDE · 16 CHAPTERS</span>
+    <h2 id="chapters-preview-title" data-i18n="chapters_preview_title">16 Chapters. Every Step Covered.</h2>
+    <p data-i18n="chapters_preview_sub">From before you land to citizenship — your complete guide to life in Denmark.</p>
+  </div>
+  <ol id="chapters-preview-grid" class="chapters-preview-grid">
+    <!-- Populated by renderChaptersPreview() in app.js -->
+  </ol>
+</section>
+
+<!-- ═══════════════════════════════════ CALCULATORS SECTION ═══════════════════════════════════ -->
+<section id="tools-section" class="tools-section" aria-labelledby="tools-title">
+  <span class="sheet-handle" aria-hidden="true"></span>
+  <div class="tools-sheet-actions">
+    <button type="button" class="tools-back" id="tools-back" hidden><svg class="icon flip icon-back" aria-hidden="true" focusable="false"><use href="#i-arrow"></use></svg><span data-i18n="wiz_back">← Back</span></button>
+    <button type="button" class="tools-close" id="tools-close" aria-label="Dismiss" data-i18n-aria="pwa_dismiss_aria"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-close"></use></svg></button>
+  </div>
+  <div class="section-header">
+    <span class="section-eyebrow" data-i18n="eyebrow_tools">SMART TOOLS</span>
+    <h2 id="tools-title" data-i18n="tools_title">Smart Tools</h2>
+    <p data-i18n="tools_sub">Live data from Danish sources. Calculations updated for 2025-2026.</p>
+    <p class="section-explainer" data-i18n="tools_explainer">Live data from Danish government sources (Statistics Denmark, DMI, Open-Meteo, DAWA). Treat results as guidance, not certified advice — verify exact numbers at borger.dk and skat.dk before acting.</p>
+  </div>
+  <nav class="dock-list" id="dock-list" aria-label="Tools" data-i18n-aria="footer_tools">
+    <button type="button" class="dock-tab" data-tool="salary-tool" data-i18n="tool_salary_title">Salary Calculator</button>
+    <button type="button" class="dock-tab" data-tool="col-tool" data-i18n="tool_budget_title">Monthly Budget Estimator</button>
+    <button type="button" class="dock-tab" data-tool="weather-tool" data-i18n="tool_weather_title">Denmark Weather Planner</button>
+    <button type="button" class="dock-tab" data-tool="dawa-tool" data-i18n="tool_kommune_title">Find Your Kommune</button>
+    <button type="button" class="dock-tab" data-tool="journey-tool" data-i18n="tool_journey_title">Plan Your Journey</button>
+    <button type="button" class="dock-tab" data-tool="jobs-tool" data-i18n="tool_jobs_title">Find Work in Denmark</button>
+    <button type="button" class="dock-tab" data-tool="visa-tool" data-i18n="tool_visa_title">Visa Decision Tree</button>
+    <button type="button" class="dock-tab" data-tool="residency-tool" data-i18n="tool_res_title">Residency Timeline</button>
+    <button type="button" class="dock-tab" data-tool="cal-tool" data-i18n="tool_cal_title">Denmark Deadline Calendar</button>
+  </nav>
+  <div class="tools-grid">
+
+    <!-- Salary Calculator -->
+    <div class="tool-card" id="salary-tool">
+      <div class="tool-icon"><svg class="icon" aria-hidden="true" focusable="false"><use href="#t-salary"></use></svg></div>
+      <h3 data-i18n="tool_salary_title">Salary Calculator</h3>
+      <p data-i18n="tool_salary_sub">Real Danish tax math. See exactly what you take home.</p>
+      <div class="tool-body">
+        <div class="tool-field">
+          <label for="salary-input" data-i18n="tool_salary_gross">Gross monthly salary (DKK)</label>
+          <input type="number" id="salary-input" value="45000" placeholder="45000" min="0" max="999999" step="500" inputmode="numeric" />
+        </div>
+        <div class="tool-field">
+          <label for="salary-municipality" data-i18n="tool_salary_city">Municipality</label>
+          <select id="salary-municipality">
+            <option value="25.10">Average Denmark (25.10%)</option>
+            <option value="23.50">Copenhagen (23.50%)</option>
+            <option value="24.52">Aarhus (24.52%)</option>
+            <option value="25.30">Odense (25.30%)</option>
+            <option value="25.30">Aalborg (25.30%)</option>
+            <option value="26.30">Bornholm (26.30%)</option>
+          </select>
+        </div>
+        <button class="btn-primary" id="salary-calc-btn" data-i18n="tool_calc">Calculate</button>
+        <div class="tool-result hidden" id="salary-result" role="status" aria-live="polite">
+          <div class="result-donut-wrap">
+            <canvas id="salary-donut" width="180" height="180"></canvas>
+            <div class="donut-center">
+              <span class="donut-label" data-i18n="donut_net">Net</span>
+              <span class="donut-value" id="donut-net-val">—</span>
+            </div>
+          </div>
+          <div class="result-breakdown" id="salary-breakdown"></div>
+          <div class="result-context" id="salary-context"></div>
+          <p class="tool-disclaimer" data-i18n="salary_disclaimer">Estimate based on public Danish tax rules. For exact figures, check SKAT.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Monthly Budget Estimator -->
+    <div class="tool-card" id="col-tool">
+      <div class="tool-icon"><svg class="icon" aria-hidden="true" focusable="false"><use href="#t-budget"></use></svg></div>
+      <h3 data-i18n="tool_budget_title">Monthly Budget Estimator</h3>
+      <p data-i18n="tool_budget_sub">Tell us your lifestyle — we'll build your real Danish monthly budget.</p>
+      <div class="tool-body">
+        <!-- City -->
+        <div class="tool-field">
+          <label id="col-city-label" data-i18n="col_label_city">City</label>
+          <div class="col-city-tabs" id="col-city-tabs" role="group" aria-labelledby="col-city-label">
+            <button class="col-city-tab active" data-city="cph">Copenhagen</button>
+            <button class="col-city-tab" data-city="aar">Aarhus</button>
+            <button class="col-city-tab" data-city="ode">Odense</button>
+            <button class="col-city-tab" data-city="aal">Aalborg</button>
+          </div>
+        </div>
+        <!-- Apartment -->
+        <div class="tool-field">
+          <label for="col-apt" data-i18n="col_label_apt">Apartment</label>
+          <select id="col-apt">
+            <option value="room" data-i18n="col_apt_room">Room / flatshare</option>
+            <option value="studio" data-i18n="col_apt_studio">Studio apartment</option>
+            <option value="1bed" selected data-i18n="col_apt_1bed">1-bedroom apartment</option>
+            <option value="2bed" data-i18n="col_apt_2bed">2-bedroom apartment</option>
+            <option value="3bed" data-i18n="col_apt_3bed">3+ bedroom / family</option>
+          </select>
+        </div>
+        <!-- Transport -->
+        <div class="tool-field">
+          <label for="col-transport" data-i18n="col_label_transport">Getting around</label>
+          <select id="col-transport">
+            <option value="bike" data-i18n="col_transport_bike">🚲 Bike only</option>
+            <option value="public" selected data-i18n="col_transport_public">🚌 Public transport</option>
+            <option value="car" data-i18n="col_transport_car">🚗 Car owner</option>
+          </select>
+        </div>
+        <!-- Food -->
+        <div class="tool-field">
+          <label for="col-food" data-i18n="col_label_food">Food habits</label>
+          <select id="col-food">
+            <option value="budget" data-i18n="col_food_budget">🥦 Budget home cooking</option>
+            <option value="normal" selected data-i18n="col_food_normal">🍳 Regular home cooking</option>
+            <option value="mixed" data-i18n="col_food_mixed">🍝 Mix: cooking + dining out</option>
+            <option value="dine" data-i18n="col_food_dine">🍽️ Mostly restaurants & takeaway</option>
+          </select>
+        </div>
+        <!-- Subscriptions -->
+        <div class="tool-field">
+          <label for="col-subs" data-i18n="col_label_subs">Subscriptions & lifestyle</label>
+          <select id="col-subs">
+            <option value="minimal" data-i18n="col_subs_minimal">📱 Just internet & phone</option>
+            <option value="normal" selected data-i18n="col_subs_normal">🎬 Internet + streaming (Netflix/HBO)</option>
+            <option value="active" data-i18n="col_subs_active">🏋️ + Gym membership</option>
+            <option value="full" data-i18n="col_subs_full">🎧 + Gym + Spotify + extras</option>
+          </select>
+        </div>
+        <button class="btn-primary" id="col-calc-btn" data-i18n="col_calc_btn">Estimate My Monthly Budget</button>
+        <div class="tool-result hidden" id="col-result" role="status" aria-live="polite">
+          <div class="col-breakdown" id="col-breakdown"></div>
+          <div class="col-total-bar" id="col-total-bar"></div>
+          <div class="col-context" id="col-context"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Denmark Weather Planner — DMI Climate Normals -->
+    <div class="tool-card" id="weather-tool">
+      <div class="tool-icon"><svg class="icon" aria-hidden="true" focusable="false"><use href="#t-weather"></use></svg></div>
+      <h3 data-i18n="tool_weather_title">Denmark Weather Planner</h3>
+      <p data-i18n="tool_weather_sub">Pick any date — get a real forecast, actual past data, or monthly climate averages.</p>
+      <div class="tool-body">
+        <div class="tool-field">
+          <label for="weather-date" data-i18n="weather_label_date">Date</label>
+          <div class="weather-date-row">
+            <input type="date" id="weather-date" />
+            <div class="weather-quick-btns">
+              <button class="weather-quick-btn" data-offset="0" data-i18n="weather_btn_today">Today</button>
+              <button class="weather-quick-btn" data-offset="1" data-i18n="weather_btn_tomorrow">Tomorrow</button>
+              <button class="weather-quick-btn" data-offset="7" data-i18n="weather_btn_plus1w">+1 week</button>
+              <button class="weather-quick-btn" data-offset="14" data-i18n="weather_btn_plus2w">+2 weeks</button>
+            </div>
+          </div>
+        </div>
+        <div class="tool-field">
+          <label for="weather-city" data-i18n="weather_label_city">City</label>
+          <select id="weather-city">
+            <option value="cph">Copenhagen</option>
+            <option value="aar">Aarhus</option>
+            <option value="ode">Odense</option>
+            <option value="aal">Aalborg</option>
+          </select>
+        </div>
+        <div id="weather-result" role="status" aria-live="polite"></div>
+      </div>
+    </div>
+
+    <!-- Find Your Kommune — DAWA API -->
+    <div class="tool-card" id="dawa-tool">
+      <div class="tool-icon"><svg class="icon" aria-hidden="true" focusable="false"><use href="#t-kommune"></use></svg></div>
+      <h3 data-i18n="tool_kommune_title">Find Your Kommune</h3>
+      <p data-i18n="tool_kommune_sub">Type any Danish address — instantly see your municipality, tax rate, hospital, and local services.</p>
+      <div class="tool-body">
+        <div class="tool-field">
+          <label for="dawa-input" data-i18n="dawa_label_addr">Your Danish address</label>
+          <div class="dawa-input-wrap">
+            <input type="text" id="dawa-input" placeholder="Start typing — e.g. Nørrebrogade 20…" autocomplete="off" spellcheck="false" data-i18n-placeholder="ph_dawa_addr" />
+            <div class="dawa-suggestions hidden" id="dawa-suggestions"></div>
+          </div>
+        </div>
+        <div class="tool-result hidden" id="dawa-result" role="status" aria-live="polite"></div>
+      </div>
+    </div>
+
+    <!-- Journey Planner — Rejseplanen -->
+    <div class="tool-card" id="journey-tool">
+      <div class="tool-icon"><svg class="icon" aria-hidden="true" focusable="false"><use href="#t-journey"></use></svg></div>
+      <h3 data-i18n="tool_journey_title">Plan Your Journey</h3>
+      <p data-i18n="tool_journey_sub">Denmark's official public transport — find routes anywhere by train, metro, or bus.</p>
+      <div class="tool-body">
+        <div class="tool-field">
+          <label for="journey-from" data-i18n="journey_label_from">From</label>
+          <div class="dawa-input-wrap">
+            <input type="text" id="journey-from" placeholder="e.g. Copenhagen Central…" autocomplete="off" spellcheck="false" data-i18n-placeholder="ph_journey_from" />
+            <div class="dawa-suggestions hidden" id="journey-from-sugg"></div>
+          </div>
+        </div>
+        <div class="tool-field">
+          <label for="journey-to" data-i18n="journey_label_to">To</label>
+          <div class="dawa-input-wrap">
+            <input type="text" id="journey-to" placeholder="e.g. Aarhus…" autocomplete="off" spellcheck="false" data-i18n-placeholder="ph_journey_to" />
+            <div class="dawa-suggestions hidden" id="journey-to-sugg"></div>
+          </div>
+        </div>
+        <div class="tool-field">
+          <label for="journey-when" data-i18n="journey_label_when">Departure time</label>
+          <input type="datetime-local" id="journey-when" />
+        </div>
+        <button class="btn-primary" id="journey-search-btn" data-i18n="journey_find_btn">Find Routes →</button>
+        <div class="tool-result hidden" id="journey-result" role="status" aria-live="polite"></div>
+      </div>
+    </div>
+
+    <!-- Job Search — Danish Job Boards -->
+    <div class="tool-card" id="jobs-tool">
+      <div class="tool-icon"><svg class="icon" aria-hidden="true" focusable="false"><use href="#t-jobs"></use></svg></div>
+      <h3 data-i18n="tool_jobs_title">Find Work in Denmark</h3>
+      <p data-i18n="tool_jobs_sub">Search all major Danish job boards at once — filtered to your role and city.</p>
+      <div class="tool-body">
+        <div class="tool-field">
+          <label for="jobs-query" data-i18n="jobs_label_query">Job title or field</label>
+          <input type="text" id="jobs-query" placeholder="e.g. Software engineer, nurse, marketing…" data-i18n-placeholder="ph_jobs_query" />
+        </div>
+        <div class="job-chips" id="jobs-suggest-chips"></div>
+        <div class="tool-field">
+          <label for="jobs-location" data-i18n="jobs_label_location">Location</label>
+          <select id="jobs-location">
+            <option value="" data-i18n="jobs_loc_all">All Denmark</option>
+            <option value="københavn">Copenhagen</option>
+            <option value="aarhus">Aarhus</option>
+            <option value="odense">Odense</option>
+            <option value="aalborg">Aalborg</option>
+            <option value="esbjerg">Esbjerg</option>
+            <option value="vejle">Vejle</option>
+            <option value="randers">Randers</option>
+          </select>
+        </div>
+        <div class="tool-field">
+          <label id="job-type-label" data-i18n="job_label_type">Job type</label>
+          <div class="job-type-tabs" id="job-type-tabs" role="group" aria-labelledby="job-type-label">
+            <button class="job-type-tab active" data-type="" data-i18n="job_type_all">All</button>
+            <button class="job-type-tab" data-type="fuldtid" data-i18n="job_type_full">Full-time</button>
+            <button class="job-type-tab" data-type="deltid" data-i18n="job_type_part">Part-time</button>
+            <button class="job-type-tab" data-type="freelance" data-i18n="job_type_freelance">Freelance</button>
+          </div>
+        </div>
+        <button class="btn-primary" id="jobs-search-btn" data-i18n="jobs_search_btn">Search Danish Jobs →</button>
+        <div class="tool-result hidden" id="jobs-result" role="status" aria-live="polite"></div>
+      </div>
+    </div>
+
+    <!-- Visa Decision Tree -->
+    <div class="tool-card" id="visa-tool">
+      <div class="tool-icon"><svg class="icon" aria-hidden="true" focusable="false"><use href="#t-visa"></use></svg></div>
+      <h3 data-i18n="tool_visa_title">Visa Decision Tree</h3>
+      <p data-i18n="tool_visa_sub">Answer 3 questions. Know exactly which visa you need.</p>
+      <div class="tool-body" id="visa-tree-body" role="status" aria-live="polite">
+        <!-- Populated by JS -->
+      </div>
+    </div>
+
+    <!-- Residency Countdown -->
+    <div class="tool-card" id="residency-tool">
+      <div class="tool-icon"><svg class="icon" aria-hidden="true" focusable="false"><use href="#t-residency"></use></svg></div>
+      <h3 data-i18n="tool_res_title">Residency Timeline</h3>
+      <p data-i18n="tool_res_sub">When can you apply for permanent residency? Citizenship?</p>
+      <div class="tool-body">
+        <div class="tool-field">
+          <label for="res-arrival-date" data-i18n="tool_res_arrival">Arrival date in Denmark</label>
+          <!-- min/max guard against absurd dates that break the residency
+               math (e.g. year 1900 or 2150). Allow back to 1990 (long-term
+               residents) and forward 2 years (planning ahead). -->
+          <input type="date" id="res-arrival-date" min="1990-01-01" max="2028-12-31" />
+        </div>
+        <div class="tool-field">
+          <label for="res-permit-type" data-i18n="tool_res_type">Permit type</label>
+          <select id="res-permit-type">
+            <option value="eu" data-i18n="permit_eu">EU / EEA citizen</option>
+            <option value="work_permit" data-i18n="permit_work">Work permit (non-EU)</option>
+            <option value="student_visa" data-i18n="permit_student">Student permit</option>
+            <option value="family_reunification" data-i18n="permit_family">Family reunification</option>
+            <option value="refugee" data-i18n="permit_refugee">§7 protection status</option>
+          </select>
+        </div>
+        <button class="btn-primary" id="res-calc-btn" data-i18n="tool_calc">Calculate</button>
+        <div class="tool-result hidden" id="res-result" role="status" aria-live="polite"></div>
+      </div>
+    </div>
+
+    <!-- Denmark Deadline Calendar — .ics download -->
+    <div class="tool-card" id="cal-tool">
+      <div class="tool-icon"><svg class="icon" aria-hidden="true" focusable="false"><use href="#t-calendar"></use></svg></div>
+      <h3 data-i18n="tool_cal_title">Denmark Deadline Calendar</h3>
+      <p data-i18n="tool_cal_sub">Get every Danish deadline as a calendar file — CPR, MitID, tax card, school enrollment. Reminders straight in your phone.</p>
+      <div class="tool-body">
+        <div class="tool-field">
+          <label for="cal-arrival-date" data-i18n="tool_cal_arrival">Your arrival date in Denmark</label>
+          <!-- Calendar download is for upcoming arrivals — allow today
+               back 1 year (recent arrivals still have CPR/MitID deadlines)
+               through 2 years forward (planning ahead). -->
+          <input type="date" id="cal-arrival-date" min="2024-01-01" max="2028-12-31" />
+        </div>
+        <button class="btn-primary" id="cal-download-btn" data-i18n="tool_cal_download">⬇ Download my calendar (.ics)</button>
+        <p style="font-size:14px;color:var(--text-muted);margin-top:10px" data-i18n="tool_cal_note">Works with Apple Calendar, Google Calendar, Outlook, and most phones. Each deadline includes a reminder before it's due.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+
+</main>
+
+<!-- ═══════════════════════════════════ FOOTER ═══════════════════════════════════ -->
+<footer id="main-footer">
+  <div class="footer-inner">
+
+    <!-- Tier 1 — Brand + Sitemap -->
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="footer-logo"><span class="logo-a">A</span>NKOMMER</div>
+        <p class="footer-tagline" data-i18n="footer_tagline">Your life in Denmark. Chapter by chapter.</p>
+        <p class="footer-meta" data-i18n="footer_meta">A free, multilingual, AI-native guide for newcomers — independent, ad-free.</p>
+      </div>
+      <nav class="footer-links" aria-label="Footer navigation">
+        <div class="footer-col">
+          <h4 data-i18n="footer_chapters">Chapters</h4>
+          <!-- href points to crawlable static pages; onclick opens the SPA for users -->
+          <a href="/chapter/before-you-land.html" onclick="event.preventDefault(); openChapter(0);" data-i18n="footer_ch0">Before You Land</a>
+          <a href="/chapter/first-72-hours.html" onclick="event.preventDefault(); openChapter(1);" data-i18n="footer_ch1">First 72 Hours</a>
+          <a href="/chapter/papers-and-legal-identity.html" onclick="event.preventDefault(); openChapter(2);" data-i18n="footer_ch2">Papers &amp; Legal</a>
+          <a href="/chapter/housing.html" onclick="event.preventDefault(); openChapter(3);" data-i18n="footer_ch3">Housing</a>
+          <a href="/chapter/" style="opacity:0.78" data-i18n="footer_all_chapters">Browse all 16 chapters →</a>
+        </div>
+        <div class="footer-col">
+          <h4 data-i18n="footer_tools">Tools</h4>
+          <a href="#tools-section" data-tool="salary-tool" data-i18n="tool_salary_title">Salary Calculator</a>
+          <a href="#tools-section" data-tool="col-tool" data-i18n="tool_budget_title">Monthly Budget Estimator</a>
+          <a href="#tools-section" data-tool="visa-tool" data-i18n="tool_visa_title">Visa Tree</a>
+          <a href="#tools-section" data-tool="cal-tool" data-i18n="tool_cal_title">Deadline Calendar</a>
+        </div>
+        <div class="footer-col">
+          <h4 data-i18n="footer_bjorn">Bjørn</h4>
+          <a href="#bjorn-widget" onclick="event.preventDefault(); openBjorn();" data-i18n="footer_ask">Ask anything</a>
+          <a href="#bjorn-widget" onclick="event.preventDefault(); openBjorn();" data-i18n="footer_doc">Translate a document</a>
+          <a href="#bjorn-widget" onclick="event.preventDefault(); openBjorn();" data-i18n="footer_form">Navigate a form</a>
+          <a href="https://t.me/AskAnkommerBot" target="_blank" rel="noopener noreferrer" data-i18n="tg_qr_label">Bjørn on Telegram</a>
+        </div>
+      </nav>
+    </div>
+
+    <!-- Tier 2 — Progress: auto-saved locally, with one-tap Start over -->
+    <div class="footer-progress-row" role="region" aria-label="Your saved progress">
+      <div class="footer-progress-text">
+        <span class="footer-progress-icon" aria-hidden="true">💾</span>
+        <span class="footer-progress-label" data-i18n="footer_progress_label">Your progress saves automatically on this device.</span>
+        <span class="xp-line" id="footer-xp"><span data-i18n="xp_label">Viking Points</span> 0</span>
+      </div>
+      <div class="footer-progress-actions">
+        <button type="button" class="footer-progress-btn" id="progress-reset-btn" data-i18n="footer_progress_reset">↺ Start over</button>
+      </div>
+    </div>
+
+    <!-- Tier 3 — Signature + Legal -->
+    <div class="footer-bottom">
+      <div class="footer-bottom-left">
+        <p class="footer-made" data-i18n="footer_made">Made with ❤️ for everyone who ever arrived somewhere new.</p>
+        <p class="footer-legal" data-i18n="footer_legal">ANKOMMER is an independent guide that organizes public information, built for people who have already moved to Denmark — or are about to, through legal channels. Always verify important information with official Danish authorities.</p>
+        <p class="footer-who"><span data-i18n="footer_who">Who is behind this?</span> <a href="https://alialmokdad.com/" target="_blank" rel="noopener noreferrer">Ali Al Mokdad</a></p>
+        <p class="footer-copyright">© 2026 ANKOMMER™. All rights reserved.</p>
+        <!-- Inline privacy notice — no third-party tracking, no ad cookies,
+             everything stored locally in your browser. Audit caught the
+             absence of a privacy link required by EU GDPR-style guidance
+             whenever a site keeps any user state in localStorage. -->
+        <details class="footer-privacy">
+          <summary data-i18n="footer_privacy_title">Privacy &amp; your data</summary>
+          <p data-i18n="footer_privacy_body">ANKOMMER stores your language, theme, completed tasks, Viking Points, and (optional) wizard answers locally in your browser — never sent to a server. We use no advertising cookies and no third-party tracking. The AI agents on this site only gather and organize public data. They never collect, store, or share your personal data with anyone. Calculator, weather, and exchange-rate lookups call public APIs (Open-Meteo, exchange-rate API, Rejseplanen, DAWA, nyidanmark.dk links) which receive only the request data needed to answer. To reset your progress, use the "Start over" button above. To erase everything stored, use your browser's clear-site-data tool.</p>
+        </details>
+      </div>
+      <div class="footer-bottom-right">
+        <p class="footer-founder">
+          <span data-i18n="footer_built_by">Built by</span>
+          <a href="https://www.linkedin.com/in/ali-al-mokdad/" target="_blank" rel="noopener noreferrer" class="footer-founder-link">
+            Ali Al Mokdad
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor" aria-hidden="true" style="vertical-align:-2px;margin-left:4px;">
+              <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14M8.339 18.337v-8.49H5.667v8.49h2.672M7 8.59c.86 0 1.557-.704 1.557-1.572S7.86 5.444 7 5.444s-1.557.706-1.557 1.574S6.14 8.59 7 8.59m11.336 9.747v-4.65c0-2.316-.5-4.099-3.21-4.099-1.302 0-2.175.715-2.532 1.392h-.036v-1.178H10.04v8.49h2.672v-4.2c0-1.108.21-2.18 1.585-2.18 1.354 0 1.371 1.265 1.371 2.252v4.128h2.668Z"/>
+            </svg>
+          </a>
+          <span data-i18n="footer_built_by_suffix">— say hi.</span>
+        </p>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- ═══════════════════════════════════ BJÖRN CHAT ═══════════════════════════════════ -->
+<div id="bjorn-widget" class="bjorn-widget closed">
+  <!-- Toggle button -->
+  <button class="bjorn-toggle" id="bjorn-toggle" aria-label="Toggle Bjørn chat" aria-expanded="false" aria-controls="bjorn-panel">
+    <div class="bjorn-avatar-sm" id="bjorn-avatar-sm">
+      <svg viewBox="0 0 60 60" class="bjorn-svg-sm" aria-hidden="true">
+        <!-- Face -->
+        <circle cx="30" cy="28" r="18" fill="#C8A96E"/>
+        <!-- Hair/helmet -->
+        <ellipse cx="30" cy="12" rx="18" ry="8" fill="#4a3728"/>
+        <!-- Horns -->
+        <ellipse cx="12" cy="10" rx="4" ry="7" fill="#e8e0d0" transform="rotate(-20,12,10)"/>
+        <ellipse cx="48" cy="10" rx="4" ry="7" fill="#e8e0d0" transform="rotate(20,48,10)"/>
+        <!-- Eyes -->
+        <circle cx="23" cy="27" r="2.5" fill="#2d1f0e" class="bjorn-eye-l"/>
+        <circle cx="37" cy="27" r="2.5" fill="#2d1f0e" class="bjorn-eye-r"/>
+        <!-- Eye shine -->
+        <circle cx="24" cy="26" r="0.8" fill="white"/>
+        <circle cx="38" cy="26" r="0.8" fill="white"/>
+        <!-- Beard -->
+        <path d="M18 34 Q20 44 30 46 Q40 44 42 34" fill="#7a5c3a"/>
+        <!-- Braid lines -->
+        <line x1="26" y1="42" x2="26" y2="52" stroke="#5a3c1e" stroke-width="2"/>
+        <line x1="34" y1="42" x2="34" y2="52" stroke="#5a3c1e" stroke-width="2"/>
+        <!-- Smile -->
+        <path d="M24 32 Q30 36 36 32" stroke="#5a3c1e" stroke-width="1.5" fill="none"/>
+        <!-- Sweater hint -->
+        <rect x="14" y="44" width="32" height="16" rx="4" fill="#2E6DA4"/>
+      </svg>
+    </div>
+    <span class="bjorn-badge hidden" id="bjorn-badge" aria-hidden="true"></span>
+  </button>
+
+  <!-- Chat panel -->
+  <div class="bjorn-panel" id="bjorn-panel" role="dialog" aria-modal="true" aria-labelledby="bjorn-panel-title">
+    <span class="sheet-handle" aria-hidden="true"></span>
+    <div class="bjorn-panel-header">
+      <div class="bjorn-panel-avatar">
+        <svg viewBox="0 0 80 80" class="bjorn-svg-lg" aria-hidden="true">
+          <circle cx="40" cy="36" r="22" fill="#C8A96E"/>
+          <ellipse cx="40" cy="16" rx="22" ry="10" fill="#4a3728"/>
+          <ellipse cx="17" cy="13" rx="5" ry="8" fill="#e8e0d0" transform="rotate(-20,17,13)"/>
+          <ellipse cx="63" cy="13" rx="5" ry="8" fill="#e8e0d0" transform="rotate(20,63,13)"/>
+          <circle cx="31" cy="35" r="3" fill="#2d1f0e"/>
+          <circle cx="49" cy="35" r="3" fill="#2d1f0e"/>
+          <circle cx="32.2" cy="33.8" r="1" fill="white"/>
+          <circle cx="50.2" cy="33.8" r="1" fill="white"/>
+          <path d="M25 44 Q28 56 40 58 Q52 56 55 44" fill="#7a5c3a"/>
+          <line x1="35" y1="54" x2="35" y2="68" stroke="#5a3c1e" stroke-width="2.5"/>
+          <line x1="45" y1="54" x2="45" y2="68" stroke="#5a3c1e" stroke-width="2.5"/>
+          <path d="M31 40 Q40 46 49 40" stroke="#5a3c1e" stroke-width="2" fill="none"/>
+          <rect x="20" y="58" width="40" height="22" rx="5" fill="#2E6DA4"/>
+        </svg>
+      </div>
+      <div class="bjorn-panel-info">
+        <h3 id="bjorn-panel-title">Bjørn</h3>
+        <span class="bjorn-status" data-i18n="bjorn_status">Denmark guide since 836 AD</span>
+      </div>
+      <div class="bjorn-header-actions">
+        <a class="bjorn-icon-btn bjorn-tg" href="https://t.me/AskAnkommerBot" target="_blank" rel="noopener noreferrer" data-i18n-aria="tg_qr_aria" data-i18n-title="tg_qr_label"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-telegram"></use></svg></a>
+        <button class="bjorn-icon-btn" id="bjorn-translate-btn" title="Translate a Danish document" aria-label="Translate document" data-i18n-title="bjorn_translate_btn_title" data-i18n-aria="bjorn_translate_btn_aria">📋</button>
+        <button class="bjorn-icon-btn" id="bjorn-clear-history" title="Clear chat history" aria-label="Clear history" data-i18n-title="bjorn_clear_history_title" data-i18n-aria="bjorn_clear_history_aria">🗑️</button>
+        <button class="bjorn-icon-btn bjorn-fs-btn" id="bjorn-fullscreen" aria-pressed="false" title="Full screen" aria-label="Toggle full screen" data-i18n-title="bjorn_fullscreen_title" data-i18n-aria="bjorn_fullscreen_aria">
+          <svg class="bjorn-fs-expand" viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9V5a1 1 0 0 1 1-1h4M20 9V5a1 1 0 0 0-1-1h-4M4 15v4a1 1 0 0 0 1 1h4M20 15v4a1 1 0 0 1-1 1h-4"/></svg>
+          <svg class="bjorn-fs-exit" viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4H5a1 1 0 0 0-1 1v4M15 4h4a1 1 0 0 1 1 1v4M9 20H5a1 1 0 0 1-1-1v-4M15 20h4a1 1 0 0 0 1-1v-4"/></svg>
+        </button>
+        <button class="bjorn-close-btn" id="bjorn-close" aria-label="Close Bjørn" data-i18n-aria="bjorn_close_aria"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-close"></use></svg></button>
+      </div>
+    </div>
+
+    <!-- Document Translator Panel -->
+    <div class="bjorn-translate-panel hidden" id="bjorn-translate-panel">
+      <div class="bjorn-translate-header">
+        <span data-i18n="bjorn_translate_panel_title">📋 Translate a Danish Document</span>
+        <button class="bjorn-icon-btn" id="bjorn-translate-close" aria-label="Close translator" data-i18n-aria="bjorn_translate_close_aria">✕</button>
+      </div>
+      <p class="bjorn-translate-hint" data-i18n="bjorn_translate_hint_text">Paste the text from any letter or document you received and Bjørn will explain it.</p>
+      <textarea id="bjorn-doc-text" class="bjorn-doc-textarea" rows="5" maxlength="4000" placeholder="Paste Danish text here…" aria-label="Document text to translate" data-i18n-placeholder="bjorn_translate_placeholder" data-i18n-aria="bjorn_translate_textarea_aria"></textarea>
+      <button class="bjorn-translate-send" id="bjorn-translate-send" data-i18n="bjorn_translate_send_btn">Explain this document →</button>
+    </div>
+
+    <!-- API Setup (hidden — shown only if API key needed) -->
+    <div class="bjorn-api-setup hidden" id="bjorn-api-setup">
+      <p class="bjorn-api-info" data-i18n="bjorn_api_info">Bjørn is your AI guide to Denmark — powered by the latest language models and ready to answer anything.</p>
+      <button class="btn-primary" id="bjorn-api-save" data-i18n="bjorn_api_save">Start Chatting with Bjørn</button>
+      <p class="bjorn-api-note" data-i18n="bjorn_api_note">Your conversation stays on this device. Bjørn never shares what you ask.</p>
+    </div>
+
+    <!-- Chat messages -->
+    <div class="bjorn-messages" id="bjorn-messages" role="log" aria-live="polite" aria-relevant="additions"></div>
+
+    <!-- Thinking indicator -->
+    <div class="bjorn-thinking hidden" id="bjorn-thinking">
+      <span></span><span></span><span></span>
+    </div>
+
+    <!-- Quick prompts -->
+    <div class="bjorn-quick" id="bjorn-quick">
+      <button class="quick-btn" data-i18n="qp1" data-msg="How do I get my CPR number?">CPR number?</button>
+      <button class="quick-btn" data-i18n="qp2" data-msg="What is MitID and how do I get it?">MitID help</button>
+      <button class="quick-btn" data-i18n="qp3" data-msg="How does Danish tax work?">Tax explained</button>
+      <button class="quick-btn" data-i18n="qp4" data-msg="How do I find an apartment in Denmark?">Find housing</button>
+      <button class="quick-btn" data-i18n="qp5" data-msg="What is a-kasse and should I join?">A-kasse?</button>
+      <button class="quick-btn quick-btn-translate" id="bjorn-quick-translate" data-i18n="qp6">📋 Translate a document</button>
+    </div>
+
+    <!-- Input area -->
+    <div class="bjorn-input-area">
+      <textarea id="bjorn-input" rows="1" maxlength="2000" placeholder="Ask Bjørn anything…" data-i18n-placeholder="bjorn_placeholder" aria-label="Message to Bjørn" data-i18n-aria="bjorn_input_aria"></textarea>
+      <button class="bjorn-send" id="bjorn-send" aria-label="Send" data-i18n-aria="bjorn_send_aria">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/></svg>
+      </button>
+    </div>
+  </div>
+</div>
+
+<nav class="tabbar" id="tabbar" aria-label="Menu" data-i18n-aria="nav_menu">
+  <button type="button" class="tab" data-tab="home" aria-label="ANKOMMER" data-i18n-aria="nav_logo_label">
+    <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-home"></use></svg>
+  </button>
+  <button type="button" class="tab" data-tab="chapters" aria-label="Chapters" data-i18n-aria="footer_chapters">
+    <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-chapters"></use></svg>
+    <span class="tab-label" data-i18n="footer_chapters">Chapters</span>
+  </button>
+  <button type="button" class="tab" data-open="tools" aria-label="Tools" data-i18n-aria="footer_tools" aria-controls="tools-section" aria-haspopup="dialog" aria-expanded="false">
+    <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-tools"></use></svg>
+    <span class="tab-label" data-i18n="footer_tools">Tools</span>
+  </button>
+  <button type="button" class="tab" data-open="search" aria-label="Search" data-i18n-aria="nav_search" aria-controls="search-overlay" aria-haspopup="dialog" aria-expanded="false">
+    <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-search"></use></svg>
+    <span class="tab-label" data-i18n="nav_search">Search</span>
+  </button>
+  <button type="button" class="tab" data-open="bjorn" aria-label="Ask Bjørn" data-i18n-aria="nav_bjorn" aria-controls="bjorn-panel" aria-haspopup="dialog" aria-expanded="false">
+    <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-bjorn"></use></svg>
+    <span class="tab-label" data-i18n="nav_bjorn">Ask Bjørn</span>
+  </button>
+</nav>
+
+<!-- ═══════════════════════════════════ TOAST NOTIFICATIONS ═══════════════════════════════════ -->
+<div id="toast-container" class="toast-container" role="status" aria-live="polite" aria-atomic="true"></div>
+
+<!-- ═══════════════════════════════════ PWA INSTALL BANNER ═══════════════════════════════════ -->
+<div id="pwa-install-banner" class="pwa-install-banner hidden" role="complementary" aria-label="Install app">
+  <div class="pwa-banner-icon">🇩🇰</div>
+  <div class="pwa-banner-text">
+    <strong data-i18n="pwa_install_title">Install ANKOMMER</strong>
+    <span data-i18n="pwa_install_sub">Read offline, any time</span>
+  </div>
+  <button class="pwa-install-btn" id="pwa-install-btn" data-i18n="pwa_install_btn">Install</button>
+  <button class="pwa-dismiss-btn" id="pwa-dismiss-btn" aria-label="Dismiss" data-i18n-aria="pwa_dismiss_aria">✕</button>
+</div>
+
+<!-- ═══════════════════════════════════ SCRIPTS ═══════════════════════════════════ -->
+<!-- All scripts use defer: parsed in parallel with HTML, executed in order -->
+<!-- after DOMContentLoaded. Eliminates parser-blocking and reduces TTI. -->
+<!-- v24: cache-busting query string forces a fresh fetch when we ship new JS,
+     since /js/* historically had a 1-year immutable cache header. Bump the
+     query string in lockstep with sw.js CACHE_NAME on every release. -->
+<script defer src="js/icons.js?v=1"></script>
+<script defer src="js/data.js?v=47"></script>
+<script defer src="js/data-chapters-meta.js?v=31"></script>
+<!-- Removed prefetch tag: js/data-chapters.js is dynamically injected on
+     first openChapter() call. The prefetch caused a duplicate fetch in
+     some browsers (Firefox especially) that didn't reliably coalesce the
+     prefetched response with the script-src request. -->
+
+<script defer src="js/bjorn.js?v=61"></script>
+<script defer src="js/calculators.js?v=41"></script>
+<script defer src="js/apis.js?v=37"></script>
+<script defer src="js/app.js?v=90"></script>
+<!-- Shared backdrop for mobile modals (lang dropdown, Bjørn panel) -->
+<div id="mobile-overlay" class="mobile-overlay" aria-hidden="true"></div>
+</body>
+</html>

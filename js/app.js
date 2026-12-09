@@ -810,6 +810,7 @@ const i18n = {
       face.href = 'https://fonts.googleapis.com/css2?family=' + families[lang] + '&display=swap';
     }
     safeSetItem('ankommer_lang', lang);
+    try { sessionStorage.setItem('ankommer_lang_now', lang); } catch (_) { /* private mode */ }
     const url = new URL(location.href);
     url.searchParams.set('lang', lang);
     history.replaceState(history.state, '', url);
@@ -2351,6 +2352,13 @@ const showAppLayout = () => {
    restores the hero, clears #chapter-N from the URL, and brings the
    user fully back to the landing page. */
 window.scrollToTop = () => {
+  // As the guide (guide.html), home is the main page, a document of its own.
+  if (window.ANK_HOME) {
+    const to = window.ANK_HOME + '?lang=' + (window.currentLang || 'en') + (window.__homeAnchor || '');
+    window.__homeAnchor = '';
+    location.assign(to);
+    return;
+  }
   Layer.reset();
   ++_chapterNavigation;
   // Tear down chapter view if open
@@ -2755,7 +2763,7 @@ const StatsTracker = (() => {
      if that is higher). Caches every total the answer carries. */
   const apiHit = async (key) => {
     if (!LIVE_COUNTER) throw new Error('counter off');
-    const r = await fetch(`${API}/hit/${key}`, { method: 'POST', cache: 'no-store' });
+    const r = await fetch(`${API}/hit/${key}`, { method: 'POST', cache: 'no-store', keepalive: true });
     if (!r.ok) throw new Error(r.status);
     const d = await r.json();
     const counts = d.counts || { [key]: d.count };
@@ -3476,6 +3484,7 @@ const ToolsDock = (() => {
       return;
     }
     select(id);
+    if (window.ANK_HOME) window.__homeAnchor = /^[a-z]+-tool$/.test(id) ? '#' + id : '#tools-section';
     if (document.body.classList.contains('app-active')) window.goHome();
     requestAnimationFrame(() => {
       section()?.scrollIntoView({ behavior: scrollMode(), block: 'start' });
@@ -4000,6 +4009,7 @@ const Timeline = (() => {
 
 window.Timeline = Timeline;
 window.goWeek1 = () => {
+  if (window.ANK_HOME) window.__homeAnchor = '#timeline-section';
   if (document.body.classList.contains('app-active')) window.goHome();
   const tab = document.querySelector('.tl-tab[data-phase="week1"]');
   if (!tab) return;
@@ -4139,6 +4149,7 @@ document.addEventListener('DOMContentLoaded', () => {
         if (history.replaceState) {
           history.replaceState(null, '', location.pathname + location.search);
         }
+        if (window.ANK_HOME) { location.replace(window.ANK_HOME + location.search); return; }
         if (document.body.classList.contains('app-active')) {
           window.scrollToTop?.();
         }
@@ -4150,7 +4161,27 @@ document.addEventListener('DOMContentLoaded', () => {
       window.scrollToTop?.();
     }
   };
-  _openFromHash(location.hash);
+  // A section picked in the main page's search: open it once its chapter is in.
+  let jumped = false;
+  try {
+    const goto = sessionStorage.getItem('ankommer_goto');
+    if (goto) {
+      sessionStorage.removeItem('ankommer_goto');
+      const [c, s, at] = goto.split('|').map(Number);
+      if (location.hash === '#chapter-' + c && Date.now() - at < 30000) {
+        jumped = true;
+        Promise.resolve(window.openChapter(c)).then(ok => {
+          if (!ok) return;
+          const sec = document.getElementById(`ch-sec-${c}-${s}`);
+          if (!sec) return;
+          if (!sec.classList.contains('open')) toggleSection(sec.id);
+          sec.scrollIntoView({ behavior: scrollMode(), block: 'start' });
+          sec.querySelector('.section-toggle')?.focus({ preventScroll: true });
+        });
+      }
+    }
+  } catch (e) {}
+  if (!jumped) _openFromHash(location.hash);
   window.addEventListener('hashchange', () => _openFromHash(location.hash));
   // popstate fires for browser back/forward across pushState entries
   // even when the hash doesn't change (e.g. ?query swaps). Belt-and-
