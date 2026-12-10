@@ -1927,8 +1927,9 @@ const renderChapter = (index) => {
   // Reading progress bar — tracks scroll within chapter
   ChapterProgress.init();
 
-  // The title is measured while the page is freshly laid out, before the chapter list is rebuilt.
+  // The title and the tables are measured while the page is freshly laid out, before the chapter list is rebuilt.
   fitChapterTitle();
+  markChapterTables();
   buildRailNav();
   watchChapterTables();
   if (!window.isDrawerRail()) {
@@ -1990,10 +1991,26 @@ const fitChapterTitle = () => {
 };
 window.fitChapterTitle = fitChapterTitle;
 // A table wider than its box scrolls sideways inside it; such a table takes keyboard focus so it can be scrolled.
+// On a wider screen a table is laid out as a table until it cannot fit its column (a long word that does not
+// break); it is then marked wide, and the style sheet lets it scroll sideways inside the column as on a phone.
 const _markTable = (t) => {
+  if (t.classList.contains('wide')) {
+    if (t.scrollWidth <= t.clientWidth + 1) t.classList.remove('wide');
+  } else if (t.parentElement && getComputedStyle(t).display === 'table') {
+    const box = getComputedStyle(t.parentElement);
+    const room = t.parentElement.clientWidth - parseFloat(box.paddingLeft) - parseFloat(box.paddingRight);
+    if (room > 0 && t.offsetWidth > room + 1) t.classList.add('wide');
+  }
   if (t.scrollWidth > t.clientWidth + 1) t.setAttribute('tabindex', '0'); else t.removeAttribute('tabindex');
 };
-const _tableBoxes = typeof ResizeObserver === 'function' ? new ResizeObserver(entries => entries.forEach(({ target }) => _markTable(target))) : null;
+// Marking a table can change its own box, so it is done in the next frame and not inside the observer's call.
+const _tableBoxes = typeof ResizeObserver === 'function' ? new ResizeObserver(entries => {
+  const seen = entries.map(({ target }) => target);
+  requestAnimationFrame(() => seen.forEach(t => { if (t.isConnected) _markTable(t); }));
+}) : null;
+const markChapterTables = () => {
+  document.querySelectorAll('#main-content .section-body table').forEach(t => { if (t.offsetParent) _markTable(t); });
+};
 const watchChapterTables = () => {
   if (!_tableBoxes) return;
   _tableBoxes.disconnect();
