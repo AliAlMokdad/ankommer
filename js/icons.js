@@ -110,14 +110,20 @@ const Icons = (() => {
     while (walker.nextNode()) nodes.push(walker.currentNode);
     nodes.forEach(decorateText);
   };
+  // What a direct call has just walked (a chapter drawn in one go) is not walked again when the observer reports it.
+  const walked = new WeakSet();
+  const decorateNow = root => {
+    decorate(root);
+    if (root.nodeType === Node.ELEMENT_NODE) root.childNodes.forEach(node => walked.add(node));
+  };
   document.addEventListener('DOMContentLoaded', () => {
     decorate(document.body);
     new MutationObserver(records => {
       for (const record of records) {
         if (record.type === 'characterData') decorate(record.target);
-        else record.addedNodes.forEach(decorate);
+        else record.addedNodes.forEach(node => { if (walked.has(node)) walked.delete(node); else decorate(node); });
       }
     }).observe(document.body, {subtree:true, childList:true, characterData:true});
   });
-  return {svg, strip, decorate};
+  return {svg, strip, decorate: decorateNow};
 })();

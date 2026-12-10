@@ -806,7 +806,12 @@ const i18n = {
     const families = {ar:'Cairo:wght@400;600;700', fa:'Vazirmatn:wght@400;600;700', ur:'Noto+Nastaliq+Urdu:wght@400;700'};
     let face = document.getElementById('script-font');
     if (families[lang]) {
-      if (!face) { face = document.createElement('link'); face.id = 'script-font'; face.rel = 'stylesheet'; document.head.appendChild(face); }
+      if (!face) {
+        face = document.createElement('link'); face.id = 'script-font'; face.rel = 'stylesheet';
+        // In the guide the list of font files is kept for the next visit (guide.html, ankFonts).
+        if (window.ankFonts) { const link = face; link.onload = () => window.ankFonts.listed(link, 1); }
+        document.head.appendChild(face);
+      }
       face.href = 'https://fonts.googleapis.com/css2?family=' + families[lang] + '&display=swap';
     }
     safeSetItem('ankommer_lang', lang);
@@ -1970,11 +1975,18 @@ const _titleRuler = document.createElement('canvas').getContext('2d');
 const fitChapterTitle = () => {
   const h = document.querySelector('#main-content .chapter-title');
   if (!h || !_titleRuler) return;
+  // With "reduce motion" on, the stylesheet turns every change into a very short transition, and a size read
+  // straight after a change is still the old one: the title then flipped between its two sizes each time it
+  // was measured. So it is measured, and resized, with transitions off.
+  h.style.setProperty('transition', 'none', 'important');
   h.classList.remove('fit');
   const cs = getComputedStyle(h);
   _titleRuler.font = `${cs.fontStyle} ${cs.fontWeight} ${cs.fontSize} ${cs.fontFamily}`;
   const widest = Math.max(0, ...h.textContent.trim().split(/\s+/).map(w => _titleRuler.measureText(w).width));
   h.classList.toggle('fit', widest > h.clientWidth);
+  void h.offsetWidth;
+  h.style.removeProperty('transition');
+  if (!h.getAttribute('style')) h.removeAttribute('style');
 };
 window.fitChapterTitle = fitChapterTitle;
 // A table wider than its box scrolls sideways inside it; such a table takes keyboard focus so it can be scrolled.
@@ -3583,6 +3595,7 @@ const ToolsDock = (() => {
   const open = (id = null) => {
     const panel = section();
     if (!panel) return;
+    window.__startTools?.();
     if (panel.classList.contains('is-open')) {
       if (id) showTool(id);
       return;
@@ -4206,11 +4219,14 @@ document.addEventListener('DOMContentLoaded', () => {
   _try('Roadmap',     () => RoadmapStrip.init());
   _homeAfterPaint('Timeline', () => Timeline.init());
 
-  // Tools
-  _try('Calculators', () => Calculators.init());
-
-  // Live APIs (exchange rates, DAWA, weather, transport, jobs)
-  _homeAfterPaint('APIs', () => { if (typeof APIs !== 'undefined') APIs.init(); });
+  // Tools, and their live data (exchange rates, DAWA, weather, transport, jobs).
+  // In the guide they live in the tools sheet, so they start when it is first opened (ToolsDock).
+  const startTools = () => {
+    _try('Calculators', () => Calculators.init());
+    _homeAfterPaint('APIs', () => { if (typeof APIs !== 'undefined') APIs.init(); });
+  };
+  if (window.ANK_HOME) window.__startTools = () => { window.__startTools = null; startTools(); };
+  else startTools();
 
   // Bjørn
   _try('Bjorn', () => {

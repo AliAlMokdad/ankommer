@@ -14,9 +14,134 @@
       try {
         var n = +location.hash.slice(9), s = document.createElement('script');
         s.src = 'js/chapters/' + n + '.js?v=36'; s.fetchPriority = 'high';
+        // The page the reader came from stays on screen until this chapter can be drawn in one go: the browser
+        // holds its first picture for this file and for the last script below. After a second the guide shows
+        // itself anyway, with its loading line. A script the page reads only after that second is let go as
+        // soon as it is read (the line after the scripts calls ankShow).
+        s.setAttribute('blocking', 'render');
+        var late = false, letGo = function () {
+          var held = document.querySelectorAll('script[blocking]');
+          for (var i = 0; i < held.length; i++) held[i].removeAttribute('blocking');
+        };
+        window.ankShow = function () { if (late) letGo(); };
+        setTimeout(function () { late = true; letGo(); }, 1000);
         window.__chapterText = { index: n, ready: new Promise(function (done) { s.onload = function () { done(true); }; s.onerror = function () { done(false); }; }) };
         document.head.appendChild(s);
       } catch (e) {}
+      // Fonts. A chapter uses a handful of font files. Google's list of them (which file holds which letters) is
+      // kept from the last visit, so on the next one the files are asked for at once, from the browser's own
+      // store, and the chapter's first picture is already in its own letters. The list is still fetched as
+      // before and replaces the kept copy.
+      var faces = function () {
+        var l = document.documentElement.lang, a = 'Aa1';
+        if (l === 'ar' || l === 'fa' || l === 'ur') {
+          var family = { ar: 'Cairo', fa: 'Vazirmatn', ur: 'Noto Nastaliq Urdu' }[l];
+          return (l === 'ur' ? ['400', '700'] : ['400', '600', '700']).map(function (w) { return [family, w, 'normal', a + 'ا']; })
+            .concat([['DM Mono', '400', 'normal', a], ['Playfair Display', '700', 'normal', a]]);
+        }
+        var more = l === 'pl' ? 'ą' : l === 'uk' ? 'а' : '';
+        return [['Inter', '400', 'normal', a + more], ['Inter', '600', 'normal', a + more], ['Inter', '700', 'normal', a + more],
+          ['Playfair Display', '700', 'normal', a + more], ['Playfair Display', '400', 'italic', a + (l === 'uk' ? more : '')],
+          ['DM Mono', '400', 'normal', a]];
+      };
+      // Does a file's range of letters (U+0-FF, U+131, ...) hold any letter of the sample?
+      var covers = function (range, text) {
+        return range.split(',').some(function (part) {
+          var ends = part.trim().slice(2).split('-');
+          var low = parseInt(ends[0].split('?').join('0'), 16), high = parseInt((ends[1] || ends[0]).split('?').join('F'), 16);
+          for (var i = 0; i < text.length; i++) { var c = text.charCodeAt(i); if (c >= low && c <= high) return true; }
+          return false;
+        });
+      };
+      var kept = function (n) { return 'ank_fontfaces_' + document.documentElement.lang + '_' + n; };
+      var reading = {};
+      // A kept row is [family, weight, style, file, range]. It is kept, and used, only when every part is plain.
+      // The page builds the font rule from the parts: kept text is never put into the page as it is.
+      var sound = function (r) {
+        return Array.isArray(r) && r.length === 5 && r.every(function (x) { return typeof x === 'string'; }) &&
+          /^[A-Za-z0-9 ]{1,40}$/.test(r[0]) && /^[0-9]{3}$/.test(r[1]) && (r[2] === 'normal' || r[2] === 'italic') &&
+          /^https:[/][/]fonts[.]gstatic[.]com[/][A-Za-z0-9_.~/-]{1,200}$/.test(r[3]) && /^[0-9A-Fa-f?U+, -]{1,1500}$/.test(r[4]);
+      };
+      // On a first visit the font files come over the network. They wait until the files the chapter cannot
+      // start without are in, so a slow connection gives those the whole line; on a fast one the fonts are
+      // still in for the first picture.
+      var due = false, filesIn = [];
+      var start = function () {
+        if (!due) return;
+        if (document.readyState !== 'complete') {
+          if (!document.querySelector('script[src^="js/app.js"]')) return;
+          var need = document.querySelectorAll('link[rel="preload"][as="script"], script[src*="js/chapters/"]');
+          for (var i = 0; i < need.length; i++) if (filesIn.indexOf(need[i]) < 0) return;
+        }
+        due = false; window.ankFonts.ask();
+      };
+      // A file that failed is not on its way any more either, and once the page has loaded nothing is.
+      var seen = function (e) {
+        var t = e.target; if (!t || !(t.tagName === 'SCRIPT' || (t.tagName === 'LINK' && t.rel === 'preload'))) return;
+        filesIn.push(t); start();
+      };
+      document.addEventListener('load', seen, true); document.addEventListener('error', seen, true);
+      addEventListener('load', start);
+      window.ankFonts = {
+        // Ask for the chapter's files now. A face whose list is not in yet is passed over by the browser.
+        ask: function () {
+          try {
+            // Offline, a file that cannot be fetched is no error: the text stays in the fallback letters.
+            faces().forEach(function (f) { document.fonts.load((f[2] === 'italic' ? 'italic ' : '') + f[1] + ' 1em "' + f[0] + '"', f[3]).catch(function () {}); });
+          } catch (e) {}
+        },
+        // Once the language is known: put the list kept from the last visit in place and ask for the files.
+        early: function () {
+          try {
+            var rows = [], css = '';
+            [0, 1].forEach(function (n) {
+              try { var v = JSON.parse(localStorage.getItem(kept(n)) || '[]'); if (Array.isArray(v)) rows = rows.concat(v); } catch (e) {}
+            });
+            if (!rows.length || rows.length > 40 || !rows.every(function (r) { return sound(r); })) return;
+            rows.forEach(function (r) {
+              css += '@font-face{font-family:"' + r[0] + '";font-style:' + r[2] + ';font-weight:' + r[1] + ';font-display:swap;src:url("' + r[3] + '");unicode-range:' + r[4] + '}';
+            });
+            var style = document.createElement('style'); style.id = 'fonts-early'; style.textContent = css;
+            document.head.appendChild(style); this.ask();
+          } catch (e) {}
+        },
+        // When a list from Google is in: ask for the files (at once when they are in the browser from an
+        // earlier visit). The page's own copy of the list cannot be read: it is fetched the plain way, on the
+        // connection the main page already has open. So once the page has loaded, the list is taken a second
+        // time, off the screen, and the part a chapter uses is kept for the next visit.
+        listed: function (link, n) {
+          if (document.getElementById('fonts-early')) this.ask(); else { due = true; start(); }
+          var href = link.href, key = kept(n), want = faces();
+          if (reading[key] === href) return; reading[key] = href;
+          var read = function () {
+            try {
+              var copy = document.createElement('link');
+              copy.rel = 'stylesheet'; copy.media = 'print'; copy.crossOrigin = 'anonymous';
+              var done = function () { clearTimeout(limit); copy.remove(); }, limit = setTimeout(done, 20000);
+              copy.onerror = done;
+              copy.onload = function () {
+                try {
+                  var keep = [], rules = copy.sheet.cssRules;
+                  for (var i = 0; i < rules.length; i++) {
+                    var d = rules[i].style; if (!d || rules[i].cssText.indexOf('@font-face') !== 0) continue;
+                    var family = d.getPropertyValue('font-family').split('"').join('').split("'").join('').trim();
+                    var weight = d.getPropertyValue('font-weight').trim(), slant = d.getPropertyValue('font-style').trim() || 'normal';
+                    var range = d.getPropertyValue('unicode-range') || 'U+0-10FFFF';
+                    var file = (d.getPropertyValue('src').split('url(')[1] || '').split(')')[0].split('"').join('').split("'").join('').trim();
+                    var row = [family, weight, slant, file, range.trim()];
+                    if (sound(row) && want.some(function (f) { return f[0] === family && f[1] === weight && f[2] === slant && covers(range, f[3]); })) keep.push(row);
+                  }
+                  if (keep.length) localStorage.setItem(key, JSON.stringify(keep)); else localStorage.removeItem(key);
+                } catch (e) {}
+                done();
+              };
+              copy.href = href; document.head.appendChild(copy);
+            } catch (e) {}
+          };
+          var later = function () { setTimeout(read, 300); };
+          if (document.readyState === 'complete') later(); else addEventListener('load', later, { once: true });
+        }
+      };
     })();
     // The main page and the guide are two documents. A language or theme chosen in one holds in the other
     // when the reader steps back with the browser.
@@ -78,13 +203,25 @@
 
   <link rel="preload" href="css/main.css?v=92" as="style" fetchpriority="high" />
   <link rel="preload" href="js/data.js?v=47" as="script" fetchpriority="high" />
-  <link rel="preload" href="js/app.js?v=92" as="script" fetchpriority="high" />
-  <!-- The page cannot start before these are in, so they are asked for now and not when the end of the page is reached -->
-  <link rel="preload" href="js/icons.js?v=1" as="script" />
+  <link rel="preload" href="js/app.js?v=93" as="script" fetchpriority="high" />
+  <!-- The page cannot start before these are in. A deferred script is fetched at low priority on its own, so
+       each is also named here and fetched with the first files. -->
+  <link rel="preload" href="js/icons.js?v=2" as="script" />
   <link rel="preload" href="js/data-chapters-meta.js?v=31" as="script" />
   <link rel="preload" href="js/bjorn.js?v=62" as="script" />
   <link rel="preload" href="js/calculators.js?v=41" as="script" />
   <link rel="preload" href="js/apis.js?v=37" as="script" />
+  <!-- The scripts are deferred: they run in this order once the page is read. They sit here, and not at the end
+       of the page, so the last one can hold the first picture until it has run (see the first script above).
+       Bump the query string with sw.js CACHE_NAME on every release. -->
+  <script defer src="js/icons.js?v=2"></script>
+  <script defer src="js/data.js?v=47" fetchpriority="high"></script>
+  <script defer src="js/data-chapters-meta.js?v=31"></script>
+  <script defer src="js/bjorn.js?v=62"></script>
+  <script defer src="js/calculators.js?v=41"></script>
+  <script defer src="js/apis.js?v=37"></script>
+  <script defer src="js/app.js?v=93" fetchpriority="high" blocking="render"></script>
+  <script>if (window.ankShow) window.ankShow();</script>
 
   <script>
     // Sky, top bar and the one hero entrance are decided before the first paint.
@@ -133,6 +270,7 @@
       if (!supportedLanguages.includes(language)) language = 'en';
       document.documentElement.lang = language;
       document.documentElement.dir = ['ar','ur','fa'].includes(language) ? 'rtl' : 'ltr';
+      if (window.ankFonts) window.ankFonts.early();
       // Labels are written in English in the page and swapped by the data file.
       // Until that runs, hold the labels back so nobody reads the wrong language.
       if (language !== 'en') {
@@ -143,7 +281,9 @@
       if (scriptFonts[language]) {
         var face = document.createElement('link');
         face.rel = 'stylesheet'; face.href = 'https://fonts.googleapis.com/css2?family=' + scriptFonts[language] + '&display=swap';
-        face.id = 'script-font'; document.head.appendChild(face);
+        face.id = 'script-font';
+        face.onload = function () { if (window.ankFonts) window.ankFonts.listed(face, 1); };
+        document.head.appendChild(face);
       }
     } catch (e) {}
   </script>
@@ -416,7 +556,7 @@
   }
   </script>
 
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@400;600;700&family=DM+Mono:wght@400&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@400;600;700&family=DM+Mono:wght@400&display=swap" rel="stylesheet" onload="if (window.ankFonts) window.ankFonts.listed(this, 0)" />
   <link rel="stylesheet" href="css/main.css?v=92" />
 </head>
 <body>
@@ -1461,23 +1601,7 @@
 </div>
 
 <!-- ═══════════════════════════════════ SCRIPTS ═══════════════════════════════════ -->
-<!-- All scripts use defer: parsed in parallel with HTML, executed in order -->
-<!-- after DOMContentLoaded. Eliminates parser-blocking and reduces TTI. -->
-<!-- v24: cache-busting query string forces a fresh fetch when we ship new JS,
-     since /js/* historically had a 1-year immutable cache header. Bump the
-     query string in lockstep with sw.js CACHE_NAME on every release. -->
-<script defer src="js/icons.js?v=1"></script>
-<script defer src="js/data.js?v=47"></script>
-<script defer src="js/data-chapters-meta.js?v=31"></script>
-<!-- Removed prefetch tag: js/data-chapters.js is dynamically injected on
-     first openChapter() call. The prefetch caused a duplicate fetch in
-     some browsers (Firefox especially) that didn't reliably coalesce the
-     prefetched response with the script-src request. -->
-
-<script defer src="js/bjorn.js?v=62"></script>
-<script defer src="js/calculators.js?v=41"></script>
-<script defer src="js/apis.js?v=37"></script>
-<script defer src="js/app.js?v=92"></script>
+<!-- The scripts are in the head of this page. -->
 <!-- Shared backdrop for mobile modals (lang dropdown, Bjørn panel) -->
 <div id="mobile-overlay" class="mobile-overlay" aria-hidden="true"></div>
 </body>
