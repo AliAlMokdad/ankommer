@@ -10,6 +10,13 @@
       // Nothing of this page shows until its chapter is in: the main page is another document.
       var d = document.documentElement; d.setAttribute('data-guide', 'boot');
       setTimeout(function () { d.removeAttribute('data-guide'); }, 6000);
+      // The chapter's own text is asked for now, ahead of everything else on the page.
+      try {
+        var n = +location.hash.slice(9), s = document.createElement('script');
+        s.src = 'js/chapters/' + n + '.js?v=36'; s.fetchPriority = 'high';
+        window.__chapterText = { index: n, ready: new Promise(function (done) { s.onload = function () { done(true); }; s.onerror = function () { done(false); }; }) };
+        document.head.appendChild(s);
+      } catch (e) {}
     })();
     // The main page and the guide are two documents. A language or theme chosen in one holds in the other
     // when the reader steps back with the browser.
@@ -36,6 +43,8 @@
   </script>
   <style>
     html[data-guide="boot"] body:not(.app-active) > * { visibility: hidden !important; }
+    /* The main page's own sections are never shown in the guide, so they stay out of layout from the first byte. */
+    html[data-guide="boot"] body:not(.app-active) :is(#hero > *, #timeline-section, #daily-section, #chapters-preview-section, #tools-section, #main-footer .footer-top) { display: none !important; }
     /* While the chapter loads: one line at the top, where the reading progress line then takes over.
        It waits a quarter of a second, so a fast load never shows it. */
     html[data-guide="boot"] body:not(.app-active)::after {
@@ -69,9 +78,13 @@
 
   <link rel="preload" href="css/main.css?v=92" as="style" fetchpriority="high" />
   <link rel="preload" href="js/data.js?v=47" as="script" fetchpriority="high" />
-  <link rel="preload" href="js/app.js?v=91" as="script" fetchpriority="high" />
-  <!-- The guide always opens on a chapter, so the chapter text starts loading now, behind the files above -->
-  <link rel="preload" href="js/data-chapters.js?v=36" as="script" fetchpriority="low" />
+  <link rel="preload" href="js/app.js?v=92" as="script" fetchpriority="high" />
+  <!-- The page cannot start before these are in, so they are asked for now and not when the end of the page is reached -->
+  <link rel="preload" href="js/icons.js?v=1" as="script" />
+  <link rel="preload" href="js/data-chapters-meta.js?v=31" as="script" />
+  <link rel="preload" href="js/bjorn.js?v=62" as="script" />
+  <link rel="preload" href="js/calculators.js?v=41" as="script" />
+  <link rel="preload" href="js/apis.js?v=37" as="script" />
 
   <script>
     // Sky, top bar and the one hero entrance are decided before the first paint.
@@ -1464,7 +1477,7 @@
 <script defer src="js/bjorn.js?v=62"></script>
 <script defer src="js/calculators.js?v=41"></script>
 <script defer src="js/apis.js?v=37"></script>
-<script defer src="js/app.js?v=91"></script>
+<script defer src="js/app.js?v=92"></script>
 <!-- Shared backdrop for mobile modals (lang dropdown, Bjørn panel) -->
 <div id="mobile-overlay" class="mobile-overlay" aria-hidden="true"></div>
 </body>

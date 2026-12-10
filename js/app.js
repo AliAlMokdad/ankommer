@@ -1903,6 +1903,8 @@ const renderChapter = (index) => {
     main.innerHTML = html;
     // A warning that brings its own sign does not get a second one.
     main.querySelectorAll('.callout-warning').forEach(c => { if (/^\s*\p{Extended_Pictographic}/u.test(c.textContent)) c.classList.add('callout-signed'); });
+    // The line icons go in now, so the page is measured once with them in place.
+    if (typeof Icons !== 'undefined') Icons.decorate(main);
     _openDefaultSections();
     placeChecklist();
     main.scrollTop = 0;
@@ -1920,8 +1922,9 @@ const renderChapter = (index) => {
   // Reading progress bar — tracks scroll within chapter
   ChapterProgress.init();
 
-  buildRailNav();
+  // The title is measured while the page is freshly laid out, before the chapter list is rebuilt.
   fitChapterTitle();
+  buildRailNav();
   watchChapterTables();
   if (!window.isDrawerRail()) {
     if (railHadFocus) document.querySelector('#rail-nav .rail-item.active')?.focus({ preventScroll: true });
@@ -1975,16 +1978,23 @@ const fitChapterTitle = () => {
 };
 window.fitChapterTitle = fitChapterTitle;
 // A table wider than its box scrolls sideways inside it; such a table takes keyboard focus so it can be scrolled.
-const _tableBoxes = typeof ResizeObserver === 'function' ? new ResizeObserver(entries => entries.forEach(({ target: t }) => {
+const _markTable = (t) => {
   if (t.scrollWidth > t.clientWidth + 1) t.setAttribute('tabindex', '0'); else t.removeAttribute('tabindex');
-})) : null;
+};
+const _tableBoxes = typeof ResizeObserver === 'function' ? new ResizeObserver(entries => entries.forEach(({ target }) => _markTable(target))) : null;
 const watchChapterTables = () => {
   if (!_tableBoxes) return;
   _tableBoxes.disconnect();
   document.querySelectorAll('#main-content .section-body table').forEach(t => _tableBoxes.observe(t));
 };
-document.fonts?.ready.then(fitChapterTitle);
-document.fonts?.addEventListener?.('loadingdone', fitChapterTitle);
+// A font that arrives late changes how wide a table's text runs without changing the table's own box,
+// so the tables are measured again when fonts land.
+const _fontsLanded = () => {
+  fitChapterTitle();
+  document.querySelectorAll('#main-content .section-body table').forEach(t => { if (t.offsetParent) _markTable(t); });
+};
+document.fonts?.ready.then(_fontsLanded);
+document.fonts?.addEventListener?.('loadingdone', _fontsLanded);
 {
   let fitFrame = 0;
   window.addEventListener('resize', () => {
@@ -2028,6 +2038,47 @@ const _loadFullChapters = () => {
   return _chaptersLoadPromise;
 };
 
+/* One chapter's text (js/chapters/<n>.js, built by tools/build-chapters-meta.js). The guide asks for the
+   chapter in its address from its first line (guide.html), so it is usually here before this file runs.
+   The whole guide's text above stays the fallback, and is what search and offline reading use. */
+const _adoptChapter = (index) => {
+  const full = window.CHAPTER_FULL?.[index];
+  if (!full || !window.CHAPTERS?.[index]) return false;
+  if (!window.CHAPTERS[index].sections?.[0]?.content) window.CHAPTERS[index] = full;
+  return true;
+};
+const _chapterLoads = {};
+const _loadChapter = (index) => {
+  if (_chaptersFullLoaded || _adoptChapter(index)) return Promise.resolve(true);
+  if (!_chapterLoads[index]) {
+    const early = window.__chapterText?.index === index ? window.__chapterText.ready : null;
+    const own = early || new Promise((resolve) => {
+      const s = document.createElement('script');
+      s.src = `js/chapters/${index}.js?v=36`;
+      s.onload = () => resolve(true);
+      s.onerror = () => resolve(false);
+      document.head.appendChild(s);
+    });
+    // A stalled connection fires neither event: after 6 s the whole-guide copy is tried instead.
+    const stalled = new Promise(resolve => setTimeout(() => resolve(false), 6000));
+    _chapterLoads[index] = Promise.race([own, stalled])
+      .then(ok => (ok && _adoptChapter(index)) || new Promise((resolve) => {
+        // Whichever arrives first opens the chapter: the whole-guide copy, or the chapter's own file landing late.
+        _loadFullChapters().then(() => resolve(_chaptersFullLoaded || _adoptChapter(index)));
+        own.then(arrived => { if (arrived && _adoptChapter(index)) resolve(true); });
+      }))
+      .then(ok => {
+        if (!ok) {
+          // so a retry asks again instead of reusing the failed attempt
+          delete _chapterLoads[index];
+          if (window.__chapterText?.index === index) window.__chapterText = null;
+        }
+        return ok;
+      });
+  }
+  return _chapterLoads[index];
+};
+
 const _finishOpenChapter = (index) => {
   document.documentElement.classList.remove('will-enter', 'is-entering');
   Layer.reset();
@@ -2062,8 +2113,8 @@ window.openChapter = (index) => {
   const navigation = ++_chapterNavigation;
   window.__chapterOpening = navigation;
   const ch = (window.CHAPTERS || [])[index];
-  // If sections have no content yet (meta-only), lazy-load the full file first
-  const needsLoad = ch && ch.sections && ch.sections.length > 0 && !ch.sections[0].content;
+  // If sections have no content yet (meta-only), bring in this chapter's text first
+  const needsLoad = ch && ch.sections && ch.sections.length > 0 && !ch.sections[0].content && !_adoptChapter(index);
   if (needsLoad) {
     // Show app layout immediately so the UI isn't frozen
     showAppLayout();
@@ -2073,14 +2124,14 @@ window.openChapter = (index) => {
       const loadingMsg = {en:'Loading chapter…',fr:'Chargement du chapitre…',ar:'جارٍ تحميل الفصل…',es:'Cargando capítulo…',da:'Indlæser kapitel…',de:'Kapitel wird geladen…',uk:'Завантаження розділу…',pl:'Wczytywanie rozdziału…',ur:'باب لوڈ ہو رہا ہے…',fa:'در حال بارگذاری فصل…'}[lang] || 'Loading chapter…';
       main.innerHTML = `<div style="padding:3rem;text-align:center;opacity:.6">${loadingMsg}</div>`;
     }
-    return _loadFullChapters().then(() => {
+    return _loadChapter(index).then((loaded) => {
       if (navigation !== _chapterNavigation) return false;
       // _loadFullChapters resolves on both success and network failure to
       // keep the SPA from hanging — but on failure CHAPTERS is still empty
       // and renderChapter would show "Full content coming soon" for a
       // chapter that does have content. Check the load flag and show an
       // actionable retry instead.
-      if (_chaptersFullLoaded) {
+      if (loaded) {
         _finishOpenChapter(index);
         return true;
       } else if (main) {
@@ -4134,13 +4185,16 @@ document.addEventListener('DOMContentLoaded', () => {
   _try('initProgressReset', () => initProgressReset());
 
   // Content
-  _try('updateDailyFeed',       () => updateDailyFeed());
+  // The day's card and the tall hero belong to the main page: the guide (guide.html) never shows them.
+  if (!window.ANK_HOME) _try('updateDailyFeed', () => updateDailyFeed());
   _try('placeToday', () => {
     placeToday();
     window.matchMedia('(min-width: 1024px)').addEventListener?.('change', placeToday);
   });
-  _try('heroPin', initHeroPin);
-  window.addEventListener('langChange', updateDailyFeed);
+  if (!window.ANK_HOME) {
+    _try('heroPin', initHeroPin);
+    window.addEventListener('langChange', updateDailyFeed);
+  }
   _try('buildRailNav',          () => buildRailNav());
   _try('XPSystem',              () => XPSystem.updateUI());
   _homeAfterPaint('ChaptersPreview', () => renderChaptersPreview());
