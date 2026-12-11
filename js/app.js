@@ -8,6 +8,12 @@ const MQ_SHELL = 'not all and (min-width: 1024px)';
 const MQ_DRAWER = 'not all and (min-width: 1024px)';
 window.isSheetLayout = () => window.matchMedia(MQ_SHELL).matches;
 window.isDrawerRail = () => window.matchMedia(MQ_DRAWER).matches;
+// The hint under a tool's name in the tools list: the first clause of its description.
+const firstClause = text => {
+  const end = /\s[\u2014\u2013-]\s|[.\u06D4](?=\s|$)|[?!\u061F](?=\s|$)/.exec(text);
+  if (!end) return text;
+  return text.slice(0, /[?!\u061F]/.test(end[0]) ? end.index + 1 : end.index);
+};
 
 // Auto-detect from browser locale on first visit; fall back to English.
 // localStorage is wrapped in try/catch — Safari private mode and some
@@ -781,6 +787,10 @@ const i18n = {
       const key = el.dataset.i18n;
       const val = i18n.t(key);
       if (val) el.textContent = val;
+    });
+    document.querySelectorAll('[data-i18n-clause]').forEach(el => {
+      const val = i18n.t(el.dataset.i18nClause);
+      if (val) el.textContent = firstClause(val);
     });
     document.querySelectorAll('[data-i18n-placeholder]').forEach(el => {
       const key = el.dataset.i18nPlaceholder;
@@ -1718,9 +1728,11 @@ const _renderChapterEndNav = (index, lang) => {
       <b>${titleOf(prev)}</b>
     </button>` : `<span class="ch-end-spacer" aria-hidden="true"></span>`;
   const nextBtn = next ? `
-    <button class="ch-end-btn ch-end-next" onclick="openChapter(${index + 1})" aria-label="${L('next')}: ${titleOf(next)}">
+    <button class="ch-end-btn ch-end-next${Math.max(...titleOf(next).split(/\s+/).map(word => word.length)) > 12 ? ' is-long' : ''}" onclick="openChapter(${index + 1})" aria-label="${L('next')}: ${titleOf(next)}">
+      <span class="ch-end-num" aria-hidden="true">${String(index + 2).padStart(2, '0')}</span>
       <small>${L('next')}<span class="ch-end-arrow" aria-hidden="true">→</span></small>
-      <b>${titleOf(next)}</b>
+      <b>${titleOf(next).replace(/[^ ]+-[^ ]+/g, word => `<span class="ch-end-nowrap">${word}</span>`)}</b>
+      <span class="ch-end-go" aria-hidden="true"><svg class="icon flip" aria-hidden="true" focusable="false"><use href="#i-arrow"></use></svg></span>
     </button>` : `<span class="ch-end-spacer" aria-hidden="true"></span>`;
 
   return `
@@ -2790,6 +2802,8 @@ const initVisualViewport = () => {
     const keyboard = Math.max(0, window.innerHeight - viewport.height - viewport.offsetTop);
     document.documentElement.style.setProperty('--visual-viewport-height', `${height}px`);
     document.documentElement.style.setProperty('--keyboard-inset', `${keyboard}px`);
+    // Bjørn's starter questions wrap into rows only when the visible screen is tall enough for them and the typing box.
+    document.documentElement.classList.toggle('vv-short', height < 640);
   };
   sync();
   viewport.addEventListener('resize', sync);
@@ -3413,7 +3427,7 @@ const Search = (() => {
     el.innerHTML = `<ul class="search-result-list" role="listbox" id="search-listbox">
       ${results.map((r, i) => `
         <li class="search-result-item" role="option" id="search-opt-${i}" aria-selected="false" data-idx="${i}" data-chapter="${r.chapterId}" data-section="${r.sectionIdx ?? ''}" data-task="${/^[\w-]+$/.test(r.taskId || '') ? r.taskId : ''}">
-          <div class="sri-icon" style="background:${r.color}20;color:${r.color}">${r.icon}</div>
+          <div class="sri-icon">${r.icon}</div>
           <div class="sri-body">
             <div class="sri-title">${highlight(r.title, q)}</div>
             <div class="sri-sub">${highlight(r.sub, q)} <span class="sri-type">${typeLabel[r.type]}</span></div>

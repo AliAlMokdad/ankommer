@@ -205,9 +205,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 
-  <link rel="preload" href="css/main.css?v=94" as="style" fetchpriority="high" />
+  <link rel="preload" href="css/main.css?v=95" as="style" fetchpriority="high" />
   <link rel="preload" href="js/data.js?v=49" as="script" fetchpriority="high" />
-  <link rel="preload" href="js/app.js?v=96" as="script" fetchpriority="high" />
+  <link rel="preload" href="js/app.js?v=97" as="script" fetchpriority="high" />
   <!-- The page cannot start before these are in. A deferred script is fetched at low priority on its own, so
        each is also named here and fetched with the first files. -->
   <link rel="preload" href="js/icons.js?v=3" as="script" />
@@ -224,7 +224,7 @@
   <script defer src="js/bjorn.js?v=63"></script>
   <script defer src="js/calculators.js?v=43"></script>
   <script defer src="js/apis.js?v=38"></script>
-  <script defer src="js/app.js?v=96" fetchpriority="high" blocking="render"></script>
+  <script defer src="js/app.js?v=97" fetchpriority="high" blocking="render"></script>
   <script>if (window.ankShow) window.ankShow();</script>
 
   <script>
@@ -561,7 +561,7 @@
   </script>
 
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@400;600;700&family=DM+Mono:wght@400&display=swap" rel="stylesheet" onload="if (window.ankFonts) window.ankFonts.listed(this, 0)" />
-  <link rel="stylesheet" href="css/main.css?v=94" />
+  <link rel="stylesheet" href="css/main.css?v=95" />
 </head>
 <body>
 <svg xmlns="http://www.w3.org/2000/svg" class="icon-sprite" aria-hidden="true" focusable="false" style="display:none">
@@ -1008,15 +1008,15 @@
     <p class="section-explainer" data-i18n="tools_explainer">Live data from Danish government sources (Statistics Denmark, DMI, Open-Meteo, Adressevælgeren). Treat results as guidance, not certified advice — verify exact numbers at borger.dk and skat.dk before acting.</p>
   </div>
   <nav class="dock-list" id="dock-list" aria-label="Tools" data-i18n-aria="footer_tools">
-    <button type="button" class="dock-tab" data-tool="salary-tool" data-i18n="tool_salary_title">Salary Calculator</button>
-    <button type="button" class="dock-tab" data-tool="col-tool" data-i18n="tool_budget_title">Monthly Budget Estimator</button>
-    <button type="button" class="dock-tab" data-tool="weather-tool" data-i18n="tool_weather_title">Denmark Weather Planner</button>
-    <button type="button" class="dock-tab" data-tool="dawa-tool" data-i18n="tool_kommune_title">Find Your Kommune</button>
-    <button type="button" class="dock-tab" data-tool="journey-tool" data-i18n="tool_journey_title">Plan Your Journey</button>
-    <button type="button" class="dock-tab" data-tool="jobs-tool" data-i18n="tool_jobs_title">Find Work in Denmark</button>
-    <button type="button" class="dock-tab" data-tool="visa-tool" data-i18n="tool_visa_title">Visa Decision Tree</button>
-    <button type="button" class="dock-tab" data-tool="residency-tool" data-i18n="tool_res_title">Residency Timeline</button>
-    <button type="button" class="dock-tab" data-tool="cal-tool" data-i18n="tool_cal_title">Denmark Deadline Calendar</button>
+    <button type="button" class="dock-tab" data-tool="salary-tool" aria-labelledby="dt-name-salary-tool" aria-describedby="dt-sub-salary-tool"><span class="dt-icon" aria-hidden="true"><svg class="icon" aria-hidden="true" focusable="false"><use href="#t-salary"></use></svg></span><span class="dt-text"><span class="dt-name" id="dt-name-salary-tool" data-i18n="tool_salary_title">Salary Calculator</span><span class="dt-sub" id="dt-sub-salary-tool" data-i18n-clause="tool_salary_sub">Real Danish tax math</span></span><svg class="icon flip dt-go" aria-hidden="true" focusable="false"><use href="#i-arrow"></use></svg></button>
+    <button type="button" class="dock-tab" data-tool="col-tool" aria-labelledby="dt-name-col-tool" aria-describedby="dt-sub-col-tool"><span class="dt-icon" aria-hidden="true"><svg class="icon" aria-hidden="true" focusable="false"><use href="#t-budget"></use></svg></span><span class="dt-text"><span class="dt-name" id="dt-name-col-tool" data-i18n="tool_budget_title">Monthly Budget Estimator</span><span class="dt-sub" id="dt-sub-col-tool" data-i18n-clause="tool_budget_sub">Tell us your lifestyle</span></span><svg class="icon flip dt-go" aria-hidden="true" focusable="false"><use href="#i-arrow"></use></svg></button>
+    <button type="button" class="dock-tab" data-tool="weather-tool" aria-labelledby="dt-name-weather-tool" aria-describedby="dt-sub-weather-tool"><span class="dt-icon" aria-hidden="true"><svg class="icon" aria-hidden="true" focusable="false"><use href="#t-weather"></use></svg></span><span class="dt-text"><span class="dt-name" id="dt-name-weather-tool" data-i18n="tool_weather_title">Denmark Weather Planner</span><span class="dt-sub" id="dt-sub-weather-tool" data-i18n-clause="tool_weather_sub">Pick any date</span></span><svg class="icon flip dt-go" aria-hidden="true" focusable="false"><use href="#i-arrow"></use></svg></button>
+    <button type="button" class="dock-tab" data-tool="dawa-tool" aria-labelledby="dt-name-dawa-tool" aria-describedby="dt-sub-dawa-tool"><span class="dt-icon" aria-hidden="true"><svg class="icon" aria-hidden="true" focusable="false"><use href="#t-kommune"></use></svg></span><span class="dt-text"><span class="dt-name" id="dt-name-dawa-tool" data-i18n="tool_kommune_title">Find Your Kommune</span><span class="dt-sub" id="dt-sub-dawa-tool" data-i18n-clause="tool_kommune_sub">Type any Danish address</span></span><svg class="icon flip dt-go" aria-hidden="true" focusable="false"><use href="#i-arrow"></use></svg></button>
+    <button type="button" class="dock-tab" data-tool="journey-tool" aria-labelledby="dt-name-journey-tool" aria-describedby="dt-sub-journey-tool"><span class="dt-icon" aria-hidden="true"><svg class="icon" aria-hidden="true" focusable="false"><use href="#t-journey"></use></svg></span><span class="dt-text"><span class="dt-name" id="dt-name-journey-tool" data-i18n="tool_journey_title">Plan Your Journey</span><span class="dt-sub" id="dt-sub-journey-tool" data-i18n-clause="tool_journey_sub">Denmark's official public transport</span></span><svg class="icon flip dt-go" aria-hidden="true" focusable="false"><use href="#i-arrow"></use></svg></button>
+    <button type="button" class="dock-tab" data-tool="jobs-tool" aria-labelledby="dt-name-jobs-tool" aria-describedby="dt-sub-jobs-tool"><span class="dt-icon" aria-hidden="true"><svg class="icon" aria-hidden="true" focusable="false"><use href="#t-jobs"></use></svg></span><span class="dt-text"><span class="dt-name" id="dt-name-jobs-tool" data-i18n="tool_jobs_title">Find Work in Denmark</span><span class="dt-sub" id="dt-sub-jobs-tool" data-i18n-clause="tool_jobs_sub">Search all major Danish job boards at once</span></span><svg class="icon flip dt-go" aria-hidden="true" focusable="false"><use href="#i-arrow"></use></svg></button>
+    <button type="button" class="dock-tab" data-tool="visa-tool" aria-labelledby="dt-name-visa-tool" aria-describedby="dt-sub-visa-tool"><span class="dt-icon" aria-hidden="true"><svg class="icon" aria-hidden="true" focusable="false"><use href="#t-visa"></use></svg></span><span class="dt-text"><span class="dt-name" id="dt-name-visa-tool" data-i18n="tool_visa_title">Visa Decision Tree</span><span class="dt-sub" id="dt-sub-visa-tool" data-i18n-clause="tool_visa_sub">Answer 3 questions</span></span><svg class="icon flip dt-go" aria-hidden="true" focusable="false"><use href="#i-arrow"></use></svg></button>
+    <button type="button" class="dock-tab" data-tool="residency-tool" aria-labelledby="dt-name-residency-tool" aria-describedby="dt-sub-residency-tool"><span class="dt-icon" aria-hidden="true"><svg class="icon" aria-hidden="true" focusable="false"><use href="#t-residency"></use></svg></span><span class="dt-text"><span class="dt-name" id="dt-name-residency-tool" data-i18n="tool_res_title">Residency Timeline</span><span class="dt-sub" id="dt-sub-residency-tool" data-i18n-clause="tool_res_sub">When can you apply for permanent residency?</span></span><svg class="icon flip dt-go" aria-hidden="true" focusable="false"><use href="#i-arrow"></use></svg></button>
+    <button type="button" class="dock-tab" data-tool="cal-tool" aria-labelledby="dt-name-cal-tool" aria-describedby="dt-sub-cal-tool"><span class="dt-icon" aria-hidden="true"><svg class="icon" aria-hidden="true" focusable="false"><use href="#t-calendar"></use></svg></span><span class="dt-text"><span class="dt-name" id="dt-name-cal-tool" data-i18n="tool_cal_title">Denmark Deadline Calendar</span><span class="dt-sub" id="dt-sub-cal-tool" data-i18n-clause="tool_cal_sub">Get every Danish deadline as a calendar file</span></span><svg class="icon flip dt-go" aria-hidden="true" focusable="false"><use href="#i-arrow"></use></svg></button>
   </nav>
   <div class="tools-grid">
 
