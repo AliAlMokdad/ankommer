@@ -324,12 +324,27 @@ const Calculators = (() => {
        (bundskat + kommuneskat), NOT as a base deduction
      - Skatteloft (combined cap, excl AM/church): 52.07%
   ══════════════════════════════════════════════════════ */
+  // An amount as people write it: 45000, 45.000, 45,000, 45 000, 45.000,50, 45,000.50, 45.000,-,
+  // 1,25,000, 45000 kr, and in Arabic-Indic or Persian digits. Anything else is refused, never guessed.
   const parseMoney = (amount) => {
     if (typeof amount === 'number') return amount;
-    const value = String(amount).trim()
-      .replace(/[.,](?=\d{3}(?:[.,]|$))/g, '')
-      .replace(',', '.');
-    return /^[+-]?(?:\d+(?:\.\d*)?|\.\d+)$/.test(value) ? Number(value) : NaN;
+    let v = String(amount).trim()
+      .replace(/[٠-٩]/g, d => String(d.charCodeAt(0) - 0x0660))
+      .replace(/[۰-۹]/g, d => String(d.charCodeAt(0) - 0x06F0))
+      .replace(/[٬،]/g, ',')
+      .replace(/٫/g, '.')
+      .replace(/^(?:kr\.?|dkk)\s*/i, '')
+      .replace(/\s*(?:kr\.?|dkk)$/i, '')
+      .replace(/,-$/, '')
+      .replace(/(\d)[    ]+(?=\d{3}(?:\D|$))/g, '$1');
+    const sign = /^[+-]/.test(v) ? v[0] : '';
+    if (sign) v = v.slice(1);
+    let m = /^(\d+)(?:[.,](\d{1,2}))?$/.exec(v);
+    if (!m) m = /^(\d{1,3}(?:\.\d{3})+)(?:,(\d{1,2}))?$/.exec(v);
+    if (!m) m = /^(\d{1,3}(?:,\d{3})+)(?:\.(\d{1,2}))?$/.exec(v);
+    if (!m) m = /^(\d{1,2}(?:,\d{2})*,\d{3})(?:\.(\d{1,2}))?$/.exec(v);
+    if (!m) return NaN;
+    return Number(sign + m[1].replace(/[.,]/g, '') + (m[2] ? '.' + m[2] : ''));
   };
 
   const calcSalary = (gross, kommuneSkatPct) => {
@@ -529,7 +544,7 @@ const Calculators = (() => {
 
     btn.addEventListener('click', () => {
       const gross = parseMoney(grossInput?.value || '');
-      const max = parseMoney(grossInput?.max || '');
+      const max = parseMoney(grossInput?.dataset.max || grossInput?.max || '');
       if (!Number.isFinite(gross) || gross <= 0 || (Number.isFinite(max) && gross > max)) {
         lastInputs = null;
         lastDonut = null;
@@ -544,6 +559,21 @@ const Calculators = (() => {
     window.addEventListener('langChange', () => {
       const resultDiv = document.getElementById('salary-result');
       if (lastInputs && resultDiv && !resultDiv.classList.contains('hidden')) renderResult(lastInputs, false);
+    });
+
+    // Up and down arrows still step the amount by 500, as they did in the old number box; Enter calculates.
+    // Keys pressed while a word is being composed, or with a modifier, are left to the browser.
+    grossInput?.addEventListener('keydown', (e) => {
+      if (e.isComposing || e.keyCode === 229 || e.altKey || e.ctrlKey || e.metaKey || e.shiftKey) return;
+      if (e.key === 'Enter') { e.preventDefault(); btn.click(); return; }
+      if (e.key !== 'ArrowUp' && e.key !== 'ArrowDown') return;
+      const step = parseMoney(grossInput.dataset.step || '') || 500;
+      const top = parseMoney(grossInput.dataset.max || '') || Infinity;
+      const now = parseMoney(grossInput.value);
+      const base = Number.isFinite(now) ? now : 0;
+      const next = e.key === 'ArrowUp' ? Math.floor(base / step) * step + step : Math.ceil(base / step) * step - step;
+      grossInput.value = String(Math.min(top, Math.max(0, next)));
+      e.preventDefault();
     });
   };
 

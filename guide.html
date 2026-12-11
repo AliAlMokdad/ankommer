@@ -213,7 +213,7 @@
   <link rel="preload" href="js/icons.js?v=3" as="script" />
   <link rel="preload" href="js/data-chapters-meta.js?v=31" as="script" />
   <link rel="preload" href="js/bjorn.js?v=63" as="script" />
-  <link rel="preload" href="js/calculators.js?v=43" as="script" />
+  <link rel="preload" href="js/calculators.js?v=44" as="script" />
   <link rel="preload" href="js/apis.js?v=38" as="script" />
   <!-- The scripts are deferred: they run in this order once the page is read. They sit here, and not at the end
        of the page, so the last one can hold the first picture until it has run (see the first script above).
@@ -222,7 +222,7 @@
   <script defer src="js/data.js?v=49" fetchpriority="high"></script>
   <script defer src="js/data-chapters-meta.js?v=31"></script>
   <script defer src="js/bjorn.js?v=63"></script>
-  <script defer src="js/calculators.js?v=43"></script>
+  <script defer src="js/calculators.js?v=44"></script>
   <script defer src="js/apis.js?v=38"></script>
   <script defer src="js/app.js?v=97" fetchpriority="high" blocking="render"></script>
   <script>if (window.ankShow) window.ankShow();</script>
@@ -1028,7 +1028,7 @@
       <div class="tool-body">
         <div class="tool-field">
           <label for="salary-input" data-i18n="tool_salary_gross">Gross monthly salary (DKK)</label>
-          <input type="number" id="salary-input" value="45000" placeholder="45000" min="0" max="999999" step="500" inputmode="numeric" />
+          <input type="text" id="salary-input" value="45000" placeholder="45000" data-max="999999" data-step="500" inputmode="decimal" autocomplete="off" spellcheck="false" />
         </div>
         <div class="tool-field">
           <label for="salary-municipality" data-i18n="tool_salary_city">Municipality</label>
