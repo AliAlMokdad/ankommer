@@ -206,7 +206,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 
   <link rel="preload" href="css/main.css?v=94" as="style" fetchpriority="high" />
-  <link rel="preload" href="js/data.js?v=48" as="script" fetchpriority="high" />
+  <link rel="preload" href="js/data.js?v=49" as="script" fetchpriority="high" />
   <link rel="preload" href="js/app.js?v=95" as="script" fetchpriority="high" />
   <!-- The page cannot start before these are in. A deferred script is fetched at low priority on its own, so
        each is also named here and fetched with the first files. -->
@@ -219,7 +219,7 @@
        of the page, so the last one can hold the first picture until it has run (see the first script above).
        Bump the query string with sw.js CACHE_NAME on every release. -->
   <script defer src="js/icons.js?v=2"></script>
-  <script defer src="js/data.js?v=48" fetchpriority="high"></script>
+  <script defer src="js/data.js?v=49" fetchpriority="high"></script>
   <script defer src="js/data-chapters-meta.js?v=31"></script>
   <script defer src="js/bjorn.js?v=63"></script>
   <script defer src="js/calculators.js?v=42"></script>
@@ -1433,7 +1433,7 @@
              whenever a site keeps any user state in localStorage. -->
         <details class="footer-privacy">
           <summary data-i18n="footer_privacy_title">Privacy &amp; your data</summary>
-          <p data-i18n="footer_privacy_body">ANKOMMER stores your language, theme, completed tasks, Viking Points, and (optional) wizard answers locally in your browser — never sent to a server. We use no advertising cookies and no third-party tracking. The AI agents on this site only gather and organize public data. They never collect, store, or share your personal data with anyone. Calculator, weather, and exchange-rate lookups call public APIs (Open-Meteo, exchange-rate API, Rejseplanen, Adressevælgeren, nyidanmark.dk links) which receive only the request data needed to answer. To reset your progress, use the "Start over" button above. To erase everything stored, use your browser's clear-site-data tool.</p>
+          <p data-i18n="footer_privacy_body">ANKOMMER stores your language, theme, completed tasks, Viking Points, and (optional) wizard answers locally in your browser. We use no advertising cookies and no third-party tracking. Questions to Bjørn, and any wizard answers, are sent to an AI service that writes the reply. Calculator, weather, and exchange-rate lookups call public APIs (Open-Meteo, exchange-rate API, Rejseplanen, Adressevælgeren, nyidanmark.dk links) which receive only the request data needed to answer. To reset your progress, use the "Start over" button above. To erase everything stored, use your browser's clear-site-data tool.</p>
         </details>
       </div>
       <div class="footer-bottom-right">

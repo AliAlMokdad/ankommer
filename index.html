@@ -1067,7 +1067,7 @@
              whenever a site keeps any user state in localStorage. -->
         <details class="footer-privacy">
           <summary data-i18n="footer_privacy_title">Privacy &amp; your data</summary>
-          <p data-i18n="footer_privacy_body">ANKOMMER stores your language, theme, completed tasks, Viking Points, and (optional) wizard answers locally in your browser — never sent to a server. We use no advertising cookies and no third-party tracking. The AI agents on this site only gather and organize public data. They never collect, store, or share your personal data with anyone. Calculator, weather, and exchange-rate lookups call public APIs (Open-Meteo, exchange-rate API, Rejseplanen, Adressevælgeren, nyidanmark.dk links) which receive only the request data needed to answer. To reset your progress, use the "Start over" button above. To erase everything stored, use your browser's clear-site-data tool.</p>
+          <p data-i18n="footer_privacy_body">ANKOMMER stores your language, theme, completed tasks, Viking Points, and (optional) wizard answers locally in your browser. We use no advertising cookies and no third-party tracking. Questions to Bjørn, and any wizard answers, are sent to an AI service that writes the reply. Calculator, weather, and exchange-rate lookups call public APIs (Open-Meteo, exchange-rate API, Rejseplanen, Adressevælgeren, nyidanmark.dk links) which receive only the request data needed to answer. To reset your progress, use the "Start over" button above. To erase everything stored, use your browser's clear-site-data tool.</p>
         </details>
       </div>
       <div class="footer-bottom-right">
@@ -1220,7 +1220,7 @@
 <!-- v24: cache-busting query string forces a fresh fetch when we ship new JS,
      since /js/* historically had a 1-year immutable cache header. Bump the
      query string in lockstep with sw.js CACHE_NAME on every release. -->
-<script defer src="js/home-data.js?v=2"></script>
+<script defer src="js/home-data.js?v=3"></script>
 <script defer src="js/data-chapters-meta.js?v=31"></script>
 <!-- Removed prefetch tag: js/data-chapters.js is dynamically injected on
      first openChapter() call. The prefetch caused a duplicate fetch in
