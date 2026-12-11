@@ -1185,9 +1185,9 @@ const Calculators = (() => {
         return;
       }
       // Visible confirmation
-      const orig = btn.textContent;
+      const orig = [...btn.childNodes];
       btn.textContent = '✓ ' + t('calDone');
-      setTimeout(() => { btn.textContent = orig; }, 2500);
+      setTimeout(() => { btn.replaceChildren(...orig); }, 2500);
       } catch (err) {
         console.warn('Calendar download failed:', err);
         showCalMsg(t('calDownloadGuide'), 'info');

@@ -1398,7 +1398,6 @@ body.app-active .footer-top {
   padding: 16px 20px; margin: 20px 0;
   font-size: 0.9rem;
 }
-.callout-warning::before { content: '⚠️ '; }
 
 /* Success callout */
 .callout-success {
@@ -1877,7 +1876,6 @@ body.app-active .footer-top {
   padding-top: 10px;
   border-top: 1px solid var(--border);
 }
-.ch-preview-time::before { content: "📖 "; }
 
 /* Bjørn on Telegram QR tile (sits in the chapters grid, matches the card look) */
 .ch-qr-card {
@@ -5328,3 +5326,26 @@ h3 { letter-spacing: -0.012em; }
 .tool-card:has(.dawa-suggestions:not(.hidden)) { overflow: visible; z-index: 5; }
 /* The card's coloured top line keeps to the rounded corners while the card is not clipping. */
 .tool-card:has(.dawa-suggestions:not(.hidden))::before { height: 22px; border-radius: 21px 21px 0 0; background-size: 100% 3px; background-repeat: no-repeat; }
+
+/* Line icons, the same set as the guide. Each icon takes the size and colour of the text around it. */
+svg.icon {
+  display: inline-block;
+  inline-size: 1.18em;
+  block-size: 1.18em;
+  max-width: none;
+  flex: none;
+  vertical-align: -0.2em;
+  overflow: visible;
+}
+svg.icon.icon-gap,
+.icon-leading { margin-inline-end: 0.42em; }
+[dir="rtl"] svg.icon.flip { transform: scaleX(-1); }
+.callout-warning.callout-signed > .icon-leading { display: none; }
+/* Boxes that held a single emoji keep the icon centred in the same place. */
+.tool-icon > svg.icon,
+.daily-icon > svg.icon,
+.ch-preview-icon > svg.icon,
+.bjorn-nav-face > svg.icon,
+.roadmap-strip-avatar > svg.icon,
+.pwa-banner-icon > svg.icon,
+.footer-progress-icon > svg.icon { vertical-align: middle; }

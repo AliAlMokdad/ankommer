@@ -2276,14 +2276,15 @@ window.printChecklist = () => {
     .meta{font-size:0.8rem;color:#888;margin-top:40px;border-top:1px solid #eee;padding-top:12px}
     @media print{body{margin:20px}}
   </style></head><body>`);
-  lines.push(`<h1>🇩🇰 ${_pt('title')}</h1>`);
+  const icon = (value, size) => (typeof Icons !== 'undefined' && Icons.markup) ? Icons.markup(value, size) : value;
+  lines.push(`<h1>${icon('i-flag', 26)} ${_pt('title')}</h1>`);
   lines.push(`<p style="color:#888;font-size:0.85rem">${_pt('printed')} · ankommer.org · ${new Date().toLocaleDateString()}</p>`);
 
   CHAPTERS.forEach(ch => {
     const tasks = ch.checklist || [];
     if (!tasks.length) return;
     const done = tasks.filter(t => AppState.completedTasks[t.id]).length;
-    lines.push(`<h2>${ch.icon} ${ch.title[lang] || ch.title.en} <span style="font-size:0.75rem;font-weight:400;color:#888">(${done}/${tasks.length} ${_pt('done')})</span></h2>`);
+    lines.push(`<h2>${icon(ch.icon)} ${ch.title[lang] || ch.title.en} <span style="font-size:0.75rem;font-weight:400;color:#888">(${done}/${tasks.length} ${_pt('done')})</span></h2>`);
     tasks.forEach(t => {
       const isDone = !!AppState.completedTasks[t.id];
       const label = t.text[lang] || t.text.en || t.text;
