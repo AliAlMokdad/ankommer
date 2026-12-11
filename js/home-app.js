@@ -667,6 +667,7 @@ const i18n = {
       Wizard.renderStep(wizardState?.step ?? 0);
     }
     renderChaptersPreview();
+    buildRailNav();
     RoadmapStrip.refresh();
     updateDailyFeed();
     // Refresh the XP rank label — it's per-language now
@@ -1343,7 +1344,7 @@ const Wizard = {
       <div class="result-priorities-wrap">
         <div class="result-priorities-heading">${t_('actionPlanHeading', lang)}</div>
         ${priorities.map((p, i) => `
-          <div class="result-priority-item${p.chapterIndex !== undefined ? ' clickable' : ''}" ${p.chapterIndex !== undefined ? `onclick="openChapter(${p.chapterIndex}); Wizard.close();" title="${p.chapter}"` : ''}>
+          <div class="result-priority-item${p.chapterIndex !== undefined ? ' clickable' : ''}" ${p.chapterIndex !== undefined ? `role="link" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();this.click();}" onclick="openChapter(${p.chapterIndex}); Wizard.close();" title="${p.chapter}"` : ''}>
             <div class="priority-badge p${i + 1}">${i + 1}</div>
             <div class="result-priority-body">
               <div class="result-priority-name">${p.title}</div>
@@ -2531,7 +2532,8 @@ const StatsTracker = (() => {
     const el = document.getElementById(elId);
     snapshot[key] = parseInt((el?.textContent || '').replace(/[^0-9]/g, '')) || 0;
   };
-  const bestKnown = (key) => Math.max(localGet(key), snapshot[key] || 0);
+  const seenNow = {};
+  const bestKnown = (key) => Math.max(localGet(key), snapshot[key] || 0, seenNow[key] || 0);
 
   /* Add one to a counter and return its live total (or the cached value
      if that is higher). Caches every total the answer carries. */
@@ -2543,9 +2545,11 @@ const StatsTracker = (() => {
     const counts = d.counts || { [key]: d.count };
     for (const k of KEYS) {
       const n = parseInt(counts[k]) || 0;
+      if (n > (seenNow[k] || 0)) seenNow[k] = n;
       if (n > localGet(k)) safeSetItem(`ankommer_cnt_${k}`, n);
     }
-    return bestKnown(key);
+    // The answer counts even when this browser cannot store it.
+    return Math.max(bestKnown(key), parseInt(counts[key]) || 0);
   };
 
   /* Show a cached count instantly if we have one, then the live API call
@@ -2605,32 +2609,26 @@ window.StatsTracker = StatsTracker;
 
 const animateHeroStats = () => StatsTracker.init();
 
-// Keep the original hero wherever it fits. Measure the main skyline spire,
-// excluding the SVG's empty sky and thin decorative antenna above the roofs.
+// The hero keeps its own layout at every size. Only where its first lines would sit under the top bar,
+// or its last row below the hero's edge (a short window, a long language), does it grow to hold them.
 const initHeroFit = () => {
   const hero = document.getElementById('hero');
   const content = hero?.querySelector('.hero-content');
-  const stats = hero?.querySelector('.hero-stats');
-  const spire = hero?.querySelector('.sky-spire');
-  if (!content || !stats || !spire) return;
+  const first = content?.firstElementChild;
+  const nav = document.getElementById('main-nav');
+  if (!content || !first) return;
   const fit = () => {
     if (document.body.classList.contains('app-active')) return;
     hero.classList.remove('hero-crowded');
-    hero.style.removeProperty('--hero-skyline-height');
-    if (window.matchMedia('(min-width: 601px)').matches) {
-      const bounds = hero.getBoundingClientRect();
-      const skylineTop = spire.getBoundingClientRect().top - bounds.top;
-      const statsBottom = content.offsetTop + stats.offsetTop + stats.offsetHeight;
-      const rows = new Set([...stats.querySelectorAll('.hero-stat')].map(el => el.offsetTop));
-      if (statsBottom > skylineTop || rows.size > 1) {
-        hero.style.setProperty('--hero-skyline-height', `${bounds.height - skylineTop}px`);
-        hero.classList.add('hero-crowded');
-      }
+    if (window.matchMedia('(min-width: 769px)').matches) {
+      const bar = nav ? nav.offsetHeight : 64;
+      const top = content.offsetTop + first.offsetTop;
+      const bottom = content.offsetTop + content.offsetHeight;
+      if (top < bar || bottom > hero.clientHeight) hero.classList.add('hero-crowded');
     }
   };
   const observer = new ResizeObserver(fit);
   observer.observe(content);
-  observer.observe(hero.querySelector('.hero-skyline'));
   window.addEventListener('resize', fit);
   window.addEventListener('langChange', fit);
   // Returning home: let the hero finish opening, then measure.
@@ -2849,7 +2847,24 @@ const initLangButtons = () => {
     // leave the dropdown + backdrop visually stuck after the language
     // had already switched.
     selector.addEventListener('click', (e) => {
-      if (e.target.closest('.lang-btn')) _closeLang();
+      if (!e.target.closest('.lang-btn')) return;
+      const hadFocus = selector.contains(document.activeElement);
+      _closeLang();
+      if (hadFocus) selector.focus({ preventScroll: true });
+    });
+    // Arrow keys, Home and End move through the languages.
+    selector.addEventListener('keydown', (e) => {
+      const current = e.target.closest?.('.lang-btn');
+      if (!current || !selector.classList.contains('open')) return;
+      const buttons = [...selector.querySelectorAll('.lang-btn')];
+      let next = buttons.indexOf(current);
+      if (e.key === 'ArrowDown') next = (next + 1) % buttons.length;
+      else if (e.key === 'ArrowUp') next = (next - 1 + buttons.length) % buttons.length;
+      else if (e.key === 'Home') next = 0;
+      else if (e.key === 'End') next = buttons.length - 1;
+      else return;
+      e.preventDefault();
+      buttons[next]?.focus({ preventScroll: true });
     });
     // Close when clicking outside (only if lang is currently open — don't fight Bjørn's overlay)
     document.addEventListener('click', (e) => {
@@ -2859,7 +2874,10 @@ const initLangButtons = () => {
     });
     // Close on Escape key for keyboard users
     document.addEventListener('keydown', (e) => {
-      if (e.key === 'Escape' && selector.classList.contains('open')) _closeLang();
+      if (e.key !== 'Escape' || !selector.classList.contains('open')) return;
+      const hadFocus = selector.contains(document.activeElement);
+      _closeLang();
+      if (hadFocus) selector.focus({ preventScroll: true });
     });
   }
 
@@ -2908,14 +2926,12 @@ const initBeginBtn = () => {
   const btn = document.getElementById('begin-btn');
   if (!btn) return;
 
-  if (AppState.wizardDone) {
-    btn.textContent = t_('continueJourney', window.currentLang || 'en');
-    btn.addEventListener('click', () => {
-      openChapter(1);
-    });
-  } else {
-    btn.addEventListener('click', () => Wizard.open());
-  }
+  if (AppState.wizardDone) btn.textContent = t_('continueJourney', window.currentLang || 'en');
+  // Decided when pressed: the wizard may have been finished since the page loaded.
+  btn.addEventListener('click', () => {
+    if (AppState.wizardDone) openChapter(1);
+    else Wizard.open();
+  });
 };
 
 /* ══════════════════════════════════════════════════════
@@ -2970,7 +2986,7 @@ const Search = (() => {
       (ch.checklist || []).forEach(item => {
         const itemText = item.text?.[lang] || item.text?.en || '';
         searchIndex.push({
-          type: 'task', chapterId: ch.id, icon: '☑️',
+          type: 'task', chapterId: ch.id, taskId: item.id, icon: '☑️',
           title: itemText, sub: `${ch.icon} ${chTitle} · checklist`,
           body: '', color: ch.color,
         });
@@ -2980,7 +2996,10 @@ const Search = (() => {
 
   const query = (q) => {
     if (!q || q.length < 2) return [];
-    const terms = q.toLowerCase().split(/\s+/).filter(Boolean);
+    // Quotes and punctuation around a word are not part of it: "CPR" and cpr. both find CPR.
+    const typed = q.toLowerCase().split(/\s+/).filter(Boolean);
+    const bare  = typed.map(t => t.replace(/^[^\p{L}\p{N}]+|[^\p{L}\p{N}]+$/gu, '')).filter(Boolean);
+    const terms = bare.length ? bare : typed;
     const scored = searchIndex.map(item => {
       const haystack = `${item.title} ${item.sub} ${item.body}`.toLowerCase();
       let score = 0;
@@ -3048,7 +3067,7 @@ const Search = (() => {
 
     el.innerHTML = `<ul class="search-result-list" role="listbox" id="search-listbox">
       ${results.map((r, i) => `
-        <li class="search-result-item" role="option" id="search-opt-${i}" aria-selected="false" data-idx="${i}" data-chapter="${r.chapterId}" data-section="${r.sectionIdx ?? ''}">
+        <li class="search-result-item" role="option" id="search-opt-${i}" aria-selected="false" data-idx="${i}" data-chapter="${r.chapterId}" data-section="${r.sectionIdx ?? ''}" data-task="${/^[\w-]+$/.test(r.taskId || '') ? r.taskId : ''}">
           <div class="sri-icon" style="background:${r.color}20;color:${r.color}">${r.icon}</div>
           <div class="sri-body">
             <div class="sri-title">${highlight(r.title, q)}</div>
@@ -3080,6 +3099,7 @@ const Search = (() => {
     // The guide opens the section that was picked.
     try {
       if (section !== '' && section !== undefined) sessionStorage.setItem('ankommer_goto', chapter + '|' + parseInt(section) + '|' + Date.now());
+      else if (item.dataset.task) sessionStorage.setItem('ankommer_goto', chapter + '|0|' + Date.now() + '|' + item.dataset.task);
     } catch (e) {}
     if (!await openChapter(chapter)) return;
     if (section !== '' && section !== undefined) {
@@ -3190,6 +3210,8 @@ const Search = (() => {
         e.preventDefault();
         selectedIdx = Math.max(selectedIdx - 1, 0);
       } else if (e.key === 'Enter') {
+        // Enter on the close button closes; it does not open a result.
+        if (e.target instanceof Element && e.target.closest('button, a')) return;
         // If the user typed and pressed Enter without using arrow keys,
         // selectedIdx is still -1 — default to the first result so
         // typing+Enter works as a one-shot search (audit caught this
@@ -3480,12 +3502,12 @@ const Timeline = (() => {
             const openCh   = {en:'Open chapter',fr:'Ouvrir le chapitre',ar:'افتح الفصل',es:'Abrir capítulo',da:'Åbn kapitel',de:'Kapitel öffnen',uk:'Відкрити розділ',pl:'Otwórz rozdział',ur:'باب کھولیں',fa:'باز کردن فصل'}[lang] || 'Open chapter';
             return `
             <li class="tl-task ${completedTasks[t.id] ? 'done' : ''} ${t.urgent ? 'urgent' : ''}" data-id="${t.id}" data-chapter="${t.chapter}">
-              <button class="tl-check-btn" aria-label="${markDone}" onclick="Timeline.toggle('${t.id}')">
+              <button class="tl-check-btn" aria-label="${markDone}" aria-describedby="tl-text-${t.id}" aria-pressed="${completedTasks[t.id] ? 'true' : 'false'}" onclick="Timeline.toggle('${t.id}')">
                 ${completedTasks[t.id] ? '✓' : ''}
               </button>
               <div class="tl-task-body">
                 <span class="tl-task-icon">${t.icon}</span>
-                <span class="tl-task-text">${t.text[lang] || t.text.en}</span>
+                <span class="tl-task-text" id="tl-text-${t.id}">${t.text[lang] || t.text.en}</span>
                 ${t.urgent ? `<span class="tl-urgent-badge">${urgentLabel}</span>` : ''}
               </div>
               <button class="tl-chapter-btn" onclick="openChapter(${t.chapter})" title="${openCh}" aria-label="${openCh}">→</button>
@@ -3519,8 +3541,9 @@ const Timeline = (() => {
   const init = () => {
     document.querySelectorAll('.tl-tab').forEach(tab => {
       tab.addEventListener('click', () => {
-        document.querySelectorAll('.tl-tab').forEach(t => t.classList.remove('active'));
+        document.querySelectorAll('.tl-tab').forEach(t => { t.classList.remove('active'); t.setAttribute('aria-selected', 'false'); });
         tab.classList.add('active');
+        tab.setAttribute('aria-selected', 'true');
         render(tab.dataset.phase);
       });
     });
@@ -3611,7 +3634,8 @@ document.addEventListener('DOMContentLoaded', () => {
       // timeline tick, roadmap, wizard) rewrite a just-cleared key. Only
       // resetJourney removes these keys, so a removal here unambiguously means a
       // reset happened in another tab.
-      if (e.newValue === null && JOURNEY_RESET_KEYS.includes(e.key)) {
+      // The roadmap's own Update button also removes its dismissed mark, so that key alone proves nothing.
+      if (e.newValue === null && e.key !== 'ankommer_roadmap_dismissed' && JOURNEY_RESET_KEYS.includes(e.key)) {
         window.location.reload();
         return;
       }

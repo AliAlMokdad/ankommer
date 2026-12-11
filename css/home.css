@@ -88,6 +88,7 @@
   --amber-text:       #F0B340;
   --sage-text:        #7FB27F;
   --nordic-blue-text: #5B9BD5;
+  --nordic-blue-fill: #5B9BD5;
 }
 
 /* RTL support for Arabic */
@@ -2500,7 +2501,7 @@ body:has(.bjorn-widget.fullscreen) .pwa-install-banner { display: none; }
   .bjorn-widget { bottom: 16px; right: 16px; }
   .wizard-modal { border-radius: 20px 20px 0 0; align-self: flex-end; max-height: 92vh; }
   .wizard-overlay { align-items: flex-end; padding: 0; }
-  .wiz-progress-wrap { padding: 20px 22px 10px; }
+  .wiz-progress-wrap { padding: 20px 66px 10px 22px; }
   #wizard-questions { padding: 18px 22px max(26px, calc(env(safe-area-inset-bottom) + 18px)); }
   .wizard-options { grid-template-columns: 1fr; }
   .result-hero { padding: 24px 22px 20px; }
@@ -3104,14 +3105,13 @@ body:has(.bjorn-widget.fullscreen) .pwa-install-banner { display: none; }
 }
 .tl-task-body { flex: 1; display: flex; align-items: center; gap: 8px; min-width: 0; }
 .tl-task-icon { font-size: 1rem; flex-shrink: 0; }
-.tl-task-text { font-size: 0.84rem; color: var(--text-muted); line-height: 1.4; }
+.tl-task-text { font-size: 0.84rem; color: var(--text); line-height: 1.4; }
 .tl-urgent-badge {
   display: inline-block; font-size: 0.62rem; font-weight: 700;
   text-transform: uppercase; letter-spacing: 0.06em;
   background: rgba(198,12,48,0.12); color: var(--flag-red);
   border-radius: 4px; padding: 1px 6px; flex-shrink: 0;
 }
-[data-theme="dark"] .tl-urgent-badge { color: #FF7088; }
 .tl-chapter-btn {
   color: var(--text-faint); background: none; border: none; cursor: pointer;
   font-size: 0.85rem; padding: 4px 6px; border-radius: 6px;
@@ -4064,7 +4064,18 @@ body { overflow-wrap: break-word; }
    slides in from the hamburger when in app mode). Desktop is untouched.
 ═══════════════════════════════════════════════════════════════════ */
 @media (max-width: 600px) {
-  .footer-top { display: none !important; }
+  #timeline-section,
+  #chapters-preview-section,
+  #tools-section,
+  #daily-section,
+  .footer-top {
+    display: none !important;
+  }
+  /* The "my roadmap" strip is sticky and floats over the hero on the
+     simplified phone home, so hide it there. */
+  body:not(.app-active) .my-roadmap-strip {
+    display: none !important;
+  }
   /* Tighten the now-standalone footer so it doesn't look orphaned */
   #main-footer .footer-inner {
     padding-top: 24px;
@@ -5236,22 +5247,11 @@ h3 { letter-spacing: -0.012em; }
 @media (min-width: 769px) {
   body.app-active #main-footer { margin-inline-start: var(--rail-w); }
 }
-@media (min-width: 601px) {
-  body:not(.app-active) #hero.hero-crowded {
-    height: auto;
-    min-height: 100svh;
-    padding-block: calc(var(--nav-h) + 24px) calc(var(--hero-skyline-height) + 12px);
-  }
-  .hero-crowded .hero-content { padding-block: 0; }
-  .hero-crowded .hero-stats { flex-wrap: nowrap; }
-  .hero-crowded .hero-stat { min-width: 0; flex: 1; padding-inline: clamp(8px, 2vw, 24px); }
-}
-.ch-preview-title, .chapter-title, .section-toggle, .tool-title {
-  overflow-wrap: normal;
-  word-break: normal;
-  -webkit-hyphens: auto;
-  hyphens: auto;
-  min-width: 0;
+/* The hero keeps its layout at every size. Only where a short window or a long language would put its
+   first lines under the top bar does it grow to hold them, the way it already does at 768 px and below. */
+@media (min-width: 769px) {
+  body:not(.app-active) #hero.hero-crowded { height: auto; min-height: 100vh; }
+  .hero-crowded .hero-content { padding-block: calc(var(--nav-h) + 24px) 40px; }
 }
 .weather-bar-row span:last-child {
   width: auto;
@@ -5269,30 +5269,12 @@ h3 { letter-spacing: -0.012em; }
 }
 /* The install banner stays below every active modal. */
 .pwa-install-banner { z-index: 850; }
-@media (max-width: 768px) {
-  .tl-check-btn, .tl-tab, .roadmap-prio-chip, .roadmap-edit-btn,
-  .roadmap-dismiss-btn, #tools-section button, #tools-section input,
-  #tools-section select, #daily-section button {
-    min-width: 44px;
-    min-height: 44px;
-  }
-  .tl-task-body { display: grid; grid-template-columns: auto minmax(0, 1fr); column-gap: 6px; row-gap: 2px; align-items: start; }
-  .tl-task-icon { line-height: 1.4; }
-  .tl-task-text { overflow-wrap: break-word; -webkit-hyphens: auto; hyphens: auto; hyphenate-limit-chars: 10 4 4; -webkit-hyphenate-limit-before: 4; -webkit-hyphenate-limit-after: 4; }
-  .tl-urgent-badge { grid-column: 2; justify-self: start; }
-  .roadmap-strip-left { flex-shrink: 1; min-width: 0; }
-  .roadmap-strip-title, .roadmap-prio-chip { white-space: normal; }
-  .roadmap-strip-priorities { min-width: 0; }
-}
 @media (max-width: 600px) {
   .tools-grid { grid-template-columns: minmax(0, 1fr); }
   .tool-card { min-width: 0; }
-  .hero-content { padding-bottom: calc(20vw + 24px); }
-  .hero-stats { transform: none !important; }
-  .hero-stat { min-width: 0; }
-  .hero-stat span:last-child { overflow-wrap: normal; hyphens: auto; }
+  /* One row, as it was, wherever the name fits beside the four buttons; on a narrower phone the buttons take a row of their own. */
   .bjorn-panel-header { flex-wrap: wrap; }
-  .bjorn-panel-info { flex-basis: calc(100% - 58px); }
+  .bjorn-panel-info { flex: 1 1 2.625rem; min-width: 2.625rem; }
   .bjorn-header-actions { margin-left: 0; margin-inline-start: auto; }
   .tl-task { padding-inline: 4px; gap: 6px; }
   .tl-task-list { padding-inline: 6px; }
@@ -5304,14 +5286,6 @@ h3 { letter-spacing: -0.012em; }
 @media (max-width: 600px) {
   .ch-preview-num { color: var(--text-muted); }
   .ch-qr-tap { background: var(--nordic-blue-fill); }
-}
-
-@media (max-width: 768px) {
-  .tool-chapter-btn { white-space: normal; hyphens: auto; max-width: 100%; }
-}
-
-@media (max-width: 768px) {
-  .footer-progress-btn { min-height: 44px; min-width: 44px; }
 }
 
 @media (max-width: 600px) {
@@ -5339,9 +5313,18 @@ h3 { letter-spacing: -0.012em; }
   .weather-temp-display { color: var(--nordic-blue-text) !important; }
 }
 
-/* Reduced motion turns every style change into a 0.01ms transition (see the rule above). The hero measures
-   its numbers row while that row lays out, and read it mid-change: now and then the four numbers ended up
-   on top of each other. The row is left out of that transition; nothing changes for anyone else. */
-@media (prefers-reduced-motion: reduce) {
-  #hero .hero-stat { transition: none !important; }
+/* ── Release 10 ───────────────────────────────────────────────────────── */
+/* A search match is marked the same way in the title and in the line under it. */
+.sri-sub mark { background: rgba(198, 12, 48, 0.15); background: color-mix(in srgb, var(--flag-red) 15%, transparent); color: var(--flag-red); border-radius: 2px; }
+/* Phones: the hint in Bjørn's message box stays on one line instead of being cut through its second. */
+@media (max-width: 600px) {
+  .bjorn-input-area textarea::placeholder { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .bjorn-input-area textarea:placeholder-shown { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 }
+/* The timeline's check circle keeps its size and look; its touch area reaches 44 px around it. */
+.tl-check-btn { position: relative; }
+.tl-check-btn::after { content: ''; position: absolute; inset: -11px; border-radius: 50%; }
+/* While a suggestion list is open its card lets the whole list show, above the cards under it. */
+.tool-card:has(.dawa-suggestions:not(.hidden)) { overflow: visible; z-index: 5; }
+/* The card's coloured top line keeps to the rounded corners while the card is not clipping. */
+.tool-card:has(.dawa-suggestions:not(.hidden))::before { height: 22px; border-radius: 21px 21px 0 0; background-size: 100% 3px; background-repeat: no-repeat; }

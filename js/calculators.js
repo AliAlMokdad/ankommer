@@ -324,9 +324,17 @@ const Calculators = (() => {
        (bundskat + kommuneskat), NOT as a base deduction
      - Skatteloft (combined cap, excl AM/church): 52.07%
   ══════════════════════════════════════════════════════ */
+  const parseMoney = (amount) => {
+    if (typeof amount === 'number') return amount;
+    const value = String(amount).trim()
+      .replace(/[.,](?=\d{3}(?:[.,]|$))/g, '')
+      .replace(',', '.');
+    return /^[+-]?(?:\d+(?:\.\d*)?|\.\d+)$/.test(value) ? Number(value) : NaN;
+  };
+
   const calcSalary = (gross, kommuneSkatPct) => {
-    const grossM = parseFloat(gross);
-    if (!grossM || grossM <= 0) return null;
+    const grossM = parseMoney(gross);
+    if (!Number.isFinite(grossM) || grossM <= 0) return null;
 
     // 1) AM-bidrag (labour-market contribution) comes off the top
     const amBidrag        = grossM * 0.08;
@@ -347,17 +355,16 @@ const Calculators = (() => {
     // 3) Topskat: 15% on the slice of afterAM above the 2025 threshold
     //    (611,800 DKK/yr ÷ 12 ≈ 50,983/mo). Topskat ignores personfradrag.
     const topTaxThreshold = 611800 / 12;
-    const topTax          = Math.max(0, afterAM - topTaxThreshold) * 0.15;
+    const topTaxBase      = Math.max(0, afterAM - topTaxThreshold);
 
     // 4) Skatteloft (tax ceiling) — combined marginal rate (excl. AM and
     //    church tax) is capped at 52.07% in 2025. If kommuneskat is high,
     //    cap topskat so total marginal stays <= 52.07%.
     const SKATTELOFT      = 0.5207;
-    const marginalCap     = afterAM * SKATTELOFT;
-    const cappedBaseTax   = Math.min(baseTax, marginalCap);
-    const cappedTopTax    = Math.min(topTax, Math.max(0, marginalCap - cappedBaseTax));
+    const topTaxRate      = Math.min(0.15, Math.max(0, SKATTELOFT - baseTaxRate));
+    const topTax          = topTaxBase * topTaxRate;
 
-    const totalTax        = amBidrag + cappedBaseTax + cappedTopTax;
+    const totalTax        = amBidrag + baseTax + topTax;
     const netMonthly      = grossM - totalTax;
 
     // Annual
@@ -369,8 +376,8 @@ const Calculators = (() => {
       gross:          Math.round(grossM),
       amBidrag:       Math.round(amBidrag),
       afterAM:        Math.round(afterAM),
-      baseTax:        Math.round(cappedBaseTax),
-      topTax:         Math.round(cappedTopTax),
+      baseTax:        Math.round(baseTax),
+      topTax:         Math.round(topTax),
       totalTax:       Math.round(totalTax),
       net:            Math.round(netMonthly),
       netAnnual:      Math.round(netAnnual),
@@ -379,9 +386,27 @@ const Calculators = (() => {
     };
   };
 
-  const formatDKK = (n) => {
-    if (n >= 1000) return Math.round(n).toLocaleString('da-DK') + ' DKK';
-    return Math.round(n) + ' DKK';
+  const formatNumber = (n) => Math.round(n).toLocaleString('da-DK');
+  const formatDKK = (n) => formatNumber(n) + ' DKK';
+
+  // The amount has to fit in the ring's opening: a six-digit salary, or a wider script, is set a little smaller.
+  const fitDonutValue = (el, text) => {
+    const wrap = el?.closest('.result-donut-wrap');
+    if (!wrap) return;
+    const shown = el.textContent;
+    // Sizes are measured as they are set: a transition would hand back a size still on its way.
+    const transition = el.style.transition;
+    el.style.transition = 'none';
+    el.style.fontSize = '';
+    el.style.whiteSpace = 'nowrap';
+    el.textContent = text;
+    // The ring is drawn 70 out with an 18 line on a 180 square: its hole is 122 across, less where the number's line sits.
+    const room = wrap.clientWidth * 0.6;
+    let size = parseFloat(getComputedStyle(el).fontSize) || 20;
+    while (room > 0 && el.getBoundingClientRect().width > room && size > 11) { size -= 0.5; el.style.fontSize = size + 'px'; }
+    el.textContent = shown;
+    void el.offsetWidth;
+    el.style.transition = transition;
   };
 
   const drawDonut = (canvasId, net, totalTax, gross) => {
@@ -434,28 +459,15 @@ const Calculators = (() => {
       });
     }
 
-    btn.addEventListener('click', () => {
-      const grossInput = document.getElementById('salary-input');
-      const muniSelect = document.getElementById('salary-municipality');
+    const grossInput = document.getElementById('salary-input');
+    let lastInputs = null;
+
+    const renderResult = ({ gross, municipality }, animate = true) => {
       const resultDiv  = document.getElementById('salary-result');
       const breakdown  = document.getElementById('salary-breakdown');
       const contextDiv = document.getElementById('salary-context');
       const netVal     = document.getElementById('donut-net-val');
-
-      if (!grossInput?.value) {
-        window.App?.showToast(t('enterSalary'), 'warning');
-        return;
-      }
-
-      const r = calcSalary(grossInput.value, muniSelect?.value || '25.10');   // 2025 national avg
-      // Audit caught: invalid input ("abc", "-1000", "0") made calcSalary
-      // return null and the handler returned silently — leaving the donut
-      // at "—" with no feedback. Now we show the same enterSalary toast
-      // so the user knows their input wasn't a positive number.
-      if (!r) {
-        window.App?.showToast(t('enterSalary'), 'warning');
-        return;
-      }
+      const r = calcSalary(gross, municipality);
 
       // Draw donut + cache for theme redraw
       lastDonut = { id:'salary-donut', net:r.net, tax:r.totalTax, gross:r.gross };
@@ -466,7 +478,7 @@ const Calculators = (() => {
       // which made the donut flash the answer for one paint frame before
       // resetting to 0 to count up. Setting to 0 here matches what the
       // animation's first frame would render anyway.
-      if (netVal) netVal.textContent = formatDKK(0);
+      if (netVal) netVal.textContent = formatDKK(animate ? 0 : r.net);
 
       // Breakdown rows
       if (breakdown) {
@@ -490,27 +502,48 @@ const Calculators = (() => {
       }
 
       resultDiv.classList.remove('hidden');
+      fitDonutValue(netVal, formatDKK(r.net));
 
       // Animate the net value
-      animateCounter(netVal, 0, r.net, 1000, (v) => formatDKK(v));
+      if (animate) animateCounter(netVal, 0, r.net, 1000, (v) => formatDKK(v));
 
       // Chapter link
-      const existingLink = resultDiv.querySelector('.tool-chapter-link');
-      if (!existingLink) {
-        const link = document.createElement('div');
+      let link = resultDiv.querySelector('.tool-chapter-link');
+      if (!link) {
+        link = document.createElement('div');
         link.className = 'tool-chapter-link';
-        link.innerHTML = `${t('payslipLink')} <button class="tool-chapter-btn" onclick="openChapter(4)">${t('readCh4')}</button>`;
         resultDiv.appendChild(link);
       }
+      link.innerHTML = `${t('payslipLink')} <button class="tool-chapter-btn" onclick="openChapter(4)">${t('readCh4')}</button>`;
 
       // Copy button
-      if (!resultDiv.querySelector('.tool-copy-btn')) {
-        const copyBtn = document.createElement('button');
+      let copyBtn = resultDiv.querySelector('.tool-copy-btn');
+      if (!copyBtn) {
+        copyBtn = document.createElement('button');
         copyBtn.className = 'tool-copy-btn';
-        copyBtn.textContent = t('copyResult');
         copyBtn.onclick = () => window.copyToolResult?.('salary-result');
         resultDiv.appendChild(copyBtn);
       }
+      copyBtn.textContent = t('copyResult');
+    };
+
+    btn.addEventListener('click', () => {
+      const gross = parseMoney(grossInput?.value || '');
+      const max = parseMoney(grossInput?.max || '');
+      if (!Number.isFinite(gross) || gross <= 0 || (Number.isFinite(max) && gross > max)) {
+        lastInputs = null;
+        lastDonut = null;
+        document.getElementById('salary-result')?.classList.add('hidden');
+        window.App?.showToast(t('enterSalary'), 'warning');
+        return;
+      }
+      lastInputs = { gross, municipality: document.getElementById('salary-municipality')?.value || '25.10' };
+      renderResult(lastInputs);
+    });
+
+    window.addEventListener('langChange', () => {
+      const resultDiv = document.getElementById('salary-result');
+      if (lastInputs && resultDiv && !resultDiv.classList.contains('hidden')) renderResult(lastInputs, false);
     });
   };
 
@@ -629,14 +662,10 @@ const Calculators = (() => {
     const calcBtn = document.getElementById('col-calc-btn');
     if (!calcBtn) return;
 
-    calcBtn.addEventListener('click', () => {
+    let lastInputs = null;
+    const renderResult = ({ selectedCity, aptKey, transKey, foodKey, subsKey }) => {
       const mult = CITY_MULTIPLIER[selectedCity];
       const city = cityLabel(selectedCity);
-
-      const aptKey   = document.getElementById('col-apt')?.value || '1bed';
-      const transKey = document.getElementById('col-transport')?.value || 'public';
-      const foodKey  = document.getElementById('col-food')?.value || 'normal';
-      const subsKey  = document.getElementById('col-subs')?.value || 'normal';
 
       // Calculate each item (apply city multiplier to location-sensitive costs)
       const rent      = Math.round(APT_COSTS[aptKey] * mult);
@@ -673,7 +702,7 @@ const Calculators = (() => {
           <div class="col-item">
             <div class="col-item-header">
               <span class="col-item-label">${item.label}</span>
-              <span class="col-item-amount">${item.amount.toLocaleString()} kr</span>
+              <span class="col-item-amount">${formatNumber(item.amount)} kr</span>
             </div>
             <div class="col-item-bar">
               <div class="col-item-fill col-fill-${item.key}" style="width:${pct}%"></div>
@@ -685,15 +714,15 @@ const Calculators = (() => {
       if (totalBarEl) {
         // Use live rates if available, fallback to fixed
         const rates = window.liveRates || { EUR: 0.1342, USD: 0.1448, GBP: 0.1148 };
-        const eurAmt = Math.round(total * rates.EUR).toLocaleString();
-        const usdAmt = Math.round(total * rates.USD).toLocaleString();
-        const gbpAmt = Math.round(total * rates.GBP).toLocaleString();
+        const eurAmt = formatNumber(total * rates.EUR);
+        const usdAmt = formatNumber(total * rates.USD);
+        const gbpAmt = formatNumber(total * rates.GBP);
         const rateLabel = window.liveRates ? t('col_rates_live') : t('col_rates_approx');
 
         totalBarEl.innerHTML = `
           <div class="col-total-row">
             <span>${t('col_total')}</span>
-            <span class="col-total-amount">${total.toLocaleString()} <small>kr/mo</small></span>
+            <span class="col-total-amount">${formatNumber(total)} <small>kr/mo</small></span>
           </div>
           <div class="col-total-note" id="col-total-note">
             <span class="rate-label">${rateLabel}:</span>
@@ -717,7 +746,7 @@ const Calculators = (() => {
         else if (foodKey === 'dine') tip = t('col_tip_food');
 
         const salaryStr = diff > 0
-          ? t('col_ctx_salary').replace('{city}', city).replace('{amount}', diff.toLocaleString() + ' kr').replace('{pct}', pctLeft)
+          ? t('col_ctx_salary').replace('{city}', city).replace('{amount}', formatNumber(diff) + ' kr').replace('{pct}', pctLeft)
           : t('col_ctx_tight').replace('{city}', city);
 
         contextEl.innerHTML = `
@@ -727,6 +756,22 @@ const Calculators = (() => {
       }
 
       resultEl?.classList.remove('hidden');
+      lastInputs = { selectedCity, aptKey, transKey, foodKey, subsKey };
+    };
+
+    calcBtn.addEventListener('click', () => {
+      renderResult({
+        selectedCity,
+        aptKey: document.getElementById('col-apt')?.value || '1bed',
+        transKey: document.getElementById('col-transport')?.value || 'public',
+        foodKey: document.getElementById('col-food')?.value || 'normal',
+        subsKey: document.getElementById('col-subs')?.value || 'normal',
+      });
+    });
+
+    window.addEventListener('langChange', () => {
+      const resultEl = document.getElementById('col-result');
+      if (lastInputs && resultEl && !resultEl.classList.contains('hidden')) renderResult(lastInputs);
     });
   };
 
@@ -819,9 +864,7 @@ const Calculators = (() => {
 
   // Re-render the Visa Decision Tree when the user switches language so
   // its question + option labels track the active locale instead of
-  // staying stuck in whatever language was active at first paint. The
-  // residency calculator and other tools already reset themselves via
-  // their input handlers, so they don't need a langChange listener.
+  // staying stuck in whatever language was active at first paint.
   window.addEventListener('langChange', () => {
     const body = document.getElementById('visa-tree-body');
     if (body) initVisaTree();
@@ -852,33 +895,27 @@ const Calculators = (() => {
     const btn = document.getElementById('res-calc-btn');
     if (!btn) return;
 
-    btn.addEventListener('click', () => {
-      const dateInput   = document.getElementById('res-arrival-date');
-      const permitSel   = document.getElementById('res-permit-type');
-      const resultDiv   = document.getElementById('res-result');
+    let lastInputs = null;
+    const renderResult = ({ arrivalDate, permit }) => {
+      const resultDiv = document.getElementById('res-result');
+      const reject = (key) => {
+        window.App?.showToast(t(key), 'warning');
+        resultDiv?.classList.add('hidden');
+        lastInputs = null;
+      };
 
-      if (!dateInput?.value) {
-        window.App?.showToast(t('enterArrival'), 'warning');
-        return;
-      }
+      if (!arrivalDate) { reject('enterArrival'); return; }
 
       // Parse YYYY-MM-DD as local-midnight (not UTC), so users in negative-UTC
       // timezones don't see their arrival shift to the previous calendar day.
-      const arrival  = new Date(dateInput.value + 'T00:00:00');
+      const arrival  = new Date(arrivalDate + 'T00:00:00');
       // Round 2B fix: residency calc had no sanity bounds (deadline-calendar did).
       // Reject obviously bad input so we don't render "1024 years in Denmark".
-      if (isNaN(arrival.getTime())) {
-        window.App?.showToast(t('arrivalInvalid'), 'warning');
-        return;
-      }
+      if (isNaN(arrival.getTime())) { reject('arrivalInvalid'); return; }
       const nowGuard = new Date();
       const fiftyYearsMs = 50 * 365 * 24 * 60 * 60 * 1000;
-      if (Math.abs(arrival - nowGuard) > fiftyYearsMs) {
-        window.App?.showToast(t('arrivalOutOfRange'), 'warning');
-        return;
-      }
+      if (Math.abs(arrival - nowGuard) > fiftyYearsMs) { reject('arrivalOutOfRange'); return; }
       const now      = new Date();
-      const permit   = permitSel?.value || 'work_permit';
       const rules    = RESIDENCY_RULES[permit] || RESIDENCY_RULES.work_permit;
       const yearsHere = (now - arrival) / (1000 * 60 * 60 * 24 * 365.25);
 
@@ -974,6 +1011,19 @@ const Calculators = (() => {
         copyBtn.onclick = () => window.copyToolResult?.('res-result');
         resultDiv.appendChild(copyBtn);
       }
+      lastInputs = { arrivalDate, permit };
+    };
+
+    btn.addEventListener('click', () => {
+      renderResult({
+        arrivalDate: document.getElementById('res-arrival-date')?.value || '',
+        permit: document.getElementById('res-permit-type')?.value || 'work_permit',
+      });
+    });
+
+    window.addEventListener('langChange', () => {
+      const resultDiv = document.getElementById('res-result');
+      if (lastInputs && resultDiv && !resultDiv.classList.contains('hidden')) renderResult(lastInputs);
     });
   };
 

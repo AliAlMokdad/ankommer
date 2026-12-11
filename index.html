@@ -23,6 +23,10 @@
       try {
         var nav = performance.getEntriesByType('navigation')[0];
         if (nav && nav.type === 'back_forward') { var u = target(); if (u) history.replaceState(history.state, '', u); }
+        else {
+          var asked = new URL(location.href).searchParams.get('lang');
+          if (/^(en|da|de|pl|uk|es|fr|ar|fa|ur)$/.test(asked || '')) sessionStorage.setItem('ankommer_lang_now', asked);
+        }
       } catch (e) {}
       addEventListener('pageshow', function (e) {
         // Brought back from the browser's page cache: language, theme and progress may have moved on
@@ -48,7 +52,7 @@
     } catch (e) {}
   </script>
   <meta charset="UTF-8" />
-  <link rel="preload" href="css/home.css?v=1" as="style" />
+  <link rel="preload" href="css/home.css?v=2" as="style" />
   <meta http-equiv="content-language" content="en" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
 
@@ -71,7 +75,7 @@
          ignore it when set via meta — it must be an HTTP header to
          work. Listed for reference.
   ─────────────────────────────────────────────────────────────────── -->
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self' https://api.open-meteo.com https://archive-api.open-meteo.com https://open.er-api.com https://ankommer-counter.ankommer.workers.dev https://api.dataforsyningen.dk https://api.allorigins.win https://ankommer-bjorn-proxy.ankommer.workers.dev; base-uri 'self'; form-action 'self'; object-src 'none';" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self' https://api.open-meteo.com https://archive-api.open-meteo.com https://open.er-api.com https://ankommer-counter.ankommer.workers.dev https://adressevaelger.dk https://api.allorigins.win https://ankommer-bjorn-proxy.ankommer.workers.dev; base-uri 'self'; form-action 'self'; object-src 'none';" />
   <meta name="referrer" content="strict-origin-when-cross-origin" />
   <meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=(), payment=(), usb=(), magnetometer=(), accelerometer=(), gyroscope=()" />
   <title>Moving to Denmark in 2026 — The Complete Guide | ANKOMMER</title>
@@ -333,7 +337,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=Inter:wght@300;400;500;600;700&family=Lora:ital,wght@1,400;1,600&family=DM+Mono:wght@400;500&family=Cairo:wght@400;600;700&family=Noto+Nastaliq+Urdu:wght@400;500;600;700&family=Vazirmatn:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/home.css?v=1" />
+  <link rel="stylesheet" href="css/home.css?v=2" />
 </head>
 <body>
 
@@ -686,7 +690,7 @@
     <span class="section-eyebrow" data-i18n="eyebrow_tools">SMART TOOLS</span>
     <h2 id="tools-title" data-i18n="tools_title">Smart Tools</h2>
     <p data-i18n="tools_sub">Live data from Danish sources. Calculations updated for 2025-2026.</p>
-    <p class="section-explainer" data-i18n="tools_explainer">Live data from Danish government sources (Statistics Denmark, DMI, Open-Meteo, DAWA). Treat results as guidance, not certified advice — verify exact numbers at borger.dk and skat.dk before acting.</p>
+    <p class="section-explainer" data-i18n="tools_explainer">Live data from Danish government sources (Statistics Denmark, DMI, Open-Meteo, Adressevælgeren). Treat results as guidance, not certified advice — verify exact numbers at borger.dk and skat.dk before acting.</p>
   </div>
   <div class="tools-grid">
 
@@ -1025,10 +1029,10 @@
         </div>
         <div class="footer-col">
           <h4 data-i18n="footer_tools">Tools</h4>
-          <a href="#tools-section" data-i18n="tool_salary_title">Salary Calculator</a>
-          <a href="#tools-section" data-i18n="tool_budget_title">Monthly Budget Estimator</a>
-          <a href="#tools-section" data-i18n="tool_visa_title">Visa Tree</a>
-          <a href="#tools-section" data-i18n="tool_cal_title">Deadline Calendar</a>
+          <a href="#salary-tool" data-i18n="tool_salary_title">Salary Calculator</a>
+          <a href="#col-tool" data-i18n="tool_budget_title">Monthly Budget Estimator</a>
+          <a href="#visa-tool" data-i18n="tool_visa_title">Visa Tree</a>
+          <a href="#cal-tool" data-i18n="tool_cal_title">Deadline Calendar</a>
         </div>
         <div class="footer-col">
           <h4 data-i18n="footer_bjorn">Bjørn</h4>
@@ -1063,7 +1067,7 @@
              whenever a site keeps any user state in localStorage. -->
         <details class="footer-privacy">
           <summary data-i18n="footer_privacy_title">Privacy &amp; your data</summary>
-          <p data-i18n="footer_privacy_body">ANKOMMER stores your language, theme, completed tasks, Viking Points, and (optional) wizard answers locally in your browser — never sent to a server. We use no advertising cookies and no third-party tracking. The AI agents on this site only gather and organize public data. They never collect, store, or share your personal data with anyone. Calculator, weather, and exchange-rate lookups call public APIs (Open-Meteo, exchange-rate API, Rejseplanen, DAWA, nyidanmark.dk links) which receive only the request data needed to answer. To reset your progress, use the "Start over" button above. To erase everything stored, use your browser's clear-site-data tool.</p>
+          <p data-i18n="footer_privacy_body">ANKOMMER stores your language, theme, completed tasks, Viking Points, and (optional) wizard answers locally in your browser — never sent to a server. We use no advertising cookies and no third-party tracking. The AI agents on this site only gather and organize public data. They never collect, store, or share your personal data with anyone. Calculator, weather, and exchange-rate lookups call public APIs (Open-Meteo, exchange-rate API, Rejseplanen, Adressevælgeren, nyidanmark.dk links) which receive only the request data needed to answer. To reset your progress, use the "Start over" button above. To erase everything stored, use your browser's clear-site-data tool.</p>
         </details>
       </div>
       <div class="footer-bottom-right">
@@ -1216,17 +1220,17 @@
 <!-- v24: cache-busting query string forces a fresh fetch when we ship new JS,
      since /js/* historically had a 1-year immutable cache header. Bump the
      query string in lockstep with sw.js CACHE_NAME on every release. -->
-<script defer src="js/home-data.js?v=1"></script>
+<script defer src="js/home-data.js?v=2"></script>
 <script defer src="js/data-chapters-meta.js?v=31"></script>
 <!-- Removed prefetch tag: js/data-chapters.js is dynamically injected on
      first openChapter() call. The prefetch caused a duplicate fetch in
      some browsers (Firefox especially) that didn't reliably coalesce the
      prefetched response with the script-src request. -->
 
-<script defer src="js/home-bjorn.js?v=1"></script>
-<script defer src="js/home-calculators.js?v=1"></script>
-<script defer src="js/home-apis.js?v=1"></script>
-<script defer src="js/home-app.js?v=1"></script>
+<script defer src="js/home-bjorn.js?v=2"></script>
+<script defer src="js/home-calculators.js?v=2"></script>
+<script defer src="js/home-apis.js?v=2"></script>
+<script defer src="js/home-app.js?v=2"></script>
 <!-- Shared backdrop for mobile modals (lang dropdown, Bjørn panel) -->
 <div id="mobile-overlay" class="mobile-overlay" aria-hidden="true"></div>
 </body>

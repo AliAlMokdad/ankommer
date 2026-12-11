@@ -7,27 +7,27 @@
  *   - Cross-origin APIs:     pass through, never cache (live data only)
  */
 
-const CACHE_NAME = 'ankommer-v150';
+const CACHE_NAME = 'ankommer-v151';
 
 const PRECACHE_URLS = [
   '/',
   '/index.html',
   '/guide.html',
-  '/css/home.css?v=1',
-  '/js/home-app.js?v=1',
-  '/js/home-data.js?v=1',
-  '/js/home-bjorn.js?v=1',
-  '/js/home-calculators.js?v=1',
-  '/js/home-apis.js?v=1',
-  '/css/main.css?v=93',
-  '/js/app.js?v=94',
+  '/css/home.css?v=2',
+  '/js/home-app.js?v=2',
+  '/js/home-data.js?v=2',
+  '/js/home-bjorn.js?v=2',
+  '/js/home-calculators.js?v=2',
+  '/js/home-apis.js?v=2',
+  '/css/main.css?v=94',
+  '/js/app.js?v=95',
   '/js/icons.js?v=2',
-  '/js/data.js?v=47',
+  '/js/data.js?v=48',
   '/js/data-chapters.js?v=36',
   '/js/data-chapters-meta.js?v=31',
-  '/js/bjorn.js?v=62',
-  '/js/calculators.js?v=41',
-  '/js/apis.js?v=37',
+  '/js/bjorn.js?v=63',
+  '/js/calculators.js?v=42',
+  '/js/apis.js?v=38',
   '/manifest.json',
   '/icons/icon-192.png',
   '/icons/icon-512.png',
@@ -122,7 +122,10 @@ async function networkFirst(request) {
     return fresh;
   } catch (_) {
     const cache = await caches.open(CACHE_NAME);
-    const cached = await cache.match(request) || await cache.match(new URL(request.url).pathname);
+    const path = new URL(request.url).pathname;
+    // A folder address such as /chapter/ is kept under its index.html.
+    const cached = await cache.match(request) || await cache.match(path) ||
+      (path.endsWith('/') && path !== '/' ? await cache.match(path + 'index.html') : undefined);
     if (cached) return cached;
     const root = await cache.match('/');
     if (root) return root;

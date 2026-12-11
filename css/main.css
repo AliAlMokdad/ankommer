@@ -6416,3 +6416,15 @@ html.sky-ready #hero :is(.sky-layer, .sky-moon, #hero-stars, #hero-aurora) { tra
     .tl-panel .tasks:has(> .task:nth-child(13)) > .task:nth-child(8) { border-block-start: 1px solid var(--line); }
   }
 }
+
+/* ── Release 10 ───────────────────────────────────────────────────────── */
+/* A long word in a narrow tile or column breaks at a syllable, with a hyphen, before it breaks anywhere. */
+.dock-tab, #ch-checklist .check-label { -webkit-hyphens: auto; hyphens: auto; }
+/* In the checklist only a long word is divided, with five letters or more on each side: ordinary words stay whole. */
+#ch-checklist .check-label { hyphenate-limit-chars: 12 5 5; -webkit-hyphenate-limit-before: 5; -webkit-hyphenate-limit-after: 5; }
+/* The points badge keeps its own order in right-to-left pages: +20 XP. */
+.check-xp { unicode-bidi: plaintext; }
+/* A search match is marked the same way in the title and in the line under it. */
+.sri-sub mark { background: rgba(198, 12, 48, 0.15); background: color-mix(in srgb, var(--flag-red) 15%, transparent); color: var(--flag-red); border-radius: var(--r-1); }
+/* While a suggestion list is open its card lets the whole list show, above the cards under it. */
+.tool-card:has(.dawa-suggestions:not(.hidden)) { overflow: visible; z-index: 5; }

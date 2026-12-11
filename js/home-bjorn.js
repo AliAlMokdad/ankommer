@@ -25,7 +25,13 @@ const Bjorn = (() => {
   let isProcessing = false;   // ← prevents overlapping API calls
   let userProfile = {};
   let _activeController = null; // in-flight fetch, so close() can abort it
-  let _genId = 0;              // bumped on close() to discard a late reply
+  let _genId = 0;              // bumped on close or clear to discard a late reply
+  const _sendTimers = new Set();
+
+  const cancelPendingSends = () => {
+    _sendTimers.forEach(timer => clearTimeout(timer));
+    _sendTimers.clear();
+  };
 
   /* ── HISTORY PERSISTENCE ────────────────────────────── */
   const saveHistory = () => {
@@ -62,6 +68,11 @@ const Bjorn = (() => {
   };
 
   const clearHistory = () => {
+    _genId++;
+    cancelPendingSends();
+    if (_activeController) { try { _activeController.abort(); } catch (e) {} _activeController = null; }
+    setProcessing(false);
+    showThinking(false);
     conversationHistory = [];
     localStorage.removeItem(HISTORY_KEY);
     const msgs = document.getElementById('bjorn-messages');
@@ -1219,6 +1230,15 @@ I'm currently in offline / fallback mode (no internet, the AI service is unreach
     if (inputEl) inputEl.disabled = state;
   };
 
+  const scheduleSend = (message, delay) => {
+    const gen = _genId;
+    const timer = setTimeout(() => {
+      _sendTimers.delete(timer);
+      if (isOpen && gen === _genId) sendMessage(message);
+    }, delay);
+    _sendTimers.add(timer);
+  };
+
   const sendMessage = async (message) => {
     if (!message.trim()) return;
     // Block overlapping calls — the root cause of the "goes off after 3-5 messages" bug.
@@ -1235,9 +1255,20 @@ I'm currently in offline / fallback mode (no internet, the AI service is unreach
     }
 
     const myGen = _genId; // if the panel is closed mid-request, _genId changes and we drop the reply
+    const input = document.getElementById('bjorn-input');
+    const hadInputFocus = document.activeElement === input;
+    const finishProcessing = () => {
+      if (myGen !== _genId) return;
+      setProcessing(false);
+      const at = document.activeElement;
+      const moved = at && at !== document.body && at !== input;
+      if (hadInputFocus && !moved && isOpen && !window.matchMedia('(max-width: 600px)').matches
+          && !window.matchMedia('(pointer: coarse)').matches) {
+        input?.focus({ preventScroll: true });
+      }
+    };
     setProcessing(true);
 
-    const input = document.getElementById('bjorn-input');
     if (input) { input.value = ''; input.style.height = 'auto'; }
 
     // Collapse the starter chips after the first send — only the
@@ -1258,7 +1289,7 @@ I'm currently in offline / fallback mode (no internet, the AI service is unreach
     if (crisis) {
       renderMessage(crisis, 'bjorn');
       window.dispatchEvent(new Event('bjornMessageSent'));
-      setProcessing(false);
+      finishProcessing();
       return;
     }
 
@@ -1268,7 +1299,7 @@ I'm currently in offline / fallback mode (no internet, the AI service is unreach
     if (guard) {
       renderMessage(guard, 'bjorn');
       window.dispatchEvent(new Event('bjornMessageSent'));
-      setProcessing(false);
+      finishProcessing();
       return;
     }
 
@@ -1360,7 +1391,7 @@ I'm currently in offline / fallback mode (no internet, the AI service is unreach
       // Re-enable input, but only if this send is still the current one. If the
       // panel was closed (which bumps _genId and already reset state), a stale
       // send must not unlock the UI for a newer send started after the close.
-      if (myGen === _genId) setProcessing(false);
+      finishProcessing();
     }
   };
 
@@ -1378,9 +1409,17 @@ I'm currently in offline / fallback mode (no internet, the AI service is unreach
   /* ── OPEN / CLOSE ────────────────────────────────────── */
   let _focusTrap = null;
   let _escHandler = null;
+  let _closeTimer = null;
 
   const open = () => {
     const widget = document.getElementById('bjorn-widget');
+    if (_closeTimer) {
+      clearTimeout(_closeTimer);
+      _closeTimer = null;
+      widget?.classList.remove('fullscreen');
+      document.getElementById('bjorn-fullscreen')?.setAttribute('aria-pressed', 'false');
+    }
+    widget?.classList.remove('closing');
     // Already open (e.g. an "Ask Bjørn" button pressed mid-session): just make
     // sure it is visible and scrolled, without stacking a second ESC handler or
     // focus trap on top of the existing ones.
@@ -1390,6 +1429,7 @@ I'm currently in offline / fallback mode (no internet, the AI service is unreach
       if (m) m.scrollTop = m.scrollHeight;
       return;
     }
+    const trigger = document.activeElement;
     if (widget) widget.classList.remove('closed');
     isOpen = true;
     // Escape behaviour: when full screen, the first Escape shrinks back to the
@@ -1428,7 +1468,8 @@ I'm currently in offline / fallback mode (no internet, the AI service is unreach
     const panel = document.getElementById('bjorn-panel') || widget;
     if (panel && window.FocusTrap) {
       _focusTrap = window.FocusTrap(panel, { onEscape: escapeOrShrink });
-      _focusTrap.activate(toggleBtn);
+      // A tap in some browsers leaves focus on the page itself: then the corner button is where focus returns.
+      _focusTrap.activate(trigger && trigger !== document.body ? trigger : toggleBtn);
       // Auto-focus the input so desktop users can type right away — but NOT on
       // touch / small screens. Focusing a text field there pops the soft keyboard
       // the instant the panel opens, which fires the Visual Viewport resize
@@ -1437,11 +1478,12 @@ I'm currently in offline / fallback mode (no internet, the AI service is unreach
       // taps the input. (Same reasoning the fullscreen-collapse path already uses.)
       const _skipAutoFocus = window.matchMedia('(max-width: 600px)').matches
                           || window.matchMedia('(pointer: coarse)').matches;
-      if (!_skipAutoFocus) {
-        requestAnimationFrame(() => {
-          document.getElementById('bjorn-input')?.focus({ preventScroll: true });
-        });
-      }
+      const focusGen = _genId;
+      requestAnimationFrame(() => {
+        if (!isOpen || focusGen !== _genId) return;
+        const target = _skipAutoFocus ? document.getElementById('bjorn-close') : document.getElementById('bjorn-input');
+        target?.focus({ preventScroll: true });
+      });
     }
 
     const msgs = document.getElementById('bjorn-messages');
@@ -1478,10 +1520,12 @@ I'm currently in offline / fallback mode (no internet, the AI service is unreach
 
   const close = () => {
     const widget = document.getElementById('bjorn-widget');
-    if (!widget) return;
+    if (!widget || !isOpen) return;
+    isOpen = false;
     // Abort any in-flight request and free the UI so reopening is never stuck
     // behind a request the user already gave up on.
     _genId++;                     // discard any reply still in flight
+    cancelPendingSends();
     if (_activeController) { try { _activeController.abort(); } catch (e) {} _activeController = null; }
     setProcessing(false);
     showThinking(false);
@@ -1489,7 +1533,7 @@ I'm currently in offline / fallback mode (no internet, the AI service is unreach
     // can't leave the transform-pin disabled after the panel is hidden.
     clearTimeout(widget._fsAnimTimer);
     widget.classList.remove('fs-animating');
-    // Tear down focus trap and restore focus to the toggle button
+    // Tear down focus trap and restore focus to the opener
     _focusTrap?.deactivate();
     _focusTrap = null;
     // Remove document-scope ESC handler
@@ -1507,12 +1551,12 @@ I'm currently in offline / fallback mode (no internet, the AI service is unreach
     document.body.style.overflow = '';
     // Animate panel out before hiding it
     widget.classList.add('closing');
-    setTimeout(() => {
+    _closeTimer = setTimeout(() => {
+      _closeTimer = null;
       widget.classList.remove('closing');
       widget.classList.remove('fullscreen');
       document.getElementById('bjorn-fullscreen')?.setAttribute('aria-pressed', 'false');
       widget.classList.add('closed');
-      isOpen = false;
     }, 200);
   };
 
@@ -1634,7 +1678,7 @@ I'm currently in offline / fallback mode (no internet, the AI service is unreach
         translatePanel.classList.add('hidden');
         docText.value = '';
         if (!isOpen) open();
-        setTimeout(() => sendMessage(msg), 300);
+        scheduleSend(msg, 300);
       });
     }
 
@@ -1680,7 +1724,7 @@ I'm currently in offline / fallback mode (no internet, the AI service is unreach
         }
         const msg = btn.dataset.msg || btn.textContent;
         if (!isOpen) open();
-        setTimeout(() => sendMessage(msg), 300);
+        scheduleSend(msg, 300);
       });
     });
 
@@ -1690,7 +1734,7 @@ I'm currently in offline / fallback mode (no internet, the AI service is unreach
         const btn = e.target.closest('.ask-bjorn-btn') || e.target;
         const query = btn.dataset.query || btn.textContent.replace('Ask Bjørn', '').trim();
         open();
-        if (query) setTimeout(() => sendMessage(query), 400);
+        if (query) scheduleSend(query, 400);
       }
     });
 

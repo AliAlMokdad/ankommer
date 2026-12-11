@@ -79,9 +79,9 @@ const APIs = (() => {
   const formatMultiCurrency = (dkk, rates) => {
     if (!rates) return '';
     const parts = [];
-    if (rates.EUR) parts.push(`<span>€${Math.round(dkk * rates.EUR).toLocaleString()}</span>`);
-    if (rates.USD) parts.push(`<span>$${Math.round(dkk * rates.USD).toLocaleString()}</span>`);
-    if (rates.GBP) parts.push(`<span>£${Math.round(dkk * rates.GBP).toLocaleString()}</span>`);
+    if (rates.EUR) parts.push(`<span>€${Math.round(dkk * rates.EUR).toLocaleString('da-DK')}</span>`);
+    if (rates.USD) parts.push(`<span>$${Math.round(dkk * rates.USD).toLocaleString('da-DK')}</span>`);
+    if (rates.GBP) parts.push(`<span>£${Math.round(dkk * rates.GBP).toLocaleString('da-DK')}</span>`);
     return parts.join('<span class="rate-dot">·</span>');
   };
 
@@ -110,7 +110,7 @@ const APIs = (() => {
   };
 
   /* ══════════════════════════════════════════════════════
-     2. DAWA — Danmarks Adresser Web API (free, no key)
+     2. Danish addresses: Adressevælgeren (free, public token)
   ══════════════════════════════════════════════════════ */
 
   // 2025 municipal tax rates (kommuneskat). Source: Skatteministeriet
@@ -175,7 +175,7 @@ const APIs = (() => {
     };
   };
 
-  // DAWA returns kommunekode (4-digit) but NOT always kommunenavn.
+  // The address service returns kommunekode (4-digit) but not the kommune's name.
   // Without this map, every address with only a kommunekode resolves to
   // "Unknown Kommune" even though we know the rate. All 98 Danish
   // kommuner, code from CPR-kontoret official register.
@@ -226,7 +226,16 @@ const APIs = (() => {
     input.setAttribute('aria-haspopup', 'listbox');
     suggestions.setAttribute('role', 'listbox');
 
+    // Every lookup takes a number. Its answer is shown only while that number is still the latest,
+    // so a slow answer cannot replace a newer one or reopen a list that was closed.
+    let lookupSeq = 0;
+    const begin = () => { const seq = ++lookupSeq; return () => seq === lookupSeq; };
+    // A chosen address has a number of its own: closing the list does not cancel it, typing again does.
+    let choiceSeq = 0;
+    const beginChoice = () => { ++lookupSeq; const seq = ++choiceSeq; return () => seq === choiceSeq; };
+
     const collapse = () => {
+      begin();
       suggestions.classList.add('hidden');
       input.setAttribute('aria-expanded', 'false');
       input.removeAttribute('aria-activedescendant');
@@ -240,12 +249,15 @@ const APIs = (() => {
     };
 
     let debounceTimer;
+    const lookup = (params) => fetchAddressSuggestions(params, suggestions, input, onSelect, begin(), { lookup, begin, beginChoice });
 
     input.addEventListener('input', () => {
       clearTimeout(debounceTimer);
+      begin();
+      ++choiceSeq;
       const q = input.value.trim();
       if (q.length < 2) { collapse(); suggestions.innerHTML = ''; return; }
-      debounceTimer = setTimeout(() => fetchDAWASuggestions(q, suggestions, input, onSelect), 280);
+      debounceTimer = setTimeout(() => lookup({ tekst: q }), 280);
     });
 
     input.addEventListener('keydown', (e) => {
@@ -274,50 +286,58 @@ const APIs = (() => {
     });
   };
 
-  const fetchDAWASuggestions = async (query, suggestionsEl, inputEl, onSelect) => {
+  // Address lookup uses Adressevælgeren, the public address service that replaced DAWA on
+  // 1 October 2026. The token is the shared public one from the service's own documentation.
+  const ADDRESS_API = 'https://adressevaelger.dk';
+  const addressUrl = (path, params = {}) => `${ADDRESS_API}${path}?token=adressevaelger123` +
+    Object.entries(params).map(([k, v]) => `&${k}=${encodeURIComponent(v)}`).join('');
+
+  const showAddressNote = (suggestionsEl, inputEl, html) => {
+    suggestionsEl.innerHTML = html;
+    suggestionsEl.classList.remove('hidden');
+    inputEl.setAttribute('aria-expanded', 'false');
+    inputEl.removeAttribute('aria-activedescendant');
+  };
+  // Show user feedback inside the suggestion dropdown: silent failure
+  // looks like nothing happened, which feels worse than a real error.
+  const ADDRESS_ERROR = `
+        <div class="dawa-no-results" style="color:var(--brand-red);">
+          ⚠️ Address service is temporarily unavailable. Please try again in a moment.
+        </div>
+      `;
+
+  const fetchAddressSuggestions = async (params, suggestionsEl, inputEl, onSelect, isCurrent, ctl) => {
     try {
       const res = await request(
-        `https://api.dataforsyningen.dk/adresser/autocomplete?q=${encodeURIComponent(query)}&per_side=7&srid=4326`,
+        addressUrl('/husnumre/soeg', { ...params, maksimum: 7 }),
         { signal: timeoutSignal(5000) }
       );
-      if (!res.ok) throw new Error(`DAWA HTTP ${res.status}`);
+      if (!res.ok) throw new Error(`Address HTTP ${res.status}`);
       const data = await res.json();
+      if (!isCurrent()) return;
+      const found = Array.isArray(data?.fund)
+        ? data.fund.filter(f => f && typeof f.titel === 'string' && f.titel)
+        : [];
 
-      if (!data.length) {
-        suggestionsEl.innerHTML = '<div class="dawa-no-results">No addresses found — try more of the street name</div>';
-        suggestionsEl.classList.remove('hidden');
-        inputEl.setAttribute('aria-expanded', 'false');
-        inputEl.removeAttribute('aria-activedescendant');
+      if (!found.length) {
+        showAddressNote(suggestionsEl, inputEl, '<div class="dawa-no-results">No addresses found — try more of the street name</div>');
         return;
       }
 
-      suggestionsEl.innerHTML = data.map((item, i) => `
+      suggestionsEl.innerHTML = found.map((item, i) => `
         <div class="dawa-item" role="option" id="${suggestionsEl.id}-opt-${i}" aria-selected="false"
-          data-tekst="${esc(item.tekst || '')}"
-          data-lat="${esc(item.adresse?.y || '')}"
-          data-lon="${esc(item.adresse?.x || '')}"
-          data-kommune="${esc(resolveKommuneName(item.adresse))}"
-          data-postnr="${esc(item.adresse?.postnr || '')}"
-          data-postnrnavn="${esc(item.adresse?.postnrnavn || '')}">
-          <span class="dawa-street">${esc(item.tekst || '')}</span>
+          data-type="${esc(item.type || '')}"
+          data-id="${esc(item.id || '')}"
+          data-tekst="${esc(item.titel)}"
+          data-vejnavn="${esc(item.vejnavn || item.vejNavn || '')}"
+          data-postnr="${esc(item.postnr || '')}"
+          data-postnrnavn="${esc(item.postdistrikt || '')}">
+          <span class="dawa-street">${esc(item.titel)}</span>
         </div>
       `).join('');
 
       suggestionsEl.querySelectorAll('.dawa-item').forEach(item => {
-        item.addEventListener('click', () => {
-          inputEl.value = item.dataset.tekst;
-          suggestionsEl.classList.add('hidden');
-          inputEl.setAttribute('aria-expanded', 'false');
-          inputEl.removeAttribute('aria-activedescendant');
-          if (onSelect) onSelect({
-            text:        item.dataset.tekst,
-            lat:         parseFloat(item.dataset.lat) || null,
-            lon:         parseFloat(item.dataset.lon) || null,
-            kommune:     item.dataset.kommune,
-            postnr:      item.dataset.postnr,
-            postnrnavn:  item.dataset.postnrnavn,
-          });
-        });
+        item.addEventListener('click', () => chooseAddress(item, suggestionsEl, inputEl, onSelect, ctl));
         item.addEventListener('mouseenter', () => {
           suggestionsEl.querySelectorAll('.dawa-item').forEach(i => { i.classList.remove('active'); i.setAttribute('aria-selected', 'false'); });
           item.classList.add('active');
@@ -329,17 +349,51 @@ const APIs = (() => {
       suggestionsEl.classList.remove('hidden');
       inputEl.setAttribute('aria-expanded', 'true');
     } catch (e) {
-      console.warn('DAWA fetch failed:', e);
-      // Show user feedback inside the suggestion dropdown — silent failure
-      // looks like nothing happened, which feels worse than a real error.
-      suggestionsEl.innerHTML = `
-        <div class="dawa-no-results" style="color:var(--brand-red);">
-          ⚠️ Address service is temporarily unavailable. Please try again in a moment.
-        </div>
-      `;
-      suggestionsEl.classList.remove('hidden');
-      inputEl.setAttribute('aria-expanded', 'false');
-      inputEl.removeAttribute('aria-activedescendant');
+      if (!isCurrent()) return;
+      console.warn('Address lookup failed:', e);
+      showAddressNote(suggestionsEl, inputEl, ADDRESS_ERROR);
+    }
+  };
+
+  const chooseAddress = async (item, suggestionsEl, inputEl, onSelect, ctl) => {
+    const { type, id, tekst, vejnavn, postnr, postnrnavn } = item.dataset;
+
+    // A street, or a street within one postcode, is a step on the way: keep the list open,
+    // leave the cursor where the house number goes, and list the house numbers.
+    if (type !== 'husnummer' || !id) {
+      const street = vejnavn || tekst;
+      inputEl.value = postnr ? `${street} , ${postnr} ${postnrnavn}`.trim() : `${street} `;
+      inputEl.focus({ preventScroll: true });
+      try { inputEl.setSelectionRange(street.length + 1, street.length + 1); } catch (_) {}
+      ctl.lookup(postnr ? { vejnavn: street, postnummer: postnr } : { tekst: street });
+      return;
+    }
+
+    inputEl.value = tekst;
+    const isCurrent = (ctl.beginChoice || ctl.begin)();
+    suggestionsEl.classList.add('hidden');
+    inputEl.setAttribute('aria-expanded', 'false');
+    inputEl.removeAttribute('aria-activedescendant');
+    try {
+      const res = await request(
+        addressUrl(`/husnumre/${encodeURIComponent(id)}`),
+        { signal: timeoutSignal(5000) }
+      );
+      if (!res.ok) throw new Error(`Address HTTP ${res.status}`);
+      const house = (await res.json())?.husnummer || {};
+      if (!isCurrent()) return;
+      if (onSelect) onSelect({
+        text:        tekst,
+        lat:         null,
+        lon:         null,
+        kommune:     resolveKommuneName({ kommunekode: house.navngivenvejkommunedel?.kommune }),
+        postnr:      house.postnummer?.postnr || '',
+        postnrnavn:  house.postnummer?.navn || '',
+      });
+    } catch (e) {
+      if (!isCurrent()) return;
+      console.warn('Address lookup failed:', e);
+      showAddressNote(suggestionsEl, inputEl, ADDRESS_ERROR);
     }
   };
 
@@ -797,7 +851,12 @@ const APIs = (() => {
   };
 
   // Helpers
-  const toDateStr = (d) => d.toISOString().slice(0, 10); // YYYY-MM-DD
+  // YYYY-MM-DD from the local calendar date. toISOString() gives the UTC date, which is
+  // yesterday just after midnight in Denmark.
+  const toDateStr = (d) =>
+    `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+  // A value from the weather service is used only when it is a real number.
+  const finiteOrNull = (v) => (typeof v === 'number' && Number.isFinite(v)) ? v : null;
 
   const getTempColor  = (t) => t < 2 ? '#6BA3D6' : t < 8 ? '#7BBCE2' : t < 15 ? '#6CAE75' : t < 20 ? '#F5A623' : '#E05D3A';
   const getTempEmoji  = (t) => t < 0 ? '🥶' : t < 4 ? '🧊' : t < 10 ? '🧥' : t < 16 ? '🌬️' : t < 20 ? '🌤️' : '☀️';
@@ -860,25 +919,31 @@ const APIs = (() => {
     });
 
     document.getElementById('weather-city')?.addEventListener('change', renderWeatherResult);
+    window.addEventListener('langChange', () => {
+      if (document.querySelector('#weather-result .weather-card')) renderWeatherResult();
+    });
 
     // Auto-render immediately
     renderWeatherResult();
   };
 
+  let weatherSeq = 0;
   const renderWeatherResult = async () => {
     const resultEl  = document.getElementById('weather-result');
     const dateInput = document.getElementById('weather-date');
     if (!resultEl || !dateInput) return;
 
     const dateStr  = dateInput.value;
-    if (!dateStr) return;
+    if (!dateStr) { ++weatherSeq; resultEl.classList.add('hidden'); return; }
 
     const cityKey  = document.getElementById('weather-city')?.value || 'cph';
     const city     = CLIMATE[cityKey];
     const coords   = CITY_COORDS[cityKey];
+    const seq      = ++weatherSeq;
     const selDate  = new Date(dateStr + 'T12:00:00');
     const today    = new Date(); today.setHours(0, 0, 0, 0);
-    const daysDiff = Math.round((selDate - today) / 86400000);
+    // Whole days between the two midnights (rounded, so a clock change cannot shift it).
+    const daysDiff = Math.round((new Date(dateStr + 'T00:00:00') - today) / 86400000);
     const monthIdx = selDate.getMonth();
     const norm     = city.months[monthIdx]; // climate normals for fallback
 
@@ -887,9 +952,9 @@ const APIs = (() => {
     resultEl.classList.remove('hidden');
 
     let mode, apiData = null;
-    if (daysDiff >= 0 && daysDiff <= 16) {
+    if (daysDiff >= -1 && daysDiff <= 16) {
       mode = 'forecast';
-    } else if (daysDiff < 0 && selDate.getFullYear() >= 2000) {
+    } else if (daysDiff < -1 && selDate.getFullYear() >= 2000) {
       mode = 'archive';
     } else {
       mode = 'normals';
@@ -916,21 +981,26 @@ const APIs = (() => {
         const res  = await request(`${base}?${params}`, { signal: timeoutSignal(6000) });
         if (!res.ok) throw new Error(`weather HTTP ${res.status}`);
         const json = await res.json();
-        if (json.daily?.temperature_2m_max?.[0] != null) {
+        const day  = json.daily || {};
+        const max  = finiteOrNull(day.temperature_2m_max?.[0]);
+        const min  = finiteOrNull(day.temperature_2m_min?.[0]);
+        if (max !== null && min !== null) {
           apiData = {
-            max:      Math.round(json.daily.temperature_2m_max[0] * 10) / 10,
-            min:      Math.round(json.daily.temperature_2m_min[0] * 10) / 10,
-            rain:     Math.round((json.daily.precipitation_sum[0] ?? 0) * 10) / 10,
-            wind:     Math.round(json.daily.windspeed_10m_max[0] ?? 0),
-            code:     json.daily.weathercode[0] ?? 0,
-            precProb: json.daily.precipitation_probability_max?.[0] ?? null,
-            uvIndex:  json.daily.uv_index_max?.[0] ?? null,
+            max:      Math.round(max * 10) / 10,
+            min:      Math.round(min * 10) / 10,
+            rain:     Math.round((finiteOrNull(day.precipitation_sum?.[0]) ?? 0) * 10) / 10,
+            wind:     Math.round(finiteOrNull(day.windspeed_10m_max?.[0]) ?? 0),
+            code:     finiteOrNull(day.weathercode?.[0]) ?? 0,
+            precProb: finiteOrNull(day.precipitation_probability_max?.[0]),
+            uvIndex:  finiteOrNull(day.uv_index_max?.[0]),
           };
         }
       } catch {
         mode = 'normals'; // graceful fallback
       }
     }
+    // A newer date or city was chosen while this answer was on its way: leave the card to that one.
+    if (seq !== weatherSeq) return;
 
     // Build display
     const daylight  = norm.daylight;
@@ -1029,7 +1099,7 @@ const APIs = (() => {
             <div class="weather-metric-icon">🔆</div>
             <div class="weather-metric-val">${heroUV}</div>
             <div class="weather-metric-lbl">${tw('uv_index')}</div>
-          </div>` : `
+          </div>` : heroWind === null ? '' : `
           <div class="weather-metric">
             <div class="weather-metric-icon">☀️</div>
             <div class="weather-metric-val">${sun}h</div>
@@ -1127,7 +1197,9 @@ const APIs = (() => {
     input.setAttribute('aria-haspopup', 'listbox');
     sugg.setAttribute('role', 'listbox');
 
+    let stationSeq = 0;
     const collapse = () => {
+      stationSeq++;
       sugg.classList.add('hidden');
       input.setAttribute('aria-expanded', 'false');
       input.removeAttribute('aria-activedescendant');
@@ -1143,6 +1215,7 @@ const APIs = (() => {
     let debounce;
     input.addEventListener('input', () => {
       clearTimeout(debounce);
+      const seq = ++stationSeq;
       const q = input.value.trim().toLowerCase();
       if (q.length < 2) { collapse(); return; }
 
@@ -1168,6 +1241,7 @@ const APIs = (() => {
             }
           });
         } catch { /* fallback to local only */ }
+        if (seq !== stationSeq) return;
 
         if (!allItems.length) {
           sugg.innerHTML = '<div class="dawa-no-results">No stations found</div>';

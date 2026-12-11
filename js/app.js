@@ -1903,6 +1903,9 @@ const renderChapter = (index) => {
 
   const main = document.getElementById('main-content');
   const railHadFocus = !!document.getElementById('rail-nav')?.contains(document.activeElement);
+  // Previous / Next sit inside the chapter and are replaced with it: carry keyboard focus to the new title.
+  const mainHadFocus = !!main?.contains(document.activeElement) || (_carryTitleFocus && document.activeElement === document.body);
+  _carryTitleFocus = false;
   if (main) {
     document.getElementById('chapter-aside')?.replaceChildren();
     main.innerHTML = html;
@@ -1914,6 +1917,10 @@ const renderChapter = (index) => {
     placeChecklist();
     main.scrollTop = 0;
     window.scrollTo({ top: 0, behavior: scrollMode() });
+    if (mainHadFocus) {
+      const heading = main.querySelector('.chapter-title');
+      if (heading) { heading.tabIndex = -1; heading.focus({ preventScroll: true }); }
+    }
   }
 
   // Update page title & meta description for SEO / browser tab. Title
@@ -2033,6 +2040,8 @@ document.fonts?.addEventListener?.('loadingdone', _fontsLanded);
 }
 
 let _chapterNavigation = 0;
+// Set when the loading line replaces a chapter that held keyboard focus, so the new title can take it.
+let _carryTitleFocus = false;
 let _chaptersFullLoaded = false;
 let _chaptersLoadPromise = null;
 
@@ -2130,6 +2139,10 @@ const _finishOpenChapter = (index) => {
   }
   window._currentChapterIdx = index;
   window.__chapterOpening = 0;
+  _shutChapterDrawer();
+};
+
+const _shutChapterDrawer = () => {
   document.getElementById('chapter-rail')?.classList.remove('open');
   const hb = document.getElementById('hamburger');
   if (hb) {
@@ -2151,6 +2164,7 @@ window.openChapter = (index) => {
     if (main) {
       const lang = window.currentLang || 'en';
       const loadingMsg = {en:'Loading chapter…',fr:'Chargement du chapitre…',ar:'جارٍ تحميل الفصل…',es:'Cargando capítulo…',da:'Indlæser kapitel…',de:'Kapitel wird geladen…',uk:'Завантаження розділу…',pl:'Wczytywanie rozdziału…',ur:'باب لوڈ ہو رہا ہے…',fa:'در حال بارگذاری فصل…'}[lang] || 'Loading chapter…';
+      if (main.contains(document.activeElement)) _carryTitleFocus = true;
       main.innerHTML = `<div style="padding:3rem;text-align:center;opacity:.6">${loadingMsg}</div>`;
     }
     return _loadChapter(index).then((loaded) => {
@@ -2164,10 +2178,22 @@ window.openChapter = (index) => {
         _finishOpenChapter(index);
         return true;
       } else if (main) {
+        // The message must not stay hidden behind the chapter list it was picked from,
+        // and Reload has to come back to this chapter, not the one before it.
+        _carryTitleFocus = false;
+        Layer.reset();
+        _shutChapterDrawer();
+        // The list's own history entry stays: stepping back off it now would draw the old chapter over this message.
+        if (history.state?.ankClosed) {
+          const state = { ...history.state };
+          delete state.ankClosed;
+          history.replaceState(state, '', location.href);
+        }
+        window.__chapterOpening = 0;
         const lang = window.currentLang || 'en';
         const errMsg = {en:'Could not load this chapter — check your connection and try again.',fr:'Impossible de charger ce chapitre — vérifiez votre connexion et réessayez.',ar:'تعذر تحميل هذا الفصل — تحقق من اتصالك وحاول مرة أخرى.',es:'No se pudo cargar este capítulo — comprueba tu conexión y vuelve a intentarlo.',da:'Kunne ikke indlæse kapitlet — tjek din forbindelse og prøv igen.',de:'Kapitel konnte nicht geladen werden — bitte Verbindung prüfen und erneut versuchen.',uk:'Не вдалося завантажити розділ — перевірте з’єднання та повторіть.',pl:'Nie udało się załadować rozdziału — sprawdź połączenie i spróbuj ponownie.',ur:'یہ باب لوڈ نہیں ہو سکا — کنکشن چیک کریں اور دوبارہ کوشش کریں۔',fa:'بارگذاری این فصل ممکن نشد — اتصال خود را بررسی کنید و دوباره امتحان کنید.'}[lang] || 'Could not load this chapter — check your connection and try again.';
         const retryLabel = {en:'Reload',fr:'Recharger',ar:'إعادة تحميل',es:'Recargar',da:'Genindlæs',de:'Neu laden',uk:'Перезавантажити',pl:'Przeładuj',ur:'دوبارہ لوڈ کریں',fa:'بارگذاری مجدد'}[lang] || 'Reload';
-        main.innerHTML = `<div style="padding:3rem;text-align:center;opacity:.7"><p style="margin-bottom:1rem">${errMsg}</p><button onclick="location.reload()" style="padding:0.5rem 1.25rem;border-radius:8px;border:1px solid currentColor;background:transparent;color:inherit;cursor:pointer">${retryLabel}</button></div>`;
+        main.innerHTML = `<div style="padding:3rem;text-align:center;opacity:.7"><p style="margin-bottom:1rem">${errMsg}</p><button onclick="try{history.replaceState(null,'','#chapter-${index}')}catch(e){}location.reload()" style="padding:0.5rem 1.25rem;border-radius:8px;border:1px solid currentColor;background:transparent;color:inherit;cursor:pointer">${retryLabel}</button></div>`;
       }
       return false;
     });
@@ -2317,6 +2343,24 @@ window.toggleSection = (id) => {
   // whether the section was open or closed).
   const btn = sec.querySelector('.section-toggle');
   if (btn) btn.setAttribute('aria-expanded', opened ? 'true' : 'false');
+};
+
+// Bring one checklist task into view and put keyboard focus on it (a task picked in search).
+window.showChecklistTask = (taskId) => {
+  if (!/^[\w-]+$/.test(taskId || '')) return;
+  const find = () => document.querySelector(`.check-item[onclick*="'${taskId}'"]`);
+  const row = find();
+  if (!row || !row.offsetParent) return;
+  row.scrollIntoView({ behavior: scrollMode(), block: 'center' });
+  row.focus({ preventScroll: true });
+  // While the page settles the focus can drop back to the page itself; the task takes it again.
+  // Once the reader has moved it anywhere else, it is theirs.
+  let checks = 0;
+  const keep = setInterval(() => {
+    const at = document.activeElement;
+    if (++checks > 12 || (at && at !== document.body && at !== find())) { clearInterval(keep); return; }
+    if (at === document.body) find()?.focus({ preventScroll: true });
+  }, 200);
 };
 
 window.toggleTask = (taskId, xp) => {
@@ -2526,7 +2570,8 @@ window.printChecklist = () => {
   };
   const _pt = (key) => PRINT_T[key][lang] || PRINT_T[key].en;
   const lines = [];
-  lines.push(`<html><head><meta charset="utf-8"><title>${_pt('title')} — ANKOMMER</title>`);
+  const printLang = /^[a-z]{2}$/.test(lang) ? lang : 'en';
+  lines.push(`<html lang="${printLang}" dir="${['ar', 'fa', 'ur'].includes(printLang) ? 'rtl' : 'ltr'}"><head><meta charset="utf-8"><title>${_pt('title')} — ANKOMMER</title>`);
   lines.push(`<style>
     body{font-family:Georgia,serif;max-width:680px;margin:40px auto;color:#1a1a2e;line-height:1.6}
     h1{font-size:26px;color:#C60C30;border-bottom:2px solid #C60C30;padding-bottom:8px}
@@ -2535,7 +2580,7 @@ window.printChecklist = () => {
     .box{width:16px;height:16px;border:2px solid #888;border-radius:3px;flex-shrink:0;margin-top:3px}
     .done .box{background:#6A9E6A;border-color:#6A9E6A}
     .done .label{text-decoration:line-through;color:#999}
-    .xp{font-size:14px;color:#888;margin-left:auto;flex-shrink:0}
+    .xp{font-size:14px;color:#888;margin-inline-start:auto;flex-shrink:0;unicode-bidi:plaintext}
     .meta{font-size:14px;color:#888;margin-top:40px;border-top:1px solid #eee;padding-top:12px}
     @media print{body{margin:20px}}
   </style></head><body>`);
@@ -2914,7 +2959,8 @@ const StatsTracker = (() => {
     const el = document.getElementById(elId);
     snapshot[key] = parseInt((el?.textContent || '').replace(/[^0-9]/g, '')) || 0;
   };
-  const bestKnown = (key) => Math.max(localGet(key), snapshot[key] || 0);
+  const seenNow = {};
+  const bestKnown = (key) => Math.max(localGet(key), snapshot[key] || 0, seenNow[key] || 0);
 
   /* Add one to a counter and return its live total (or the cached value
      if that is higher). Caches every total the answer carries. */
@@ -2926,9 +2972,11 @@ const StatsTracker = (() => {
     const counts = d.counts || { [key]: d.count };
     for (const k of KEYS) {
       const n = parseInt(counts[k]) || 0;
+      if (n > (seenNow[k] || 0)) seenNow[k] = n;
       if (n > localGet(k)) safeSetItem(`ankommer_cnt_${k}`, n);
     }
-    return bestKnown(key);
+    // The answer counts even when this browser cannot store it.
+    return Math.max(bestKnown(key), parseInt(counts[key]) || 0);
   };
 
   /* Show a cached count instantly if we have one, then the live API call
@@ -3153,8 +3201,10 @@ const initLangButtons = () => {
   if (selector) {
     selector.addEventListener('click', (e) => {
       if (e.target.closest('.lang-btn')) {
+        const hadFocus = selector.contains(document.activeElement);
         i18n.setLang(e.target.closest('.lang-btn').dataset.lang);
         _closeLang();
+        if (hadFocus) trigger?.focus({ preventScroll: true });
       } else if (e.target.closest('.lang-trigger')) _toggleLang();
     });
     selector.addEventListener('keydown', (e) => {
@@ -3279,7 +3329,7 @@ const Search = (() => {
       (ch.checklist || []).forEach(item => {
         const itemText = item.text?.[lang] || item.text?.en || '';
         searchIndex.push({
-          type: 'task', chapterId: ch.id, icon: '☑️',
+          type: 'task', chapterId: ch.id, taskId: item.id, icon: '☑️',
           title: itemText, sub: `${ch.icon} ${chTitle} · checklist`,
           body: '', color: ch.color,
         });
@@ -3289,7 +3339,10 @@ const Search = (() => {
 
   const query = (q) => {
     if (!q || q.length < 2) return [];
-    const terms = q.toLowerCase().split(/\s+/).filter(Boolean);
+    // Quotes and punctuation around a word are not part of it: "CPR" and cpr. both find CPR.
+    const typed = q.toLowerCase().split(/\s+/).filter(Boolean);
+    const bare  = typed.map(t => t.replace(/^[^\p{L}\p{N}]+|[^\p{L}\p{N}]+$/gu, '')).filter(Boolean);
+    const terms = bare.length ? bare : typed;
     const scored = searchIndex.map(item => {
       const haystack = `${item.title} ${item.sub} ${item.body}`.toLowerCase();
       let score = 0;
@@ -3358,7 +3411,7 @@ const Search = (() => {
 
     el.innerHTML = `<ul class="search-result-list" role="listbox" id="search-listbox">
       ${results.map((r, i) => `
-        <li class="search-result-item" role="option" id="search-opt-${i}" aria-selected="false" data-idx="${i}" data-chapter="${r.chapterId}" data-section="${r.sectionIdx ?? ''}">
+        <li class="search-result-item" role="option" id="search-opt-${i}" aria-selected="false" data-idx="${i}" data-chapter="${r.chapterId}" data-section="${r.sectionIdx ?? ''}" data-task="${/^[\w-]+$/.test(r.taskId || '') ? r.taskId : ''}">
           <div class="sri-icon" style="background:${r.color}20;color:${r.color}">${r.icon}</div>
           <div class="sri-body">
             <div class="sri-title">${highlight(r.title, q)}</div>
@@ -3388,6 +3441,7 @@ const Search = (() => {
   const activateResult = async (item) => {
     const chapter = parseInt(item.dataset.chapter);
     const section = item.dataset.section;
+    const task = item.dataset.task;
     close();
     if (!await openChapter(chapter)) return;
     if (section !== '' && section !== undefined) {
@@ -3397,7 +3451,7 @@ const Search = (() => {
         sec.scrollIntoView({ behavior: scrollMode(), block: 'start' });
         sec.querySelector('.section-toggle')?.focus({ preventScroll: true });
       }
-    }
+    } else if (task) window.showChecklistTask(task);
   };
 
   let focusTrap = null;
@@ -3513,6 +3567,8 @@ const Search = (() => {
         e.preventDefault();
         selectedIdx = Math.max(selectedIdx - 1, 0);
       } else if (e.key === 'Enter') {
+        // Enter on the close button closes; it does not open a result.
+        if (e.target instanceof Element && e.target.closest('button, a')) return;
         // If the user typed and pressed Enter without using arrow keys,
         // selectedIdx is still -1 — default to the first result so
         // typing+Enter works as a one-shot search (audit caught this
@@ -4331,11 +4387,13 @@ document.addEventListener('DOMContentLoaded', () => {
     const goto = sessionStorage.getItem('ankommer_goto');
     if (goto) {
       sessionStorage.removeItem('ankommer_goto');
-      const [c, s, at] = goto.split('|').map(Number);
+      const [c, s, at] = goto.split('|').slice(0, 3).map(Number);
+      const task = goto.split('|')[3] || '';
       if (location.hash === '#chapter-' + c && Date.now() - at < 30000) {
         jumped = true;
         Promise.resolve(window.openChapter(c)).then(ok => {
           if (!ok) return;
+          if (task) { window.showChecklistTask(task); return; }
           const sec = document.getElementById(`ch-sec-${c}-${s}`);
           if (!sec) return;
           if (!sec.classList.contains('open')) toggleSection(sec.id);
@@ -4350,7 +4408,17 @@ document.addEventListener('DOMContentLoaded', () => {
   // popstate fires for browser back/forward across pushState entries
   // even when the hash doesn't change (e.g. ?query swaps). Belt-and-
   // suspenders alongside hashchange.
-  window.addEventListener('popstate', () => _openFromHash(location.hash));
+  window.addEventListener('popstate', () => {
+    // An older entry of this page still carries the language it was opened in.
+    try {
+      const url = new URL(location.href);
+      if (window.currentLang && url.searchParams.get('lang') !== window.currentLang) {
+        url.searchParams.set('lang', window.currentLang);
+        history.replaceState(history.state, '', url);
+      }
+    } catch (_) { /* leave the address as it is */ }
+    _openFromHash(location.hash);
+  });
 
   // ── Re-entry prompt: welcome back returning users ──
   const _VISIT_KEY  = 'ankommer_last_visit';
