@@ -4,6 +4,10 @@
 ═══════════════════════════════════════════════════════ */
 
 const APIs = (() => {
+  const t = (key) => {
+    const lang = window.currentLang || 'en';
+    return TRANSLATIONS[lang]?.[key] || TRANSLATIONS.en[key] || key;
+  };
 
   // Use the existing failure paths without opening requests while offline.
   const request = (...args) => navigator.onLine === false
@@ -193,23 +197,23 @@ const APIs = (() => {
   };
 
   const KOMMUNE_INFO = {
-    'København':     { region: 'Capital Region',       hospital: 'Rigshospitalet / Bispebjerg',     borgerservice: 'Multiple offices — borger.dk' },
-    'Frederiksberg': { region: 'Capital Region',       hospital: 'Frederiksberg Hospital',          borgerservice: 'Rådhuset, Smallegade 1' },
-    'Aarhus':        { region: 'Central Denmark',      hospital: 'Aarhus University Hospital (AUH)',borgerservice: 'Store Torv 1, Aarhus C' },
-    'Odense':        { region: 'Southern Denmark',     hospital: 'Odense University Hospital (OUH)',borgerservice: 'Odense Rådhus, Flakhaven' },
-    'Aalborg':       { region: 'Northern Jutland',     hospital: 'Aalborg University Hospital',     borgerservice: 'Aalborg Rådhus, Gammeltorv' },
-    'Esbjerg':       { region: 'Southern Denmark',     hospital: 'Hospital Southwest Jutland',      borgerservice: 'Torvegade 74, Esbjerg' },
-    'Roskilde':      { region: 'Zealand Region',       hospital: 'Roskilde Hospital (Sjællands)',   borgerservice: 'Roskilde Rådhus' },
-    'Helsingør':     { region: 'Capital Region',       hospital: 'Nordsjællands Hospital',          borgerservice: 'Stengade 72, Helsingør' },
-    'Vejle':         { region: 'Southern Denmark',     hospital: 'Vejle Hospital (Lillebælt)',       borgerservice: 'Kirketorvet 22, Vejle' },
-    'Viborg':        { region: 'Central Denmark',      hospital: 'Regionshospital Viborg',          borgerservice: 'Rødevej 3, Viborg' },
+    'København':     { region: 'region_capital',       hospital: 'Rigshospitalet / Bispebjerg',     borgerservice: 'Multiple offices — borger.dk' },
+    'Frederiksberg': { region: 'region_capital',       hospital: 'Frederiksberg Hospital',          borgerservice: 'Rådhuset, Smallegade 1' },
+    'Aarhus':        { region: 'region_central',      hospital: 'Aarhus University Hospital (AUH)',borgerservice: 'Store Torv 1, Aarhus C' },
+    'Odense':        { region: 'region_south',     hospital: 'Odense University Hospital (OUH)',borgerservice: 'Odense Rådhus, Flakhaven' },
+    'Aalborg':       { region: 'region_north',     hospital: 'Aalborg University Hospital',     borgerservice: 'Aalborg Rådhus, Gammeltorv' },
+    'Esbjerg':       { region: 'region_south',     hospital: 'Hospital Southwest Jutland',      borgerservice: 'Torvegade 74, Esbjerg' },
+    'Roskilde':      { region: 'region_zealand',       hospital: 'Roskilde Hospital (Sjællands)',   borgerservice: 'Roskilde Rådhus' },
+    'Helsingør':     { region: 'region_capital',       hospital: 'Nordsjællands Hospital',          borgerservice: 'Stengade 72, Helsingør' },
+    'Vejle':         { region: 'region_south',     hospital: 'Vejle Hospital (Lillebælt)',       borgerservice: 'Kirketorvet 22, Vejle' },
+    'Viborg':        { region: 'region_central',      hospital: 'Regionshospital Viborg',          borgerservice: 'Rødevej 3, Viborg' },
   };
 
   const getKommuneInfo = (kommNavn) => {
     return KOMMUNE_INFO[kommNavn] || {
-      region: 'Denmark',
-      hospital: 'Your regional hospital',
-      borgerservice: 'Local Borgerservice office (find at borger.dk)'
+      region: 'region_denmark',
+      hospital: t('addr_regional_hospital'),
+      borgerservice: t('addr_local_service')
     };
   };
 
@@ -460,35 +464,35 @@ const APIs = (() => {
           <div class="dawa-result-header">
             <div class="dawa-kommune-badge">
               <span class="dawa-flag">📍</span>
-              <span class="dawa-kommune-name">${esc(kommune || 'Unknown')} Kommune</span>
+              <span class="dawa-kommune-name">${esc(kommune || t('addr_unknown'))} Kommune</span>
             </div>
             <div class="dawa-postnr-badge">${esc(addr.postnr)} ${esc(addr.postnrnavn)}</div>
           </div>
 
           <div class="dawa-stats-grid">
             <div class="dawa-stat-card dawa-stat-tax">
-              <div class="dawa-stat-label">Municipal tax rate ${KOMMUNE_RATES_YEAR}</div>
+              <div class="dawa-stat-label">${t('addr_tax')} ${KOMMUNE_RATES_YEAR}</div>
               <div class="dawa-stat-val">${taxRate}%</div>
-              <div class="dawa-stat-sub" style="color:${known ? vsColor : 'inherit'}">${known ? `${vsLabel} vs Copenhagen` : 'Average Denmark'}</div>
+              <div class="dawa-stat-sub" style="color:${known ? vsColor : 'inherit'}">${known ? `${vsLabel} ${t('addr_vs')}` : t('addr_average')}</div>
             </div>
             <div class="dawa-stat-card">
-              <div class="dawa-stat-label">Region</div>
-              <div class="dawa-stat-val" style="font-size:16px">${info.region}</div>
+              <div class="dawa-stat-label">${t('addr_region')}</div>
+              <div class="dawa-stat-val" style="font-size:16px">${t(info.region)}</div>
             </div>
             <div class="dawa-stat-card">
-              <div class="dawa-stat-label">Your hospital</div>
+              <div class="dawa-stat-label">${t('addr_hospital')}</div>
               <div class="dawa-stat-val" style="font-size:14px;line-height:1.3">${info.hospital}</div>
             </div>
             <div class="dawa-stat-card">
               <div class="dawa-stat-label">Borgerservice</div>
-              <div class="dawa-stat-val" style="font-size:14px;line-height:1.3">${info.borgerservice}</div>
+              <div class="dawa-stat-val" style="font-size:14px;line-height:1.3">${info.borgerservice === 'Multiple offices — borger.dk' ? t('addr_multiple') : info.borgerservice}</div>
             </div>
           </div>
 
-          <div class="dawa-tip">💡 Lowest tax rates in Denmark: ${cheapest}</div>
+          <div class="dawa-tip">💡 ${t('addr_lowest')} ${cheapest}</div>
 
           ${known ? `<button class="dawa-use-rate-btn" data-rate="${taxRate}" data-kommune="${esc(kommune)}">
-            → Use ${taxRate}% in Salary Calculator
+            → ${t('addr_use').replace('{rate}', taxRate)}
           </button>` : ''}
         </div>
       `;
@@ -511,7 +515,7 @@ const APIs = (() => {
           opt.selected = true;
           if (window.ToolsDock) window.ToolsDock.show('salary-tool');
           else document.getElementById('salary-tool')?.scrollIntoView({ behavior: scrollMode(), block: 'center' });
-          window.App?.showToast?.(`Tax rate set to ${rate}% (${kNavn} Kommune)`, 'success');
+          window.App?.showToast?.(t('addr_set').replace('{rate}', rate).replace('{kommune}', kNavn), 'success');
         }
       });
     });
@@ -913,16 +917,256 @@ const APIs = (() => {
   };
 
   const WEATHER_I18N = {
-    en: { live_badge:'Live Forecast', actual_badge:'Actual Data', avg_badge:'Climate Average', note_forecast:'Real forecast via Open-Meteo. Updates every hour.', note_history:'Real measured weather for this date, via Open-Meteo archive.', note_normals:'Historical climate normals (1991–2020). Forecast not available beyond 16 days.', avg_temp:'Avg temp', monthly_avg:'Monthly avg', precipitation:'Precipitation', monthly_rain:'Monthly rain', rain_chance:'Rain chance', rain_days:'Rain days/mo', max_wind:'Max wind', sunshine:'Sunshine/day', uv_index:'UV index', daylight:'Daylight', snow_chance:'Snow chance', snow_yes:'Possible', snow_no:'None', what_to_pack:'What to pack', ch10_intro:'🚲 Planning life in Denmark year-round?', ch10_btn:'Read Chapter 11 — Transport & Getting Around →' },
-    fr: { live_badge:'Prévision en direct', actual_badge:'Données réelles', avg_badge:'Moyenne climatique', note_forecast:'Prévision réelle via Open-Meteo. Mise à jour toutes les heures.', note_history:'Météo réellement mesurée pour cette date, via les archives Open-Meteo.', note_normals:'Normales climatiques historiques (1991–2020). Prévision indisponible au-delà de 16 jours.', avg_temp:'Temp moy.', monthly_avg:'Moy. mensuelle', precipitation:'Précipitations', monthly_rain:'Pluie mensuelle', rain_chance:'Risque de pluie', rain_days:'Jours de pluie/mois', max_wind:'Vent max', sunshine:'Soleil/jour', uv_index:'Indice UV', daylight:'Durée du jour', snow_chance:'Risque de neige', snow_yes:'Possible', snow_no:'Aucune', what_to_pack:'Quoi emporter', ch10_intro:'🚲 Vous planifiez votre vie au Danemark toute l\'année ?', ch10_btn:'Lire le chapitre 11 — Transport & Déplacements →' },
-    ar: { live_badge:'توقعات مباشرة', actual_badge:'بيانات حقيقية', avg_badge:'متوسط المناخ', note_forecast:'توقعات حقيقية عبر Open-Meteo. تتحدث كل ساعة.', note_history:'طقس مقاس فعلاً لهذا التاريخ، عبر أرشيف Open-Meteo.', note_normals:'معدلات المناخ التاريخية (1991–2020). التوقعات غير متاحة لما بعد 16 يوماً.', avg_temp:'متوسط الحرارة', monthly_avg:'المتوسط الشهري', precipitation:'هطول الأمطار', monthly_rain:'مطر شهري', rain_chance:'احتمال المطر', rain_days:'أيام مطر/شهر', max_wind:'أقصى رياح', sunshine:'أشعة شمس/يوم', uv_index:'مؤشر UV', daylight:'ساعات النهار', snow_chance:'احتمال الثلج', snow_yes:'محتمل', snow_no:'لا يوجد', what_to_pack:'ماذا تحمل معك', ch10_intro:'🚲 تخطط للحياة في الدنمارك طوال العام؟', ch10_btn:'← اقرأ الفصل 11 — المواصلات والتنقل' },
-    es: { live_badge:'Pronóstico en vivo', actual_badge:'Datos reales', avg_badge:'Media climática', note_forecast:'Pronóstico real via Open-Meteo. Se actualiza cada hora.', note_history:'Tiempo realmente medido para esta fecha, via el archivo Open-Meteo.', note_normals:'Normales climáticas históricas (1991–2020). Pronóstico no disponible más allá de 16 días.', avg_temp:'Temp media', monthly_avg:'Media mensual', precipitation:'Precipitación', monthly_rain:'Lluvia mensual', rain_chance:'Prob. lluvia', rain_days:'Días lluvia/mes', max_wind:'Viento máx.', sunshine:'Sol/día', uv_index:'Índice UV', daylight:'Horas de luz', snow_chance:'Prob. nieve', snow_yes:'Posible', snow_no:'Ninguna', what_to_pack:'Qué llevar', ch10_intro:'🚲 ¿Planificando la vida en Dinamarca todo el año?', ch10_btn:'Leer capítulo 11 — Transporte & Movilidad →' },
-    da: { live_badge:'Live-prognose', actual_badge:'Faktiske data', avg_badge:'Klimagennemsnit', note_forecast:'Rigtig vejrudsigt via Open-Meteo. Opdateres hver time.', note_history:'Faktisk målt vejr for denne dato, via Open-Meteo-arkiv.', note_normals:'Historiske klimanormaler (1991–2020). Prognose ikke tilgængelig ud over 16 dage.', avg_temp:'Gns. temp.', monthly_avg:'Månedlig gns.', precipitation:'Nedbør', monthly_rain:'Månedlig regn', rain_chance:'Regnchance', rain_days:'Regndage/md', max_wind:'Maks. vind', sunshine:'Sol/dag', uv_index:'UV-indeks', daylight:'Dagslys', snow_chance:'Snechance', snow_yes:'Muligt', snow_no:'Ingen', what_to_pack:'Hvad skal du medtage', ch10_intro:'🚲 Planlægger du livet i Danmark hele året?', ch10_btn:'Læs kapitel 11 — Transport & Mobilitet →' },
-    de: { live_badge:'Live-Prognose', actual_badge:'Echte Daten', avg_badge:'Klimadurchschnitt', note_forecast:'Echte Prognose via Open-Meteo. Stündlich aktualisiert.', note_history:'Tatsächlich gemessenes Wetter für dieses Datum, via Open-Meteo-Archiv.', note_normals:'Historische Klimanormale (1991–2020). Prognose über 16 Tage nicht verfügbar.', avg_temp:'Ø Temperatur', monthly_avg:'Monatsdurchschnitt', precipitation:'Niederschlag', monthly_rain:'Monatl. Regen', rain_chance:'Regenwahrsch.', rain_days:'Regentage/Monat', max_wind:'Max. Wind', sunshine:'Sonne/Tag', uv_index:'UV-Index', daylight:'Tageslicht', snow_chance:'Schneechance', snow_yes:'Möglich', snow_no:'Keine', what_to_pack:'Was einpacken', ch10_intro:'🚲 Planen Sie das Leben in Dänemark das ganze Jahr?', ch10_btn:'Kapitel 11 lesen — Transport & Mobilität →' },
-    uk: { live_badge:'Прогноз наживо', actual_badge:'Реальні дані', avg_badge:'Кліматична норма', note_forecast:'Реальний прогноз від Open-Meteo. Оновлюється щогодини.', note_history:'Фактично виміряна погода для цієї дати, архів Open-Meteo.', note_normals:'Історичні кліматичні норми (1991–2020). Прогноз недоступний понад 16 днів.', avg_temp:'Сер. темп.', monthly_avg:'Місячна сер.', precipitation:'Опади', monthly_rain:'Дощ на місяць', rain_chance:'Шанс дощу', rain_days:'Дощових днів/міс', max_wind:'Макс. вітер', sunshine:'Сонце/день', uv_index:'УФ-індекс', daylight:'Тривалість дня', snow_chance:'Шанс снігу', snow_yes:'Можливо', snow_no:'Немає', what_to_pack:'Що взяти з собою', ch10_intro:'🚲 Плануєте жити в Данії цілий рік?', ch10_btn:'Читати розділ 11 — Транспорт та пересування →' },
-    pl: { live_badge:'Prognoza na żywo', actual_badge:'Rzeczywiste dane', avg_badge:'Średnia klimatyczna', note_forecast:'Prawdziwa prognoza od Open-Meteo. Aktualizacja co godzinę.', note_history:'Rzeczywiście zmierzona pogoda dla tej daty, archiwum Open-Meteo.', note_normals:'Historyczne normy klimatyczne (1991–2020). Prognoza niedostępna powyżej 16 dni.', avg_temp:'Śr. temp.', monthly_avg:'Śr. miesięczna', precipitation:'Opady', monthly_rain:'Deszcz/miesiąc', rain_chance:'Szansa deszczu', rain_days:'Dni deszczowych/mies.', max_wind:'Maks. wiatr', sunshine:'Słońce/dzień', uv_index:'Indeks UV', daylight:'Długość dnia', snow_chance:'Szansa śniegu', snow_yes:'Możliwy', snow_no:'Brak', what_to_pack:'Co spakować', ch10_intro:'🚲 Planujesz życie w Danii przez cały rok?', ch10_btn:'Czytaj rozdział 11 — Transport i mobilność →' },
-    ur: { live_badge:'لائیو پیشگوئی', actual_badge:'اصل ڈیٹا', avg_badge:'موسمی اوسط', note_forecast:'Open-Meteo کے ذریعے حقیقی پیشگوئی۔ ہر گھنٹے اپ ڈیٹ ہوتی ہے۔', note_history:'اس تاریخ کا اصل ماپا گیا موسم، Open-Meteo آرکائیو سے۔', note_normals:'تاریخی موسمی اوسط (1991–2020)۔ 16 دن سے آگے کی پیشگوئی دستیاب نہیں۔', avg_temp:'اوسط درجہ حرارت', monthly_avg:'ماہانہ اوسط', precipitation:'بارش', monthly_rain:'ماہانہ بارش', rain_chance:'بارش کا امکان', rain_days:'بارش کے دن/ماہ', max_wind:'زیادہ ہوا', sunshine:'دھوپ/دن', uv_index:'UV انڈیکس', daylight:'دن کی روشنی', snow_chance:'برف کا امکان', snow_yes:'ممکن', snow_no:'نہیں', what_to_pack:'کیا لے کر چلیں', ch10_intro:'🚲 سال بھر ڈنمارک میں زندگی کی منصوبہ بندی؟', ch10_btn:'← باب 11 پڑھیں — ٹرانسپورٹ اور آمدورفت' },
-    fa: { live_badge:'پیش‌بینی زنده', actual_badge:'داده‌های واقعی', avg_badge:'میانگین اقلیمی', note_forecast:'پیش‌بینی واقعی از Open-Meteo. هر ساعت به‌روز می‌شود.', note_history:'آب‌وهوای واقعاً اندازه‌گیری‌شده برای این تاریخ، از آرشیو Open-Meteo.', note_normals:'نرمال‌های تاریخی اقلیمی (۱۹۹۱–۲۰۲۰). پیش‌بینی بیش از ۱۶ روز در دسترس نیست.', avg_temp:'میانگین دما', monthly_avg:'میانگین ماهانه', precipitation:'بارندگی', monthly_rain:'باران ماهانه', rain_chance:'احتمال باران', rain_days:'روزهای بارانی/ماه', max_wind:'حداکثر باد', sunshine:'آفتاب/روز', uv_index:'شاخص UV', daylight:'روشنایی روز', snow_chance:'احتمال برف', snow_yes:'ممکن', snow_no:'هیچ', what_to_pack:'چه چیزی ببرید', ch10_intro:'🚲 برای زندگی در سراسر سال در دانمارک برنامه‌ریزی می‌کنید؟', ch10_btn:'← فصل ۱۱ را بخوانید — حمل‌ونقل و جابجایی' },
+    en: {
+      low: "low",
+      high: "high",
+      wmo_0: "Clear sky",
+      wmo_1: "Mainly clear",
+      wmo_2: "Partly cloudy",
+      wmo_3: "Overcast",
+      wmo_45: "Fog",
+      wmo_48: "Icy fog",
+      wmo_51: "Light drizzle",
+      wmo_53: "Drizzle",
+      wmo_55: "Heavy drizzle",
+      wmo_61: "Light rain",
+      wmo_63: "Rain",
+      wmo_65: "Heavy rain",
+      wmo_71: "Light snow",
+      wmo_73: "Snow",
+      wmo_75: "Heavy snow",
+      wmo_80: "Light showers",
+      wmo_81: "Rain showers",
+      wmo_82: "Heavy showers",
+      wmo_95: "Thunderstorm",
+      wmo_96: "Thunderstorm + hail",
+      wmo_99: "Thunderstorm + hail",
+      live_badge:'Live Forecast', actual_badge:'Actual Data', avg_badge:'Climate Average', note_forecast:'Real forecast via Open-Meteo. Updates every hour.', note_history:'Real measured weather for this date, via Open-Meteo archive.', note_normals:'Historical climate normals (1991–2020). Forecast not available beyond 16 days.', avg_temp:'Avg temp', monthly_avg:'Monthly avg', precipitation:'Precipitation', monthly_rain:'Monthly rain', rain_chance:'Rain chance', rain_days:'Rain days/mo', max_wind:'Max wind', sunshine:'Sunshine/day', uv_index:'UV index', daylight:'Daylight', snow_chance:'Snow chance', snow_yes:'Possible', snow_no:'None', what_to_pack:'What to pack', ch10_intro:'🚲 Planning life in Denmark year-round?', ch10_btn:'Read Chapter 11 — Transport & Getting Around →' },
+    fr: {
+      low: "min.",
+      high: "max.",
+      wmo_0: "Ciel dégagé",
+      wmo_1: "Peu nuageux",
+      wmo_2: "Partiellement nuageux",
+      wmo_3: "Couvert",
+      wmo_45: "Brouillard",
+      wmo_48: "Brouillard givrant",
+      wmo_51: "Bruine légère",
+      wmo_53: "Bruine",
+      wmo_55: "Bruine forte",
+      wmo_61: "Pluie légère",
+      wmo_63: "Pluie",
+      wmo_65: "Forte pluie",
+      wmo_71: "Neige légère",
+      wmo_73: "Neige",
+      wmo_75: "Forte neige",
+      wmo_80: "Faibles averses",
+      wmo_81: "Averses de pluie",
+      wmo_82: "Fortes averses",
+      wmo_95: "Orage",
+      wmo_96: "Orage et grêle",
+      wmo_99: "Orage et grêle",
+      live_badge:'Prévision en direct', actual_badge:'Données réelles', avg_badge:'Moyenne climatique', note_forecast:'Prévision réelle via Open-Meteo. Mise à jour toutes les heures.', note_history:'Météo réellement mesurée pour cette date, via les archives Open-Meteo.', note_normals:'Normales climatiques historiques (1991–2020). Prévision indisponible au-delà de 16 jours.', avg_temp:'Temp moy.', monthly_avg:'Moy. mensuelle', precipitation:'Précipitations', monthly_rain:'Pluie mensuelle', rain_chance:'Risque de pluie', rain_days:'Jours de pluie/mois', max_wind:'Vent max', sunshine:'Soleil/jour', uv_index:'Indice UV', daylight:'Durée du jour', snow_chance:'Risque de neige', snow_yes:'Possible', snow_no:'Aucune', what_to_pack:'Quoi emporter', ch10_intro:'🚲 Vous planifiez votre vie au Danemark toute l\'année ?', ch10_btn:'Lire le chapitre 11 — Transport & Déplacements →' },
+    ar: {
+      low: "الصغرى",
+      high: "العظمى",
+      wmo_0: "سماء صافية",
+      wmo_1: "صافٍ غالباً",
+      wmo_2: "غائم جزئياً",
+      wmo_3: "غائم كلياً",
+      wmo_45: "ضباب",
+      wmo_48: "ضباب متجمد",
+      wmo_51: "رذاذ خفيف",
+      wmo_53: "رذاذ",
+      wmo_55: "رذاذ كثيف",
+      wmo_61: "مطر خفيف",
+      wmo_63: "مطر",
+      wmo_65: "مطر غزير",
+      wmo_71: "ثلج خفيف",
+      wmo_73: "ثلج",
+      wmo_75: "ثلج كثيف",
+      wmo_80: "زخات خفيفة",
+      wmo_81: "زخات مطر",
+      wmo_82: "زخات غزيرة",
+      wmo_95: "عاصفة رعدية",
+      wmo_96: "عاصفة رعدية مع بَرَد",
+      wmo_99: "عاصفة رعدية مع بَرَد",
+      live_badge:'توقعات مباشرة', actual_badge:'بيانات حقيقية', avg_badge:'متوسط المناخ', note_forecast:'توقعات حقيقية عبر Open-Meteo. تتحدث كل ساعة.', note_history:'طقس مقاس فعلاً لهذا التاريخ، عبر أرشيف Open-Meteo.', note_normals:'معدلات المناخ التاريخية (1991–2020). التوقعات غير متاحة لما بعد 16 يوماً.', avg_temp:'متوسط الحرارة', monthly_avg:'المتوسط الشهري', precipitation:'هطول الأمطار', monthly_rain:'مطر شهري', rain_chance:'احتمال المطر', rain_days:'أيام مطر/شهر', max_wind:'أقصى رياح', sunshine:'أشعة شمس/يوم', uv_index:'مؤشر UV', daylight:'ساعات النهار', snow_chance:'احتمال الثلج', snow_yes:'محتمل', snow_no:'لا يوجد', what_to_pack:'ماذا تحمل معك', ch10_intro:'🚲 تخطط للحياة في الدنمارك طوال العام؟', ch10_btn:'← اقرأ الفصل 11 — المواصلات والتنقل' },
+    es: {
+      low: "mín.",
+      high: "máx.",
+      wmo_0: "Cielo despejado",
+      wmo_1: "Mayormente despejado",
+      wmo_2: "Parcialmente nuboso",
+      wmo_3: "Cubierto",
+      wmo_45: "Niebla",
+      wmo_48: "Niebla helada",
+      wmo_51: "Llovizna ligera",
+      wmo_53: "Llovizna",
+      wmo_55: "Llovizna intensa",
+      wmo_61: "Lluvia ligera",
+      wmo_63: "Lluvia",
+      wmo_65: "Lluvia intensa",
+      wmo_71: "Nieve ligera",
+      wmo_73: "Nieve",
+      wmo_75: "Nieve intensa",
+      wmo_80: "Chubascos ligeros",
+      wmo_81: "Chubascos de lluvia",
+      wmo_82: "Chubascos intensos",
+      wmo_95: "Tormenta",
+      wmo_96: "Tormenta con granizo",
+      wmo_99: "Tormenta con granizo",
+      live_badge:'Pronóstico en vivo', actual_badge:'Datos reales', avg_badge:'Media climática', note_forecast:'Pronóstico real via Open-Meteo. Se actualiza cada hora.', note_history:'Tiempo realmente medido para esta fecha, via el archivo Open-Meteo.', note_normals:'Normales climáticas históricas (1991–2020). Pronóstico no disponible más allá de 16 días.', avg_temp:'Temp media', monthly_avg:'Media mensual', precipitation:'Precipitación', monthly_rain:'Lluvia mensual', rain_chance:'Prob. lluvia', rain_days:'Días lluvia/mes', max_wind:'Viento máx.', sunshine:'Sol/día', uv_index:'Índice UV', daylight:'Horas de luz', snow_chance:'Prob. nieve', snow_yes:'Posible', snow_no:'Ninguna', what_to_pack:'Qué llevar', ch10_intro:'🚲 ¿Planificando la vida en Dinamarca todo el año?', ch10_btn:'Leer capítulo 11 — Transporte & Movilidad →' },
+    da: {
+      low: "min.",
+      high: "maks.",
+      wmo_0: "Klar himmel",
+      wmo_1: "Overvejende klart",
+      wmo_2: "Delvist skyet",
+      wmo_3: "Overskyet",
+      wmo_45: "Tåge",
+      wmo_48: "Rimtåge",
+      wmo_51: "Let finregn",
+      wmo_53: "Finregn",
+      wmo_55: "Kraftig finregn",
+      wmo_61: "Let regn",
+      wmo_63: "Regn",
+      wmo_65: "Kraftig regn",
+      wmo_71: "Let sne",
+      wmo_73: "Sne",
+      wmo_75: "Kraftig sne",
+      wmo_80: "Lette byger",
+      wmo_81: "Regnbyger",
+      wmo_82: "Kraftige byger",
+      wmo_95: "Tordenvejr",
+      wmo_96: "Tordenvejr med hagl",
+      wmo_99: "Tordenvejr med hagl",
+      live_badge:'Live-prognose', actual_badge:'Faktiske data', avg_badge:'Klimagennemsnit', note_forecast:'Rigtig vejrudsigt via Open-Meteo. Opdateres hver time.', note_history:'Faktisk målt vejr for denne dato, via Open-Meteo-arkiv.', note_normals:'Historiske klimanormaler (1991–2020). Prognose ikke tilgængelig ud over 16 dage.', avg_temp:'Gns. temp.', monthly_avg:'Månedlig gns.', precipitation:'Nedbør', monthly_rain:'Månedlig regn', rain_chance:'Regnchance', rain_days:'Regndage/md', max_wind:'Maks. vind', sunshine:'Sol/dag', uv_index:'UV-indeks', daylight:'Dagslys', snow_chance:'Snechance', snow_yes:'Muligt', snow_no:'Ingen', what_to_pack:'Hvad skal du medtage', ch10_intro:'🚲 Planlægger du livet i Danmark hele året?', ch10_btn:'Læs kapitel 11 — Transport & Mobilitet →' },
+    de: {
+      low: "Tiefstwert",
+      high: "Höchstwert",
+      wmo_0: "Klarer Himmel",
+      wmo_1: "Überwiegend klar",
+      wmo_2: "Teilweise bewölkt",
+      wmo_3: "Bedeckt",
+      wmo_45: "Nebel",
+      wmo_48: "Gefrierender Nebel",
+      wmo_51: "Leichter Nieselregen",
+      wmo_53: "Nieselregen",
+      wmo_55: "Starker Nieselregen",
+      wmo_61: "Leichter Regen",
+      wmo_63: "Regen",
+      wmo_65: "Starker Regen",
+      wmo_71: "Leichter Schneefall",
+      wmo_73: "Schnee",
+      wmo_75: "Starker Schneefall",
+      wmo_80: "Leichte Schauer",
+      wmo_81: "Regenschauer",
+      wmo_82: "Starke Schauer",
+      wmo_95: "Gewitter",
+      wmo_96: "Gewitter mit Hagel",
+      wmo_99: "Gewitter mit Hagel",
+      live_badge:'Live-Prognose', actual_badge:'Echte Daten', avg_badge:'Klimadurchschnitt', note_forecast:'Echte Prognose via Open-Meteo. Stündlich aktualisiert.', note_history:'Tatsächlich gemessenes Wetter für dieses Datum, via Open-Meteo-Archiv.', note_normals:'Historische Klimanormale (1991–2020). Prognose über 16 Tage nicht verfügbar.', avg_temp:'Ø Temperatur', monthly_avg:'Monatsdurchschnitt', precipitation:'Niederschlag', monthly_rain:'Monatl. Regen', rain_chance:'Regenwahrsch.', rain_days:'Regentage/Monat', max_wind:'Max. Wind', sunshine:'Sonne/Tag', uv_index:'UV-Index', daylight:'Tageslicht', snow_chance:'Schneechance', snow_yes:'Möglich', snow_no:'Keine', what_to_pack:'Was einpacken', ch10_intro:'🚲 Planen Sie das Leben in Dänemark das ganze Jahr?', ch10_btn:'Kapitel 11 lesen — Transport & Mobilität →' },
+    uk: {
+      low: "мін.",
+      high: "макс.",
+      wmo_0: "Ясне небо",
+      wmo_1: "Переважно ясно",
+      wmo_2: "Мінлива хмарність",
+      wmo_3: "Суцільна хмарність",
+      wmo_45: "Туман",
+      wmo_48: "Переохолоджений туман",
+      wmo_51: "Слабка мряка",
+      wmo_53: "Мряка",
+      wmo_55: "Сильна мряка",
+      wmo_61: "Слабкий дощ",
+      wmo_63: "Дощ",
+      wmo_65: "Сильний дощ",
+      wmo_71: "Слабкий сніг",
+      wmo_73: "Сніг",
+      wmo_75: "Сильний сніг",
+      wmo_80: "Невеликі зливи",
+      wmo_81: "Зливи",
+      wmo_82: "Сильні зливи",
+      wmo_95: "Гроза",
+      wmo_96: "Гроза з градом",
+      wmo_99: "Гроза з градом",
+      live_badge:'Прогноз наживо', actual_badge:'Реальні дані', avg_badge:'Кліматична норма', note_forecast:'Реальний прогноз від Open-Meteo. Оновлюється щогодини.', note_history:'Фактично виміряна погода для цієї дати, архів Open-Meteo.', note_normals:'Історичні кліматичні норми (1991–2020). Прогноз недоступний понад 16 днів.', avg_temp:'Сер. темп.', monthly_avg:'Місячна сер.', precipitation:'Опади', monthly_rain:'Дощ на місяць', rain_chance:'Шанс дощу', rain_days:'Дощових днів/міс', max_wind:'Макс. вітер', sunshine:'Сонце/день', uv_index:'УФ-індекс', daylight:'Тривалість дня', snow_chance:'Шанс снігу', snow_yes:'Можливо', snow_no:'Немає', what_to_pack:'Що взяти з собою', ch10_intro:'🚲 Плануєте жити в Данії цілий рік?', ch10_btn:'Читати розділ 11 — Транспорт та пересування →' },
+    pl: {
+      low: "min.",
+      high: "maks.",
+      wmo_0: "Bezchmurnie",
+      wmo_1: "Przeważnie bezchmurnie",
+      wmo_2: "Częściowe zachmurzenie",
+      wmo_3: "Całkowite zachmurzenie",
+      wmo_45: "Mgła",
+      wmo_48: "Mgła marznąca",
+      wmo_51: "Lekka mżawka",
+      wmo_53: "Mżawka",
+      wmo_55: "Silna mżawka",
+      wmo_61: "Lekki deszcz",
+      wmo_63: "Deszcz",
+      wmo_65: "Silny deszcz",
+      wmo_71: "Lekki śnieg",
+      wmo_73: "Śnieg",
+      wmo_75: "Silny śnieg",
+      wmo_80: "Lekkie przelotne opady",
+      wmo_81: "Przelotny deszcz",
+      wmo_82: "Silne przelotne opady",
+      wmo_95: "Burza",
+      wmo_96: "Burza z gradem",
+      wmo_99: "Burza z gradem",
+      live_badge:'Prognoza na żywo', actual_badge:'Rzeczywiste dane', avg_badge:'Średnia klimatyczna', note_forecast:'Prawdziwa prognoza od Open-Meteo. Aktualizacja co godzinę.', note_history:'Rzeczywiście zmierzona pogoda dla tej daty, archiwum Open-Meteo.', note_normals:'Historyczne normy klimatyczne (1991–2020). Prognoza niedostępna powyżej 16 dni.', avg_temp:'Śr. temp.', monthly_avg:'Śr. miesięczna', precipitation:'Opady', monthly_rain:'Deszcz/miesiąc', rain_chance:'Szansa deszczu', rain_days:'Dni deszczowych/mies.', max_wind:'Maks. wiatr', sunshine:'Słońce/dzień', uv_index:'Indeks UV', daylight:'Długość dnia', snow_chance:'Szansa śniegu', snow_yes:'Możliwy', snow_no:'Brak', what_to_pack:'Co spakować', ch10_intro:'🚲 Planujesz życie w Danii przez cały rok?', ch10_btn:'Czytaj rozdział 11 — Transport i mobilność →' },
+    ur: {
+      low: "کم ترین",
+      high: "زیادہ ترین",
+      wmo_0: "صاف آسمان",
+      wmo_1: "زیادہ تر صاف",
+      wmo_2: "جزوی ابر آلود",
+      wmo_3: "مکمل ابر آلود",
+      wmo_45: "دھند",
+      wmo_48: "جمنے والی دھند",
+      wmo_51: "ہلکی بوندا باندی",
+      wmo_53: "بوندا باندی",
+      wmo_55: "تیز بوندا باندی",
+      wmo_61: "ہلکی بارش",
+      wmo_63: "بارش",
+      wmo_65: "تیز بارش",
+      wmo_71: "ہلکی برف باری",
+      wmo_73: "برف باری",
+      wmo_75: "شدید برف باری",
+      wmo_80: "ہلکی بوچھاڑ",
+      wmo_81: "بارش کی بوچھاڑ",
+      wmo_82: "تیز بوچھاڑ",
+      wmo_95: "گرج چمک کا طوفان",
+      wmo_96: "گرج چمک کے ساتھ اولے",
+      wmo_99: "گرج چمک کے ساتھ اولے",
+      live_badge:'لائیو پیشگوئی', actual_badge:'اصل ڈیٹا', avg_badge:'موسمی اوسط', note_forecast:'Open-Meteo کے ذریعے حقیقی پیشگوئی۔ ہر گھنٹے اپ ڈیٹ ہوتی ہے۔', note_history:'اس تاریخ کا اصل ماپا گیا موسم، Open-Meteo آرکائیو سے۔', note_normals:'تاریخی موسمی اوسط (1991–2020)۔ 16 دن سے آگے کی پیشگوئی دستیاب نہیں۔', avg_temp:'اوسط درجہ حرارت', monthly_avg:'ماہانہ اوسط', precipitation:'بارش', monthly_rain:'ماہانہ بارش', rain_chance:'بارش کا امکان', rain_days:'بارش کے دن/ماہ', max_wind:'زیادہ ہوا', sunshine:'دھوپ/دن', uv_index:'UV انڈیکس', daylight:'دن کی روشنی', snow_chance:'برف کا امکان', snow_yes:'ممکن', snow_no:'نہیں', what_to_pack:'کیا لے کر چلیں', ch10_intro:'🚲 سال بھر ڈنمارک میں زندگی کی منصوبہ بندی؟', ch10_btn:'← باب 11 پڑھیں — ٹرانسپورٹ اور آمدورفت' },
+    fa: {
+      low: "کمینه",
+      high: "بیشینه",
+      wmo_0: "آسمان صاف",
+      wmo_1: "بیشتر صاف",
+      wmo_2: "نیمه‌ابری",
+      wmo_3: "تمام‌ابری",
+      wmo_45: "مه",
+      wmo_48: "مه یخ‌زن",
+      wmo_51: "نم‌نم باران سبک",
+      wmo_53: "نم‌نم باران",
+      wmo_55: "نم‌نم باران شدید",
+      wmo_61: "باران سبک",
+      wmo_63: "باران",
+      wmo_65: "باران شدید",
+      wmo_71: "برف سبک",
+      wmo_73: "برف",
+      wmo_75: "برف شدید",
+      wmo_80: "رگبار سبک",
+      wmo_81: "رگبار باران",
+      wmo_82: "رگبار شدید",
+      wmo_95: "رعدوبرق",
+      wmo_96: "رعدوبرق همراه تگرگ",
+      wmo_99: "رعدوبرق همراه تگرگ",
+      live_badge:'پیش‌بینی زنده', actual_badge:'داده‌های واقعی', avg_badge:'میانگین اقلیمی', note_forecast:'پیش‌بینی واقعی از Open-Meteo. هر ساعت به‌روز می‌شود.', note_history:'آب‌وهوای واقعاً اندازه‌گیری‌شده برای این تاریخ، از آرشیو Open-Meteo.', note_normals:'نرمال‌های تاریخی اقلیمی (۱۹۹۱–۲۰۲۰). پیش‌بینی بیش از ۱۶ روز در دسترس نیست.', avg_temp:'میانگین دما', monthly_avg:'میانگین ماهانه', precipitation:'بارندگی', monthly_rain:'باران ماهانه', rain_chance:'احتمال باران', rain_days:'روزهای بارانی/ماه', max_wind:'حداکثر باد', sunshine:'آفتاب/روز', uv_index:'شاخص UV', daylight:'روشنایی روز', snow_chance:'احتمال برف', snow_yes:'ممکن', snow_no:'هیچ', what_to_pack:'چه چیزی ببرید', ch10_intro:'🚲 برای زندگی در سراسر سال در دانمارک برنامه‌ریزی می‌کنید؟', ch10_btn:'← فصل ۱۱ را بخوانید — حمل‌ونقل و جابجایی' },
   };
   const tw = (key) => {
     const lang = window.currentLang || 'en';
@@ -1091,7 +1335,7 @@ const APIs = (() => {
 
     const tempColor  = getTempColor(heroTemp);
     const tempEmoji  = heroCode != null ? getWmoEmoji(heroCode) : getTempEmoji(heroTemp);
-    const wmoLabel   = heroCode != null ? (WMO_LABELS[heroCode] ?? '') : '';
+    const wmoLabel   = heroCode != null && WMO_LABELS[heroCode] ? tw('wmo_' + heroCode) : '';
 
     resultEl.innerHTML = `
       <div class="weather-card">
@@ -1102,7 +1346,7 @@ const APIs = (() => {
           </div>
           <div class="weather-city-sub">${city.name}</div>
           <div class="weather-temp-display" style="color:${tempColor}">${tempEmoji} ${heroTemp}°C</div>
-          <div class="weather-range">${heroMin}°C low · ${heroMax}°C high${wmoLabel ? ` · ${wmoLabel}` : ''}</div>
+          <div class="weather-range">${heroMin}°C ${tw('low')} · ${heroMax}°C ${tw('high')}${wmoLabel ? ` · ${wmoLabel}` : ''}</div>
         </div>
 
         <div class="weather-grid">
@@ -1371,7 +1615,7 @@ const APIs = (() => {
     const toName   = toInput?.value?.trim();
 
     if (!fromName || !toName) {
-      window.App?.showToast?.('Please enter both origin and destination', 'warning');
+      window.App?.showToast?.(t('journey_empty'), 'warning');
       return;
     }
 
@@ -1396,10 +1640,10 @@ const APIs = (() => {
             <span class="journey-stop-name">${esc(toName)}</span>
           </div>
         </div>
-        <div class="journey-time-display">🕐 ${when.toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long'})} at ${timeStr}</div>
+        <div class="journey-time-display">🕐 ${when.toLocaleDateString(DATE_LOCALE_MAP[window.currentLang || 'en'],{weekday:'long',day:'numeric',month:'long'})} ${t('journey_at')} ${timeStr}</div>
 
         <a href="${rejseUrl}" target="_blank" rel="noopener" class="journey-cta-btn">
-          <span>View live departures & routes in Rejseplanen</span>
+          <span>${t('journey_view')}</span>
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" width="16" height="16"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
         </a>
 
@@ -1408,30 +1652,30 @@ const APIs = (() => {
             <div class="journey-info-icon">💳</div>
             <div>
               <strong>Rejsekort</strong>
-              <p>Denmark's travel card — cheaper per trip than buying tickets. Buy at any station.</p>
+              <p>${t('journey_card_body')}</p>
             </div>
           </div>
           <div class="journey-info-item">
             <div class="journey-info-icon">📱</div>
             <div>
-              <strong>DSB App</strong>
-              <p>Official train app for tickets, seat reservations, and live departures.</p>
+              <strong>${t('journey_app')}</strong>
+              <p>${t('journey_app_body')}</p>
             </div>
           </div>
           <div class="journey-info-item">
             <div class="journey-info-icon">✅</div>
             <div>
-              <strong>Check in / out</strong>
-              <p>Always tap yellow readers when boarding and leaving. Forgetting is a fine.</p>
+              <strong>${t('journey_check')}</strong>
+              <p>${t('journey_check_body')}</p>
             </div>
           </div>
         </div>
 
         <div class="journey-links">
-          <a href="https://www.rejsekort.dk/en-us" target="_blank" rel="noopener noreferrer">Get Rejsekort</a>
-          <a href="https://www.dsb.dk/en/" target="_blank" rel="noopener noreferrer">DSB Trains</a>
-          <a href="https://dinoffentligetransport.dk/en/" target="_blank" rel="noopener noreferrer">Local Transit (DOT)</a>
-          <a href="https://www.flixbus.com/" target="_blank" rel="noopener noreferrer">FlixBus (budget)</a>
+          <a href="https://www.rejsekort.dk/en-us" target="_blank" rel="noopener noreferrer">${t('journey_get')}</a>
+          <a href="https://www.dsb.dk/en/" target="_blank" rel="noopener noreferrer">${t('journey_trains')}</a>
+          <a href="https://dinoffentligetransport.dk/en/" target="_blank" rel="noopener noreferrer">${t('journey_local')}</a>
+          <a href="https://www.flixbus.com/" target="_blank" rel="noopener noreferrer">${t('journey_budget')}</a>
         </div>
       </div>
     `;
@@ -1488,9 +1732,14 @@ const APIs = (() => {
     // Suggestion chips
     const chips = document.getElementById('jobs-suggest-chips');
     if (chips) {
-      chips.innerHTML = JOB_CHIPS.slice(0, 8).map(s => `
-        <button class="job-chip" data-q="${s}">${s}</button>
+      chips.innerHTML = JOB_CHIPS.slice(0, 8).map((s, i) => `
+        <button class="job-chip" data-q="${t('job_chip' + i)}">${t('job_chip' + i)}</button>
       `).join('');
+      window.addEventListener('langChange', () => {
+        chips.querySelectorAll('.job-chip').forEach((chip, i) => {
+          chip.textContent = chip.dataset.q = t('job_chip' + i);
+        });
+      });
       chips.querySelectorAll('.job-chip').forEach(chip => {
         chip.addEventListener('click', () => {
           const q = document.getElementById('jobs-query');
@@ -1514,7 +1763,7 @@ const APIs = (() => {
     const doSearch = () => {
       const query    = document.getElementById('jobs-query')?.value?.trim();
       const location = document.getElementById('jobs-location')?.value || '';
-      if (!query) { window.App?.showToast?.('Enter a job title or field first', 'warning'); return; }
+      if (!query) { window.App?.showToast?.(t('jobs_empty'), 'warning'); return; }
       renderJobResults(query, location, selectedType);
     };
 
@@ -1530,44 +1779,44 @@ const APIs = (() => {
 
     const locLabel = location
       ? location.charAt(0).toUpperCase() + location.slice(1)
-      : 'All Denmark';
+      : t('jobs_loc_all');
 
     resultEl.innerHTML = `
       <div class="jobs-result-wrap">
         <div class="jobs-result-header">
-          Searching <strong>"${esc(query)}"</strong> in <strong>${esc(locLabel)}</strong>
+          ${t('jobs_header').replace(/\{(query|location)\}/g, (_, key) => key === 'query' ? `<strong>"${esc(query)}"</strong>` : `<strong>${esc(locLabel)}</strong>`)}
         </div>
 
         <div class="jobs-boards-grid">
-          ${JOB_BOARDS.map(board => `
+          ${JOB_BOARDS.map((board, i) => `
             <a href="${board.url(query, location, type)}" target="_blank" rel="noopener"
                class="job-board-card" style="--board-color:${board.color}">
               <div class="job-board-top">
                 <span class="job-board-icon">${board.icon}</span>
                 <span class="job-board-name">${board.name}</span>
               </div>
-              <div class="job-board-desc">${board.desc}</div>
-              <div class="job-board-cta">Search →</div>
+              <div class="job-board-desc">${t('job_desc' + i)}</div>
+              <div class="job-board-cta">${t('jobs_search')}</div>
             </a>
           `).join('')}
         </div>
 
         <div class="jobs-tips-box">
-          <div class="jobs-tips-title">💡 Job hunting in Denmark — what actually works</div>
+          <div class="jobs-tips-title">${t('jobs_tip_title')}</div>
           <ul>
-            <li><strong>Unsolicited applications</strong> (uopfordrede ansøgninger) are very common and well-received here</li>
-            <li><strong>Danish CVs</strong> are 1–2 pages, include a photo, short and factual — no long descriptions</li>
-            <li><strong>Cover letters matter</strong> more than elsewhere — show you understand Danish work culture and values</li>
-            <li><strong>Register at Jobnet.dk</strong> — required if you ever need a-kasse (unemployment insurance) benefits</li>
-            <li><strong>Work hours are real</strong> — leaving at 4pm is normal and expected. Don't be the last one in the office</li>
+            <li><strong>${t('jobs_tip1_title')}</strong>${t('jobs_tip1_body')}</li>
+            <li><strong>${t('jobs_tip2_title')}</strong>${t('jobs_tip2_body')}</li>
+            <li><strong>${t('jobs_tip3_title')}</strong>${t('jobs_tip3_body')}</li>
+            <li><strong>${t('jobs_tip4_title')}</strong>${t('jobs_tip4_body')}</li>
+            <li><strong>${t('jobs_tip5_title')}</strong>${t('jobs_tip5_body')}</li>
           </ul>
         </div>
 
         <div class="jobs-resources-row">
-          <a href="https://workindenmark.dk" target="_blank" rel="noopener noreferrer" class="jobs-res-link">🇩🇰 Work in Denmark (official)</a>
-          <a href="https://www.nyidanmark.dk/en-GB/Words-and-concepts/US/Work" target="_blank" rel="noopener noreferrer" class="jobs-res-link">📋 Work permit guide</a>
-          <a href="https://www.ida.dk/karriere/job" target="_blank" rel="noopener noreferrer" class="jobs-res-link">⚙️ IDA (engineers)</a>
-          <a href="https://hk.dk/job" target="_blank" rel="noopener noreferrer" class="jobs-res-link">📁 HK (office workers)</a>
+          <a href="https://workindenmark.dk" target="_blank" rel="noopener noreferrer" class="jobs-res-link">${t('jobs_official')}</a>
+          <a href="https://www.nyidanmark.dk/en-GB/Words-and-concepts/US/Work" target="_blank" rel="noopener noreferrer" class="jobs-res-link">${t('jobs_permit')}</a>
+          <a href="https://www.ida.dk/karriere/job" target="_blank" rel="noopener noreferrer" class="jobs-res-link">${t('jobs_ida')}</a>
+          <a href="https://hk.dk/job" target="_blank" rel="noopener noreferrer" class="jobs-res-link">${t('jobs_hk')}</a>
         </div>
       </div>
     `;

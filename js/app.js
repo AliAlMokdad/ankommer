@@ -810,6 +810,9 @@ const i18n = {
       const val = i18n.t(el.dataset.i18nClause);
       if (val) el.textContent = firstClause(val);
     });
+    document.querySelectorAll('#bjorn-quick .quick-btn[data-msg]').forEach(el => {
+      el.dataset.msg = i18n.t(el.dataset.i18n + '_question');
+    });
     document.querySelectorAll('[data-i18n-placeholder]').forEach(el => {
       const key = el.dataset.i18nPlaceholder;
       const val = i18n.t(key);
@@ -1094,7 +1097,7 @@ const ThemeManager = {
     if (btn) {
       // aria-pressed reflects "dark mode is currently active"
       btn.setAttribute('aria-pressed', theme === 'dark' ? 'true' : 'false');
-      btn.setAttribute('aria-label', theme === 'dark' ? 'Switch to light mode' : 'Switch to dark mode');
+      btn.setAttribute('aria-label', i18n.t(theme === 'dark' ? 'theme_light' : 'theme_dark'));
     }
     // Keep the phone drawer's proxy theme button in sync (the nav toggle is
     // display:none on phones, so screen-reader users rely on this one for state).
@@ -1157,14 +1160,14 @@ const XPSystem = {
       if (nextRank) {
         const xpNeeded = nextRank.min - AppState.xp;
         const nextLabel = xpRankLabel(nextRank);
-        xpMotivate.textContent = `${xpNeeded} Viking Points → ${nextLabel}`;
+        xpMotivate.textContent = `${xpNeeded} ${i18n.t('xp_label')} → ${nextLabel}`;
         xpMotivate.style.display = '';
         // Tooltip on the rank badge itself
-        if (xpRank) xpRank.title = `${AppState.xp} VP · ${xpNeeded} more to reach ${nextLabel}`;
+        if (xpRank) xpRank.title = i18n.t('xp_more').replace('{points}', AppState.xp).replace('{needed}', xpNeeded).replace('{rank}', nextLabel);
       } else {
-        xpMotivate.textContent = '🇩🇰 Max rank reached!';
+        xpMotivate.textContent = i18n.t('xp_max');
         xpMotivate.style.display = '';
-        if (xpRank) xpRank.title = `${AppState.xp} Viking Points · Highest rank achieved!`;
+        if (xpRank) xpRank.title = i18n.t('xp_highest').replace('{points}', AppState.xp);
       }
     }
 
@@ -1859,7 +1862,7 @@ const renderChapter = (index) => {
       <p style="color:var(--text-muted);max-width:400px;margin:0 auto 24px">
         ${t_('comingSoonBody', lang)}
       </p>
-      <button class="ask-bjorn-btn" data-query="Tell me everything about: ${ch.title.en}">
+      <button class="ask-bjorn-btn" data-query="${i18n.t('ask_all').replace('{title}', ch.title[lang] || ch.title.en).replace(/&/g, '&amp;').replace(/"/g, '&quot;')}">
         ${t_('askBjorn', lang, ch.title[lang] || ch.title.en)}
       </button>
     </div>
@@ -1913,7 +1916,7 @@ const renderChapter = (index) => {
       ${sectionsHtml}
       ${comingSoon}
       ${checklistHtml}
-      <button class="ask-bjorn-btn mt-lg" data-query="I'm reading about ${ch.title.en} in Denmark. Can you give me the most important things I need to know?">
+      <button class="ask-bjorn-btn mt-lg" data-query="${i18n.t('ask_chapter').replace('{title}', ch.title[lang] || ch.title.en).replace(/&/g, '&amp;').replace(/"/g, '&quot;')}">
         ${t_('askBjornCh', lang)}
       </button>
 
@@ -2083,7 +2086,7 @@ const _loadFullChapters = () => {
   if (_chaptersLoadPromise) return _chaptersLoadPromise;
   _chaptersLoadPromise = new Promise((resolve) => {
     const s = document.createElement('script');
-    s.src = 'js/data-chapters.js?v=37';
+    s.src = 'js/data-chapters.js?v=38';
     let settled = false;
     const done = (ok) => {
       if (settled) return;
@@ -2125,7 +2128,7 @@ const _loadChapter = (index) => {
     const early = window.__chapterText?.index === index ? window.__chapterText.ready : null;
     const own = early || new Promise((resolve) => {
       const s = document.createElement('script');
-      s.src = `js/chapters/${index}.js?v=37`;
+      s.src = `js/chapters/${index}.js?v=38`;
       s.onload = () => resolve(true);
       s.onerror = () => resolve(false);
       document.head.appendChild(s);
@@ -3379,7 +3382,7 @@ const Search = (() => {
         const itemText = item.text?.[lang] || item.text?.en || '';
         searchIndex.push({
           type: 'task', chapterId: ch.id, taskId: item.id, icon: '☑️',
-          title: itemText, sub: `${ch.icon} ${chTitle} · checklist`,
+          title: itemText, sub: `${ch.icon} ${chTitle} · ${i18n.t('search_checklist')}`,
           body: '', color: ch.color,
         });
       });
@@ -4507,6 +4510,11 @@ document.addEventListener('DOMContentLoaded', () => {
       ar: _nextTask ? `مرحباً بعودتك 🇩🇰 التالي: "${_nextTask.task}"` : 'مرحباً بعودتك 🇩🇰',
       es: _nextTask ? `Bienvenido de nuevo 🇩🇰 Siguiente: "${_nextTask.task}"` : 'Bienvenido de nuevo 🇩🇰',
       da: _nextTask ? `Velkommen tilbage 🇩🇰 Næste: "${_nextTask.task}"` : 'Velkommen tilbage 🇩🇰 Alt klaret!',
+      de: _nextTask ? `Willkommen zurück 🇩🇰 Als Nächstes: "${_nextTask.task}" in ${_nextTask.chapterTitle}` : "Willkommen zurück 🇩🇰 Alle Aufgaben erledigt, Dansker i Sjælen!",
+      uk: _nextTask ? `З поверненням 🇩🇰 Наступне завдання: "${_nextTask.task}" у розділі «${_nextTask.chapterTitle}»` : "З поверненням 🇩🇰 Усі завдання виконано, Dansker i Sjælen!",
+      pl: _nextTask ? `Witaj ponownie 🇩🇰 Następne zadanie: "${_nextTask.task}" w rozdziale „${_nextTask.chapterTitle}”` : "Witaj ponownie 🇩🇰 Wszystkie zadania wykonane, Dansker i Sjælen!",
+      ur: _nextTask ? `واپسی پر خوش آمدید 🇩🇰 اگلا کام: "${_nextTask.task}"، باب «${_nextTask.chapterTitle}» میں` : "واپسی پر خوش آمدید 🇩🇰 تمام کام مکمل، Dansker i Sjælen!",
+      fa: _nextTask ? `خوش برگشتید 🇩🇰 کار بعدی: "${_nextTask.task}" در فصل «${_nextTask.chapterTitle}»` : "خوش برگشتید 🇩🇰 همه کارها انجام شده، Dansker i Sjælen!",
     };
     setTimeout(() => App.showToast(_msg[_lang] || _msg.en, 'info'), 1200);
   }

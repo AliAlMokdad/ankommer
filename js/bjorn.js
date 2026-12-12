@@ -4,6 +4,10 @@
 ═══════════════════════════════════════════════════════ */
 
 const Bjorn = (() => {
+  const t = (key) => {
+    const lang = window.currentLang || 'en';
+    return TRANSLATIONS[lang]?.[key] || TRANSLATIONS.en[key] || key;
+  };
 
   /* ── STATE ──────────────────────────────────────────── */
   // Bjørn requests are proxied through a Cloudflare Worker so the Groq API
@@ -816,7 +820,7 @@ I'm currently in offline / fallback mode (no internet, the AI service is unreach
           const s = document.createElement('span');
           s.className = 'thinking-hint';
           s.style.cssText = 'font-size:14px;color:var(--text-faint);margin-left:8px';
-          s.textContent = 'Still thinking…';
+          s.textContent = t('bjorn_still');
           thinkEl.appendChild(s);
         }
         return callGroq(message, attempt + 1, gen, deadline);
@@ -1362,7 +1366,7 @@ I'm currently in offline / fallback mode (no internet, the AI service is unreach
       let errorMsg = '❌ ';
       if (err.name === 'AbortError') {
         const offline = getOfflineResponse(message);
-        renderMessage(offline + '\n\n*Note: Bjørn took too long to respond. Showing a cached answer — try again if you need his full reasoning.*', 'bjorn');
+        renderMessage(offline + '\n\n*' + t('bjorn_timeout') + '*', 'bjorn');
       } else if (/\b413\b|too\s+large|too\s+long|context[_\s]length|maximum\s+context|request entity/i.test(err.message)) {
         // A provider "too large" means two very different things: the user
         // really pasted a huge message, OR a shared key hit its per-minute token
@@ -1654,19 +1658,11 @@ I'm currently in offline / fallback mode (no internet, the AI service is unreach
         // would have wiped the pasted text. Keep the paste, ask the user to wait.
         if (isProcessing) {
           const orig = translateSend.textContent;
-          translateSend.textContent = 'One moment…';
+          translateSend.textContent = t('bjorn_wait');
           setTimeout(() => { translateSend.textContent = orig; }, 1600);
           return;
         }
-        const lang = window.currentLang || 'en';
-        const prompts = {
-          en: `I received this Danish document/letter and need help understanding it. Please translate it and tell me exactly what action I need to take, if any:\n\n---\n${docText.value.trim()}\n---`,
-          fr: `J'ai reçu ce document/lettre en danois et j'ai besoin d'aide pour le comprendre. Veuillez le traduire et me dire exactement quelle action je dois entreprendre, le cas échéant :\n\n---\n${docText.value.trim()}\n---`,
-          ar: `تلقيت هذه الوثيقة/الرسالة الدنماركية وأحتاج إلى مساعدة لفهمها. يرجى ترجمتها وإخباري بالإجراء الذي يجب اتخاذه:\n\n---\n${docText.value.trim()}\n---`,
-          es: `Recibí este documento/carta en danés y necesito ayuda para entenderlo. Por favor tradúcelo y dime exactamente qué acción debo tomar:\n\n---\n${docText.value.trim()}\n---`,
-          da: `Jeg modtog dette danske dokument/brev og har brug for hjælp til at forstå det. Oversæt det venligst og fortæl mig præcis, hvilken handling jeg skal foretage:\n\n---\n${docText.value.trim()}\n---`
-        };
-        const msg = prompts[lang] || prompts.en;
+        const msg = t('bjorn_document_prompt') + `\n\n---\n${docText.value.trim()}\n---`;
         // Hide translator panel, open chat, send
         translatePanel.classList.add('hidden');
         docText.value = '';

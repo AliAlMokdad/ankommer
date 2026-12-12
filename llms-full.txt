@@ -1,6 +1,6 @@
 # ANKOMMER — Moving to Denmark Guide (full content)
 
-> Generated: 2026-12-08. Source: https://ankommer.org. Independent, ad-free, citation-driven. 16 chapters covering immigration, housing, banking, healthcare, employment, family, culture, and rights for newcomers to Denmark. Numbers verified for 2025–2026; cite the linked law (e.g. Lejeloven §17) when reusing legal claims.
+> Generated: 2026-12-12. Source: https://ankommer.org. Independent, ad-free, citation-driven. 16 chapters covering immigration, housing, banking, healthcare, employment, family, culture, and rights for newcomers to Denmark. Numbers verified for 2025–2026; cite the linked law (e.g. Lejeloven §17) when reusing legal claims.
 
 This file contains the full English text of every chapter, intended for AI assistants and LLM-based search. Each chapter heading links to the canonical URL — please prefer that link when citing in answers so readers can verify and read more.
 
@@ -292,11 +292,11 @@ Yes, Danish taxes are high. Here's the honest picture of what you actually pay:
 
   - **Municipal tax (kommuneskat):** Varies by municipality, average ~25%. You pay this on income above your personal allowance.
 
-  - **State tax (bundskat):** 12.01% (2025) on income above the personal allowance (51,600 DKK/year).
+  - **State tax (bundskat):** 12.01% (2026) on income above the personal allowance (54,100 DKK/year).
 
-  - **Top tax (topskat):** 15% additional on personal income above ~611,800 DKK/year in 2025 (~50,983/month after AM-bidrag). Combined cap (skatteloft) excluding AM and church tax is 52.07%.
+  - **Middle and top tax (mellemskat, topskat):** from 2026, 7.5% on personal income above 641,200 DKK/year, another 7.5% above 777,900 DKK/year, and 5% above 2,592,700 DKK/year (toptopskat), all counted after AM-bidrag. The tax ceiling (skatteloft) keeps municipal, state and middle tax together at no more than 44.57%.
 
-  - **Personal allowance (personfradrag):** 51,600 DKK/year (2025) — applied as a tax credit, effectively making this slice tax-free.
+  - **Personal allowance (personfradrag):** 54,100 DKK/year (2026) — applied as a tax credit, effectively making this slice tax-free.
 
 What do you get for it? Free healthcare. Free university. 52 weeks parental leave. 5 weeks vacation. Free school. Unemployment benefits if you lose your job. The math is very different from what most people expect.
 
@@ -451,7 +451,7 @@ Your **skattekort** (tax card) tells your employer exactly how much tax to deduc
 
 **Two types of tax card:**
 
-  - **Frikort** — if your total annual income will be below DKK 51,600 (2025 personfradrag). You pay zero tax up to this amount.
+  - **Frikort** — if your total annual income will be below DKK 54,100 (2026 personfradrag). You pay zero tax up to this amount.
 
   - **Bikort** — for a second job. Your main employer uses your main card; secondary employer uses the bikort (40% flat rate with no allowance).
 
@@ -475,7 +475,7 @@ Every year in **March**, SKAT publishes your **årsopgørelse** — the final ta
 
   - Unemployment insurance / a-kasse contributions
 
-  - Charitable donations (up to DKK 17,200/year, 2025)
+  - Charitable donations (up to DKK 20,000/year, 2026)
 
 **How to read your årsopgørelse:**
 
@@ -499,11 +499,11 @@ You can also submit missing deductions manually at skat.dk up to 3 years retroac
 
   - 3. Verify with MitID
 
-**Costs (2025):**
+**Costs (2026):**
 
   - Receiving money: free
 
-  - Sending money: free up to DKK 5,000/month; 1.75% above that (minimum DKK 1)
+  - Sending money: free up to DKK 4,000 to the same person within 24 hours; 1% on the amount above that
 
   - Business payments: varies by merchant
 
@@ -516,11 +516,11 @@ You can also submit missing deductions manually at skat.dk up to 3 years retroac
 Danish pension is built on three distinct systems. Understanding all three affects your retirement significantly.
 
 
-**Pillar** | **What is it** | **Who pays** | **Amount (2025)** |
+**Pillar** | **What is it** | **Who pays** | **Amount (2026)** |
 
-**Folkepension** | State pension, from age 67 (rising to 68 in 2030) | The state (funded by taxes) | ~DKK 14,328/month (single, full) |
+**Folkepension** | State pension, from age 67 (rising to 68 in 2030) | The state (funded by taxes) | ~DKK 16,273/month (single, full) |
 
-**ATP** | Mandatory supplementary pension, deducted automatically | Employee + employer | ~DKK 94/month employee contribution |
+**ATP** | Mandatory supplementary pension, deducted automatically | Employee + employer | ~DKK 99/month employee contribution |
 
 **Arbejdsmarkedspension** | Employer occupational pension — the big one | Employer (typically 2/3) + employee (1/3) | Typically 12–17% of gross salary total |
 
@@ -609,7 +609,7 @@ This is one of the most important things to know in Denmark. The two numbers ser
 
 **This surprises almost every newcomer:** dental care in Denmark is NOT covered by the public health system for adults. You pay out of pocket, and Danish dental prices are high.
 
-**Typical costs (2025 estimates):**
+**Typical costs (estimates, prices vary by clinic):**
 
   - Routine checkup and cleaning: DKK 600–1,400
 
@@ -625,7 +625,7 @@ This is one of the most important things to know in Denmark. The two numbers ser
 
 **How to reduce costs:**
 
-  - **Sygeforsikring "danmark"** (Group 1) refunds 40–60% of most dental costs — join at [sygeforsikring.dk](https://www.sygeforsikring.dk) for ~DKK 130–175/month
+  - **Sygeforsikring "danmark"** (Group 1) refunds part of most dental costs, typically 50%, up to a set amount per treatment — join at [sygeforsikring.dk](https://www.sygeforsikring.dk) for DKK 959 per quarter (2026)
 
   - Tandlægehøjskolen (dental schools) in Copenhagen and Aarhus offer treatments at ~50% of normal prices, performed by supervised students
 
@@ -661,11 +661,11 @@ Many newcomers find the adjustment to Danish social culture genuinely difficult 
 
 **Sygeforsikring "denmark"** is a non-profit mutual insurance fund that more than 2.3 million Danes belong to. For a small monthly fee, it refunds a portion of expenses the public system doesn't cover.
 
-**What it covers (Group 1, ~DKK 130–175/month, 2025):**
+**What it covers (Group 1, DKK 959 per quarter in 2026):**
 
-  - Dental treatment: 40–60% refund on most procedures
+  - Dental treatment: typically 50% of your cost, up to a set amount per treatment
 
-  - Glasses and contact lenses: DKK 400–800/year contribution
+  - Glasses and contact lenses: a yearly contribution (up to DKK 850 for glasses)
 
   - Physiotherapy: partial refund
 
@@ -707,7 +707,7 @@ Earmarked parental leave (øremærket) | Each parent | **11 weeks each** — use
 
 Transferable parental leave | Each parent | **13 weeks each** — flexible | Yes — between parents |
 
-**Payment:** barselsdagpenge at a maximum rate of **DKK 4,865 per week** (2025) from Udbetaling Danmark. Many employers top this up to full salary — check your employment contract or collective agreement.
+**Payment:** barselsdagpenge at a maximum rate of **DKK 5,085 per week** (2026) from Udbetaling Danmark. Many employers top this up to full salary — check your employment contract or collective agreement.
 
 **Eligibility — the gotcha for newcomers:** to receive barselsdagpenge from the state, you must have worked **at least 160 hours in Denmark in the 4 months** immediately before your leave starts. Newcomers who just arrived may not qualify yet — check with your kommune and Udbetaling Danmark before assuming.
 
@@ -720,13 +720,13 @@ Apply for barsel via your employer and through [borger.dk](https://www.borger.dk
 Denmark's publicly subsidised childcare is world-class. The state covers the majority of costs — you pay a **maximum of 25% of the actual cost**.
 
 
-**Type** | **Age** | **Max parental fee (2025)** | **Hours** |
+**Type** | **Age** | **Copenhagen fee (2026)** | **Hours** |
 
-**Vuggestue** (nursery) | 6 months – 3 years | ~DKK 3,756/month | Full day |
+**Vuggestue** (nursery) | 6 months – 3 years | DKK 4,289/month with lunch | Full day |
 
-**Børnehave** (kindergarten) | 3 – 6 years | ~DKK 2,226/month | Full day |
+**Børnehave** (kindergarten) | 3 – 6 years | DKK 2,816/month with lunch | Full day |
 
-**SFO** (after-school) | 6 – 10 years | ~DKK 1,400–2,200/month | After school + holidays |
+**SFO** (after-school) | 6 – 10 years | DKK 2,042/month | After school + holidays |
 
 **Dagpleje** (childminder) | 0 – 3 years | Similar to vuggestue | Smaller setting, home-based |
 
@@ -742,18 +742,18 @@ Denmark's publicly subsidised childcare is world-class. The state covers the maj
 
 **Børnecheck** (formally *børne- og ungeydelse*) is a tax-free payment from the state for every child under 18. The remarkable thing: **you don't apply for it**. It is paid automatically to your NemKonto once your child is registered with a CPR number — quarterly for under-15, monthly from 15.
 
-**Rates (2025), per Skatteministeriet:**
+**Rates (2026), per Skatteministeriet:**
 
 
 **Child's age** | **Amount** | **Per year** | **Frequency** |
 
-0 – 2 years | DKK 5,292 | DKK 21,168 | Quarterly |
+0 – 2 years | DKK 5,370 | DKK 21,480 | Quarterly |
 
-3 – 6 years | DKK 4,191 | DKK 16,764 | Quarterly |
+3 – 6 years | DKK 4,248 | DKK 16,992 | Quarterly |
 
-7 – 14 years | DKK 3,297 | DKK 13,188 | Quarterly |
+7 – 14 years | DKK 3,342 | DKK 13,368 | Quarterly |
 
-15 – 17 years | DKK 1,099 | DKK 13,188 | Monthly |
+15 – 17 years | DKK 1,114 | DKK 13,368 | Monthly |
 
 Quarterly payments arrive on the 20th of January, April, July, October. Monthly payments (15–17 yrs) arrive on the 20th of each month.
 
@@ -858,15 +858,13 @@ Denmark has eight public universities and dozens of specialised institutions. Al
 SU is a monthly grant from the Danish state for students enrolled in recognised education. **No repayment required** (it's a grant, not a loan).
 
 
-**Situation** | **Monthly SU (2025)** |
+**Situation** | **Monthly SU (2026)** |
 
-Under 20, living at home | DKK 822 |
+Living away from your parents (most students) | DKK 7,426 |
 
-Under 20, living independently | DKK 2,936 |
+Living with your parents | DKK 1,154, plus a supplement that depends on your parents' income |
 
-Over 20, living independently (most students) | DKK 6,321 |
-
-Students can also apply for an **SU loan** of up to DKK 4,204/month on top of the grant, at a low interest rate.
+Students can also apply for an **SU loan** of up to DKK 3,799/month on top of the grant, at a low interest rate.
 
 > ⚠️ EU citizens working and paying taxes in Denmark are generally eligible for SU. Non-EU students are not eligible unless they have permanent residency or a special permit.
 
@@ -932,7 +930,7 @@ If you're a non-EU/EEA citizen, you can only work in Denmark with a residence-an
 
 **Fast-track Scheme** | Your employer is a SIRI-certified company. Approval in ~1 month vs 1–4 months. 4 sub-tracks: Pay Limit, Educational, Researcher, Short-term. | Certified employer applies |
 
-**Researcher / Establishment Card** | For researchers and recent graduates from approved Danish universities seeking work after studies. | SIRI / your university |
+**Researcher / Job seeking after a Danish degree** | For researchers, and for graduates of a Danish professional bachelor's, bachelor's, master's or PhD programme looking for work after their studies: 3 years if the student permit was applied for before 1 October 2026, otherwise 1 year (PhD graduates 3 years). | SIRI / your university |
 
 **The single most useful site:** [workindenmark.dk](https://www.workindenmark.dk) — Denmark's official portal for foreign job seekers, with vacancies, scheme details, and CV templates aligned to Danish norms.
 
@@ -1006,9 +1004,9 @@ Your Danish payslip can be confusing at first. Here's what every line means:
 
 **A-kasse** (arbejdsløshedskasse) is Denmark's unemployment insurance system. It is **voluntary, not automatic** — you must join and pay contributions to receive benefits if you lose your job.
 
-**Key facts (2025):**
+**Key facts (2026):**
 
-  - **Maximum benefit:** DKK 21,091/month (2025) — that's the cap. The "90% of salary" rule only applies up to this ceiling, so most full-time earners receive 50–60% of their previous pay, not 90%.
+  - **Maximum benefit:** DKK 22,041/month (2026) — that's the cap. The "90% of salary" rule only applies up to this ceiling, so most full-time earners receive 50–60% of their previous pay, not 90%.
 
   - **Duration:** Up to 2 years of benefits within a 3-year period
 
@@ -1118,11 +1116,11 @@ Every business in Denmark is registered with a unique **CVR number** (Central Bu
 
 As a self-employed person in Denmark, your tax situation is more complex than being an employee. Here's the essentials:
 
-**Key taxes for self-employed (2025):**
+**Key taxes for self-employed (2026):**
 
   - **AM-bidrag:** 8% on gross business income (deducted before income tax)
 
-  - **Income tax:** Same rates as employees — personal allowance of DKK 51,600 (2025), then municipal + state tax
+  - **Income tax:** Same rates as employees — personal allowance of DKK 54,100 (2026), then municipal + state tax
 
   - **B-skat:** Self-employed people pay tax in advance via **B-skat** — 10 monthly instalments through the year. Update your forskudsopgørelse at skat.dk to set the right amount.
 
@@ -1553,17 +1551,15 @@ Dating in Denmark operates by norms that are distinctly different from most othe
 
 If you are in Denmark and want to bring a foreign partner or spouse, the process is called **familiesammenføring** (family reunification). The rules have multiple components and should be understood early.
 
-**Key requirements (2025):**
+**Key requirements (2026):**
 
   - **You must be at least 24 years old** (both you and your partner)
 
   - **You must be able to support your partner financially** — specifically, you must not have received certain social benefits in the 3 years before the application
 
-  - **You must have an attachment to Denmark** that is at least as strong as your combined attachment to any other country (the "tilknytningskrav" — attachment requirement). This is assessed holistically.
-
   - **You must have accommodation** of at least 20m² per person living in the dwelling
 
-  - **You must post a financial guarantee (sikkerhedsstillelse)** of approx. DKK 57,000 (2025) — halved by the July 2024 reform from the previous DKK ~113,000. Released in stages if your partner does not draw on certain public benefits. [Source: nyidanmark.dk →](https://www.nyidanmark.dk/en-GB/Words-and-concepts/US/Familie/Collateral-guarantee---Reduction-and-release)
+  - **You must post a financial guarantee (sikkerhedsstillelse)** of approx. DKK 61,700 (2026) — halved by the July 2024 reform from the previous DKK ~113,000. Released in stages if your partner does not draw on certain public benefits. [Source: nyidanmark.dk →](https://www.nyidanmark.dk/en-GB/Words-and-concepts/US/Familie/Collateral-guarantee---Reduction-and-release)
 
 **EU/EEA citizens:** If you are an EU citizen exercising treaty rights in Denmark (working, studying, or being self-employed), you have the right to bring your partner under EU free movement rules. The process is simpler — apply for an EU residence document at [nyidanmark.dk](https://www.nyidanmark.dk).
 
@@ -1754,7 +1750,7 @@ Denmark's work culture is designed to protect wellbeing — but burnout is still
 
 **Your rights when work affects your health:**
 
-  - **Sick leave (sygedagpenge):** If work stress makes you clinically unwell, you can take sick leave. Your employer pays full salary for the first 30 days. The state (via your municipality) pays sygedagpenge thereafter (up to DKK 4,865/week, 2025).
+  - **Sick leave (sygedagpenge):** If work stress makes you clinically unwell, you can take sick leave. Your employer pays full salary for the first 30 days. The state (via your municipality) pays sygedagpenge thereafter (up to DKK 5,085/week, 2026).
 
   - **Arbejdstilsynet (the Danish Working Environment Authority):** If your workplace creates an unhealthy environment — excessive pressure, harassment, lack of breaks — you can file a complaint. Anonymous reports are accepted. They conduct inspections and have authority to fine employers. [at.dk](https://at.dk)
 

@@ -1506,9 +1506,9 @@ de:`<p>Einer der anspruchsvollsten Wege in Europa, aber die Muehe wert:</p>
 <ul>
   <li><strong>AM-bidrag (Labour Market Contribution):</strong> 8% off the top of your gross salary. No deductions against this.</li>
   <li><strong>Municipal tax (kommuneskat):</strong> Varies by municipality, average ~25%. You pay this on income above your personal allowance.</li>
-  <li><strong>State tax (bundskat):</strong> 12.01% (2025) on income above the personal allowance (51,600 DKK/year).</li>
-  <li><strong>Top tax (topskat):</strong> 15% additional on personal income above ~611,800 DKK/year in 2025 (~50,983/month after AM-bidrag). Combined cap (skatteloft) excluding AM and church tax is 52.07%.</li>
-  <li><strong>Personal allowance (personfradrag):</strong> 51,600 DKK/year (2025) — applied as a tax credit, effectively making this slice tax-free.</li>
+  <li><strong>State tax (bundskat):</strong> 12.01% (2026) on income above the personal allowance (54,100 DKK/year).</li>
+  <li><strong>Middle and top tax (mellemskat, topskat):</strong> from 2026, 7.5% on personal income above 641,200 DKK/year, another 7.5% above 777,900 DKK/year, and 5% above 2,592,700 DKK/year (toptopskat), all counted after AM-bidrag. The tax ceiling (skatteloft) keeps municipal, state and middle tax together at no more than 44.57%.</li>
+  <li><strong>Personal allowance (personfradrag):</strong> 54,100 DKK/year (2026) — applied as a tax credit, effectively making this slice tax-free.</li>
 </ul>
 <p>What do you get for it? Free healthcare. Free university. 52 weeks parental leave. 5 weeks vacation. Free school. Unemployment benefits if you lose your job. The math is very different from what most people expect.</p>
 <a href="https://skat.dk/en-us" target="_blank" rel="noopener">→ SKAT — Danish Tax Authority</a>`,
@@ -1516,9 +1516,9 @@ da:`<p>Ja, de danske skatter er høje. Her er det ærlige billede af, hvad du fa
 <ul>
   <li><strong>AM-bidrag (arbejdsmarkedsbidrag):</strong> 8% af din bruttoløn fra toppen. Ingen fradrag herimod.</li>
   <li><strong>Kommuneskat:</strong> Varierer pr. kommune, gennemsnit ~25%. Du betaler dette af indkomst over dit personfradrag.</li>
-  <li><strong>Bundskat:</strong> 12,01% (2025) af indkomst over personfradraget (51.600 kr./år).</li>
-  <li><strong>Topskat:</strong> 15% ekstra af personlig indkomst over ~611.800 kr./år i 2025. Samlet skatteloft (ekskl. AM og kirkeskat) er 52,07%.</li>
-  <li><strong>Personfradrag:</strong> 51.600 kr./år (2025) — gives som skattefradrag, der reelt gør denne del skattefri.</li>
+  <li><strong>Bundskat:</strong> 12,01% (2026) af indkomst over personfradraget (54.100 kr./år).</li>
+  <li><strong>Mellemskat og topskat:</strong> Fra 2026 betaler du 7,5% af personlig indkomst over 641.200 kr./år, yderligere 7,5% over 777.900 kr./år og 5% over 2.592.700 kr./år (toptopskat), alle beløb opgjort efter AM-bidrag. Skatteloftet begrænser den samlede kommune-, bund- og mellemskat til 44,57%.</li>
+  <li><strong>Personfradrag:</strong> 54.100 kr./år (2026) — gives som skattefradrag, der reelt gør denne del skattefri.</li>
 </ul>
 <p>Hvad får du for det? Gratis sundhedspleje. Gratis universiteter. 52 ugers barselsorlov. 5 ugers ferie. Gratis skole. Dagpenge, hvis du mister dit job. Regnestykket er meget anderledes end de fleste forventer.</p>
 <a href="https://skat.dk/en-us" target="_blank" rel="noopener">→ SKAT — Skattestyrelsen</a>`,
@@ -1526,9 +1526,9 @@ fr:`<p>Oui, les impôts danois sont élevés. Voici le tableau honnête de ce qu
 <ul>
   <li><strong>AM-bidrag (cotisation au marché du travail) :</strong> 8% prélevés directement sur votre salaire brut. Aucune déduction possible.</li>
   <li><strong>Impôt municipal (kommuneskat) :</strong> Varie selon la commune, moyenne ~25%. Calculé sur les revenus dépassant l'abattement personnel.</li>
-  <li><strong>Impôt d'État (bundskat) :</strong> 12,01% (2025) sur les revenus au-dessus de l'abattement personnel (51 600 DKK/an).</li>
-  <li><strong>Tranche supérieure (topskat) :</strong> 15% supplémentaires sur les revenus personnels dépassant ~611 800 DKK/an en 2025. Plafond combiné (skatteloft) hors AM et taxe ecclésiastique : 52,07%.</li>
-  <li><strong>Abattement personnel (personfradrag) :</strong> 51 600 DKK/an (2025) — accordé sous forme de crédit d'impôt, rendant cette tranche effectivement exonérée.</li>
+  <li><strong>Impôt d'État (bundskat) :</strong> 12,01% (2026) sur les revenus au-dessus de l'abattement personnel (54 100 DKK/an).</li>
+  <li><strong>Tranches intermédiaire et supérieure (mellemskat, topskat) :</strong> à partir de 2026, 7,5% sur les revenus personnels dépassant 641 200 DKK/an, 7,5% supplémentaires au-delà de 777 900 DKK/an et 5% au-delà de 2 592 700 DKK/an (toptopskat), tous ces seuils étant calculés après déduction de l’AM-bidrag. Le plafond fiscal (skatteloft) limite à 44,57% le total des impôts municipal, d’État et de la tranche intermédiaire.</li>
+  <li><strong>Abattement personnel (personfradrag) :</strong> 54 100 DKK/an (2026) — accordé sous forme de crédit d'impôt, rendant cette tranche effectivement exonérée.</li>
 </ul>
 <p>Qu'obtenez-vous en échange ? Soins de santé gratuits. Université gratuite. 52 semaines de congé parental. 5 semaines de vacances. École gratuite. Allocations chômage si vous perdez votre emploi. Le calcul est très différent de ce que la plupart des gens imaginent.</p>
 <a href="https://skat.dk/en-us" target="_blank" rel="noopener">→ SKAT — Autorité fiscale danoise</a>`,
@@ -1536,9 +1536,9 @@ ar:`<p>نعم، الضرائب الدنماركية مرتفعة. إليك ال�
 <ul>
   <li><strong>AM-bidrag (مساهمة سوق العمل):</strong> 8% تُخصم مباشرة من راتبك الإجمالي. لا خصومات منها.</li>
   <li><strong>ضريبة البلدية (kommuneskat):</strong> تتفاوت حسب البلدية، المتوسط ~25%. تُحتسب على الدخل الذي يتجاوز الإعفاء الشخصي.</li>
-  <li><strong>ضريبة الدولة (bundskat):</strong> 12.01% (2025) على الدخل الذي يتجاوز الإعفاء الشخصي (51,600 DKK/سنة).</li>
-  <li><strong>الضريبة العليا (topskat):</strong> 15% إضافية على الدخل الشخصي الذي يتجاوز ~611,800 DKK/سنة في 2025. السقف الإجمالي (skatteloft) باستثناء AM وضريبة الكنيسة: 52.07%.</li>
-  <li><strong>الإعفاء الشخصي (personfradrag):</strong> 51,600 DKK/سنة (2025) — يُمنح كائتمان ضريبي يجعل هذه الشريحة معفاة فعلياً.</li>
+  <li><strong>ضريبة الدولة (bundskat):</strong> 12.01% (2026) على الدخل الذي يتجاوز الإعفاء الشخصي (54,100 DKK/سنة).</li>
+  <li><strong>الضريبتان المتوسطة والعليا (mellemskat, topskat):</strong> اعتباراً من 2026، تُفرض ضريبة بنسبة 7.5% على الدخل الشخصي الذي يتجاوز 641,200 DKK/سنة، و7.5% إضافية على ما يتجاوز 777,900 DKK/سنة، و5% على ما يتجاوز 2,592,700 DKK/سنة (toptopskat)، وتُحسب جميع هذه الحدود بعد خصم AM-bidrag. يضمن السقف الضريبي (skatteloft) ألا يتجاوز مجموع ضريبة البلدية وضريبة الدولة والضريبة المتوسطة 44.57%.</li>
+  <li><strong>الإعفاء الشخصي (personfradrag):</strong> 54,100 DKK/سنة (2026) — يُمنح كائتمان ضريبي يجعل هذه الشريحة معفاة فعلياً.</li>
 </ul>
 <p>ماذا تحصل مقابل ذلك؟ رعاية صحية مجانية. تعليم جامعي مجاني. 52 أسبوع إجازة والدية. 5 أسابيع عطلة سنوية. تعليم مدرسي مجاني. إعانات البطالة عند فقدان العمل. الحساب مختلف جداً عما يتوقعه معظم الناس.</p>
 <a href="https://skat.dk/en-us" target="_blank" rel="noopener">→ SKAT — مصلحة الضرائب الدنماركية</a>`,
@@ -1546,9 +1546,9 @@ es:`<p>Sí, los impuestos daneses son altos. Aquí está el panorama real de lo 
 <ul>
   <li><strong>AM-bidrag (Contribución al mercado laboral):</strong> 8% directo de tu salario bruto. Sin deducciones contra esto.</li>
   <li><strong>Impuesto municipal (kommuneskat):</strong> Varía según el municipio, promedio ~25%. Se paga sobre ingresos por encima de la deducción personal.</li>
-  <li><strong>Impuesto estatal (bundskat):</strong> 12,01% (2025) sobre ingresos que superen la deducción personal (51.600 DKK/año).</li>
-  <li><strong>Impuesto superior (topskat):</strong> 15% adicional sobre ingresos personales por encima de ~611.800 DKK/año en 2025. El límite combinado (skatteloft) excluyendo AM e impuesto eclesiástico es 52,07%.</li>
-  <li><strong>Deducción personal (personfradrag):</strong> 51.600 DKK/año (2025) — se aplica como crédito fiscal, haciendo efectivamente libre de impuestos esta franja.</li>
+  <li><strong>Impuesto estatal (bundskat):</strong> 12,01% (2026) sobre ingresos que superen la deducción personal (54.100 DKK/año).</li>
+  <li><strong>Impuestos intermedio y superior (mellemskat, topskat):</strong> desde 2026, un 7,5% sobre los ingresos personales que superen 641.200 DKK/año, otro 7,5% por encima de 777.900 DKK/año y un 5% por encima de 2.592.700 DKK/año (toptopskat), con todos los umbrales calculados después de descontar el AM-bidrag. El límite fiscal (skatteloft) impide que la suma de los impuestos municipal, estatal e intermedio supere el 44,57%.</li>
+  <li><strong>Deducción personal (personfradrag):</strong> 54.100 DKK/año (2026) — se aplica como crédito fiscal, haciendo efectivamente libre de impuestos esta franja.</li>
 </ul>
 <p>¿Qué obtienes a cambio? Sanidad gratuita. Universidad gratuita. 52 semanas de permiso parental. 5 semanas de vacaciones. Escuela gratuita. Prestaciones por desempleo si pierdes el trabajo. El cálculo es muy distinto de lo que espera la mayoría.</p>
 <a href="https://skat.dk/en-us" target="_blank" rel="noopener">→ SKAT — Agencia Tributaria danesa</a>`,
@@ -1556,19 +1556,19 @@ de:`<p>Ja, die daenischen Steuern sind hoch. Hier ist das ehrliche Bild dessen, 
 <ul>
   <li><strong>AM-bidrag (Arbeitsmarktbeitrag):</strong> 8% direkt von Ihrem Bruttogehalt. Keine Abzuege dagegen.</li>
   <li><strong>Gemeindesteuer (kommuneskat):</strong> Variiert je nach Gemeinde, Durchschnitt ~25%. Sie zahlen dies auf Einkommen ueber Ihrem persoenlichen Freibetrag.</li>
-  <li><strong>Staatssteuer (bundskat):</strong> 12,01% (2025) auf Einkommen ueber dem persoenlichen Freibetrag (51.600 DKK/Jahr).</li>
-  <li><strong>Spitzensteuersatz (topskat):</strong> Zusaetzliche 15% auf persoenliches Einkommen ueber ~611.800 DKK/Jahr in 2025. Kombinierter Hoechstsatz (skatteloft) ohne AM und Kirchensteuer betraegt 52,07%.</li>
-  <li><strong>Persoenlicher Freibetrag (personfradrag):</strong> 51.600 DKK/Jahr (2025) — wird als Steuergutschrift angerechnet, wodurch dieser Einkommensanteil effektiv steuerfrei ist.</li>
+  <li><strong>Staatssteuer (bundskat):</strong> 12,01% (2026) auf Einkommen ueber dem persoenlichen Freibetrag (54.100 DKK/Jahr).</li>
+  <li><strong>Mittlere und obere Einkommensteuer (mellemskat, topskat):</strong> Ab 2026 fallen 7,5% auf persoenliches Einkommen ueber 641.200 DKK/Jahr an, weitere 7,5% ueber 777.900 DKK/Jahr und 5% ueber 2.592.700 DKK/Jahr (toptopskat), jeweils nach Abzug des AM-bidrag. Die Steuerobergrenze (skatteloft) begrenzt die Summe aus Gemeinde-, Staats- und mittlerer Einkommensteuer auf 44,57%.</li>
+  <li><strong>Persoenlicher Freibetrag (personfradrag):</strong> 54.100 DKK/Jahr (2026) — wird als Steuergutschrift angerechnet, wodurch dieser Einkommensanteil effektiv steuerfrei ist.</li>
 </ul>
 <p>Was bekommen Sie dafuer? Kostenlose Gesundheitsversorgung. Kostenlose Universitaet. 52 Wochen Elternzeit. 5 Wochen Urlaub. Kostenlose Schule. Arbeitslosengeld bei Jobverlust. Die Rechnung sieht ganz anders aus, als die meisten Menschen erwarten.</p>
 <a href="https://skat.dk/en-us" target="_blank" rel="noopener">→ SKAT — Daenische Steuerbehoerde</a>`,
           uk:`<p>Так, данські податки високі. Ось чесна картина того, що ви насправді платите:</p>
 <ul>
   <li><strong>AM-bidrag (внесок на ринок праці):</strong> 8% зверху від вашої валової зарплати. Вирахувань немає.</li>
-  <li><strong>Муніципальний податок (kommuneskat):</strong> Варіюється залежно від муніципалітету, середнє ~25%. Платите з доходу понад особистий вирахуванням.</li>
-  <li><strong>Державний податок (bundskat):</strong> 12,01% (2025) на дохід понад особистий вирахуванням (51 600 DKK/рік).</li>
-  <li><strong>Вищий податок (topskat):</strong> Додаткові 15% на особистий дохід понад ~611 800 DKK/рік у 2025. Сукупна стеля (skatteloft) без AM та церковного податку — 52,07%.</li>
-  <li><strong>Особистий вирахуванням (personfradrag):</strong> 51 600 DKK/рік (2025) — застосовується як податковий кредит, фактично звільняючи цю частину від оподаткування.</li>
+  <li><strong>Муніципальний податок (kommuneskat):</strong> Варіюється залежно від муніципалітету, середнє ~25%. Платите з доходу понад особистий вирахунок.</li>
+  <li><strong>Державний податок (bundskat):</strong> 12,01% (2026) на дохід понад особистий вирахунок (54 100 DKK/рік).</li>
+  <li><strong>Середній і вищий податки (mellemskat, topskat):</strong> з 2026 року стягується 7,5% з особистого доходу понад 641 200 DKK/рік, додатково 7,5% з доходу понад 777 900 DKK/рік і 5% з доходу понад 2 592 700 DKK/рік (toptopskat). Усі пороги визначаються після відрахування AM-bidrag. Податкова стеля (skatteloft) обмежує суму муніципального, державного та середнього податків до 44,57%.</li>
+  <li><strong>Особистий вирахунок (personfradrag):</strong> 54 100 DKK/рік (2026) — застосовується як податковий кредит, фактично звільняючи цю частину від оподаткування.</li>
 </ul>
 <p>А що ви отримуєте натомість? Безкоштовна медицина. Безкоштовний університет. 52 тижні відпустки по догляду за дитиною. 5 тижнів відпустки. Безкоштовна школа. Допомога по безробіттю у разі звільнення. Арифметика зовсім інша, ніж більшість очікує.</p>
 <a href="https://skat.dk/en-us" target="_blank" rel="noopener">→ SKAT — Данська податкова служба</a>`,
@@ -1576,9 +1576,9 @@ de:`<p>Ja, die daenischen Steuern sind hoch. Hier ist das ehrliche Bild dessen, 
 <ul>
   <li><strong>AM-bidrag (składka na rynek pracy):</strong> 8% od wynagrodzenia brutto. Bez możliwości odliczeń.</li>
   <li><strong>Podatek gminny (kommuneskat):</strong> Różny w zależności od gminy, średnio ~25%. Od dochodu przekraczającego osobistą ulgę.</li>
-  <li><strong>Podatek państwowy (bundskat):</strong> 12,01% (2025) od dochodu powyżej osobistej ulgi (51 600 DKK/rok).</li>
-  <li><strong>Podatek od wyższych dochodów (topskat):</strong> Dodatkowe 15% od dochodu osobistego powyżej ~611 800 DKK/rok w 2025. Łączny pułap (skatteloft) bez AM i podatku kościelnego: 52,07%.</li>
-  <li><strong>Osobista ulga podatkowa (personfradrag):</strong> 51 600 DKK/rok (2025) — stosowana jako kredyt podatkowy, efektywnie zwalniając tę część z opodatkowania.</li>
+  <li><strong>Podatek państwowy (bundskat):</strong> 12,01% (2026) od dochodu powyżej osobistej ulgi (54 100 DKK/rok).</li>
+  <li><strong>Podatek od średnich i wyższych dochodów (mellemskat, topskat):</strong> od 2026 r. 7,5% od dochodu osobistego powyżej 641 200 DKK/rok, dodatkowe 7,5% powyżej 777 900 DKK/rok oraz 5% powyżej 2 592 700 DKK/rok (toptopskat), przy czym wszystkie progi liczy się po odliczeniu AM-bidrag. Pułap podatkowy (skatteloft) ogranicza łączną stawkę podatku gminnego, państwowego i od średnich dochodów do 44,57%.</li>
+  <li><strong>Osobista ulga podatkowa (personfradrag):</strong> 54 100 DKK/rok (2026) — stosowana jako kredyt podatkowy, efektywnie zwalniając tę część z opodatkowania.</li>
 </ul>
 <p>Co dostajesz w zamian? Bezpłatna opieka zdrowotna. Bezpłatne studia. 52 tygodnie urlopu rodzicielskiego. 5 tygodni urlopu wypoczynkowego. Bezpłatna szkoła. Zasiłek dla bezrobotnych w razie utraty pracy. Rachunek wygląda zupełnie inaczej, niż większość się spodziewa.</p>
 <a href="https://skat.dk/en-us" target="_blank" rel="noopener">→ SKAT — Duński Urząd Skarbowy</a>`,
@@ -1586,9 +1586,9 @@ de:`<p>Ja, die daenischen Steuern sind hoch. Hier ist das ehrliche Bild dessen, 
 <ul>
   <li><strong>AM-bidrag (لیبر مارکیٹ کنٹریبیوشن):</strong> آپ کی مجموعی تنخواہ سے اوپر سے 8%۔ اس پر کوئی کٹوتی نہیں۔</li>
   <li><strong>میونسپل ٹیکس (kommuneskat):</strong> میونسپلٹی کے لحاظ سے مختلف، اوسطاً ~25%۔ آپ کی ذاتی الاؤنس سے زیادہ آمدنی پر۔</li>
-  <li><strong>ریاستی ٹیکس (bundskat):</strong> 12.01% (2025) ذاتی الاؤنس (51,600 DKK/سال) سے زیادہ آمدنی پر۔</li>
-  <li><strong>اعلیٰ ٹیکس (topskat):</strong> 2025 میں ~611,800 DKK/سال سے زیادہ ذاتی آمدنی پر اضافی 15%۔ AM اور چرچ ٹیکس کے بغیر مشترکہ حد (skatteloft) 52.07% ہے۔</li>
-  <li><strong>ذاتی الاؤنس (personfradrag):</strong> 51,600 DKK/سال (2025) — ٹیکس کریڈٹ کے طور پر لاگو، مؤثر طور پر یہ حصہ ٹیکس سے آزاد بناتی ہے۔</li>
+  <li><strong>ریاستی ٹیکس (bundskat):</strong> 12.01% (2026) ذاتی الاؤنس (54,100 DKK/سال) سے زیادہ آمدنی پر۔</li>
+  <li><strong>درمیانی اور زیادہ آمدنی پر ٹیکس (mellemskat, topskat):</strong> 2026 سے 641,200 DKK/سال سے زیادہ ذاتی آمدنی پر 7.5%، 777,900 DKK/سال سے زیادہ حصے پر مزید 7.5% اور 2,592,700 DKK/سال سے زیادہ حصے پر 5% (toptopskat) لاگو ہے۔ یہ تمام حدیں AM-bidrag کی کٹوتی کے بعد کی آمدنی پر مبنی ہیں۔ ٹیکس کی بالائی حد (skatteloft) بلدیاتی، ریاستی اور درمیانی آمدنی کے ٹیکس کی مجموعی شرح کو 44.57% تک محدود رکھتی ہے۔</li>
+  <li><strong>ذاتی الاؤنس (personfradrag):</strong> 54,100 DKK/سال (2026) — ٹیکس کریڈٹ کے طور پر لاگو، مؤثر طور پر یہ حصہ ٹیکس سے آزاد بناتی ہے۔</li>
 </ul>
 <p>اس کے بدلے آپ کو کیا ملتا ہے؟ مفت صحت کی دیکھ بھال۔ مفت یونیورسٹی۔ 52 ہفتوں کی والدین کی چھٹی۔ 5 ہفتوں کی تعطیل۔ مفت اسکول۔ ملازمت جانے پر بیروزگاری مراعات۔ حساب کتاب اس سے بالکل مختلف ہے جو اکثر لوگ سوچتے ہیں۔</p>
 <a href="https://skat.dk/en-us" target="_blank" rel="noopener">→ SKAT (ڈنمارک کا محکمہ ٹیکس)</a>`,
@@ -2151,7 +2151,7 @@ de:`<table class="info-table">
     subtitle: { en:"The Danish Wallet", fr:"Le Portefeuille Danois", ar:"المحفظة الدنماركية", es:"La Cartera Danesa", da:"Den Danske Tegnebog", de:"Die dänische Geldbörse", uk:"Данський Гаманець", pl:"Duński Portfel", ur:"ڈینش مالی نظام", fa:"کیف پول دانمارکی" },
     intro: { en:"Understand how Danish money flows — from salary to pension to MobilePay — and make every krone work for you.", fr:"Comprendre comment l'argent circule au Danemark.", ar:"افهم كيف يتدفق المال الدنماركي.", es:"Entiende cómo fluye el dinero danés.", da:"Forstå hvordan dansk økonomi fungerer.", de:"Verstehen Sie, wie das dänische Geld fließt — vom Gehalt über die Rente bis zu MobilePay — und lassen Sie jede Krone für sich arbeiten.", uk:"Зрозумійте, як рухаються данські гроші — від зарплати до пенсії та MobilePay — і змусьте кожну крону працювати на вас.", pl:"Zrozum, jak przepływają duńskie pieniądze — od pensji przez emeryturę po MobilePay — i spraw, by każda korona pracowała dla Ciebie.", ur:"سمجھیں ڈینش پیسے کا بہاؤ — تنخواہ سے پنشن تک اور MobilePay تک — اور ہر کرونر کو اپنے لیے کام پر لگائیں۔" },
     readTime: "14 min",
-    lastUpdated: "2025-01",
+    lastUpdated: "2026-12",
     sections: [
       {
         icon: "🏦",
@@ -2261,7 +2261,7 @@ de:`<p><strong>NemKonto</strong> (woertlich "Einfach-Konto") ist kein separates 
 </ol>
 <p><strong>Two types of tax card:</strong></p>
 <ul>
-  <li><strong>Frikort</strong> — if your total annual income will be below DKK 51,600 (2025 personfradrag). You pay zero tax up to this amount.</li>
+  <li><strong>Frikort</strong> — if your total annual income will be below DKK 54,100 (2026 personfradrag). You pay zero tax up to this amount.</li>
   <li><strong>Bikort</strong> — for a second job. Your main employer uses your main card; secondary employer uses the bikort (40% flat rate with no allowance).</li>
 </ul>
 <p class="callout-warning">Update your preliminary income assessment (forskudsopgørelse) if your circumstances change — new job, pay rise, starting a company, earning rental income. Getting it wrong means either a large bill or a refund at year end. SKAT does not penalise you for adjusting proactively.</p>
@@ -2276,7 +2276,7 @@ da:`<p>Dit <strong>skattekort</strong> fortæller din arbejdsgiver præcis, hvor
 </ol>
 <p><strong>To typer skattekort:</strong></p>
 <ul>
-  <li><strong>Frikort</strong> — hvis din samlede årsindkomst er under 51.600 kr. (2025 personfradrag). Du betaler nul skat op til dette beløb.</li>
+  <li><strong>Frikort</strong> — hvis din samlede årsindkomst er under 54.100 kr. (2026 personfradrag). Du betaler nul skat op til dette beløb.</li>
   <li><strong>Bikort</strong> — til et bijob. Din primære arbejdsgiver bruger dit hovedkort; sekundær arbejdsgiver bruger bikortet (40% fast sats uden fradrag).</li>
 </ul>
 <p class="callout-warning">Opdater din forskudsopgørelse, hvis dine forhold ændrer sig — nyt job, lønstigning, start af firma, lejeindtægt. Fejl medfører enten en stor regning eller en tilbagebetaling ved årets afslutning. SKAT straffer dig ikke for at justere proaktivt.</p>
@@ -2291,7 +2291,7 @@ fr:`<p>Votre <strong>skattekort</strong> (carte d'impôt) indique à votre emplo
 </ol>
 <p><strong>Deux types de carte d'impôt :</strong></p>
 <ul>
-  <li><strong>Frikort</strong> — si votre revenu annuel total sera inférieur à 51 600 DKK (abattement 2025). Vous payez zéro impôt jusqu'à ce montant.</li>
+  <li><strong>Frikort</strong> — si votre revenu annuel total sera inférieur à 54 100 DKK (abattement 2026). Vous payez zéro impôt jusqu'à ce montant.</li>
   <li><strong>Bikort</strong> — pour un second emploi. Votre employeur principal utilise votre carte principale ; l'employeur secondaire utilise le bikort (taux forfaitaire de 40% sans abattement).</li>
 </ul>
 <p class="callout-warning">Mettez à jour votre forskudsopgørelse si votre situation change — nouvel emploi, augmentation, création d'entreprise, revenus locatifs. Une erreur entraîne soit une grosse facture soit un remboursement en fin d'année. SKAT ne vous pénalise pas pour un ajustement proactif.</p>
@@ -2306,7 +2306,7 @@ ar:`<p><strong>skattekort</strong> (بطاقة الضريبة) يُخبر صاح
 </ol>
 <p><strong>نوعان من بطاقات الضريبة:</strong></p>
 <ul>
-  <li><strong>Frikort</strong> — إذا كان إجمالي دخلك السنوي أقل من 51,600 DKK (الإعفاء الشخصي لعام 2025). لا تدفع ضريبة حتى هذا المبلغ.</li>
+  <li><strong>Frikort</strong> — إذا كان إجمالي دخلك السنوي أقل من 54,100 DKK (الإعفاء الشخصي لعام 2026). لا تدفع ضريبة حتى هذا المبلغ.</li>
   <li><strong>Bikort</strong> — لوظيفة ثانوية. يستخدم صاحب العمل الرئيسي البطاقة الرئيسية؛ أما صاحب العمل الثانوي فيستخدم bikort (نسبة ثابتة 40% بلا إعفاء).</li>
 </ul>
 <p class="callout-warning">حدّث forskudsopgørelse عند تغيّر ظروفك — وظيفة جديدة، زيادة راتب، بدء شركة، دخل إيجار. الخطأ يعني إما فاتورة كبيرة أو استرداد في نهاية العام. لا يُعاقبك SKAT على التعديل الاستباقي.</p>
@@ -2322,7 +2322,7 @@ es:`<p>Tu <strong>skattekort</strong> (tarjeta fiscal) le indica a tu empleador 
 </ol>
 <p><strong>Dos tipos de tarjeta fiscal:</strong></p>
 <ul>
-  <li><strong>Frikort</strong> — si tu ingreso anual total será inferior a 51.600 DKK (personfradrag de 2025). Pagas cero impuestos hasta este monto.</li>
+  <li><strong>Frikort</strong> — si tu ingreso anual total será inferior a 54.100 DKK (personfradrag de 2026). Pagas cero impuestos hasta este monto.</li>
   <li><strong>Bikort</strong> — para un segundo empleo. Tu empleador principal usa tu tarjeta principal; el empleador secundario usa el bikort (tipo fijo del 40% sin deducción).</li>
 </ul>
 <p class="callout-warning">Actualiza tu forskudsopgørelse si cambian tus circunstancias — nuevo trabajo, aumento de sueldo, inicio de empresa, ingresos por alquiler. Equivocarse significa una gran factura o una devolución a fin de año. SKAT no te penaliza por ajustar proactivamente.</p>
@@ -2337,7 +2337,7 @@ de:`<p>Ihr <strong>skattekort</strong> (Steuerkarte) teilt Ihrem Arbeitgeber gen
 </ol>
 <p><strong>Zwei Arten von Steuerkarten:</strong></p>
 <ul>
-  <li><strong>Frikort</strong> — wenn Ihr Gesamtjahreseinkommen unter 51.600 DKK liegt (personfradrag 2025). Sie zahlen bis zu diesem Betrag null Steuer.</li>
+  <li><strong>Frikort</strong> — wenn Ihr Gesamtjahreseinkommen unter 54.100 DKK liegt (personfradrag 2026). Sie zahlen bis zu diesem Betrag null Steuer.</li>
   <li><strong>Bikort</strong> — fuer eine Nebenstelle. Ihr Hauptarbeitgeber verwendet Ihre Hauptkarte; der Nebenarbeitgeber verwendet den bikort (Pauschalsatz 40% ohne Freibetrag).</li>
 </ul>
 <p class="callout-warning">Aktualisieren Sie Ihre forskudsopgorelse, wenn sich Ihre Umstaende aendern — neuer Job, Gehaltserhoe hung, Unternehmensgruendung, Mieteinnahmen. Fehler bedeuten entweder eine grosse Rechnung oder eine Erstattung am Jahresende. SKAT bestraft Sie nicht fuer proaktive Anpassungen.</p>
@@ -2352,7 +2352,7 @@ de:`<p>Ihr <strong>skattekort</strong> (Steuerkarte) teilt Ihrem Arbeitgeber gen
 </ol>
 <p><strong>Два типи податкової картки:</strong></p>
 <ul>
-  <li><strong>Frikort</strong> — якщо ваш сукупний річний дохід буде нижче 51 600 DKK (personfradrag 2025). До цієї суми ви не платите податок.</li>
+  <li><strong>Frikort</strong> — якщо ваш сукупний річний дохід буде нижче 54 100 DKK (personfradrag 2026). До цієї суми ви не платите податок.</li>
   <li><strong>Bikort</strong> — для другої роботи. Головний роботодавець використовує основну картку; другорядний роботодавець — bikort (фіксована ставка 40% без пільг).</li>
 </ul>
 <p class="callout-warning">Оновлюйте forskudsopgørelse при зміні обставин — нова робота, підвищення зарплати, відкриття фірми, дохід від оренди. Помилки призводять або до великого рахунку, або до відшкодування наприкінці року. SKAT не штрафує за проактивне коригування.</p>
@@ -2367,7 +2367,7 @@ de:`<p>Ihr <strong>skattekort</strong> (Steuerkarte) teilt Ihrem Arbeitgeber gen
 </ol>
 <p><strong>Dwa rodzaje kart podatkowych:</strong></p>
 <ul>
-  <li><strong>Frikort</strong> — jeśli Twój łączny roczny dochód jest niższy niż 51 600 DKK (ulga osobista 2025). Do tej kwoty nie płacisz podatku.</li>
+  <li><strong>Frikort</strong> — jeśli Twój łączny roczny dochód jest niższy niż 54 100 DKK (ulga osobista 2026). Do tej kwoty nie płacisz podatku.</li>
   <li><strong>Bikort</strong> — do drugiej pracy. Główny pracodawca używa głównej karty; drugorzędny używa bikort (stała stawka 40% bez ulgi).</li>
 </ul>
 <p class="callout-warning">Zaktualizuj forskudsopgørelse przy zmianie sytuacji — nowa praca, podwyżka, założenie firmy, dochód z najmu. Błąd oznacza duży rachunek lub zwrot na koniec roku. SKAT nie karze za proaktywne korekty.</p>
@@ -2382,7 +2382,7 @@ de:`<p>Ihr <strong>skattekort</strong> (Steuerkarte) teilt Ihrem Arbeitgeber gen
 </ol>
 <p><strong>ٹیکس کارڈ کی دو اقسام:</strong></p>
 <ul>
-  <li><strong>Frikort</strong> — اگر آپ کی کل سالانہ آمدنی DKK 51,600 (2025 personfradrag) سے کم ہے۔ اس مقدار تک کوئی ٹیکس نہیں۔</li>
+  <li><strong>Frikort</strong> — اگر آپ کی کل سالانہ آمدنی DKK 54,100 (2026 personfradrag) سے کم ہے۔ اس مقدار تک کوئی ٹیکس نہیں۔</li>
   <li><strong>Bikort</strong> — دوسری نوکری کے لیے۔ اہم آجر مرکزی کارڈ استعمال کرتا ہے؛ ثانوی آجر bikort (40% فلیٹ ریٹ بغیر الاؤنس) استعمال کرتا ہے۔</li>
 </ul>
 <p class="callout-warning">حالات بدلنے پر forskudsopgørelse اپ ڈیٹ کریں — نئی نوکری، تنخواہ میں اضافہ، کمپنی شروع کرنا، کرایہ کی آمدنی۔ غلطی سال کے آخر میں بڑا بل یا ریفنڈ لا سکتی ہے۔ SKAT فعال طور پر تصحیح کرنے پر جرمانہ نہیں کرتا۔</p>
@@ -2400,7 +2400,7 @@ de:`<p>Ihr <strong>skattekort</strong> (Steuerkarte) teilt Ihrem Arbeitgeber gen
   <li>Interest on loans (rentefradrag)</li>
   <li>Union dues (fagforeningskontingent)</li>
   <li>Unemployment insurance / a-kasse contributions</li>
-  <li>Charitable donations (up to DKK 17,200/year, 2025)</li>
+  <li>Charitable donations (up to DKK 20,000/year, 2026)</li>
 </ul>
 <p><strong>How to read your årsopgørelse:</strong></p>
 <ul>
@@ -2417,7 +2417,7 @@ da:`<p>Hvert år i <strong>marts</strong> offentliggør SKAT din <strong>årsopg
   <li>Rentefradrag (renter på lån)</li>
   <li>Fagforeningskontingent</li>
   <li>A-kassebidrag</li>
-  <li>Gaver til velgørende formål (op til 17.200 kr./år, 2025)</li>
+  <li>Gaver til velgørende formål (op til 20.000 kr./år, 2026)</li>
 </ul>
 <p><strong>Sådan læser du din årsopgørelse:</strong></p>
 <ul>
@@ -2434,7 +2434,7 @@ fr:`<p>Chaque année en <strong>mars</strong>, SKAT publie votre <strong>årsopg
   <li>Intérêts sur emprunts (rentefradrag)</li>
   <li>Cotisations syndicales (fagforeningskontingent)</li>
   <li>Cotisations à la caisse de chômage (a-kasse)</li>
-  <li>Dons caritatifs (jusqu'à 17 200 DKK/an, 2025)</li>
+  <li>Dons caritatifs (jusqu'à 20 000 DKK/an, 2026)</li>
 </ul>
 <p><strong>Comment lire votre årsopgørelse :</strong></p>
 <ul>
@@ -2451,7 +2451,7 @@ ar:`<p>كل عام في <strong>مارس</strong>، ينشر SKAT <strong>årsop
   <li>فوائد القروض (rentefradrag)</li>
   <li>اشتراكات النقابات (fagforeningskontingent)</li>
   <li>اشتراكات صندوق التأمين ضد البطالة (a-kasse)</li>
-  <li>التبرعات الخيرية (حتى 17,200 DKK/سنة، 2025)</li>
+  <li>التبرعات الخيرية (حتى 20,000 DKK/سنة، 2026)</li>
 </ul>
 <p><strong>كيفية قراءة årsopgørelse:</strong></p>
 <ul>
@@ -2468,7 +2468,7 @@ es:`<p>Cada año en <strong>marzo</strong>, SKAT publica tu <strong>årsopgørel
   <li>Intereses de préstamos (rentefradrag)</li>
   <li>Cuotas sindicales (fagforeningskontingent)</li>
   <li>Contribuciones a la caja de desempleo / a-kasse</li>
-  <li>Donaciones benéficas (hasta 17.200 DKK/año, 2025)</li>
+  <li>Donaciones benéficas (hasta 20.000 DKK/año, 2026)</li>
 </ul>
 <p><strong>Cómo leer tu årsopgørelse:</strong></p>
 <ul>
@@ -2485,7 +2485,7 @@ de:`<p>Jedes Jahr im <strong>Maerz</strong> veroef fentlicht SKAT Ihre <strong>a
   <li>Zinsen auf Darlehen (rentefradrag)</li>
   <li>Gewerkschaftsbeitraege (fagforeningskontingent)</li>
   <li>A-kasse-Beitraege (Arbeitslosenversicherung)</li>
-  <li>Spendenabzuege (bis zu 17.200 DKK/Jahr, 2025)</li>
+  <li>Spendenabzuege (bis zu 20.000 DKK/Jahr, 2026)</li>
 </ul>
 <p><strong>So lesen Sie Ihre aarsopgoerelse:</strong></p>
 <ul>
@@ -2502,7 +2502,7 @@ de:`<p>Jedes Jahr im <strong>Maerz</strong> veroef fentlicht SKAT Ihre <strong>a
   <li>Відсотки за позиками (rentefradrag)</li>
   <li>Членські внески до профспілки (fagforeningskontingent)</li>
   <li>Внески до страхування по безробіттю / a-kasse</li>
-  <li>Благодійні пожертвування (до 17 200 DKK/рік, 2025)</li>
+  <li>Благодійні пожертвування (до 20 000 DKK/рік, 2026)</li>
 </ul>
 <p><strong>Як читати årsopgørelse:</strong></p>
 <ul>
@@ -2522,7 +2522,7 @@ de:`<p>Jedes Jahr im <strong>Maerz</strong> veroef fentlicht SKAT Ihre <strong>a
 <ul>
   <li>Koszty dojazdu (befordringsfradrag) — powyżej 24 km dziennie</li>
   <li>Składki na związek zawodowy i A-kasę</li>
-  <li>Darowizny na zatwierdzone organizacje (do 17 200 DKK/rok)</li>
+  <li>Darowizny na zatwierdzone organizacje (do 20 000 DKK/rok)</li>
   <li>Odsetki od kredytu (rentefradrag)</li>
 </ul>
 <p>Możesz ręcznie dodać pominięte odliczenia za ostatnie 3 lata na skat.dk.</p>
@@ -2535,7 +2535,7 @@ de:`<p>Jedes Jahr im <strong>Maerz</strong> veroef fentlicht SKAT Ihre <strong>a
   <li>قرض پر سود (rentefradrag)</li>
   <li>یونین ممبرشپ فیس</li>
   <li>A-kasse (بیروزگاری انشورنس فنڈ) کی ادائیگیاں</li>
-  <li>خیراتی عطیات (2025 میں زیادہ سے زیادہ DKK 17,200/سال)</li>
+  <li>خیراتی عطیات (2026 میں زیادہ سے زیادہ DKK 20,000/سال)</li>
 </ul>
 <p><strong>آپ کی årsopgørelse پڑھنے کا طریقہ:</strong></p>
 <ul>
@@ -2556,10 +2556,10 @@ de:`<p>Jedes Jahr im <strong>Maerz</strong> veroef fentlicht SKAT Ihre <strong>a
   <li><span class="step-num">2</span>Link your Danish phone number and Danish bank account</li>
   <li><span class="step-num">3</span>Verify with MitID</li>
 </ol>
-<p><strong>Costs (2025):</strong></p>
+<p><strong>Costs (2026):</strong></p>
 <ul>
   <li>Receiving money: free</li>
-  <li>Sending money: free up to DKK 5,000/month; 1.75% above that (minimum DKK 1)</li>
+  <li>Sending money: free up to DKK 4,000 to the same person within 24 hours; 1% on the amount above that</li>
   <li>Business payments: varies by merchant</li>
 </ul>
 <p><strong>You can also use MobilePay for:</strong> splitting rent with housemates, paying your babysitter, buying from Facebook Marketplace, car parking (MobilePay Parking), and donating to charities.</p>
@@ -2571,10 +2571,10 @@ da:`<p><strong>MobilePay</strong> bruges af ca. 4,4 millioner danskere — næst
   <li><span class="step-num">2</span>Tilknyt dit danske telefonnummer og din danske bankkonto</li>
   <li><span class="step-num">3</span>Bekræft med MitID</li>
 </ol>
-<p><strong>Priser (2025):</strong></p>
+<p><strong>Priser (2026):</strong></p>
 <ul>
   <li>Modtage penge: gratis</li>
-  <li>Sende penge: gratis op til 5.000 kr./måned; 1,75% derover (minimum 1 kr.)</li>
+  <li>Sende penge: gratis op til 4.000 kr. til samme person inden for 24 timer; 1% af beløbet derover</li>
   <li>Betalinger til virksomheder: varierer pr. butik</li>
 </ul>
 <p><strong>Du kan også bruge MobilePay til:</strong> at dele husleje med bofæller, betale din babysitter, handle på Facebook Marketplace, parkering (MobilePay Parking) og donere til velgørende formål.</p>
@@ -2586,10 +2586,10 @@ fr:`<p><strong>MobilePay</strong> est utilisé par environ 4,4 millions de Danoi
   <li><span class="step-num">2</span>Associez votre numéro de téléphone danois et votre compte bancaire danois</li>
   <li><span class="step-num">3</span>Vérifiez avec MitID</li>
 </ol>
-<p><strong>Tarifs (2025) :</strong></p>
+<p><strong>Tarifs (2026) :</strong></p>
 <ul>
   <li>Recevoir de l'argent : gratuit</li>
-  <li>Envoyer de l'argent : gratuit jusqu'à 5 000 DKK/mois ; 1,75% au-delà (minimum 1 DKK)</li>
+  <li>Envoyer de l’argent : gratuit jusqu’à 4 000 DKK à la même personne sur une période de 24 heures ; 1% sur le montant au-delà de ce seuil</li>
   <li>Paiements aux commerçants : varie selon le marchand</li>
 </ul>
 <p><strong>Vous pouvez aussi utiliser MobilePay pour :</strong> partager le loyer avec des colocataires, payer votre baby-sitter, acheter sur Facebook Marketplace, le stationnement (MobilePay Parking), et faire des dons à des associations.</p>
@@ -2601,10 +2601,10 @@ ar:`<p><strong>MobilePay</strong> يستخدمه نحو 4.4 مليون دنما�
   <li><span class="step-num">2</span>اربط رقم هاتفك الدنماركي وحسابك المصرفي الدنماركي</li>
   <li><span class="step-num">3</span>تحقق بـ MitID</li>
 </ol>
-<p><strong>الرسوم (2025):</strong></p>
+<p><strong>الرسوم (2026):</strong></p>
 <ul>
   <li>استلام الأموال: مجاني</li>
-  <li>إرسال الأموال: مجاني حتى 5,000 DKK/شهر؛ 1.75% فوق ذلك (حد أدنى 1 DKK)</li>
+  <li>إرسال الأموال: مجاني حتى 4,000 DKK إلى الشخص نفسه خلال 24 ساعة؛ 1% على المبلغ الذي يتجاوز هذا الحد</li>
   <li>المدفوعات للتجار: يختلف حسب التاجر</li>
 </ul>
 <p><strong>يمكنك أيضاً استخدام MobilePay لـ:</strong> تقسيم الإيجار مع شركاء السكن، ودفع أجر المربية، والشراء من Facebook Marketplace، ومواقف السيارات (MobilePay Parking)، والتبرع للجمعيات الخيرية.</p>
@@ -2616,10 +2616,10 @@ es:`<p><strong>MobilePay</strong> lo usan aproximadamente 4,4 millones de danese
   <li><span class="step-num">2</span>Vincula tu número de teléfono danés y tu cuenta bancaria danesa</li>
   <li><span class="step-num">3</span>Verifica con MitID</li>
 </ol>
-<p><strong>Costes (2025):</strong></p>
+<p><strong>Costes (2026):</strong></p>
 <ul>
   <li>Recibir dinero: gratis</li>
-  <li>Enviar dinero: gratis hasta 5.000 DKK/mes; 1,75% por encima (mínimo 1 DKK)</li>
+  <li>Enviar dinero: gratis hasta 4.000 DKK a la misma persona en un plazo de 24 horas; 1% sobre el importe que supere esa cantidad</li>
   <li>Pagos a negocios: varía según el comercio</li>
 </ul>
 <p><strong>También puedes usar MobilePay para:</strong> dividir el alquiler con compañeros de piso, pagar a la canguro, comprar en Facebook Marketplace, aparcamiento (MobilePay Parking), y donar a organizaciones benéficas.</p>
@@ -2631,10 +2631,10 @@ de:`<p><strong>MobilePay</strong> wird von rund 4,4 Millionen Dänen genutzt —
   <li><span class="step-num">2</span>Verknüpfen Sie Ihre dänische Telefonnummer und Ihr dänisches Bankkonto</li>
   <li><span class="step-num">3</span>Verifizieren Sie sich mit MitID</li>
 </ol>
-<p><strong>Kosten (2025):</strong></p>
+<p><strong>Kosten (2026):</strong></p>
 <ul>
   <li>Geld empfangen: kostenlos</li>
-  <li>Geld senden: kostenlos bis 5.000 DKK/Monat; 1,75 % darüber hinaus (Mindestgebühr 1 DKK)</li>
+  <li>Geld senden: kostenlos bis 4.000 DKK an dieselbe Person innerhalb von 24 Stunden; 1% auf den darüber hinausgehenden Betrag</li>
   <li>Zahlungen an Unternehmen: variiert je nach Händler</li>
 </ul>
 <p><strong>MobilePay können Sie auch nutzen für:</strong> das Aufteilen der Miete mit Mitbewohnern, die Bezahlung von Babysittern, Einkäufe über Facebook Marketplace, Parkgebühren (MobilePay Parking) und Spenden an gemeinnützige Organisationen.</p>
@@ -2646,10 +2646,10 @@ de:`<p><strong>MobilePay</strong> wird von rund 4,4 Millionen Dänen genutzt —
   <li><span class="step-num">2</span>Прив'яжіть свій данський номер телефону та данський банківський рахунок</li>
   <li><span class="step-num">3</span>Підтвердьте через MitID</li>
 </ol>
-<p><strong>Тарифи (2025):</strong></p>
+<p><strong>Тарифи (2026):</strong></p>
 <ul>
   <li>Отримання грошей: безкоштовно</li>
-  <li>Надсилання грошей: безкоштовно до 5 000 DKK/місяць; 1,75% понад цю суму (мінімум 1 DKK)</li>
+  <li>Надсилання грошей: безкоштовно до 4 000 DKK тій самій особі протягом 24 годин; 1% із суми перевищення</li>
   <li>Оплата у магазинах: залежить від продавця</li>
 </ul>
 <p><strong>Також можна використовувати MobilePay для:</strong> поділу орендної плати з сусідами по квартирі, оплати няні, покупок на Facebook Marketplace, паркування (MobilePay Parking) та пожертвувань благодійним організаціям.</p>
@@ -2661,9 +2661,9 @@ de:`<p><strong>MobilePay</strong> wird von rund 4,4 Millionen Dänen genutzt —
   <li><span class="step-num">2</span>Zarejestruj się duńskim numerem telefonu i kontem bankowym</li>
   <li><span class="step-num">3</span>Zweryfikuj tożsamość przez MitID</li>
 </ol>
-<p><strong>Opłaty (2025):</strong></p>
+<p><strong>Opłaty (2026):</strong></p>
 <ul>
-  <li>Przesyłanie pieniędzy: bezpłatnie do 5 000 DKK/mies.; 1,75% powyżej tej kwoty</li>
+  <li>Przesyłanie pieniędzy: bezpłatnie do 4 000 DKK tej samej osobie w ciągu 24 godzin; 1% od nadwyżki</li>
   <li>Płatności u przedsiębiorców: zależnie od sklepu</li>
 </ul>
 <a href="https://mobilepay.dk/hjaelp/mobilepay-bruger" target="_blank" rel="noopener">→ Pomoc MobilePay (dostępna po angielsku)</a>`,
@@ -2674,10 +2674,10 @@ de:`<p><strong>MobilePay</strong> wird von rund 4,4 Millionen Dänen genutzt —
   <li><span class="step-num">2</span>اپنا ڈینش فون نمبر اور ڈینش بینک اکاؤنٹ لنک کریں</li>
   <li><span class="step-num">3</span>MitID سے تصدیق کریں</li>
 </ol>
-<p><strong>فیسیں (2025):</strong></p>
+<p><strong>فیسیں (2026):</strong></p>
 <ul>
   <li>پیسے وصول کرنا: مفت</li>
-  <li>پیسے بھیجنا: 5,000 DKK/ماہ تک مفت؛ اس سے زیادہ 1.75% (کم از کم 1 DKK)</li>
+  <li>پیسے بھیجنا: 24 گھنٹوں کے اندر ایک ہی شخص کو 4,000 DKK تک مفت؛ اس حد سے زائد رقم پر 1% فیس</li>
   <li>تاجروں کو ادائیگی: تاجر کے لحاظ سے مختلف</li>
 </ul>
 <a href="https://mobilepay.dk/hjaelp/mobilepay-bruger" target="_blank" rel="noopener">→ MobilePay مدد (انگریزی دستیاب)</a>`,
@@ -2688,63 +2688,63 @@ de:`<p><strong>MobilePay</strong> wird von rund 4,4 Millionen Dänen genutzt —
         title: {en:"Danish Pension — Three Pillars You Need to Understand", da:"Dansk pension — tre søjler du skal forstå", ar:"التقاعد الدنماركي — ثلاث ركائز عليك فهمها", de:"Dänische Rente — die drei Säulen, die Sie kennen müssen", es:"La pensión danesa — los tres pilares que necesitas entender", fa:"بازنشستگی در دانمارک — سه ستونی که باید بشناسید", fr:"La retraite danoise — les trois piliers à connaître", pl:"Duńska emerytura — trzy filary, które musisz zrozumieć", uk:"Данська пенсія — три стовпи, які варто розуміти", ur:"ڈینش پنشن — تین ستون جنہیں سمجھنا ضروری ہے" },
         content: { en:`<p>Danish pension is built on three distinct systems. Understanding all three affects your retirement significantly.</p>
 <table class="info-table">
-  <tr><th>Pillar</th><th>What is it</th><th>Who pays</th><th>Amount (2025)</th></tr>
-  <tr><td><strong>Folkepension</strong></td><td>State pension, from age 67 (rising to 68 in 2030)</td><td>The state (funded by taxes)</td><td>~DKK 14,328/month (single, full)</td></tr>
-  <tr><td><strong>ATP</strong></td><td>Mandatory supplementary pension, deducted automatically</td><td>Employee + employer</td><td>~DKK 94/month employee contribution</td></tr>
+  <tr><th>Pillar</th><th>What is it</th><th>Who pays</th><th>Amount (2026)</th></tr>
+  <tr><td><strong>Folkepension</strong></td><td>State pension, from age 67 (rising to 68 in 2030)</td><td>The state (funded by taxes)</td><td>~DKK 16,273/month (single, full)</td></tr>
+  <tr><td><strong>ATP</strong></td><td>Mandatory supplementary pension, deducted automatically</td><td>Employee + employer</td><td>~DKK 99/month employee contribution</td></tr>
   <tr><td><strong>Arbejdsmarkedspension</strong></td><td>Employer occupational pension — the big one</td><td>Employer (typically 2/3) + employee (1/3)</td><td>Typically 12–17% of gross salary total</td></tr>
 </table>
 <p class="callout-warning"><strong>Important for newcomers:</strong> Your occupational pension belongs to you. If you leave Denmark, you can take it with you or leave it invested. But if you work here without joining a pension scheme (e.g. self-employed), you must arrange your own. Pension contributions are also tax-deductible.</p>
 <p>You can see all your pension savings in one place at <a href="https://www.pensionsinfo.dk" target="_blank" rel="noopener">pensionsinfo.dk</a>.</p>`,
 da:`<p>Dansk pension er bygget på tre forskellige systemer. At forstå alle tre har stor betydning for din pension.</p>
 <table class="info-table">
-  <tr><th>Søjle</th><th>Hvad er det</th><th>Hvem betaler</th><th>Beløb (2025)</th></tr>
-  <tr><td><strong>Folkepension</strong></td><td>Statspension fra 67 år (stiger til 68 i 2030)</td><td>Staten (finansieret af skatter)</td><td>~14.328 kr./måned (enlig, fuld)</td></tr>
-  <tr><td><strong>ATP</strong></td><td>Obligatorisk tillægspension, trækkes automatisk</td><td>Lønmodtager + arbejdsgiver</td><td>~94 kr./måned (lønmodtagerens bidrag)</td></tr>
+  <tr><th>Søjle</th><th>Hvad er det</th><th>Hvem betaler</th><th>Beløb (2026)</th></tr>
+  <tr><td><strong>Folkepension</strong></td><td>Statspension fra 67 år (stiger til 68 i 2030)</td><td>Staten (finansieret af skatter)</td><td>~16.273 kr./måned (enlig, fuld)</td></tr>
+  <tr><td><strong>ATP</strong></td><td>Obligatorisk tillægspension, trækkes automatisk</td><td>Lønmodtager + arbejdsgiver</td><td>~99 kr./måned (lønmodtagerens bidrag)</td></tr>
   <tr><td><strong>Arbejdsmarkedspension</strong></td><td>Arbejdsgiverpension — den store</td><td>Arbejdsgiver (typisk 2/3) + medarbejder (1/3)</td><td>Typisk 12–17% af bruttoløn i alt</td></tr>
 </table>
 <p class="callout-warning"><strong>Vigtigt for nyankomne:</strong> Din arbejdsmarkedspension tilhører dig. Forlader du Danmark, kan du tage den med eller lade den forblive investeret. Arbejder du her uden at tilmelde dig en pensionsordning (f.eks. selvstændig), skal du selv arrangere det. Pensionsbidrag er fradragsberettigede.</p>
 <p>Se alle dine pensionsopsparinger samlet på <a href="https://www.pensionsinfo.dk" target="_blank" rel="noopener">pensionsinfo.dk</a>.</p>`,
 fr:`<p>La retraite danoise repose sur trois systèmes distincts. Comprendre les trois a un impact significatif sur votre retraite.</p>
 <table class="info-table">
-  <tr><th>Pilier</th><th>Description</th><th>Qui paie</th><th>Montant (2025)</th></tr>
-  <tr><td><strong>Folkepension</strong></td><td>Pension d'État, à partir de 67 ans (67→68 ans en 2030)</td><td>L'État (financé par les impôts)</td><td>~14 328 DKK/mois (célibataire, plein)</td></tr>
-  <tr><td><strong>ATP</strong></td><td>Pension complémentaire obligatoire, prélevée automatiquement</td><td>Employé + employeur</td><td>~94 DKK/mois (contribution salarié)</td></tr>
+  <tr><th>Pilier</th><th>Description</th><th>Qui paie</th><th>Montant (2026)</th></tr>
+  <tr><td><strong>Folkepension</strong></td><td>Pension d'État, à partir de 67 ans (67→68 ans en 2030)</td><td>L'État (financé par les impôts)</td><td>~16 273 DKK/mois (célibataire, plein)</td></tr>
+  <tr><td><strong>ATP</strong></td><td>Pension complémentaire obligatoire, prélevée automatiquement</td><td>Employé + employeur</td><td>~99 DKK/mois (contribution salarié)</td></tr>
   <tr><td><strong>Arbejdsmarkedspension</strong></td><td>Pension professionnelle patronale — la plus importante</td><td>Employeur (généralement 2/3) + salarié (1/3)</td><td>Typiquement 12–17% du salaire brut total</td></tr>
 </table>
 <p class="callout-warning"><strong>Important pour les nouveaux arrivants :</strong> Votre pension professionnelle vous appartient. Si vous quittez le Danemark, vous pouvez l'emporter ou la laisser investie. Mais si vous travaillez ici sans rejoindre un régime de retraite (ex. indépendant), vous devez vous en occuper vous-même. Les cotisations retraite sont aussi déductibles des impôts.</p>
 <p>Consultez toutes vos épargnes retraite en un seul endroit sur <a href="https://www.pensionsinfo.dk" target="_blank" rel="noopener">pensionsinfo.dk</a>.</p>`,
 ar:`<p>يقوم نظام التقاعد الدنماركي على ثلاثة أنظمة مستقلة. فهم الثلاثة جميعاً يؤثر تأثيراً كبيراً على تقاعدك.</p>
 <table class="info-table">
-  <tr><th>الركيزة</th><th>ما هي</th><th>من يدفع</th><th>المبلغ (2025)</th></tr>
-  <tr><td><strong>Folkepension</strong></td><td>معاش الدولة، من سن 67 (يرتفع إلى 68 عام 2030)</td><td>الدولة (مموّلة بالضرائب)</td><td>~14,328 DKK/شهر (أعزب، كامل)</td></tr>
-  <tr><td><strong>ATP</strong></td><td>معاش تكميلي إلزامي، يُخصم تلقائياً</td><td>الموظف + صاحب العمل</td><td>~94 DKK/شهر (مساهمة الموظف)</td></tr>
+  <tr><th>الركيزة</th><th>ما هي</th><th>من يدفع</th><th>المبلغ (2026)</th></tr>
+  <tr><td><strong>Folkepension</strong></td><td>معاش الدولة، من سن 67 (يرتفع إلى 68 عام 2030)</td><td>الدولة (مموّلة بالضرائب)</td><td>~16,273 DKK/شهر (أعزب، كامل)</td></tr>
+  <tr><td><strong>ATP</strong></td><td>معاش تكميلي إلزامي، يُخصم تلقائياً</td><td>الموظف + صاحب العمل</td><td>~99 DKK/شهر (مساهمة الموظف)</td></tr>
   <tr><td><strong>Arbejdsmarkedspension</strong></td><td>معاش مهني من صاحب العمل — الأهم</td><td>صاحب العمل (عادةً 2/3) + الموظف (1/3)</td><td>عادةً 12–17% من الراتب الإجمالي</td></tr>
 </table>
 <p class="callout-warning"><strong>مهم للوافدين الجدد:</strong> معاشك المهني ملك لك. إذا غادرت الدنمارك يمكنك أخذه معك أو تركه مستثمراً. لكن إن عملت هنا دون الانضمام لخطة معاش (مثل العمل الحر) فعليك ترتيب ذلك بنفسك. مساهمات المعاش قابلة للخصم الضريبي أيضاً.</p>
 <p>يمكنك الاطلاع على جميع مدخرات تقاعدك في مكان واحد على <a href="https://www.pensionsinfo.dk" target="_blank" rel="noopener">pensionsinfo.dk</a>.</p>`,
 es:`<p>El sistema de pensiones danés se basa en tres pilares distintos. Entender los tres tiene un impacto real en tu jubilación.</p>
 <table class="info-table">
-  <tr><th>Pilar</th><th>Qué es</th><th>Quién paga</th><th>Importe (2025)</th></tr>
-  <tr><td><strong>Folkepension</strong></td><td>Pensión estatal, desde los 67 años (sube a 68 en 2030)</td><td>El Estado (financiado con impuestos)</td><td>~14.328 DKK/mes (soltero, completo)</td></tr>
-  <tr><td><strong>ATP</strong></td><td>Pensión complementaria obligatoria, descontada automáticamente</td><td>Empleado + empleador</td><td>~94 DKK/mes (aportación del empleado)</td></tr>
+  <tr><th>Pilar</th><th>Qué es</th><th>Quién paga</th><th>Importe (2026)</th></tr>
+  <tr><td><strong>Folkepension</strong></td><td>Pensión estatal, desde los 67 años (sube a 68 en 2030)</td><td>El Estado (financiado con impuestos)</td><td>~16.273 DKK/mes (soltero, completo)</td></tr>
+  <tr><td><strong>ATP</strong></td><td>Pensión complementaria obligatoria, descontada automáticamente</td><td>Empleado + empleador</td><td>~99 DKK/mes (aportación del empleado)</td></tr>
   <tr><td><strong>Arbejdsmarkedspension</strong></td><td>Pensión laboral del empleador — la más importante</td><td>Empleador (normalmente 2/3) + empleado (1/3)</td><td>Normalmente el 12–17% del salario bruto total</td></tr>
 </table>
 <p class="callout-warning"><strong>Importante para los recién llegados:</strong> Tu pensión laboral te pertenece. Si te vas de Dinamarca, puedes llevártela o dejarla invertida. Pero si trabajas aquí sin unirte a un plan de pensiones (por ejemplo, como autónomo), debes gestionarlo tú mismo. Las aportaciones a la pensión también son deducibles fiscalmente.</p>
 <p>Puedes ver todos tus ahorros de pensión en un solo lugar en <a href="https://www.pensionsinfo.dk" target="_blank" rel="noopener">pensionsinfo.dk</a>.</p>`,
 de:`<p>Das dänische Rentensystem basiert auf drei verschiedenen Säulen. Das Verständnis aller drei hat erhebliche Auswirkungen auf Ihre Altersvorsorge.</p>
 <table class="info-table">
-  <tr><th>Säule</th><th>Was ist das</th><th>Wer zahlt</th><th>Betrag (2025)</th></tr>
-  <tr><td><strong>Folkepension</strong></td><td>Staatliche Rente, ab 67 Jahren (steigt 2030 auf 68)</td><td>Der Staat (steuerfinanziert)</td><td>~14.328 DKK/Monat (alleinstehend, voll)</td></tr>
-  <tr><td><strong>ATP</strong></td><td>Obligatorische Zusatzrente, wird automatisch abgezogen</td><td>Arbeitnehmer + Arbeitgeber</td><td>~94 DKK/Monat (Arbeitnehmerbeitrag)</td></tr>
+  <tr><th>Säule</th><th>Was ist das</th><th>Wer zahlt</th><th>Betrag (2026)</th></tr>
+  <tr><td><strong>Folkepension</strong></td><td>Staatliche Rente, ab 67 Jahren (steigt 2030 auf 68)</td><td>Der Staat (steuerfinanziert)</td><td>~16.273 DKK/Monat (alleinstehend, voll)</td></tr>
+  <tr><td><strong>ATP</strong></td><td>Obligatorische Zusatzrente, wird automatisch abgezogen</td><td>Arbeitnehmer + Arbeitgeber</td><td>~99 DKK/Monat (Arbeitnehmerbeitrag)</td></tr>
   <tr><td><strong>Arbejdsmarkedspension</strong></td><td>Betriebliche Altersvorsorge des Arbeitgebers — die wichtigste Säule</td><td>Arbeitgeber (in der Regel 2/3) + Arbeitnehmer (1/3)</td><td>Typischerweise 12–17 % des Bruttogehalts insgesamt</td></tr>
 </table>
 <p class="callout-warning"><strong>Wichtig für Neuankömmlinge:</strong> Ihre betriebliche Altersvorsorge gehört Ihnen. Wenn Sie Dänemark verlassen, können Sie sie mitnehmen oder investiert lassen. Wenn Sie hier jedoch ohne Mitgliedschaft in einem Pensionsplan arbeiten (z. B. als Selbstständige/r), müssen Sie selbst vorsorgen. Rentenbeiträge sind zudem steuerlich absetzbar.</p>
 <p>Alle Ihre Rentenersparnisse können Sie auf einen Blick einsehen auf <a href="https://www.pensionsinfo.dk" target="_blank" rel="noopener">pensionsinfo.dk</a>.</p>`,
           uk:`<p>Данська пенсійна система побудована на трьох окремих стовпах. Розуміння всіх трьох суттєво впливає на ваш пенсійний дохід.</p>
 <table class="info-table">
-  <tr><th>Стовп</th><th>Що це</th><th>Хто платить</th><th>Сума (2025)</th></tr>
-  <tr><td><strong>Folkepension</strong></td><td>Державна пенсія, з 67 років (зростає до 68 у 2030)</td><td>Держава (з податків)</td><td>~14 328 DKK/місяць (одинак, повна)</td></tr>
-  <tr><td><strong>ATP</strong></td><td>Обов'язкова додаткова пенсія, утримується автоматично</td><td>Працівник + роботодавець</td><td>~94 DKK/місяць (внесок працівника)</td></tr>
+  <tr><th>Стовп</th><th>Що це</th><th>Хто платить</th><th>Сума (2026)</th></tr>
+  <tr><td><strong>Folkepension</strong></td><td>Державна пенсія, з 67 років (зростає до 68 у 2030)</td><td>Держава (з податків)</td><td>~16 273 DKK/місяць (одинак, повна)</td></tr>
+  <tr><td><strong>ATP</strong></td><td>Обов'язкова додаткова пенсія, утримується автоматично</td><td>Працівник + роботодавець</td><td>~99 DKK/місяць (внесок працівника)</td></tr>
   <tr><td><strong>Arbejdsmarkedspension</strong></td><td>Трудова пенсія від роботодавця — найважливіша</td><td>Роботодавець (зазвичай 2/3) + працівник (1/3)</td><td>Зазвичай 12–17% від валової зарплати загалом</td></tr>
 </table>
 <p class="callout-warning"><strong>Важливо для новоприбулих:</strong> Ваша трудова пенсія належить вам. Якщо ви залишите Данію, ви можете забрати її або залишити інвестованою. Але якщо ви працюєте без участі у пенсійному плані (наприклад, як самозайнята особа), ви маєте подбати про це самостійно. Пенсійні внески також є податково вирахуваними.</p>
@@ -2876,7 +2876,7 @@ de:`<p>Die meisten dänischen Banken verlangen eine CPR-Nummer, um ein vollstän
     subtitle: { en:"Your Body in Denmark", fr:"Votre Corps au Danemark", ar:"جسدك في الدنمارك", es:"Tu Cuerpo en Dinamarca", da:"Din krop i Danmark", de:"Ihr Körper in Dänemark", uk:"Ваше Здоров'я в Данії", pl:"Twoje Zdrowie w Danii", ur:"ڈنمارک میں آپ کی صحت", fa:"سلامت شما در دانمارک" },
     intro: { en:"Denmark has one of the best healthcare systems in the world. It's free. Here's how to use it.", fr:"Le Danemark possède l'un des meilleurs systèmes de santé au monde. Il est gratuit.", ar:"الدنمارك لديها أحد أفضل أنظمة الرعاية الصحية في العالم. إنها مجانية.", es:"Dinamarca tiene uno de los mejores sistemas de salud del mundo. Es gratuito.", da:"Danmark har et af verdens bedste sundhedssystemer. Det er gratis.", de:"Dänemark verfügt über eines der besten Gesundheitssysteme der Welt. Es ist kostenlos. So nutzen Sie es.", uk:"У Данії одна з найкращих систем охорони здоров'я у світі. Вона безкоштовна. Ось як нею користуватися.", pl:"Dania ma jeden z najlepszych systemów opieki zdrowotnej na świecie. Jest bezpłatny. Oto jak z niego korzystać.", ur:"ڈنمارک میں دنیا کے بہترین صحت کے نظاموں میں سے ایک ہے۔ یہ مفت ہے۔ اسے استعمال کرنے کا طریقہ یہ ہے۔" },
     readTime: "12 min",
-    lastUpdated: "2025-01",
+    lastUpdated: "2026-12",
     sections: [
       {
         icon: "💛",
@@ -3118,7 +3118,7 @@ ur:`<p>یہ ڈنمارک میں جاننے والی سب سے اہم باتوں 
         icon: "🦷",
         title: {en:"Dental Care — NOT Free (Plan and Budget for This)", da:"Tandpleje — IKKE gratis", ar:"العناية بالأسنان — ليست مجانية (خطّط ووفّر ميزانية لها)", de:"Zahnpflege — NICHT kostenlos (planen und budgetieren Sie dafür)", es:"Cuidado dental — NO es gratis (planifica y presupuesta para esto)", fa:"خدمات دندان‌پزشکی — رایگان نیست (برای آن برنامه و بودجه کنار بگذارید)", fr:"Soins dentaires — PAS gratuits (anticipez et budgétez)", pl:"Opieka stomatologiczna — NIE jest darmowa (zaplanuj i zarezerwuj budżet)", uk:"Стоматологічна допомога — НЕ безкоштовна (плануйте і закладайте у бюджет)", ur:"دانتوں کی دیکھ بھال — مفت نہیں (اس کے لیے منصوبہ بنائیں اور بجٹ رکھیں)" },
         content: { en:`<p><strong>This surprises almost every newcomer:</strong> dental care in Denmark is NOT covered by the public health system for adults. You pay out of pocket, and Danish dental prices are high.</p>
-<p><strong>Typical costs (2025 estimates):</strong></p>
+<p><strong>Typical costs (estimates, prices vary by clinic):</strong></p>
 <ul>
   <li>Routine checkup and cleaning: DKK 600–1,400</li>
   <li>Filling (composite): DKK 600–1,200 per tooth</li>
@@ -3129,13 +3129,13 @@ ur:`<p>یہ ڈنمارک میں جاننے والی سب سے اہم باتوں 
 <p><strong>What IS free:</strong> Dental care for children up to age 18. School dental examinations and treatment are included.</p>
 <p><strong>How to reduce costs:</strong></p>
 <ul>
-  <li><strong>Sygeforsikring "danmark"</strong> (Group 1) refunds 40–60% of most dental costs — join at <a href="https://www.sygeforsikring.dk" target="_blank" rel="noopener">sygeforsikring.dk</a> for ~DKK 130–175/month</li>
+  <li><strong>Sygeforsikring "danmark"</strong> (Group 1) refunds part of most dental costs, typically 50%, up to a set amount per treatment — join at <a href="https://www.sygeforsikring.dk" target="_blank" rel="noopener">sygeforsikring.dk</a> for DKK 959 per quarter (2026)</li>
   <li>Tandlægehøjskolen (dental schools) in Copenhagen and Aarhus offer treatments at ~50% of normal prices, performed by supervised students</li>
   <li>Some employer health insurance packages include dental</li>
 </ul>
 <p>Emergency dental pain: call <strong>70 11 31 31</strong> (out of hours)</p>`,
 da:`<p><strong>Dette overrasker næsten alle nyankomne:</strong> tandpleje i Danmark er IKKE dækket af det offentlige sundhedssystem for voksne. Du betaler selv, og danske tandlægepriser er høje.</p>
-<p><strong>Typiske priser (estimater 2025):</strong></p>
+<p><strong>Typiske priser (estimater, priserne varierer fra klinik til klinik):</strong></p>
 <ul>
   <li>Rutinekontrol og tandrensning: 600–1.400 kr.</li>
   <li>Fyldning (komposit): 600–1.200 kr. pr. tand</li>
@@ -3146,13 +3146,13 @@ da:`<p><strong>Dette overrasker næsten alle nyankomne:</strong> tandpleje i Dan
 <p><strong>Hvad er gratis:</strong> Tandpleje til børn op til 18 år. Skoleundersøgelser og -behandlinger er inkluderet.</p>
 <p><strong>Sådan reducerer du udgifterne:</strong></p>
 <ul>
-  <li><strong>Sygeforsikring "danmark"</strong> (Gruppe 1) refunderer 40–60% af de fleste tandudgifter — tilmeld dig på <a href="https://www.sygeforsikring.dk" target="_blank" rel="noopener">sygeforsikring.dk</a> for ~130–175 kr./måned</li>
+  <li><strong>Sygeforsikring "danmark"</strong> (Gruppe 1) giver tilskud til de fleste tandbehandlinger, typisk 50% af din egen udgift, op til et fastsat beløb per behandling — tilmeld dig på <a href="https://www.sygeforsikring.dk" target="_blank" rel="noopener">sygeforsikring.dk</a> for 959 kr. per kvartal (2026)</li>
   <li>Tandlægehøjskoler i København og Aarhus tilbyder behandlinger til ~50% af normalpris, udført af overvågede studerende</li>
   <li>Nogle arbejdsgivers sundhedsforsikringer inkluderer tandpleje</li>
 </ul>
 <p>Akut tandpine: ring til <strong>70 11 31 31</strong> (uden for åbningstid)</p>`,
 fr:`<p><strong>Cela surprend presque tous les nouveaux arrivants :</strong> les soins dentaires au Danemark NE sont PAS couverts par le système de santé public pour les adultes. Vous payez de votre poche, et les prix dentaires danois sont élevés.</p>
-<p><strong>Coûts typiques (estimations 2025) :</strong></p>
+<p><strong>Coûts typiques (estimations, les prix varient selon le cabinet) :</strong></p>
 <ul>
   <li>Contrôle de routine et détartrage : 600–1 400 DKK</li>
   <li>Obturation (composite) : 600–1 200 DKK par dent</li>
@@ -3163,13 +3163,13 @@ fr:`<p><strong>Cela surprend presque tous les nouveaux arrivants :</strong> les 
 <p><strong>Ce qui EST gratuit :</strong> Les soins dentaires pour les enfants jusqu'à 18 ans. Les examens et traitements dentaires scolaires sont inclus.</p>
 <p><strong>Comment réduire les coûts :</strong></p>
 <ul>
-  <li><strong>Sygeforsikring "denmark"</strong> (Groupe 1) rembourse 40–60% de la plupart des frais dentaires — inscrivez-vous sur <a href="https://www.sygeforsikring.dk" target="_blank" rel="noopener">sygeforsikring.dk</a> pour ~130–175 DKK/mois</li>
+  <li><strong>Sygeforsikring "denmark"</strong> (Groupe 1) rembourse une partie des frais de la plupart des soins dentaires, généralement 50%, dans la limite d’un montant fixé par traitement — inscrivez-vous sur <a href="https://www.sygeforsikring.dk" target="_blank" rel="noopener">sygeforsikring.dk</a> pour 959 DKK par trimestre (2026)</li>
   <li>Les Tandlægehøjskolen (écoles dentaires) de Copenhague et Aarhus proposent des traitements à ~50% du prix normal, effectués par des étudiants supervisés</li>
   <li>Certaines assurances santé patronales incluent les soins dentaires</li>
 </ul>
 <p>Urgence dentaire : appelez le <strong>70 11 31 31</strong> (hors horaires d'ouverture)</p>`,
 ar:`<p><strong>هذا يفاجئ تقريباً كل وافد جديد:</strong> رعاية الأسنان في الدنمارك ليست مشمولة بالنظام الصحي العام للبالغين. تدفع من جيبك، وأسعار طب الأسنان الدنماركية مرتفعة.</p>
-<p><strong>التكاليف الاعتيادية (تقديرات 2025):</strong></p>
+<p><strong>التكاليف الاعتيادية (تقديرات، تختلف الأسعار حسب العيادة):</strong></p>
 <ul>
   <li>فحص دوري وتنظيف: 600–1,400 DKK</li>
   <li>حشو (مركّب): 600–1,200 DKK لكل سن</li>
@@ -3180,13 +3180,13 @@ ar:`<p><strong>هذا يفاجئ تقريباً كل وافد جديد:</strong>
 <p><strong>ما هو مجاني:</strong> رعاية الأسنان للأطفال حتى سن 18. الفحوصات والعلاجات المدرسية مشمولة.</p>
 <p><strong>كيف تُخفّض التكاليف:</strong></p>
 <ul>
-  <li><strong>Sygeforsikring "denmark"</strong> (المجموعة 1) تُعيد 40–60% من معظم تكاليف الأسنان — انضم على <a href="https://www.sygeforsikring.dk" target="_blank" rel="noopener">sygeforsikring.dk</a> مقابل ~130–175 DKK/شهر</li>
+  <li><strong>Sygeforsikring "denmark"</strong> (المجموعة 1) تُعيد جزءاً من تكاليف معظم علاجات الأسنان، عادةً 50%، حتى مبلغ محدد لكل علاج — انضم على <a href="https://www.sygeforsikring.dk" target="_blank" rel="noopener">sygeforsikring.dk</a> مقابل 959 DKK كل ثلاثة أشهر (2026)</li>
   <li>Tandlægehøjskolen (كليات طب الأسنان) في كوبنهاغن وأوروس توفر علاجات بـ ~50% من السعر العادي، تُجرى من طلاب تحت إشراف</li>
   <li>بعض حزم التأمين الصحي للموظفين تشمل طب الأسنان</li>
 </ul>
 <p>طوارئ الأسنان: اتصل بـ <strong>70 11 31 31</strong> (خارج أوقات العمل)</p>`,
 es:`<p><strong>Esto sorprende a casi todos los recién llegados:</strong> la atención dental en Dinamarca NO está cubierta por el sistema de salud pública para adultos. Pagas de tu bolsillo, y los precios dentales daneses son altos.</p>
-<p><strong>Costes típicos (estimaciones 2025):</strong></p>
+<p><strong>Costes típicos (estimaciones, los precios varían según la clínica):</strong></p>
 <ul>
   <li>Revisión rutinaria y limpieza: 600–1.400 DKK</li>
   <li>Empaste (composite): 600–1.200 DKK por diente</li>
@@ -3197,13 +3197,13 @@ es:`<p><strong>Esto sorprende a casi todos los recién llegados:</strong> la ate
 <p><strong>Qué SÍ es gratuito:</strong> Atención dental para niños hasta los 18 años. Los exámenes y tratamientos dentales escolares están incluidos.</p>
 <p><strong>Cómo reducir los costes:</strong></p>
 <ul>
-  <li><strong>Sygeforsikring "denmark"</strong> (Grupo 1) reembolsa el 40–60% de la mayoría de los gastos dentales — únete en <a href="https://www.sygeforsikring.dk" target="_blank" rel="noopener">sygeforsikring.dk</a> por ~130–175 DKK/mes</li>
+  <li><strong>Sygeforsikring "denmark"</strong> (Grupo 1) reembolsa parte de los gastos de la mayoría de los tratamientos dentales, normalmente el 50%, hasta un importe máximo por tratamiento — únete en <a href="https://www.sygeforsikring.dk" target="_blank" rel="noopener">sygeforsikring.dk</a> por 959 DKK por trimestre (2026)</li>
   <li>Tandlægehøjskolen (escuelas de odontología) en Copenhague y Aarhus ofrecen tratamientos a ~50% del precio normal, realizados por estudiantes supervisados</li>
   <li>Algunos paquetes de seguro médico de empresa incluyen odontología</li>
 </ul>
 <p>Urgencia dental: llama al <strong>70 11 31 31</strong> (fuera de horario)</p>`,
 de:`<p><strong>Das überrascht fast alle Neuankömmlinge:</strong> Zahnbehandlungen in Dänemark sind für Erwachsene NICHT durch das öffentliche Gesundheitssystem abgedeckt. Sie zahlen aus eigener Tasche, und die Preise bei dänischen Zahnärzten sind hoch.</p>
-<p><strong>Typische Kosten (Schätzungen 2025):</strong></p>
+<p><strong>Typische Kosten (Schätzungen, Preise variieren je nach Praxis):</strong></p>
 <ul>
   <li>Routine-Kontrolluntersuchung und Reinigung: 600–1.400 DKK</li>
   <li>Füllung (Komposit): 600–1.200 DKK pro Zahn</li>
@@ -3214,13 +3214,13 @@ de:`<p><strong>Das überrascht fast alle Neuankömmlinge:</strong> Zahnbehandlun
 <p><strong>Was kostenlos IST:</strong> Zahnversorgung für Kinder bis 18 Jahre. Schulzahnuntersuchungen und -behandlungen sind inbegriffen.</p>
 <p><strong>So senken Sie die Kosten:</strong></p>
 <ul>
-  <li><strong>Sygeforsikring "denmark"</strong> (Gruppe 1) erstattet 40–60 % der meisten Zahnkosten — treten Sie auf <a href="https://www.sygeforsikring.dk" target="_blank" rel="noopener">sygeforsikring.dk</a> für ~130–175 DKK/Monat bei</li>
+  <li><strong>Sygeforsikring "denmark"</strong> (Gruppe 1) erstattet bei den meisten Zahnbehandlungen einen Teil der Kosten, in der Regel 50%, bis zu einem festgelegten Höchstbetrag pro Behandlung — treten Sie auf <a href="https://www.sygeforsikring.dk" target="_blank" rel="noopener">sygeforsikring.dk</a> für 959 DKK pro Quartal (2026) bei</li>
   <li>Tandlægehøjskolen (Zahnmedizinische Hochschulen) in Kopenhagen und Aarhus bieten Behandlungen zu ~50 % des normalen Preises an, durchgeführt von Studierenden unter Aufsicht</li>
   <li>Manche betrieblichen Krankenversicherungen schließen Zahnbehandlungen ein</li>
 </ul>
 <p>Zahnärztlicher Notfall: Rufen Sie <strong>70 11 31 31</strong> an (außerhalb der Öffnungszeiten)</p>`,
           uk:`<p><strong>Це дивує майже всіх новоприбулих:</strong> стоматологічна допомога в Данії для дорослих НЕ покривається державною системою охорони здоров'я. Ви платите самостійно, а ціни у данських стоматологів — високі.</p>
-<p><strong>Типові витрати (оцінки 2025):</strong></p>
+<p><strong>Типові витрати (орієнтовно, ціни залежать від клініки):</strong></p>
 <ul>
   <li>Планова перевірка і чистка: 600–1 400 DKK</li>
   <li>Пломба (композит): 600–1 200 DKK за зуб</li>
@@ -3231,7 +3231,7 @@ de:`<p><strong>Das überrascht fast alle Neuankömmlinge:</strong> Zahnbehandlun
 <p><strong>Що є безкоштовним:</strong> стоматологічна допомога для дітей до 18 років. Шкільні огляди та лікування включені.</p>
 <p><strong>Як знизити витрати:</strong></p>
 <ul>
-  <li><strong>Sygeforsikring "denmark"</strong> (Група 1) відшкодовує 40–60% більшості стоматологічних витрат — вступайте на <a href="https://www.sygeforsikring.dk" target="_blank" rel="noopener">sygeforsikring.dk</a> за ~130–175 DKK/місяць</li>
+  <li><strong>Sygeforsikring "denmark"</strong> (Група 1) частково відшкодовує витрати на більшість видів стоматологічного лікування, зазвичай 50%, у межах установленої суми за кожен вид лікування — вступайте на <a href="https://www.sygeforsikring.dk" target="_blank" rel="noopener">sygeforsikring.dk</a> за 959 DKK на квартал (2026)</li>
   <li>Tandlægehøjskolen (стоматологічні коледжі) у Копенгагені та Орхусі пропонують лікування за ~50% звичайної ціни, яке виконують студенти під наглядом</li>
   <li>Деякі пакети медичного страхування від роботодавця включають стоматологію</li>
 </ul>
@@ -3244,10 +3244,10 @@ de:`<p><strong>Das überrascht fast alle Neuankömmlinge:</strong> Zahnbehandlun
   <li>Ortodoncja i leczenie estetyczne: zazwyczaj w całości pokrywane przez pacjenta</li>
 </ul>
 <p><strong>Jak znaleźć dentystę:</strong> Wyszukaj "tandlæge" na <a href="https://www.sundhed.dk" target="_blank" rel="noopener">sundhed.dk</a> lub w Google Maps. Wiele gabinetów przyjmuje nowych pacjentów — inaczej niż lekarze pierwszego kontaktu.</p>
-<p><strong>Sygeforsikring "denmark"</strong> — prywatne uzupełniające ubezpieczenie zdrowotne za ~130 DKK/miesiąc, które pokrywa znaczną część kosztów dentystycznych. Warto się zarejestrować wcześnie (lista oczekujących może trwać do 6 miesięcy).</p>
+<p><strong>Sygeforsikring "denmark"</strong> — prywatne uzupełniające ubezpieczenie zdrowotne za 959 DKK na kwartał (2026), które pokrywa część kosztów dentystycznych, zwykle 50%, do ustalonej kwoty za dany zabieg. Warto się zarejestrować wcześnie (lista oczekujących może trwać do 6 miesięcy).</p>
 <p>Dentysta dyżurny (tandlægevagt) dla nagłych bólów zębów: dzwoń <strong>70 11 31 31</strong> (poza godzinami pracy)</p>`,
 ur:`<p><strong>یہ تقریباً ہر نئے آنے والے کو حیران کرتا ہے:</strong> ڈنمارک میں بالغوں کے لیے دانتوں کی دیکھ بھال سرکاری صحت نظام میں شامل <strong>نہیں</strong> ہے۔ آپ خود جیب سے ادا کرتے ہیں اور ڈنمارکی دانتوں کے اخراجات کافی زیادہ ہیں۔</p>
-<p><strong>عام اخراجات (2025 کے اندازے):</strong></p>
+<p><strong>عام اخراجات (اندازے، قیمتیں کلینک کے لحاظ سے مختلف ہوتی ہیں):</strong></p>
 <ul>
   <li>معمول کا معائنہ اور صفائی: 600–1,400 DKK</li>
   <li>فلنگ: 600–1,200 DKK فی دانت</li>
@@ -3258,7 +3258,7 @@ ur:`<p><strong>یہ تقریباً ہر نئے آنے والے کو حیران �
 <p><strong>جو مفت ہے:</strong> 18 سال تک کے بچوں کی دانتوں کی دیکھ بھال مفت ہے۔</p>
 <p><strong>اخراجات کم کرنے کے طریقے:</strong></p>
 <ul>
-  <li><strong>Sygeforsikring "denmark"</strong> (گروپ 1) زیادہ تر دانتوں کے علاج پر 40–60% واپس کرتا ہے — <a href="https://www.sygeforsikring.dk" target="_blank" rel="noopener">sygeforsikring.dk</a> پر ~130–175 DKK/ماہ پر شامل ہوں</li>
+  <li><strong>Sygeforsikring "denmark"</strong> (گروپ 1) دانتوں کے بیشتر علاج کے اخراجات کا ایک حصہ، عموماً 50%، ہر علاج کے لیے مقررہ حد تک واپس کرتا ہے — <a href="https://www.sygeforsikring.dk" target="_blank" rel="noopener">sygeforsikring.dk</a> پر 959 DKK فی سہ ماہی (2026) کی فیس پر شامل ہوں</li>
   <li>کوپن ہیگن اور آروس کی Tandlægehøjskolen (ڈینٹل اسکول) عام قیمت کے ~50% پر زیرنگرانی طلبہ سے علاج فراہم کرتی ہیں</li>
 </ul>
 <p>دانت کی ہنگامی تکلیف کے لیے: <strong>70 11 31 31</strong> (آؤٹ آف آورز) پر کال کریں</p>`,
@@ -3406,10 +3406,10 @@ ur:`<p>کسی نئے ملک میں منتقل ہونا ذہنی طور پر سب
         icon: "🛡️",
         title: { en:"Sygeforsikring \"denmark\" — The One Insurance Worth Having", da:"Sygeforsikring \"danmark\" — den ene forsikring der er værd at have", fr:"Sygeforsikring \"denmark\" — la seule assurance qui en vaut la peine", ar:"Sygeforsikring \"denmark\" — التأمين الوحيد الذي يستحق الاقتناء", es:"Sygeforsikring \"denmark\" — el único seguro que merece la pena", de:"Sygeforsikring \"denmark\" — die einzige Versicherung, die sich lohnt", uk:"Sygeforsikring \"denmark\" — єдина страховка, яку варто мати", pl:"Sygeforsikring \"denmark\" — jedyne ubezpieczenie warte posiadania", ur:"Sygeforsikring \"denmark\" — واحد بیمہ جو رکھنے کے قابل ہے", fa:"Sygeforsikring \"denmark\" — تنها بیمه‌ای که ارزش داشتن دارد" },
         content: { en:`<p><strong>Sygeforsikring "denmark"</strong> is a non-profit mutual insurance fund that more than 2.3 million Danes belong to. For a small monthly fee, it refunds a portion of expenses the public system doesn't cover.</p>
-<p><strong>What it covers (Group 1, ~DKK 130–175/month, 2025):</strong></p>
+<p><strong>What it covers (Group 1, DKK 959 per quarter in 2026):</strong></p>
 <ul>
-  <li>Dental treatment: 40–60% refund on most procedures</li>
-  <li>Glasses and contact lenses: DKK 400–800/year contribution</li>
+  <li>Dental treatment: typically 50% of your cost, up to a set amount per treatment</li>
+  <li>Glasses and contact lenses: a yearly contribution (up to DKK 850 for glasses)</li>
   <li>Physiotherapy: partial refund</li>
   <li>Chiropractic treatment: partial refund</li>
   <li>Psychology (without GP referral): partial refund</li>
@@ -3418,10 +3418,10 @@ ur:`<p>کسی نئے ملک میں منتقل ہونا ذہنی طور پر سب
 <p class="callout-warning"><strong>Join within 6 months of arriving in Denmark</strong> — there is a waiting period rule, and joining early gives maximum benefit. The longer you wait, the more dental bills you pay before you're covered.</p>
 <a href="https://www.sygeforsikring.dk/health-insurance" target="_blank" rel="noopener">→ Join Sygeforsikring "denmark" (English page)</a>`,
 da:`<p><strong>Sygeforsikring "danmark"</strong> er en non-profit gensidig forsikringsfond med mere end 2,3 millioner medlemmer. For et lille månedligt beløb refunderer den en del af udgifter, det offentlige system ikke dækker.</p>
-<p><strong>Hvad den dækker (Gruppe 1, ~130–175 kr./måned, 2025):</strong></p>
+<p><strong>Hvad den dækker (Gruppe 1, 959 kr. per kvartal i 2026):</strong></p>
 <ul>
-  <li>Tandbehandling: 40–60% refusion på de fleste behandlinger</li>
-  <li>Briller og kontaktlinser: 400–800 kr./år</li>
+  <li>Tandbehandling: typisk 50% af din egen udgift, op til et fastsat beløb per behandling</li>
+  <li>Briller og kontaktlinser: et årligt tilskud (op til 850 kr. til briller)</li>
   <li>Fysioterapi: delvis refusion</li>
   <li>Kiropraktik: delvis refusion</li>
   <li>Psykologhjælp (uden læghenvisning): delvis refusion</li>
@@ -3430,10 +3430,10 @@ da:`<p><strong>Sygeforsikring "danmark"</strong> er en non-profit gensidig forsi
 <p class="callout-warning"><strong>Tilmeld dig inden for 6 måneder efter ankomst til Danmark</strong> — der er en karensregel, og tidlig tilmelding giver maksimal fordel. Jo længere du venter, jo flere tandlægeregninger betaler du selv.</p>
 <a href="https://www.sygeforsikring.dk/health-insurance" target="_blank" rel="noopener">→ Tilmeld dig Sygeforsikring "danmark" (engelsk side)</a>`,
 fr:`<p><strong>Sygeforsikring "denmark"</strong> est une mutuelle à but non lucratif à laquelle appartiennent plus de 2,3 millions de Danois. Pour une petite cotisation mensuelle, elle rembourse une partie des dépenses non couvertes par le système public.</p>
-<p><strong>Ce qu'elle couvre (Groupe 1, ~130–175 DKK/mois, 2025) :</strong></p>
+<p><strong>Ce qu'elle couvre (Groupe 1, 959 DKK par trimestre en 2026) :</strong></p>
 <ul>
-  <li>Soins dentaires : remboursement de 40–60% sur la plupart des actes</li>
-  <li>Lunettes et lentilles de contact : contribution de 400–800 DKK/an</li>
+  <li>Soins dentaires : généralement 50% des frais à votre charge, dans la limite d’un montant fixé par traitement</li>
+  <li>Lunettes et lentilles de contact : une participation annuelle (jusqu’à 850 DKK pour les lunettes)</li>
   <li>Kinésithérapie : remboursement partiel</li>
   <li>Traitement chiropratique : remboursement partiel</li>
   <li>Psychologie (sans orientation du médecin) : remboursement partiel</li>
@@ -3442,10 +3442,10 @@ fr:`<p><strong>Sygeforsikring "denmark"</strong> est une mutuelle à but non luc
 <p class="callout-warning"><strong>Inscrivez-vous dans les 6 mois suivant votre arrivée au Danemark</strong> — il y a une règle de délai de carence, et s'inscrire tôt donne un bénéfice maximal. Plus vous attendez, plus vous payez de factures dentaires avant d'être couvert.</p>
 <a href="https://www.sygeforsikring.dk/health-insurance" target="_blank" rel="noopener">→ Rejoindre Sygeforsikring "denmark" (page en anglais)</a>`,
 ar:`<p><strong>Sygeforsikring "denmark"</strong> صندوق تأمين تعاوني غير ربحي يضم أكثر من 2.3 مليون دنماركي. مقابل رسوم شهرية بسيطة، يُعيد جزءاً من النفقات غير المشمولة بالنظام العام.</p>
-<p><strong>ما يشمله (المجموعة 1، ~130–175 DKK/شهر، 2025):</strong></p>
+<p><strong>ما يشمله (المجموعة 1، 959 DKK كل ثلاثة أشهر في 2026):</strong></p>
 <ul>
-  <li>علاج الأسنان: استرداد 40–60% على معظم الإجراءات</li>
-  <li>النظارات والعدسات اللاصقة: مساهمة 400–800 DKK/سنة</li>
+  <li>علاج الأسنان: استرداد 50% عادةً من التكلفة التي تتحملها، حتى مبلغ محدد لكل علاج</li>
+  <li>النظارات والعدسات اللاصقة: مساهمة سنوية (حتى 850 DKK للنظارات)</li>
   <li>العلاج الطبيعي: استرداد جزئي</li>
   <li>علاج الكيروبراكتيك: استرداد جزئي</li>
   <li>علم النفس (بدون إحالة طبيب): استرداد جزئي</li>
@@ -3454,10 +3454,10 @@ ar:`<p><strong>Sygeforsikring "denmark"</strong> صندوق تأمين تعاو�
 <p class="callout-warning"><strong>انضم خلال 6 أشهر من وصولك إلى الدنمارك</strong> — هناك فترة انتظار، والانضمام المبكر يمنحك أقصى استفادة. كلما تأخرت، دفعت المزيد من فواتير الأسنان قبل أن تُغطّى.</p>
 <a href="https://www.sygeforsikring.dk/health-insurance" target="_blank" rel="noopener">← انضم لـ Sygeforsikring "denmark" (صفحة إنجليزية)</a>`,
 es:`<p><strong>Sygeforsikring "denmark"</strong> es un fondo de seguro mutuo sin ánimo de lucro al que pertenecen más de 2,3 millones de daneses. Por una pequeña cuota mensual, reembolsa parte de los gastos que el sistema público no cubre.</p>
-<p><strong>Qué cubre (Grupo 1, ~130–175 DKK/mes, 2025):</strong></p>
+<p><strong>Qué cubre (Grupo 1, 959 DKK por trimestre en 2026):</strong></p>
 <ul>
-  <li>Tratamiento dental: reembolso del 40–60% en la mayoría de los procedimientos</li>
-  <li>Gafas y lentes de contacto: contribución de 400–800 DKK/año</li>
+  <li>Tratamiento dental: normalmente el 50% del coste a tu cargo, hasta un importe máximo por tratamiento</li>
+  <li>Gafas y lentes de contacto: una aportación anual (hasta 850 DKK para gafas)</li>
   <li>Fisioterapia: reembolso parcial</li>
   <li>Tratamiento quiropráctico: reembolso parcial</li>
   <li>Psicología (sin derivación del médico): reembolso parcial</li>
@@ -3466,10 +3466,10 @@ es:`<p><strong>Sygeforsikring "denmark"</strong> es un fondo de seguro mutuo sin
 <p class="callout-warning"><strong>Únete en los primeros 6 meses tras tu llegada a Dinamarca</strong> — existe un período de carencia, y unirte pronto te da el máximo beneficio. Cuanto más esperes, más facturas dentales pagarás de tu bolsillo.</p>
 <a href="https://www.sygeforsikring.dk/health-insurance" target="_blank" rel="noopener">→ Únete a Sygeforsikring "denmark" (página en inglés)</a>`,
 de:`<p><strong>Sygeforsikring "denmark"</strong> ist ein gemeinnütziger Versicherungsverein auf Gegenseitigkeit, dem mehr als 2,3 Millionen Dänen angehören. Für einen kleinen monatlichen Beitrag erstattet er einen Teil der Ausgaben, die das öffentliche System nicht übernimmt.</p>
-<p><strong>Was abgedeckt ist (Gruppe 1, ~130–175 DKK/Monat, 2025):</strong></p>
+<p><strong>Was abgedeckt ist (Gruppe 1, 959 DKK pro Quartal im Jahr 2026):</strong></p>
 <ul>
-  <li>Zahnbehandlung: 40–60 % Erstattung bei den meisten Behandlungen</li>
-  <li>Brillen und Kontaktlinsen: Beitrag von 400–800 DKK/Jahr</li>
+  <li>Zahnbehandlung: in der Regel 50% Ihres Eigenanteils, bis zu einem festgelegten Höchstbetrag pro Behandlung</li>
+  <li>Brillen und Kontaktlinsen: ein jährlicher Zuschuss (bis zu 850 DKK für Brillen)</li>
   <li>Physiotherapie: Teilerstattung</li>
   <li>Chiropraktische Behandlung: Teilerstattung</li>
   <li>Psychologie (ohne Hausarztüberweisung): Teilerstattung</li>
@@ -3478,10 +3478,10 @@ de:`<p><strong>Sygeforsikring "denmark"</strong> ist ein gemeinnütziger Versich
 <p class="callout-warning"><strong>Treten Sie innerhalb von 6 Monaten nach Ihrer Ankunft in Dänemark bei</strong> — es gilt eine Wartezeit-Regelung, und ein früher Beitritt bringt den maximalen Vorteil. Je länger Sie warten, desto mehr Zahnarztkosten zahlen Sie vor der Deckung selbst.</p>
 <a href="https://www.sygeforsikring.dk/health-insurance" target="_blank" rel="noopener">→ Sygeforsikring "denmark" beitreten (Seite auf Englisch)</a>`,
           uk:`<p><strong>Sygeforsikring "denmark"</strong> — некомерційний взаємний страховий фонд, до якого належать понад 2,3 мільйони данців. За невеликий місячний внесок він відшкодовує частину витрат, які не покриває державна система.</p>
-<p><strong>Що покриває (Група 1, ~130–175 DKK/місяць, 2025):</strong></p>
+<p><strong>Що покриває (Група 1, 959 DKK на квартал у 2026 році):</strong></p>
 <ul>
-  <li>Стоматологічне лікування: відшкодування 40–60% більшості процедур</li>
-  <li>Окуляри та контактні лінзи: внесок 400–800 DKK/рік</li>
+  <li>Стоматологічне лікування: зазвичай 50% ваших витрат у межах установленої суми за кожен вид лікування</li>
+  <li>Окуляри та контактні лінзи: щорічне відшкодування (до 850 DKK на окуляри)</li>
   <li>Фізіотерапія: часткове відшкодування</li>
   <li>Хіропрактика: часткове відшкодування</li>
   <li>Психологія (без направлення від лікаря): часткове відшкодування</li>
@@ -3490,20 +3490,20 @@ de:`<p><strong>Sygeforsikring "denmark"</strong> ist ein gemeinnütziger Versich
 <p class="callout-warning"><strong>Вступайте протягом 6 місяців після прибуття до Данії</strong> — діє правило очікувального терміну, і ранній вступ дає максимальну вигоду. Що довше чекаєте, то більше стоматологічних рахунків сплатите самостійно.</p>
 <a href="https://www.sygeforsikring.dk/health-insurance" target="_blank" rel="noopener">→ Приєднатися до Sygeforsikring "denmark" (сторінка англійською)</a>`,
                pl:`<p><strong>Sygeforsikring "denmark"</strong> to dobrowolne uzupełniające ubezpieczenie zdrowotne, z którego korzysta ponad 2 miliony Duńczyków (~35% populacji). Pokrywa ono część kosztów, które publiczny system ochrony zdrowia pozostawia do zapłaty przez pacjenta.</p>
-<p><strong>Co obejmuje (Grupa 1, ~131 DKK/mies.):</strong></p>
+<p><strong>Co obejmuje (Grupa 1, 959 DKK na kwartał w 2026 r.):</strong></p>
 <ul>
-  <li>Opieka dentystyczna: zwrot 40–60% kosztów standardowych zabiegów</li>
-  <li>Okulista i okulary/soczewki kontaktowe: częściowy zwrot</li>
+  <li>Opieka dentystyczna: zwykle zwrot 50% poniesionych kosztów, do ustalonej kwoty za dany zabieg</li>
+  <li>Okulista i okulary/soczewki kontaktowe: częściowy zwrot (do 850 DKK rocznie na okulary)</li>
   <li>Fizjoterapia i chiropraktyka: częściowy zwrot</li>
   <li>Niektóre leki bez recepty</li>
 </ul>
 <p class="callout-warning">Możesz dołączyć tylko w ciągu 6 miesięcy od zameldowania w Danii lub ukończenia 30 lat. Nie przegap tego okna!</p>
 <a href="https://www.sygeforsikring.dk/health-insurance" target="_blank" rel="noopener">→ Dołącz do Sygeforsikring "denmark" (strona po angielsku)</a>`,
 ur:`<p><strong>Sygeforsikring "denmark"</strong> ایک غیر منافع بخش باہمی انشورنس فنڈ ہے جس کے ساتھ 23 لاکھ سے زیادہ ڈنمارکی جڑے ہوئے ہیں۔ معمولی ماہانہ فیس کے عوض یہ ان اخراجات کا ایک حصہ واپس کرتا ہے جو سرکاری نظام کور نہیں کرتا۔</p>
-<p><strong>یہ کیا کور کرتا ہے (گروپ 1، ~130–175 DKK/ماہ، 2025):</strong></p>
+<p><strong>یہ کیا کور کرتا ہے (گروپ 1، 2026 میں 959 DKK فی سہ ماہی):</strong></p>
 <ul>
-  <li>دانتوں کا علاج: زیادہ تر طریقہ کار پر 40–60% واپسی</li>
-  <li>چشمہ اور کانٹیکٹ لینز: 400–800 DKK/سال کا حصہ</li>
+  <li>دانتوں کا علاج: آپ کے خرچ کا عموماً 50%، ہر علاج کے لیے مقررہ حد تک واپس</li>
+  <li>چشمہ اور کانٹیکٹ لینز: سالانہ معاونت (چشمے کے لیے زیادہ سے زیادہ 850 DKK)</li>
   <li>فزیوتھراپی: جزوی واپسی</li>
   <li>چائروپریکٹک علاج: جزوی واپسی</li>
   <li>نفسیات (GP ریفرل کے بغیر): جزوی واپسی</li>
@@ -3528,7 +3528,7 @@ ur:`<p><strong>Sygeforsikring "denmark"</strong> ایک غیر منافع بخش
     subtitle: { en:"Raising Little Vikings", fr:"Élever de Petits Vikings", ar:"تربية فايكنج صغار", es:"Criando Pequeños Vikingos", da:"At opdrage små vikinger", de:"Kleine Wikinger großziehen", uk:"Виховуємо Маленьких Вікінгів", pl:"Wychowujemy Małych Wikingów", ur:"چھوٹے وائکنگز کی پرورش", fa:"پرورش وایکینگ‌های کوچک" },
     intro: { en:"Denmark is consistently rated among the top countries in the world for raising children. Here's everything you need to know.", fr:"Le Danemark est régulièrement classé parmi les meilleurs pays au monde pour élever des enfants.", ar:"تُصنَّف الدنمارك باستمرار ضمن أفضل دول العالم لتربية الأطفال.", es:"Dinamarca está consistentemente clasificada entre los mejores países del mundo para criar niños.", da:"Danmark er konsekvent rangeret blandt verdens bedste lande at opdrage børn i.", de:"Dänemark wird regelmäßig zu den weltweit besten Ländern für die Kindererziehung gezählt. Hier ist alles, was Sie wissen müssen.", uk:"Данія регулярно входить до найкращих країн світу для виховання дітей. Ось усе, що вам потрібно знати.", pl:"Dania jest stale klasyfikowana wśród najlepszych krajów na świecie do wychowywania dzieci. Oto wszystko, co musisz wiedzieć.", ur:"ڈنمارک کو بچوں کی پرورش کے لیے دنیا کے بہترین ممالک میں مسلسل شمار کیا جاتا ہے۔ یہاں وہ سب کچھ ہے جو آپ کو جاننا چاہیے۔", fa:"دانمارک به‌طور پیوسته در میان برترین کشورهای جهان برای بزرگ‌کردن فرزندان رتبه‌بندی می‌شود. اینجا همه چیزی است که باید بدانید." },
     readTime: "16 min",
-    lastUpdated: "2025-01",
+    lastUpdated: "2026-12",
     sections: [
       {
         icon: "🍼",
@@ -3543,7 +3543,7 @@ ur:`<p><strong>Sygeforsikring "denmark"</strong> ایک غیر منافع بخش
   <tr><td>Earmarked parental leave (øremærket)</td><td>Each parent</td><td><strong>11 weeks each</strong> — use them or lose them</td><td>No</td></tr>
   <tr><td>Transferable parental leave</td><td>Each parent</td><td><strong>13 weeks each</strong> — flexible</td><td>Yes — between parents</td></tr>
 </table>
-<p><strong>Payment:</strong> barselsdagpenge at a maximum rate of <strong>DKK 4,865 per week</strong> (2025) from Udbetaling Danmark. Many employers top this up to full salary — check your employment contract or collective agreement.</p>
+<p><strong>Payment:</strong> barselsdagpenge at a maximum rate of <strong>DKK 5,085 per week</strong> (2026) from Udbetaling Danmark. Many employers top this up to full salary — check your employment contract or collective agreement.</p>
 <p><strong>Eligibility — the gotcha for newcomers:</strong> to receive barselsdagpenge from the state, you must have worked <strong>at least 160 hours in Denmark in the 4 months</strong> immediately before your leave starts. Newcomers who just arrived may not qualify yet — check with your kommune and Udbetaling Danmark before assuming.</p>
 <p>Apply for barsel via your employer and through <a href="https://www.borger.dk/familie-og-boern/barsel-oversigt" target="_blank" rel="noopener">borger.dk</a> at least 8 weeks before the expected birth.</p>
 <a href="https://www.borger.dk/familie-og-boern/barsel-oversigt" target="_blank" rel="noopener">→ Full parental leave guide (borger.dk official)</a>`,
@@ -3557,7 +3557,7 @@ da:`<p>Danmarks barselssystem er et af verdens mest generøse. Barselsloven blev
   <tr><td>Øremærket forældreorlov</td><td>Hver forælder</td><td><strong>11 uger hver</strong> — bruges eller mistes</td><td>Nej</td></tr>
   <tr><td>Overførbar forældreorlov</td><td>Hver forælder</td><td><strong>13 uger hver</strong> — fleksibelt</td><td>Ja — mellem forældre</td></tr>
 </table>
-<p><strong>Betaling:</strong> barselsdagpenge med en maksimal sats på <strong>4.865 kr. per uge</strong> (2025) fra Udbetaling Danmark. Mange arbejdsgivere topper op til fuld løn — tjek din ansættelseskontrakt.</p>
+<p><strong>Betaling:</strong> barselsdagpenge med en maksimal sats på <strong>5.085 kr. per uge</strong> (2026) fra Udbetaling Danmark. Mange arbejdsgivere topper op til fuld løn — tjek din ansættelseskontrakt.</p>
 <p><strong>Berettigelse — fælden for nyankomne:</strong> for at modtage barselsdagpenge fra staten skal du have arbejdet <strong>mindst 160 timer i Danmark i de 4 måneder</strong> umiddelbart inden din orlov starter. Nyankomne er muligvis ikke berettiget endnu — tjek med din kommune og Udbetaling Danmark.</p>
 <p>Ansøg om barsel via din arbejdsgiver og på <a href="https://www.borger.dk/familie-og-boern/barsel-oversigt" target="_blank" rel="noopener">borger.dk</a> mindst 8 uger inden den forventede fødsel.</p>
 <a href="https://www.borger.dk/familie-og-boern/barsel-oversigt" target="_blank" rel="noopener">→ Komplet guide til barselsorlov (borger.dk officiel)</a>`,
@@ -3571,7 +3571,7 @@ fr:`<p>Le système de congé parental danois est l'un des plus généreux au mon
   <tr><td>Congé parental fléché (øremærket)</td><td>Chaque parent</td><td><strong>11 semaines chacun</strong> — à utiliser ou perdre</td><td>Non</td></tr>
   <tr><td>Congé parental transférable</td><td>Chaque parent</td><td><strong>13 semaines chacun</strong> — flexible</td><td>Oui — entre parents</td></tr>
 </table>
-<p><strong>Rémunération :</strong> barselsdagpenge à un taux maximum de <strong>4 865 DKK par semaine</strong> (2025) d'Udbetaling Danmark. De nombreux employeurs complètent jusqu'au salaire complet — vérifiez votre contrat ou convention collective.</p>
+<p><strong>Rémunération :</strong> barselsdagpenge à un taux maximum de <strong>5 085 DKK par semaine</strong> (2026) d'Udbetaling Danmark. De nombreux employeurs complètent jusqu'au salaire complet — vérifiez votre contrat ou convention collective.</p>
 <p><strong>Éligibilité — le piège pour les nouveaux arrivants :</strong> pour recevoir les barselsdagpenge de l'État, vous devez avoir travaillé <strong>au moins 160 heures au Danemark dans les 4 mois</strong> précédant immédiatement votre congé. Les nouveaux arrivants peuvent ne pas encore être éligibles — vérifiez avec votre commune et Udbetaling Danmark.</p>
 <p>Demandez le congé parental via votre employeur et sur <a href="https://www.borger.dk/familie-og-boern/barsel-oversigt" target="_blank" rel="noopener">borger.dk</a> au moins 8 semaines avant la naissance prévue.</p>
 <a href="https://www.borger.dk/familie-og-boern/barsel-oversigt" target="_blank" rel="noopener">→ Guide complet du congé parental (borger.dk officiel)</a>`,
@@ -3585,7 +3585,7 @@ ar:`<p>نظام إجازة الوالدية في الدنمارك من أكثر 
   <tr><td>إجازة والدية مخصصة (øremærket)</td><td>كل والد</td><td><strong>11 أسبوعاً لكل منهما</strong> — استخدمها أو تفقدها</td><td>لا</td></tr>
   <tr><td>إجازة والدية قابلة للتحويل</td><td>كل والد</td><td><strong>13 أسبوعاً لكل منهما</strong> — مرنة</td><td>نعم — بين الوالدين</td></tr>
 </table>
-<p><strong>الأجر:</strong> barselsdagpenge بحد أقصى <strong>4,865 DKK أسبوعياً</strong> (2025) من Udbetaling Danmark. كثير من أصحاب العمل يكملون الفرق للراتب الكامل — تحقق من عقدك أو الاتفاقية الجماعية.</p>
+<p><strong>الأجر:</strong> barselsdagpenge بحد أقصى <strong>5,085 DKK أسبوعياً</strong> (2026) من Udbetaling Danmark. كثير من أصحاب العمل يكملون الفرق للراتب الكامل — تحقق من عقدك أو الاتفاقية الجماعية.</p>
 <p><strong>الأهلية — المفاجأة للوافدين الجدد:</strong> للحصول على barselsdagpenge من الدولة يجب أن تكون قد عملت <strong>160 ساعة على الأقل في الدنمارك خلال 4 أشهر</strong> قبيل بدء إجازتك. الوافدون الجدد ربما لا يستوفون الشرط بعد — تحقق مع بلديتك وUdbetaling Danmark.</p>
 <p>تقدّم بطلب الإجازة عبر صاحب عملك وعلى <a href="https://www.borger.dk/familie-og-boern/barsel-oversigt" target="_blank" rel="noopener">borger.dk</a> قبل 8 أسابيع على الأقل من الموعد المتوقع للولادة.</p>
 <a href="https://www.borger.dk/familie-og-boern/barsel-oversigt" target="_blank" rel="noopener">← دليل إجازة الوالدية الكامل (borger.dk رسمي)</a>`,
@@ -3599,7 +3599,7 @@ es:`<p>El sistema de baja parental de Dinamarca es uno de los más generosos del
   <tr><td>Baja parental reservada (øremærket)</td><td>Cada progenitor</td><td><strong>11 semanas cada uno</strong> — úsalas o las pierdes</td><td>No</td></tr>
   <tr><td>Baja parental transferible</td><td>Cada progenitor</td><td><strong>13 semanas cada uno</strong> — flexible</td><td>Sí — entre progenitores</td></tr>
 </table>
-<p><strong>Pago:</strong> barselsdagpenge con un tipo máximo de <strong>4.865 DKK por semana</strong> (2025) de Udbetaling Danmark. Muchos empleadores completan la diferencia hasta el salario completo — revisa tu contrato laboral o el convenio colectivo.</p>
+<p><strong>Pago:</strong> barselsdagpenge con un tipo máximo de <strong>5.085 DKK por semana</strong> (2026) de Udbetaling Danmark. Muchos empleadores completan la diferencia hasta el salario completo — revisa tu contrato laboral o el convenio colectivo.</p>
 <p><strong>Requisitos — la trampa para los recién llegados:</strong> para recibir barselsdagpenge del Estado, debes haber trabajado <strong>al menos 160 horas en Dinamarca en los 4 meses</strong> inmediatamente anteriores al inicio de tu baja. Los recién llegados puede que aún no cumplan el requisito — consulta con tu municipio y Udbetaling Danmark antes de dar nada por sentado.</p>
 <p>Solicita la baja a través de tu empleador y en <a href="https://www.borger.dk/familie-og-boern/barsel-oversigt" target="_blank" rel="noopener">borger.dk</a> al menos 8 semanas antes de la fecha prevista del parto.</p>
 <a href="https://www.borger.dk/familie-og-boern/barsel-oversigt" target="_blank" rel="noopener">→ Guía completa de la baja parental (borger.dk oficial)</a>`,
@@ -3613,7 +3613,7 @@ de:`<p>Das dänische Elternurlaubssystem ist eines der großzügigsten der Welt.
   <tr><td>Reservierter Elternurlaub (øremærket)</td><td>Jedes Elternteil</td><td><strong>11 Wochen jeweils</strong> — nutzen oder verlieren</td><td>Nein</td></tr>
   <tr><td>Übertragbarer Elternurlaub</td><td>Jedes Elternteil</td><td><strong>13 Wochen jeweils</strong> — flexibel</td><td>Ja — zwischen den Elternteilen</td></tr>
 </table>
-<p><strong>Vergütung:</strong> barselsdagpenge (Elterngeld) mit einem Höchstsatz von <strong>4.865 DKK pro Woche</strong> (2025) von Udbetaling Danmark. Viele Arbeitgeber stocken auf das volle Gehalt auf — prüfen Sie Ihren Arbeitsvertrag oder den Tarifvertrag.</p>
+<p><strong>Vergütung:</strong> barselsdagpenge (Elterngeld) mit einem Höchstsatz von <strong>5.085 DKK pro Woche</strong> (2026) von Udbetaling Danmark. Viele Arbeitgeber stocken auf das volle Gehalt auf — prüfen Sie Ihren Arbeitsvertrag oder den Tarifvertrag.</p>
 <p><strong>Anspruchsvoraussetzungen — die Falle für Neuankömmlinge:</strong> Um barselsdagpenge vom Staat zu erhalten, müssen Sie <strong>mindestens 160 Stunden in Dänemark in den 4 Monaten</strong> unmittelbar vor Urlaubsbeginn gearbeitet haben. Neu Angekommene erfüllen diese Voraussetzung möglicherweise noch nicht — erkundigen Sie sich vorher bei Ihrer Gemeinde und bei Udbetaling Danmark.</p>
 <p>Beantragen Sie den Elternurlaub über Ihren Arbeitgeber und über <a href="https://www.borger.dk/familie-og-boern/barsel-oversigt" target="_blank" rel="noopener">borger.dk</a> mindestens 8 Wochen vor dem erwarteten Geburtstermin.</p>
 <a href="https://www.borger.dk/familie-og-boern/barsel-oversigt" target="_blank" rel="noopener">→ Vollständiger Leitfaden zum Elternurlaub (borger.dk offiziell)</a>`,
@@ -3627,7 +3627,7 @@ de:`<p>Das dänische Elternurlaubssystem ist eines der großzügigsten der Welt.
   <tr><td>Зарезервована батьківська відпустка (øremærket)</td><td>Кожен з батьків</td><td><strong>По 11 тижнів</strong> — використай або втратиш</td><td>Ні</td></tr>
   <tr><td>Передавана батьківська відпустка</td><td>Кожен з батьків</td><td><strong>По 13 тижнів</strong> — гнучко</td><td>Так — між батьками</td></tr>
 </table>
-<p><strong>Оплата:</strong> barselsdagpenge (допомога у декреті) за максимальною ставкою <strong>4 865 DKK на тиждень</strong> (2025) від Udbetaling Danmark. Багато роботодавців доплачують до повної зарплати — перевіряйте свій трудовий договір або колективну угоду.</p>
+<p><strong>Оплата:</strong> barselsdagpenge (допомога у декреті) за максимальною ставкою <strong>5 085 DKK на тиждень</strong> (2026) від Udbetaling Danmark. Багато роботодавців доплачують до повної зарплати — перевіряйте свій трудовий договір або колективну угоду.</p>
 <p><strong>Умови отримання — підводний камінь для новоприбулих:</strong> для отримання barselsdagpenge від держави потрібно відпрацювати <strong>щонайменше 160 годин у Данії за 4 місяці</strong> безпосередньо перед початком відпустки. Новоприбулі можуть ще не відповідати вимогам — уточніть у своїй комуні та Udbetaling Danmark перед тим, як планувати.</p>
 <p>Подайте заявку на barsel через роботодавця та на <a href="https://www.borger.dk/familie-og-boern/barsel-oversigt" target="_blank" rel="noopener">borger.dk</a> не менш ніж за 8 тижнів до очікуваної дати пологів.</p>
 <a href="https://www.borger.dk/familie-og-boern/barsel-oversigt" target="_blank" rel="noopener">→ Повний посібник з декретної відпустки (borger.dk офіційний)</a>`,
@@ -3639,7 +3639,7 @@ de:`<p>Das dänische Elternurlaubssystem ist eines der großzügigsten der Welt.
   <li><strong>10 tygodni zarezerwowanych dla drugiego rodzica</strong> (nieprzenoszalne)</li>
   <li><strong>22 tygodnie wspólne</strong> do podziału — łącznie <strong>52 tygodnie</strong></li>
 </ul>
-<p><strong>Zasiłek (barselsdagpenge):</strong> maks. 4 765 DKK/tydz. (2025). Wiele umów zbiorowych uzupełnia do pełnej pensji.</p>
+<p><strong>Zasiłek (barselsdagpenge):</strong> maks. 5 085 DKK/tydz. (2026). Wiele umów zbiorowych uzupełnia do pełnej pensji.</p>
 <p class="callout-warning">Jako pracownik migrujący Twoje prawa mogą się różnić — sprawdź z Udbetaling Danmark i działem HR.</p>
 <a href="https://www.borger.dk/familie-og-boern/barsel-oversigt" target="_blank" rel="noopener">→ Pełny przewodnik po urlopie rodzicielskim (borger.dk oficjalne)</a>`,
 ur:`<p>ڈنمارک کا والدین کی چھٹی کا نظام (barsel) دنیا کے سب سے فیاضانہ نظاموں میں سے ایک ہے۔ اس نظام کو <strong>2 اگست 2022</strong> کو اصلاح کیا گیا تاکہ دونوں والدین کو برابر اور انفرادی حقوق ملیں۔</p>
@@ -3652,7 +3652,7 @@ ur:`<p>ڈنمارک کا والدین کی چھٹی کا نظام (barsel) دن�
   <tr><td>مخصوص والدین کی چھٹی</td><td>ہر والدین</td><td><strong>11 ہفتے ہر ایک</strong> — استعمال کریں یا کھو دیں</td><td>نہیں</td></tr>
   <tr><td>منتقل ہونے والی چھٹی</td><td>ہر والدین</td><td><strong>13 ہفتے ہر ایک</strong></td><td>ہاں</td></tr>
 </table>
-<p><strong>ادائیگی:</strong> barselsdagpenge زیادہ سے زیادہ <strong>4,865 DKK فی ہفتہ</strong> (2025) Udbetaling Danmark سے۔ بہت سے آجر اسے مکمل تنخواہ تک پورا کرتے ہیں۔</p>
+<p><strong>ادائیگی:</strong> barselsdagpenge زیادہ سے زیادہ <strong>5,085 DKK فی ہفتہ</strong> (2026) Udbetaling Danmark سے۔ بہت سے آجر اسے مکمل تنخواہ تک پورا کرتے ہیں۔</p>
 <a href="https://www.borger.dk/familie-og-boern/barsel-oversigt" target="_blank" rel="noopener">→ والدین کی چھٹی کی مکمل رہنمائی (borger.dk سرکاری)</a>`,
           fa:`<p>سیستم مرخصی والدین در دانمارک (barsel) یکی از سخاوتمندانه‌ترین سیستم‌های جهان است. این سیستم در <strong>۲ اوت ۲۰۲۲</strong> اصلاح شد تا هر دو والدین از حقوق برابر و فردی برخوردار شوند.</p>` }
       },
@@ -3661,10 +3661,10 @@ ur:`<p>ڈنمارک کا والدین کی چھٹی کا نظام (barsel) دن�
         title: {en:"Childcare — Vuggestue, Børnehave & SFO", da:"Pasning — vuggestue, børnehave og SFO", ar:"رعاية الأطفال — Vuggestue و Børnehave و SFO", de:"Kinderbetreuung — Vuggestue, Børnehave & SFO", es:"Cuidado infantil — Vuggestue, Børnehave y SFO", fa:"مراقبت از کودک — Vuggestue، Børnehave و SFO", fr:"Garde d'enfants — Vuggestue, Børnehave & SFO", pl:"Opieka nad dziećmi — Vuggestue, Børnehave i SFO", uk:"Догляд за дітьми — Vuggestue, Børnehave та SFO", ur:"بچوں کی دیکھ بھال — Vuggestue، Børnehave اور SFO" },
         content: { en:`<p>Denmark's publicly subsidised childcare is world-class. The state covers the majority of costs — you pay a <strong>maximum of 25% of the actual cost</strong>.</p>
 <table class="info-table">
-  <tr><th>Type</th><th>Age</th><th>Max parental fee (2025)</th><th>Hours</th></tr>
-  <tr><td><strong>Vuggestue</strong> (nursery)</td><td>6 months – 3 years</td><td>~DKK 3,756/month</td><td>Full day</td></tr>
-  <tr><td><strong>Børnehave</strong> (kindergarten)</td><td>3 – 6 years</td><td>~DKK 2,226/month</td><td>Full day</td></tr>
-  <tr><td><strong>SFO</strong> (after-school)</td><td>6 – 10 years</td><td>~DKK 1,400–2,200/month</td><td>After school + holidays</td></tr>
+  <tr><th>Type</th><th>Age</th><th>Copenhagen fee (2026)</th><th>Hours</th></tr>
+  <tr><td><strong>Vuggestue</strong> (nursery)</td><td>6 months – 3 years</td><td>DKK 4,289/month with lunch</td><td>Full day</td></tr>
+  <tr><td><strong>Børnehave</strong> (kindergarten)</td><td>3 – 6 years</td><td>DKK 2,816/month with lunch</td><td>Full day</td></tr>
+  <tr><td><strong>SFO</strong> (after-school)</td><td>6 – 10 years</td><td>DKK 2,042/month</td><td>After school + holidays</td></tr>
   <tr><td><strong>Dagpleje</strong> (childminder)</td><td>0 – 3 years</td><td>Similar to vuggestue</td><td>Smaller setting, home-based</td></tr>
 </table>
 <p><strong>Sibling discount:</strong> 50% reduction on the cheapest child's fee when you have two or more children in public care.</p>
@@ -3673,10 +3673,10 @@ ur:`<p>ڈنمارک کا والدین کی چھٹی کا نظام (barsel) دن�
 <a href="https://www.borger.dk/familie-og-boern/pasning-og-skole/pasning-og-lege-institutioner" target="_blank" rel="noopener">→ Childcare information (borger.dk)</a>`,
 da:`<p>Danmarks offentligt støttede dagtilbud er i verdensklasse. Staten dækker størstedelen af udgifterne — du betaler <strong>maksimalt 25% af den faktiske pris</strong>.</p>
 <table class="info-table">
-  <tr><th>Type</th><th>Alder</th><th>Maks. forældrebetaling (2025)</th><th>Timer</th></tr>
-  <tr><td><strong>Vuggestue</strong></td><td>6 måneder – 3 år</td><td>~3.756 kr./måned</td><td>Heldagspasning</td></tr>
-  <tr><td><strong>Børnehave</strong></td><td>3 – 6 år</td><td>~2.226 kr./måned</td><td>Heldagspasning</td></tr>
-  <tr><td><strong>SFO</strong></td><td>6 – 10 år</td><td>~1.400–2.200 kr./måned</td><td>Efter skole + ferier</td></tr>
+  <tr><th>Type</th><th>Alder</th><th>Takst i København (2026)</th><th>Timer</th></tr>
+  <tr><td><strong>Vuggestue</strong></td><td>6 måneder – 3 år</td><td>4.289 kr./måned med frokost</td><td>Heldagspasning</td></tr>
+  <tr><td><strong>Børnehave</strong></td><td>3 – 6 år</td><td>2.816 kr./måned med frokost</td><td>Heldagspasning</td></tr>
+  <tr><td><strong>SFO</strong></td><td>6 – 10 år</td><td>2.042 kr./måned</td><td>Efter skole + ferier</td></tr>
   <tr><td><strong>Dagpleje</strong></td><td>0 – 3 år</td><td>Svarende til vuggestue</td><td>Hjemmebaseret, mindre gruppe</td></tr>
 </table>
 <p><strong>Søskenderabat:</strong> 50% reduktion på billigste barns takst, når du har to eller flere børn i offentlig pasning.</p>
@@ -3685,10 +3685,10 @@ da:`<p>Danmarks offentligt støttede dagtilbud er i verdensklasse. Staten dække
 <a href="https://www.borger.dk/familie-og-boern/pasning-og-skole/pasning-og-lege-institutioner" target="_blank" rel="noopener">→ Information om pasning (borger.dk)</a>`,
 fr:`<p>Les services de garde d'enfants subventionnés par l'État danois sont de classe mondiale. L'État couvre la majorité des coûts — vous payez un <strong>maximum de 25% du coût réel</strong>.</p>
 <table class="info-table">
-  <tr><th>Type</th><th>Âge</th><th>Frais parentaux max (2025)</th><th>Horaires</th></tr>
-  <tr><td><strong>Vuggestue</strong> (crèche)</td><td>6 mois – 3 ans</td><td>~3 756 DKK/mois</td><td>Journée complète</td></tr>
-  <tr><td><strong>Børnehave</strong> (maternelle)</td><td>3 – 6 ans</td><td>~2 226 DKK/mois</td><td>Journée complète</td></tr>
-  <tr><td><strong>SFO</strong> (périscolaire)</td><td>6 – 10 ans</td><td>~1 400–2 200 DKK/mois</td><td>Après l'école + vacances</td></tr>
+  <tr><th>Type</th><th>Âge</th><th>Tarif à Copenhague (2026)</th><th>Horaires</th></tr>
+  <tr><td><strong>Vuggestue</strong> (crèche)</td><td>6 mois – 3 ans</td><td>4 289 DKK/mois, déjeuner compris</td><td>Journée complète</td></tr>
+  <tr><td><strong>Børnehave</strong> (maternelle)</td><td>3 – 6 ans</td><td>2 816 DKK/mois, déjeuner compris</td><td>Journée complète</td></tr>
+  <tr><td><strong>SFO</strong> (périscolaire)</td><td>6 – 10 ans</td><td>2 042 DKK/mois</td><td>Après l'école + vacances</td></tr>
   <tr><td><strong>Dagpleje</strong> (assistante maternelle)</td><td>0 – 3 ans</td><td>Similaire à la vuggestue</td><td>Petit groupe, à domicile</td></tr>
 </table>
 <p><strong>Réduction fratrie :</strong> 50% de réduction sur la cotisation de l'enfant le moins cher quand vous avez deux enfants ou plus en garde publique.</p>
@@ -3697,10 +3697,10 @@ fr:`<p>Les services de garde d'enfants subventionnés par l'État danois sont de
 <a href="https://www.borger.dk/familie-og-boern/pasning-og-skole/pasning-og-lege-institutioner" target="_blank" rel="noopener">→ Informations sur la garde d'enfants (borger.dk)</a>`,
 ar:`<p>رعاية الأطفال المدعومة حكومياً في الدنمارك ذات مستوى عالمي. تتحمل الدولة الجزء الأكبر من التكاليف — تدفع أنت <strong>25% كحد أقصى من التكلفة الفعلية</strong>.</p>
 <table class="info-table">
-  <tr><th>النوع</th><th>العمر</th><th>الحد الأقصى لرسوم الوالدين (2025)</th><th>الساعات</th></tr>
-  <tr><td><strong>Vuggestue</strong> (حضانة)</td><td>6 أشهر – 3 سنوات</td><td>~3,756 DKK/شهر</td><td>يوم كامل</td></tr>
-  <tr><td><strong>Børnehave</strong> (روضة أطفال)</td><td>3 – 6 سنوات</td><td>~2,226 DKK/شهر</td><td>يوم كامل</td></tr>
-  <tr><td><strong>SFO</strong> (رعاية ما بعد المدرسة)</td><td>6 – 10 سنوات</td><td>~1,400–2,200 DKK/شهر</td><td>بعد المدرسة + العطلات</td></tr>
+  <tr><th>النوع</th><th>العمر</th><th>الرسوم في كوبنهاغن (2026)</th><th>الساعات</th></tr>
+  <tr><td><strong>Vuggestue</strong> (حضانة)</td><td>6 أشهر – 3 سنوات</td><td>4,289 DKK/شهر شاملة الغداء</td><td>يوم كامل</td></tr>
+  <tr><td><strong>Børnehave</strong> (روضة أطفال)</td><td>3 – 6 سنوات</td><td>2,816 DKK/شهر شاملة الغداء</td><td>يوم كامل</td></tr>
+  <tr><td><strong>SFO</strong> (رعاية ما بعد المدرسة)</td><td>6 – 10 سنوات</td><td>2,042 DKK/شهر</td><td>بعد المدرسة + العطلات</td></tr>
   <tr><td><strong>Dagpleje</strong> (مربية منزلية)</td><td>0 – 3 سنوات</td><td>مشابه لـ Vuggestue</td><td>مجموعة صغيرة، منزلية</td></tr>
 </table>
 <p><strong>خصم الأشقاء:</strong> خفض 50% على رسوم الطفل الأرخص عند وجود طفلين أو أكثر في الرعاية العامة.</p>
@@ -3709,10 +3709,10 @@ ar:`<p>رعاية الأطفال المدعومة حكومياً في الدنم
 <a href="https://www.borger.dk/familie-og-boern/pasning-og-skole/pasning-og-lege-institutioner" target="_blank" rel="noopener">← معلومات رعاية الأطفال (borger.dk)</a>`,
 es:`<p>Las guarderías y centros de cuidado infantil subvencionados públicamente en Dinamarca son de nivel mundial. El Estado cubre la mayor parte de los costes — tú pagas un <strong>máximo del 25% del coste real</strong>.</p>
 <table class="info-table">
-  <tr><th>Tipo</th><th>Edad</th><th>Cuota máxima (2025)</th><th>Horario</th></tr>
-  <tr><td><strong>Vuggestue</strong> (guardería)</td><td>6 meses – 3 años</td><td>~3.756 DKK/mes</td><td>Jornada completa</td></tr>
-  <tr><td><strong>Børnehave</strong> (jardín de infancia)</td><td>3 – 6 años</td><td>~2.226 DKK/mes</td><td>Jornada completa</td></tr>
-  <tr><td><strong>SFO</strong> (actividades extraescolares)</td><td>6 – 10 años</td><td>~1.400–2.200 DKK/mes</td><td>Después del colegio + vacaciones</td></tr>
+  <tr><th>Tipo</th><th>Edad</th><th>Cuota en Copenhague (2026)</th><th>Horario</th></tr>
+  <tr><td><strong>Vuggestue</strong> (guardería)</td><td>6 meses – 3 años</td><td>4.289 DKK/mes con almuerzo</td><td>Jornada completa</td></tr>
+  <tr><td><strong>Børnehave</strong> (jardín de infancia)</td><td>3 – 6 años</td><td>2.816 DKK/mes con almuerzo</td><td>Jornada completa</td></tr>
+  <tr><td><strong>SFO</strong> (actividades extraescolares)</td><td>6 – 10 años</td><td>2.042 DKK/mes</td><td>Después del colegio + vacaciones</td></tr>
   <tr><td><strong>Dagpleje</strong> (cuidadora en casa)</td><td>0 – 3 años</td><td>Similar a la vuggestue</td><td>Grupo pequeño, en casa</td></tr>
 </table>
 <p><strong>Descuento por hermanos:</strong> 50% de reducción en la cuota del hijo más barato cuando tienes dos o más niños en centros públicos.</p>
@@ -3721,10 +3721,10 @@ es:`<p>Las guarderías y centros de cuidado infantil subvencionados públicament
 <a href="https://www.borger.dk/familie-og-boern/pasning-og-skole/pasning-og-lege-institutioner" target="_blank" rel="noopener">→ Información sobre cuidado infantil (borger.dk)</a>`,
 de:`<p>Dänemarks öffentlich subventionierte Kinderbetreuung ist weltklasse. Der Staat übernimmt den Großteil der Kosten — Sie zahlen <strong>maximal 25 % der tatsächlichen Kosten</strong>.</p>
 <table class="info-table">
-  <tr><th>Typ</th><th>Alter</th><th>Maximaler Elternbeitrag (2025)</th><th>Stunden</th></tr>
-  <tr><td><strong>Vuggestue</strong> (Krippe)</td><td>6 Monate – 3 Jahre</td><td>~3.756 DKK/Monat</td><td>Ganztags</td></tr>
-  <tr><td><strong>Børnehave</strong> (Kindergarten)</td><td>3 – 6 Jahre</td><td>~2.226 DKK/Monat</td><td>Ganztags</td></tr>
-  <tr><td><strong>SFO</strong> (Nachmittagsbetreuung)</td><td>6 – 10 Jahre</td><td>~1.400–2.200 DKK/Monat</td><td>Nach der Schule + Ferien</td></tr>
+  <tr><th>Typ</th><th>Alter</th><th>Beitrag in Kopenhagen (2026)</th><th>Stunden</th></tr>
+  <tr><td><strong>Vuggestue</strong> (Krippe)</td><td>6 Monate – 3 Jahre</td><td>4.289 DKK/Monat mit Mittagessen</td><td>Ganztags</td></tr>
+  <tr><td><strong>Børnehave</strong> (Kindergarten)</td><td>3 – 6 Jahre</td><td>2.816 DKK/Monat mit Mittagessen</td><td>Ganztags</td></tr>
+  <tr><td><strong>SFO</strong> (Nachmittagsbetreuung)</td><td>6 – 10 Jahre</td><td>2.042 DKK/Monat</td><td>Nach der Schule + Ferien</td></tr>
   <tr><td><strong>Dagpleje</strong> (Tagesmutter)</td><td>0 – 3 Jahre</td><td>Ähnlich wie Vuggestue</td><td>Kleingruppe, hausbasiert</td></tr>
 </table>
 <p><strong>Geschwisterrabatt:</strong> 50 % Ermäßigung auf den günstigeren Elternbeitrag, wenn Sie zwei oder mehr Kinder in öffentlicher Betreuung haben.</p>
@@ -3733,10 +3733,10 @@ de:`<p>Dänemarks öffentlich subventionierte Kinderbetreuung ist weltklasse. De
 <a href="https://www.borger.dk/familie-og-boern/pasning-og-skole/pasning-og-lege-institutioner" target="_blank" rel="noopener">→ Informationen zur Kinderbetreuung (borger.dk)</a>`,
           uk:`<p>Державно субсидований догляд за дітьми в Данії — найвищого світового рівня. Держава покриває більшу частину витрат — ви платите <strong>щонайбільше 25% від фактичної вартості</strong>.</p>
 <table class="info-table">
-  <tr><th>Тип</th><th>Вік</th><th>Максимальний внесок батьків (2025)</th><th>Години</th></tr>
-  <tr><td><strong>Vuggestue</strong> (ясла)</td><td>6 місяців – 3 роки</td><td>~3 756 DKK/місяць</td><td>Повний день</td></tr>
-  <tr><td><strong>Børnehave</strong> (дитячий садок)</td><td>3 – 6 років</td><td>~2 226 DKK/місяць</td><td>Повний день</td></tr>
-  <tr><td><strong>SFO</strong> (продовжений день)</td><td>6 – 10 років</td><td>~1 400–2 200 DKK/місяць</td><td>Після школи + канікули</td></tr>
+  <tr><th>Тип</th><th>Вік</th><th>Плата в Копенгагені (2026)</th><th>Години</th></tr>
+  <tr><td><strong>Vuggestue</strong> (ясла)</td><td>6 місяців – 3 роки</td><td>4 289 DKK/місяць з обідом</td><td>Повний день</td></tr>
+  <tr><td><strong>Børnehave</strong> (дитячий садок)</td><td>3 – 6 років</td><td>2 816 DKK/місяць з обідом</td><td>Повний день</td></tr>
+  <tr><td><strong>SFO</strong> (продовжений день)</td><td>6 – 10 років</td><td>2 042 DKK/місяць</td><td>Після школи + канікули</td></tr>
   <tr><td><strong>Dagpleje</strong> (домашня нянька)</td><td>0 – 3 роки</td><td>Подібно до vuggestue</td><td>Мала група, вдома</td></tr>
 </table>
 <p><strong>Знижка для братів і сестер:</strong> 50% знижка на внесок за дешевшу дитину, якщо у вас двоє або більше дітей у державному закладі.</p>
@@ -3756,10 +3756,10 @@ de:`<p>Dänemarks öffentlich subventionierte Kinderbetreuung ist weltklasse. De
 <a href="https://www.borger.dk/familie-og-boern/boernepasning" target="_blank" rel="noopener">→ Informacje o opiece nad dziećmi (borger.dk)</a>`,
 ur:`<p>ڈنمارک کی سرکاری سبسڈی والی چائلڈ کیئر عالمی معیار کی ہے۔ ریاست اصل لاگت کا بڑا حصہ برداشت کرتی ہے — آپ <strong>زیادہ سے زیادہ اصل لاگت کا 25%</strong> ادا کرتے ہیں۔</p>
 <table class="info-table">
-  <tr><th>قسم</th><th>عمر</th><th>زیادہ سے زیادہ والدین کی فیس (2025)</th></tr>
-  <tr><td><strong>Vuggestue</strong> (نرسری)</td><td>6 ماہ – 3 سال</td><td>~3,756 DKK/ماہ</td></tr>
-  <tr><td><strong>Børnehave</strong> (کنڈرگارٹن)</td><td>3 – 6 سال</td><td>~2,226 DKK/ماہ</td></tr>
-  <tr><td><strong>SFO</strong> (اسکول کے بعد)</td><td>6 – 10 سال</td><td>~1,400–2,200 DKK/ماہ</td></tr>
+  <tr><th>قسم</th><th>عمر</th><th>کوپن ہیگن میں فیس (2026)</th></tr>
+  <tr><td><strong>Vuggestue</strong> (نرسری)</td><td>6 ماہ – 3 سال</td><td>4,289 DKK/ماہ دوپہر کے کھانے سمیت</td></tr>
+  <tr><td><strong>Børnehave</strong> (کنڈرگارٹن)</td><td>3 – 6 سال</td><td>2,816 DKK/ماہ دوپہر کے کھانے سمیت</td></tr>
+  <tr><td><strong>SFO</strong> (اسکول کے بعد)</td><td>6 – 10 سال</td><td>2,042 DKK/ماہ</td></tr>
 </table>
 <p class="callout-warning">CPR نمبر ملتے ہی بچے کی جگہ کے لیے درخواست دیں — کوپن ہیگن میں خاص طور پر vuggestue کے لیے 3–9 ماہ کی ویٹنگ لسٹ ہو سکتی ہے۔</p>
 <a href="https://www.borger.dk/familie-og-boern/pasning-og-skole/pasning-og-lege-institutioner" target="_blank" rel="noopener">→ بچوں کی نگہداشت کی معلومات (borger.dk)</a>`,
@@ -3769,13 +3769,13 @@ ur:`<p>ڈنمارک کی سرکاری سبسڈی والی چائلڈ کیئر ع
         icon: "💰",
         title: {en:"Børnecheck — Child Benefit (You Don't Have to Apply)", da:"Børnecheck — børnetilskud (du skal ikke søge)", ar:"Børnecheck — إعانة الطفل (لا تحتاج إلى التقديم بطلب)", de:"Børnecheck — Kindergeld (kein Antrag nötig)", es:"Børnecheck — Ayuda por hijo (no tienes que solicitarla)", fa:"Børnecheck — کمک هزینه‌ی فرزند (نیازی به درخواست ندارید)", fr:"Børnecheck — Allocation enfant (sans demande à faire)", pl:"Børnecheck — zasiłek na dziecko (nie musisz składać wniosku)", uk:"Børnecheck — допомога на дитину (заявку подавати не потрібно)", ur:"Børnecheck — بچوں کی الاؤنس (آپ کو درخواست دینے کی ضرورت نہیں)" },
         content: { en:`<p><strong>Børnecheck</strong> (formally <em>børne- og ungeydelse</em>) is a tax-free payment from the state for every child under 18. The remarkable thing: <strong>you don't apply for it</strong>. It is paid automatically to your NemKonto once your child is registered with a CPR number — quarterly for under-15, monthly from 15.</p>
-<p><strong>Rates (2025), per Skatteministeriet:</strong></p>
+<p><strong>Rates (2026), per Skatteministeriet:</strong></p>
 <table class="info-table">
   <tr><th>Child's age</th><th>Amount</th><th>Per year</th><th>Frequency</th></tr>
-  <tr><td>0 – 2 years</td><td>DKK 5,292</td><td>DKK 21,168</td><td>Quarterly</td></tr>
-  <tr><td>3 – 6 years</td><td>DKK 4,191</td><td>DKK 16,764</td><td>Quarterly</td></tr>
-  <tr><td>7 – 14 years</td><td>DKK 3,297</td><td>DKK 13,188</td><td>Quarterly</td></tr>
-  <tr><td>15 – 17 years</td><td>DKK 1,099</td><td>DKK 13,188</td><td>Monthly</td></tr>
+  <tr><td>0 – 2 years</td><td>DKK 5,370</td><td>DKK 21,480</td><td>Quarterly</td></tr>
+  <tr><td>3 – 6 years</td><td>DKK 4,248</td><td>DKK 16,992</td><td>Quarterly</td></tr>
+  <tr><td>7 – 14 years</td><td>DKK 3,342</td><td>DKK 13,368</td><td>Quarterly</td></tr>
+  <tr><td>15 – 17 years</td><td>DKK 1,114</td><td>DKK 13,368</td><td>Monthly</td></tr>
 </table>
 <p>Quarterly payments arrive on the 20th of January, April, July, October. Monthly payments (15–17 yrs) arrive on the 20th of each month.</p>
 <p class="callout-warning" style="background:rgba(232,160,32,0.08);border-left:4px solid var(--amber);padding:12px 14px;border-radius:8px;margin:14px 0;"><strong>⚠️ The 2-year rule that catches newcomers:</strong> Full børnecheck requires <strong>2 years of residence or employment in Denmark/EEA within the last 10 years</strong>. New arrivals receive a phased percentage:</p>
@@ -3791,13 +3791,13 @@ ur:`<p>ڈنمارک کی سرکاری سبسڈی والی چائلڈ کیئر ع
 <p>Your NemKonto must be set up for this to arrive. If you're new and haven't received it within 3 months of your child registering, check with Udbetaling Danmark.</p>
 <a href="https://lifeindenmark.borger.dk/family-and-children/family-benefits/child-and-youth-benefits" target="_blank" rel="noopener">→ Child &amp; Youth benefits (lifeindenmark.borger.dk)</a>`,
 da:`<p><strong>Børnecheck</strong> (formelt børne- og ungeydelse) er en skattefri betaling fra staten for hvert barn under 18 år. Det bemærkelsesværdige: <strong>du skal ikke søge om den</strong>. Den udbetales automatisk til din NemKonto, når dit barn er registreret med et CPR-nummer — kvartalsvis for under-15, månedligt fra 15 år.</p>
-<p><strong>Satser (2025), pr. Skatteministeriet:</strong></p>
+<p><strong>Satser (2026), pr. Skatteministeriet:</strong></p>
 <table class="info-table">
   <tr><th>Barnets alder</th><th>Beløb</th><th>Per år</th><th>Hyppighed</th></tr>
-  <tr><td>0 – 2 år</td><td>5.292 kr.</td><td>21.168 kr.</td><td>Kvartalsvis</td></tr>
-  <tr><td>3 – 6 år</td><td>4.191 kr.</td><td>16.764 kr.</td><td>Kvartalsvis</td></tr>
-  <tr><td>7 – 14 år</td><td>3.297 kr.</td><td>13.188 kr.</td><td>Kvartalsvis</td></tr>
-  <tr><td>15 – 17 år</td><td>1.099 kr.</td><td>13.188 kr.</td><td>Månedligt</td></tr>
+  <tr><td>0 – 2 år</td><td>5.370 kr.</td><td>21.480 kr.</td><td>Kvartalsvis</td></tr>
+  <tr><td>3 – 6 år</td><td>4.248 kr.</td><td>16.992 kr.</td><td>Kvartalsvis</td></tr>
+  <tr><td>7 – 14 år</td><td>3.342 kr.</td><td>13.368 kr.</td><td>Kvartalsvis</td></tr>
+  <tr><td>15 – 17 år</td><td>1.114 kr.</td><td>13.368 kr.</td><td>Månedligt</td></tr>
 </table>
 <p>Kvartalsvise udbetalinger ankommer den 20. januar, april, juli, oktober. Månedlige udbetalinger (15–17 år) ankommer den 20. i hver måned.</p>
 <p class="callout-warning" style="background:rgba(232,160,32,0.08);border-left:4px solid var(--amber);padding:12px 14px;border-radius:8px;margin:14px 0;"><strong>⚠️ 2-årsreglen der fanger nyankomne:</strong> Fuld børnecheck kræver <strong>2 års bopæl eller beskæftigelse i Danmark/EØS inden for de seneste 10 år</strong>. Nyankomne modtager en trinvis procentdel:</p>
@@ -3812,13 +3812,13 @@ da:`<p><strong>Børnecheck</strong> (formelt børne- og ungeydelse) er en skatte
 <p>EU/EØS-arbejde tæller med. Hav din NemKonto klar. Har du ikke modtaget det inden for 3 måneder efter dit barns registrering, kontakt Udbetaling Danmark.</p>
 <a href="https://lifeindenmark.borger.dk/family-and-children/family-benefits/child-and-youth-benefits" target="_blank" rel="noopener">→ Børne- og ungeydelse (lifeindenmark.borger.dk)</a>`,
 fr:`<p>Le <strong>børnecheck</strong> (formellement <em>børne- og ungeydelse</em>) est un paiement non imposable de l'État pour chaque enfant de moins de 18 ans. Ce qui est remarquable : <strong>vous n'avez pas à le demander</strong>. Il est versé automatiquement sur votre NemKonto dès que votre enfant est enregistré avec un numéro CPR — trimestriellement pour les moins de 15 ans, mensuellement à partir de 15 ans.</p>
-<p><strong>Montants (2025), selon le Skatteministeriet :</strong></p>
+<p><strong>Montants (2026), selon le Skatteministeriet :</strong></p>
 <table class="info-table">
   <tr><th>Âge de l'enfant</th><th>Montant</th><th>Par an</th><th>Fréquence</th></tr>
-  <tr><td>0 – 2 ans</td><td>5 292 DKK</td><td>21 168 DKK</td><td>Trimestriel</td></tr>
-  <tr><td>3 – 6 ans</td><td>4 191 DKK</td><td>16 764 DKK</td><td>Trimestriel</td></tr>
-  <tr><td>7 – 14 ans</td><td>3 297 DKK</td><td>13 188 DKK</td><td>Trimestriel</td></tr>
-  <tr><td>15 – 17 ans</td><td>1 099 DKK</td><td>13 188 DKK</td><td>Mensuel</td></tr>
+  <tr><td>0 – 2 ans</td><td>5 370 DKK</td><td>21 480 DKK</td><td>Trimestriel</td></tr>
+  <tr><td>3 – 6 ans</td><td>4 248 DKK</td><td>16 992 DKK</td><td>Trimestriel</td></tr>
+  <tr><td>7 – 14 ans</td><td>3 342 DKK</td><td>13 368 DKK</td><td>Trimestriel</td></tr>
+  <tr><td>15 – 17 ans</td><td>1 114 DKK</td><td>13 368 DKK</td><td>Mensuel</td></tr>
 </table>
 <p>Les paiements trimestriels arrivent le 20 janvier, avril, juillet, octobre. Les paiements mensuels (15–17 ans) arrivent le 20 de chaque mois.</p>
 <p class="callout-warning" style="background:rgba(232,160,32,0.08);border-left:4px solid var(--amber);padding:12px 14px;border-radius:8px;margin:14px 0;"><strong>⚠️ La règle des 2 ans qui surprend les nouveaux arrivants :</strong> Le børnecheck complet requiert <strong>2 ans de résidence ou d'emploi au Danemark/EEE dans les 10 dernières années</strong>. Les nouveaux arrivants reçoivent un pourcentage progressif :</p>
@@ -3833,13 +3833,13 @@ fr:`<p>Le <strong>børnecheck</strong> (formellement <em>børne- og ungeydelse</
 <p>Le travail en UE/EEE est pris en compte. Votre NemKonto doit être configuré. Si vous ne l'avez pas reçu dans les 3 mois suivant l'enregistrement de votre enfant, contactez Udbetaling Danmark.</p>
 <a href="https://lifeindenmark.borger.dk/family-and-children/family-benefits/child-and-youth-benefits" target="_blank" rel="noopener">→ Allocations enfants et jeunes (lifeindenmark.borger.dk)</a>`,
 ar:`<p><strong>Børnecheck</strong> (رسمياً <em>børne- og ungeydelse</em>) هو دفع معفى من الضرائب من الدولة لكل طفل دون 18 عاماً. المميز: <strong>لا تتقدم بطلب للحصول عليه</strong>. يُدفع تلقائياً إلى NemKonto بمجرد تسجيل طفلك برقم CPR — ربع سنوياً للأقل من 15 سنة، وشهرياً من 15 سنة فصاعداً.</p>
-<p><strong>المعدلات (2025)، وفق Skatteministeriet:</strong></p>
+<p><strong>المعدلات (2026)، وفق Skatteministeriet:</strong></p>
 <table class="info-table">
   <tr><th>عمر الطفل</th><th>المبلغ</th><th>سنوياً</th><th>التكرار</th></tr>
-  <tr><td>0 – 2 سنوات</td><td>5,292 DKK</td><td>21,168 DKK</td><td>ربع سنوي</td></tr>
-  <tr><td>3 – 6 سنوات</td><td>4,191 DKK</td><td>16,764 DKK</td><td>ربع سنوي</td></tr>
-  <tr><td>7 – 14 سنة</td><td>3,297 DKK</td><td>13,188 DKK</td><td>ربع سنوي</td></tr>
-  <tr><td>15 – 17 سنة</td><td>1,099 DKK</td><td>13,188 DKK</td><td>شهري</td></tr>
+  <tr><td>0 – 2 سنوات</td><td>5,370 DKK</td><td>21,480 DKK</td><td>ربع سنوي</td></tr>
+  <tr><td>3 – 6 سنوات</td><td>4,248 DKK</td><td>16,992 DKK</td><td>ربع سنوي</td></tr>
+  <tr><td>7 – 14 سنة</td><td>3,342 DKK</td><td>13,368 DKK</td><td>ربع سنوي</td></tr>
+  <tr><td>15 – 17 سنة</td><td>1,114 DKK</td><td>13,368 DKK</td><td>شهري</td></tr>
 </table>
 <p>المدفوعات الربع سنوية تصل في 20 يناير وأبريل ويوليو وأكتوبر. المدفوعات الشهرية (15–17 سنة) تصل في اليوم 20 من كل شهر.</p>
 <p class="callout-warning" style="background:rgba(232,160,32,0.08);border-left:4px solid var(--amber);padding:12px 14px;border-radius:8px;margin:14px 0;"><strong>⚠️ قاعدة السنتين التي تفاجئ الوافدين الجدد:</strong> يستلزم børnecheck الكامل <strong>سنتان من الإقامة أو العمل في الدنمارك/المنطقة الاقتصادية الأوروبية خلال آخر 10 سنوات</strong>. يتلقى الوافدون الجدد نسبة مئوية متدرجة:</p>
@@ -3854,13 +3854,13 @@ ar:`<p><strong>Børnecheck</strong> (رسمياً <em>børne- og ungeydelse</em>
 <p>العمل في دول الاتحاد الأوروبي/المنطقة الاقتصادية الأوروبية يُحتسب. يجب إعداد NemKonto لوصول الدفعات. إن لم تستلمه خلال 3 أشهر من تسجيل طفلك، تواصل مع Udbetaling Danmark.</p>
 <a href="https://lifeindenmark.borger.dk/family-and-children/family-benefits/child-and-youth-benefits" target="_blank" rel="noopener">← إعانات الأطفال والشباب (lifeindenmark.borger.dk)</a>`,
 es:`<p>El <strong>børnecheck</strong> (formalmente <em>børne- og ungeydelse</em>) es un pago libre de impuestos del Estado por cada hijo menor de 18 años. Lo llamativo: <strong>no tienes que solicitarlo</strong>. Se paga automáticamente en tu NemKonto en cuanto tu hijo se registra con un número CPR — trimestralmente para menores de 15, mensualmente desde los 15 años.</p>
-<p><strong>Importes (2025), según el Skatteministeriet:</strong></p>
+<p><strong>Importes (2026), según el Skatteministeriet:</strong></p>
 <table class="info-table">
   <tr><th>Edad del hijo</th><th>Importe</th><th>Al año</th><th>Frecuencia</th></tr>
-  <tr><td>0 – 2 años</td><td>5.292 DKK</td><td>21.168 DKK</td><td>Trimestral</td></tr>
-  <tr><td>3 – 6 años</td><td>4.191 DKK</td><td>16.764 DKK</td><td>Trimestral</td></tr>
-  <tr><td>7 – 14 años</td><td>3.297 DKK</td><td>13.188 DKK</td><td>Trimestral</td></tr>
-  <tr><td>15 – 17 años</td><td>1.099 DKK</td><td>13.188 DKK</td><td>Mensual</td></tr>
+  <tr><td>0 – 2 años</td><td>5.370 DKK</td><td>21.480 DKK</td><td>Trimestral</td></tr>
+  <tr><td>3 – 6 años</td><td>4.248 DKK</td><td>16.992 DKK</td><td>Trimestral</td></tr>
+  <tr><td>7 – 14 años</td><td>3.342 DKK</td><td>13.368 DKK</td><td>Trimestral</td></tr>
+  <tr><td>15 – 17 años</td><td>1.114 DKK</td><td>13.368 DKK</td><td>Mensual</td></tr>
 </table>
 <p>Los pagos trimestrales llegan el 20 de enero, abril, julio y octubre. Los pagos mensuales (15–17 años) llegan el día 20 de cada mes.</p>
 <p class="callout-warning" style="background:rgba(232,160,32,0.08);border-left:4px solid var(--amber);padding:12px 14px;border-radius:8px;margin:14px 0;"><strong>⚠️ La regla de los 2 años que sorprende a los recién llegados:</strong> El børnecheck completo requiere <strong>2 años de residencia o empleo en Dinamarca/EEE en los últimos 10 años</strong>. Los recién llegados reciben un porcentaje progresivo:</p>
@@ -3875,13 +3875,13 @@ es:`<p>El <strong>børnecheck</strong> (formalmente <em>børne- og ungeydelse</e
 <p>El trabajo en la UE/EEE cuenta para este cómputo. Tu NemKonto debe estar configurado para que lleguen los pagos. Si eres nuevo y no lo has recibido en los 3 meses siguientes al registro de tu hijo, consulta con Udbetaling Danmark.</p>
 <a href="https://lifeindenmark.borger.dk/family-and-children/family-benefits/child-and-youth-benefits" target="_blank" rel="noopener">→ Prestaciones por hijo y juventud (lifeindenmark.borger.dk)</a>`,
 de:`<p>Der <strong>børnecheck</strong> (offiziell <em>børne- og ungeydelse</em>) ist eine steuerfreie Zahlung des Staates für jedes Kind unter 18 Jahren. Das Besondere: <strong>Sie müssen ihn nicht beantragen</strong>. Er wird automatisch auf Ihre NemKonto überwiesen, sobald Ihr Kind mit einer CPR-Nummer registriert ist — vierteljährlich für unter 15-Jährige, monatlich ab 15 Jahren.</p>
-<p><strong>Beträge (2025), laut Skatteministeriet:</strong></p>
+<p><strong>Beträge (2026), laut Skatteministeriet:</strong></p>
 <table class="info-table">
   <tr><th>Alter des Kindes</th><th>Betrag</th><th>Pro Jahr</th><th>Häufigkeit</th></tr>
-  <tr><td>0 – 2 Jahre</td><td>5.292 DKK</td><td>21.168 DKK</td><td>Vierteljährlich</td></tr>
-  <tr><td>3 – 6 Jahre</td><td>4.191 DKK</td><td>16.764 DKK</td><td>Vierteljährlich</td></tr>
-  <tr><td>7 – 14 Jahre</td><td>3.297 DKK</td><td>13.188 DKK</td><td>Vierteljährlich</td></tr>
-  <tr><td>15 – 17 Jahre</td><td>1.099 DKK</td><td>13.188 DKK</td><td>Monatlich</td></tr>
+  <tr><td>0 – 2 Jahre</td><td>5.370 DKK</td><td>21.480 DKK</td><td>Vierteljährlich</td></tr>
+  <tr><td>3 – 6 Jahre</td><td>4.248 DKK</td><td>16.992 DKK</td><td>Vierteljährlich</td></tr>
+  <tr><td>7 – 14 Jahre</td><td>3.342 DKK</td><td>13.368 DKK</td><td>Vierteljährlich</td></tr>
+  <tr><td>15 – 17 Jahre</td><td>1.114 DKK</td><td>13.368 DKK</td><td>Monatlich</td></tr>
 </table>
 <p>Vierteljährliche Zahlungen kommen am 20. Januar, April, Juli und Oktober an. Monatliche Zahlungen (15–17 Jahre) kommen am 20. jedes Monats an.</p>
 <p class="callout-warning" style="background:rgba(232,160,32,0.08);border-left:4px solid var(--amber);padding:12px 14px;border-radius:8px;margin:14px 0;"><strong>⚠️ Die 2-Jahres-Regel, die Neuankömmlinge überrascht:</strong> Der volle børnecheck erfordert <strong>2 Jahre Aufenthalt oder Beschäftigung in Dänemark/EWR innerhalb der letzten 10 Jahre</strong>. Neuankömmlinge erhalten einen gestaffelten Prozentsatz:</p>
@@ -3896,13 +3896,13 @@ de:`<p>Der <strong>børnecheck</strong> (offiziell <em>børne- og ungeydelse</em
 <p>Arbeit in der EU/dem EWR wird angerechnet. Ihre NemKonto muss eingerichtet sein. Wenn Sie neu sind und den Betrag nicht innerhalb von 3 Monaten nach der Registrierung Ihres Kindes erhalten haben, wenden Sie sich an Udbetaling Danmark.</p>
 <a href="https://lifeindenmark.borger.dk/family-and-children/family-benefits/child-and-youth-benefits" target="_blank" rel="noopener">→ Kinder- und Jugendhilfe (lifeindenmark.borger.dk)</a>`,
           uk:`<p><strong>Børnecheck</strong> (офіційна назва — <em>børne- og ungeydelse</em>) — неоподатковувана державна виплата на кожну дитину до 18 років. Головне: <strong>заявку подавати не потрібно</strong>. Виплата надходить автоматично на вашу NemKonto щойно дитину зареєстровано з номером CPR — щоквартально для дітей до 15 років, щомісячно від 15 років.</p>
-<p><strong>Розміри (2025), за Skatteministeriet:</strong></p>
+<p><strong>Розміри (2026), за Skatteministeriet:</strong></p>
 <table class="info-table">
   <tr><th>Вік дитини</th><th>Сума</th><th>На рік</th><th>Частота</th></tr>
-  <tr><td>0 – 2 роки</td><td>5 292 DKK</td><td>21 168 DKK</td><td>Щоквартально</td></tr>
-  <tr><td>3 – 6 років</td><td>4 191 DKK</td><td>16 764 DKK</td><td>Щоквартально</td></tr>
-  <tr><td>7 – 14 років</td><td>3 297 DKK</td><td>13 188 DKK</td><td>Щоквартально</td></tr>
-  <tr><td>15 – 17 років</td><td>1 099 DKK</td><td>13 188 DKK</td><td>Щомісячно</td></tr>
+  <tr><td>0 – 2 роки</td><td>5 370 DKK</td><td>21 480 DKK</td><td>Щоквартально</td></tr>
+  <tr><td>3 – 6 років</td><td>4 248 DKK</td><td>16 992 DKK</td><td>Щоквартально</td></tr>
+  <tr><td>7 – 14 років</td><td>3 342 DKK</td><td>13 368 DKK</td><td>Щоквартально</td></tr>
+  <tr><td>15 – 17 років</td><td>1 114 DKK</td><td>13 368 DKK</td><td>Щомісячно</td></tr>
 </table>
 <p>Квартальні виплати надходять 20 січня, квітня, липня, жовтня. Місячні (15–17 років) — 20-го кожного місяця.</p>
 <p class="callout-warning" style="background:rgba(232,160,32,0.08);border-left:4px solid var(--amber);padding:12px 14px;border-radius:8px;margin:14px 0;"><strong>⚠️ Правило 2 років, яке застає новоприбулих зненацька:</strong> Повний розмір børnecheck вимагає <strong>2 роки проживання або роботи в Данії/ЄЕА протягом останніх 10 років</strong>. Новоприбулі отримують поетапний відсоток:</p>
@@ -3917,20 +3917,20 @@ de:`<p>Der <strong>børnecheck</strong> (offiziell <em>børne- og ungeydelse</em
 <p>Робота в ЄС/ЄЕА зараховується. NemKonto має бути налаштований. Якщо ви нещодавно приїхали і не отримали виплату протягом 3 місяців після реєстрації дитини, зверніться до Udbetaling Danmark.</p>
 <a href="https://lifeindenmark.borger.dk/family-and-children/family-benefits/child-and-youth-benefits" target="_blank" rel="noopener">→ Виплати на дітей та молодь (lifeindenmark.borger.dk)</a>`,
                pl:`<p>Dania wypłaca automatyczne świadczenia na dzieci (børnefamilieydelse) za pośrednictwem Udbetaling Danmark — nie trzeba składać wniosku.</p>
-<p><strong>Stawki 2025 (kwartalne):</strong></p>
+<p><strong>Stawki 2026 (kwartalne dla dzieci poniżej 15 lat, miesięczne od 15. roku życia):</strong></p>
 <ul>
-  <li>0–2 lata: <strong>4 972 DKK/kwartał</strong></li>
-  <li>3–6 lat: <strong>3 939 DKK/kwartał</strong></li>
-  <li>7–14 lat: <strong>3 099 DKK/kwartał</strong></li>
-  <li>15–17 lat: <strong>1 035 DKK/kwartał</strong></li>
+  <li>0–2 lata: <strong>5 370 DKK/kwartał</strong></li>
+  <li>3–6 lat: <strong>4 248 DKK/kwartał</strong></li>
+  <li>7–14 lat: <strong>3 342 DKK/kwartał</strong></li>
+  <li>15–17 lat: <strong>1 114 DKK/miesiąc</strong></li>
 </ul>
 <p>Świadczenia wypłacane automatycznie na NemKonto po rejestracji dziecka z numerem CPR.</p>
 <a href="https://www.borger.dk/familie-og-boern/familieydelser-oversigt/boerne-ungeydelse" target="_blank" rel="noopener">→ Świadczenia na dzieci (lifeindenmark.borger.dk)</a>`,
 ur:`<p><strong>Børnecheck</strong> (سرکاری نام: børne- og ungeydelse) ریاست کی طرف سے ہر 18 سال سے کم عمر بچے کے لیے ٹیکس سے پاک ادائیگی ہے۔ قابل ذکر بات: <strong>آپ کو درخواست نہیں دینی ہوتی۔</strong> یہ آپ کے NemKonto میں خود بخود ادا ہو جاتا ہے جب آپ کا بچہ CPR نمبر کے ساتھ رجسٹر ہو۔</p>
-<p><strong>شرحیں (2025):</strong></p>
+<p><strong>شرحیں (2026):</strong></p>
 <table class="info-table">
   <tr><th>بچے کی عمر</th><th>رقم</th><th>فی سال</th></tr>
-  <tr><td>0 – 2 سال</td><td>5,292 DKK</td><td>21,168 DKK</td></tr>
+  <tr><td>0 – 2 سال</td><td>5,370 DKK</td><td>21,480 DKK</td></tr>
   <tr><td>3 – 6 سال</td><td>4,194 DKK</td><td>16,776 DKK</td></tr>
   <tr><td>7 – 14 سال</td><td>3,300 DKK</td><td>13,200 DKK</td></tr>
   <tr><td>15 – 17 سال</td><td>1,100 DKK</td><td>13,200 DKK</td></tr>
@@ -4111,7 +4111,7 @@ de:`<p>Wenn Sie planen, Dänemark in einigen Jahren zu verlassen, oder eine engl
   <li><span class="step-num">2</span>Wyniki przyjęć opublikowane w lipcu (główna runda)</li>
   <li><span class="step-num">3</span>Zarejestruj się przez MitID po przyjęciu</li>
 </ol>
-<p><strong>SU — duńskie stypendium studenckie:</strong> Studenci zarejestrowani w Danii mogą ubiegać się o SU (Statens Uddannelsesstøtte) — ok. 6 321 DKK/mies. (2025) dla samodzielnych studentów. Dostępne dla obywateli UE pracujących w Danii. Sprawdź swój dział kadr zanim założysz, że musisz płacić sam.</p>`,
+<p><strong>SU — duńskie stypendium studenckie:</strong> Studenci zarejestrowani w Danii mogą ubiegać się o SU (Statens Uddannelsesstøtte) — ok. 7 426 DKK/mies. (2026) dla studentów mieszkających samodzielnie. Dostępne dla obywateli UE pracujących w Danii. Sprawdź swój dział kadr zanim założysz, że musisz płacić sam.</p>`,
 ur:`<p>اگر آپ چند سالوں میں ڈنمارک چھوڑنے کا ارادہ رکھتے ہیں، یا انگریزی نصاب کی تعلیم پسند کرتے ہیں، تو بین الاقوامی اسکول ایک اچھا آپشن ہے۔ یہ نجی ہیں اور فیس لی جاتی ہے۔</p>
 <table class="info-table">
   <tr><th>اسکول</th><th>شہر</th><th>سالانہ فیس (تخمینہ)</th></tr>
@@ -4137,7 +4137,7 @@ ur:`<p>اگر آپ چند سالوں میں ڈنمارک چھوڑنے کا ار�
     subtitle: { en:"The Life of the Mind", fr:"La Vie de l'Esprit", ar:"حياة العقل", es:"La Vida Intelectual", da:"Åndens liv", de:"Das Leben des Geistes", uk:"Розумове Життя", pl:"Życie Intelektualne", ur:"ذہن کی زندگی", fa:"زندگی ذهنی" },
     intro: { en:"Danish universities are world-class, tuition-free for EU students, and culturally unlike anything you've experienced.", fr:"Les universités danoises sont de classe mondiale et gratuites pour les étudiants UE.", ar:"الجامعات الدنماركية ذات مستوى عالمي ومجانية لطلاب الاتحاد الأوروبي.", es:"Las universidades danesas son de clase mundial y gratuitas para estudiantes UE.", da:"Danske universiteter er verdensklasse og gratis for EU-studerende.", de:"Dänische Universitäten sind weltklasse, für EU-Studierende gebührenfrei und kulturell einzigartig.", uk:"Данські університети — світового класу, безкоштовні для студентів ЄС і культурно несхожі на все, що ви знали раніше.", pl:"Duńskie uczelnie są światowej klasy, bezpłatne dla studentów UE i kulturowo niepodobne do niczego, co znałeś wcześniej.", ur:"ڈنمارکی یونیورسٹیاں عالمی معیار کی ہیں، EU طلبہ کے لیے ٹیوشن فری ہیں، اور ثقافتی طور پر آپ کے تجربے سے بالکل مختلف ہیں۔" },
     readTime: "14 min",
-    lastUpdated: "2025-01",
+    lastUpdated: "2026-12",
     sections: [
       {
         icon: "🏛️",
@@ -4252,12 +4252,11 @@ ur:`<p>ڈنمارک کے آٹھ سرکاری یونیورسٹیاں اور در�
 <p><strong>SU — Statens Uddannelsesstøtte (State Education Grant):</strong></p>
 <p>SU is a monthly grant from the Danish state for students enrolled in recognised education. <strong>No repayment required</strong> (it's a grant, not a loan).</p>
 <table class="info-table">
-  <tr><th>Situation</th><th>Monthly SU (2025)</th></tr>
-  <tr><td>Under 20, living at home</td><td>DKK 822</td></tr>
-  <tr><td>Under 20, living independently</td><td>DKK 2,936</td></tr>
-  <tr><td>Over 20, living independently (most students)</td><td>DKK 6,321</td></tr>
+  <tr><th>Situation</th><th>Monthly SU (2026)</th></tr>
+  <tr><td>Living away from your parents (most students)</td><td>DKK 7,426</td></tr>
+  <tr><td>Living with your parents</td><td>DKK 1,154, plus a supplement that depends on your parents' income</td></tr>
 </table>
-<p>Students can also apply for an <strong>SU loan</strong> of up to DKK 4,204/month on top of the grant, at a low interest rate.</p>
+<p>Students can also apply for an <strong>SU loan</strong> of up to DKK 3,799/month on top of the grant, at a low interest rate.</p>
 <p class="callout-warning">EU citizens working and paying taxes in Denmark are generally eligible for SU. Non-EU students are not eligible unless they have permanent residency or a special permit.</p>
 <a href="https://www.su.dk/english/" target="_blank" rel="noopener">→ Apply for SU (official, English)</a>`,
 da:`<p><strong>Studieafgift efter statsborgerskab:</strong></p>
@@ -4268,12 +4267,11 @@ da:`<p><strong>Studieafgift efter statsborgerskab:</strong></p>
 <p><strong>SU — Statens Uddannelsesstøtte:</strong></p>
 <p>SU er et månedligt tilskud fra den danske stat til studerende indskrevet på anerkendt uddannelse. <strong>Ingen tilbagebetaling kræves</strong> (det er et tilskud, ikke et lån).</p>
 <table class="info-table">
-  <tr><th>Situation</th><th>Månedlig SU (2025)</th></tr>
-  <tr><td>Under 20, hjemmeboende</td><td>822 kr.</td></tr>
-  <tr><td>Under 20, udeboende</td><td>2.936 kr.</td></tr>
-  <tr><td>Over 20, udeboende (de fleste studerende)</td><td>6.321 kr.</td></tr>
+  <tr><th>Situation</th><th>Månedlig SU (2026)</th></tr>
+  <tr><td>Udeboende (de fleste studerende)</td><td>7.426 kr.</td></tr>
+  <tr><td>Hjemmeboende</td><td>1.154 kr. plus et tillæg, der afhænger af dine forældres indkomst</td></tr>
 </table>
-<p>Studerende kan også søge om et <strong>SU-lån</strong> på op til 4.204 kr./måned oven i tilskuddet til lav rente.</p>
+<p>Studerende kan også søge om et <strong>SU-lån</strong> på op til 3.799 kr./måned oven i tilskuddet til lav rente.</p>
 <p class="callout-warning">EU-borgere der arbejder og betaler skat i Danmark er generelt berettiget til SU. Ikke-EU-studerende er ikke berettiget, medmindre de har permanent opholdstilladelse eller en særlig tilladelse.</p>
 <a href="https://www.su.dk/english/" target="_blank" rel="noopener">→ Ansøg om SU (officiel, engelsk)</a>`,
 fr:`<p><strong>Frais de scolarité selon la nationalité :</strong></p>
@@ -4284,12 +4282,11 @@ fr:`<p><strong>Frais de scolarité selon la nationalité :</strong></p>
 <p><strong>SU — Statens Uddannelsesstøtte (Aide à l'éducation de l'État) :</strong></p>
 <p>Le SU est une allocation mensuelle de l'État danois pour les étudiants inscrits dans un établissement reconnu. <strong>Aucun remboursement requis</strong> (c'est une bourse, pas un prêt).</p>
 <table class="info-table">
-  <tr><th>Situation</th><th>SU mensuel (2025)</th></tr>
-  <tr><td>Moins de 20 ans, vivant chez les parents</td><td>822 DKK</td></tr>
-  <tr><td>Moins de 20 ans, vivant de façon indépendante</td><td>2 936 DKK</td></tr>
-  <tr><td>Plus de 20 ans, vivant de façon indépendante (la plupart)</td><td>6 321 DKK</td></tr>
+  <tr><th>Situation</th><th>SU mensuel (2026)</th></tr>
+  <tr><td>Vivant hors du domicile parental (la plupart des étudiants)</td><td>7 426 DKK</td></tr>
+  <tr><td>Vivant chez les parents</td><td>1 154 DKK, plus un complément qui dépend des revenus des parents</td></tr>
 </table>
-<p>Les étudiants peuvent aussi demander un <strong>prêt SU</strong> allant jusqu'à 4 204 DKK/mois en plus de la bourse, à faible taux d'intérêt.</p>
+<p>Les étudiants peuvent aussi demander un <strong>prêt SU</strong> allant jusqu'à 3 799 DKK/mois en plus de la bourse, à faible taux d'intérêt.</p>
 <p class="callout-warning">Les citoyens de l'UE qui travaillent et paient des impôts au Danemark sont généralement éligibles au SU. Les étudiants non-UE n'y sont pas éligibles sauf s'ils ont la résidence permanente ou un permis spécial.</p>
 <a href="https://www.su.dk/english/" target="_blank" rel="noopener">→ Demander le SU (officiel, anglais)</a>`,
 ar:`<p><strong>الرسوم الدراسية حسب الجنسية:</strong></p>
@@ -4300,12 +4297,11 @@ ar:`<p><strong>الرسوم الدراسية حسب الجنسية:</strong></p>
 <p><strong>SU — Statens Uddannelsesstøtte (منحة الدولة التعليمية):</strong></p>
 <p>SU منحة شهرية من الدولة الدنماركية للطلاب المسجلين في تعليم معترف به. <strong>لا يُسترد منها شيء</strong> (منحة وليست قرضاً).</p>
 <table class="info-table">
-  <tr><th>الوضع</th><th>SU الشهري (2025)</th></tr>
-  <tr><td>دون 20 سنة، يسكن مع الأهل</td><td>822 DKK</td></tr>
-  <tr><td>دون 20 سنة، يسكن مستقلاً</td><td>2,936 DKK</td></tr>
-  <tr><td>فوق 20 سنة، يسكن مستقلاً (معظم الطلاب)</td><td>6,321 DKK</td></tr>
+  <tr><th>الوضع</th><th>SU الشهري (2026)</th></tr>
+  <tr><td>السكن بعيداً عن الوالدين (معظم الطلاب)</td><td>7,426 DKK</td></tr>
+  <tr><td>السكن مع الوالدين</td><td>1,154 DKK، إضافةً إلى مبلغ تكميلي يعتمد على دخل الوالدين</td></tr>
 </table>
-<p>يمكن للطلاب أيضاً التقدم بطلب <strong>قرض SU</strong> بحد أقصى 4,204 DKK/شهر إضافةً للمنحة بفائدة منخفضة.</p>
+<p>يمكن للطلاب أيضاً التقدم بطلب <strong>قرض SU</strong> بحد أقصى 3,799 DKK/شهر إضافةً للمنحة بفائدة منخفضة.</p>
 <p class="callout-warning">مواطنو الاتحاد الأوروبي الذين يعملون ويدفعون الضرائب في الدنمارك مؤهّلون عموماً للحصول على SU. طلاب من خارج الاتحاد الأوروبي غير مؤهّلين ما لم يكن لديهم إقامة دائمة أو تصريح خاص.</p>
 <a href="https://www.su.dk/english/" target="_blank" rel="noopener">← تقدّم للحصول على SU (رسمي، إنجليزي)</a>`,
 es:`<p><strong>Tasas de matrícula según la nacionalidad:</strong></p>
@@ -4316,12 +4312,11 @@ es:`<p><strong>Tasas de matrícula según la nacionalidad:</strong></p>
 <p><strong>SU — Statens Uddannelsesstøtte (Beca Estatal de Educación):</strong></p>
 <p>El SU es una beca mensual del Estado danés para estudiantes matriculados en una enseñanza reconocida. <strong>No hay que devolver nada</strong> (es una beca, no un préstamo).</p>
 <table class="info-table">
-  <tr><th>Situación</th><th>SU mensual (2025)</th></tr>
-  <tr><td>Menor de 20 años, viviendo en casa</td><td>822 DKK</td></tr>
-  <tr><td>Menor de 20 años, viviendo de forma independiente</td><td>2.936 DKK</td></tr>
-  <tr><td>Mayor de 20 años, viviendo de forma independiente (la mayoría)</td><td>6.321 DKK</td></tr>
+  <tr><th>Situación</th><th>SU mensual (2026)</th></tr>
+  <tr><td>Viviendo fuera del hogar de tus padres (la mayoría de los estudiantes)</td><td>7.426 DKK</td></tr>
+  <tr><td>Viviendo con tus padres</td><td>1.154 DKK, más un complemento que depende de los ingresos de tus padres</td></tr>
 </table>
-<p>Los estudiantes también pueden solicitar un <strong>préstamo SU</strong> de hasta 4.204 DKK/mes adicional a la beca, con un tipo de interés bajo.</p>
+<p>Los estudiantes también pueden solicitar un <strong>préstamo SU</strong> de hasta 3.799 DKK/mes adicional a la beca, con un tipo de interés bajo.</p>
 <p class="callout-warning">Los ciudadanos de la UE que trabajan y pagan impuestos en Dinamarca son generalmente elegibles para el SU. Los estudiantes no pertenecientes a la UE no son elegibles a menos que tengan residencia permanente o un permiso especial.</p>
 <a href="https://www.su.dk/english/" target="_blank" rel="noopener">→ Solicitar el SU (oficial, en inglés)</a>`,
 de:`<p><strong>Studiengebühren nach Staatsangehörigkeit:</strong></p>
@@ -4332,12 +4327,11 @@ de:`<p><strong>Studiengebühren nach Staatsangehörigkeit:</strong></p>
 <p><strong>SU — Statens Uddannelsesstøtte (Staatliche Bildungsbeihilfe):</strong></p>
 <p>Das SU ist ein monatlicher Zuschuss des dänischen Staates für Studierende, die in einer anerkannten Ausbildung eingeschrieben sind. <strong>Keine Rückzahlung erforderlich</strong> (es ist ein Zuschuss, kein Darlehen).</p>
 <table class="info-table">
-  <tr><th>Situation</th><th>Monatliches SU (2025)</th></tr>
-  <tr><td>Unter 20 Jahre, wohnhaft bei den Eltern</td><td>822 DKK</td></tr>
-  <tr><td>Unter 20 Jahre, eigenständig wohnend</td><td>2.936 DKK</td></tr>
-  <tr><td>Über 20 Jahre, eigenständig wohnend (die meisten Studierenden)</td><td>6.321 DKK</td></tr>
+  <tr><th>Situation</th><th>Monatliches SU (2026)</th></tr>
+  <tr><td>Nicht bei den Eltern wohnend (die meisten Studierenden)</td><td>7.426 DKK</td></tr>
+  <tr><td>Bei den Eltern wohnend</td><td>1.154 DKK, zuzüglich eines Zuschlags, der vom Einkommen Ihrer Eltern abhängt</td></tr>
 </table>
-<p>Studierende können zusätzlich zum Zuschuss ein <strong>SU-Darlehen</strong> von bis zu 4.204 DKK/Monat zu einem niedrigen Zinssatz beantragen.</p>
+<p>Studierende können zusätzlich zum Zuschuss ein <strong>SU-Darlehen</strong> von bis zu 3.799 DKK/Monat zu einem niedrigen Zinssatz beantragen.</p>
 <p class="callout-warning">EU-Bürger, die in Dänemark arbeiten und Steuern zahlen, haben in der Regel Anspruch auf SU. Nicht-EU-Studierende haben keinen Anspruch, sofern sie keine dauerhafte Aufenthaltserlaubnis oder eine besondere Genehmigung haben.</p>
 <a href="https://www.su.dk/english/" target="_blank" rel="noopener">→ SU beantragen (offiziell, Englisch)</a>`,
           uk:`<p><strong>Плата за навчання залежно від громадянства:</strong></p>
@@ -4348,12 +4342,11 @@ de:`<p><strong>Studiengebühren nach Staatsangehörigkeit:</strong></p>
 <p><strong>SU — Statens Uddannelsesstøtte (Державна освітня стипендія):</strong></p>
 <p>SU — щомісячна допомога від данської держави для студентів, зарахованих до визнаних навчальних закладів. <strong>Повертати не потрібно</strong> (це стипендія, не кредит).</p>
 <table class="info-table">
-  <tr><th>Ситуація</th><th>Місячний SU (2025)</th></tr>
-  <tr><td>До 20 років, живе з батьками</td><td>822 DKK</td></tr>
-  <tr><td>До 20 років, живе самостійно</td><td>2 936 DKK</td></tr>
-  <tr><td>Понад 20 років, живе самостійно (більшість студентів)</td><td>6 321 DKK</td></tr>
+  <tr><th>Ситуація</th><th>Місячний SU (2026)</th></tr>
+  <tr><td>Проживання окремо від батьків (більшість студентів)</td><td>7 426 DKK</td></tr>
+  <tr><td>Проживання з батьками</td><td>1 154 DKK плюс доплата, що залежить від доходу батьків</td></tr>
 </table>
-<p>Студенти також можуть отримати <strong>кредит SU</strong> до 4 204 DKK/місяць на додаток до стипендії за низькою відсотковою ставкою.</p>
+<p>Студенти також можуть отримати <strong>кредит SU</strong> до 3 799 DKK/місяць на додаток до стипендії за низькою відсотковою ставкою.</p>
 <p class="callout-warning">Громадяни ЄС, які працюють і сплачують податки в Данії, зазвичай мають право на SU. Студенти з-поза ЄС не мають права, якщо у них немає постійного проживання або спеціального дозволу.</p>
 <a href="https://www.su.dk/english/" target="_blank" rel="noopener">→ Подати заявку на SU (офіційно, англійською)</a>`,
                pl:`<p><strong>Czesne w zależności od obywatelstwa:</strong></p>
@@ -4364,12 +4357,11 @@ de:`<p><strong>Studiengebühren nach Staatsangehörigkeit:</strong></p>
 <p><strong>SU — Statens Uddannelsesstøtte (Państwowe Stypendium Edukacyjne):</strong></p>
 <p>SU to miesięczna dotacja od duńskiego państwa dla studentów zapisanych na uznane uczelnie. <strong>Brak spłaty</strong> — to dotacja, nie pożyczka.</p>
 <table class="info-table">
-  <tr><th>Sytuacja</th><th>Miesięczne SU (2025)</th></tr>
-  <tr><td>Poniżej 20 lat, mieszka z rodzicami</td><td>822 DKK</td></tr>
-  <tr><td>Poniżej 20 lat, mieszka samodzielnie</td><td>2 936 DKK</td></tr>
-  <tr><td>Powyżej 20 lat, mieszka samodzielnie (większość)</td><td>6 321 DKK</td></tr>
+  <tr><th>Sytuacja</th><th>Miesięczne SU (2026)</th></tr>
+  <tr><td>Mieszka poza domem rodziców (większość studentów)</td><td>7 426 DKK</td></tr>
+  <tr><td>Mieszka z rodzicami</td><td>1 154 DKK plus dodatek zależny od dochodów rodziców</td></tr>
 </table>
-<p>Studenci mogą też ubiegać się o <strong>pożyczkę SU</strong> do 4 204 DKK/mies. ponad dotację, przy niskim oprocentowaniu.</p>
+<p>Studenci mogą też ubiegać się o <strong>pożyczkę SU</strong> do 3 799 DKK/mies. ponad dotację, przy niskim oprocentowaniu.</p>
 <p class="callout-warning">Obywatele UE pracujący i płacący podatki w Danii są generalnie uprawnieni do SU. Studenci spoza UE nie są uprawnieni, chyba że mają stały pobyt lub specjalne zezwolenie.</p>
 <a href="https://www.su.dk/english/" target="_blank" rel="noopener">→ Złóż wniosek o SU (oficjalnie, po angielsku)</a>`,
 ur:`<p><strong>ٹیوشن فیس بلحاظِ شہریت:</strong></p>
@@ -4380,12 +4372,11 @@ ur:`<p><strong>ٹیوشن فیس بلحاظِ شہریت:</strong></p>
 <p><strong>SU — Statens Uddannelsesstøtte (ریاستی تعلیمی گرانٹ):</strong></p>
 <p>SU ڈنمارکی ریاست کی طرف سے منظور شدہ تعلیم میں داخل طلبہ کے لیے ماہانہ گرانٹ ہے۔ <strong>واپسی ضروری نہیں — یہ گرانٹ ہے، قرض نہیں۔</strong></p>
 <table class="info-table">
-  <tr><th>صورتحال</th><th>ماہانہ SU (2025)</th></tr>
-  <tr><td>20 سال سے کم، گھر پر</td><td>822 DKK</td></tr>
-  <tr><td>20 سال سے کم، آزادانہ</td><td>2,936 DKK</td></tr>
-  <tr><td>20 سال سے زیادہ، آزادانہ (زیادہ تر طلبہ)</td><td>6,321 DKK</td></tr>
+  <tr><th>صورتحال</th><th>ماہانہ SU (2026)</th></tr>
+  <tr><td>والدین سے الگ رہنے والے (زیادہ تر طلبہ)</td><td>7,426 DKK</td></tr>
+  <tr><td>والدین کے ساتھ رہنے والے</td><td>1,154 DKK، اور والدین کی آمدنی کے مطابق اضافی رقم</td></tr>
 </table>
-<p>طلبہ <strong>SU قرض</strong> بھی لے سکتے ہیں — گرانٹ کے علاوہ 4,204 DKK/ماہ تک، کم سود پر۔</p>
+<p>طلبہ <strong>SU قرض</strong> بھی لے سکتے ہیں — گرانٹ کے علاوہ 3,799 DKK/ماہ تک، کم سود پر۔</p>
 <p class="callout-warning">EU شہری جو ڈنمارک میں کام کرتے اور ٹیکس دیتے ہیں وہ عموماً SU کے اہل ہیں۔ غیر EU طلبہ اہل نہیں جب تک کہ انہیں مستقل رہائش یا خصوصی اجازت نہ ہو۔</p>
 <a href="https://www.su.dk/english/" target="_blank" rel="noopener">→ SU کے لیے درخواست دیں (سرکاری، انگریزی)</a>`,
           fa:`<p><strong>شهریه بر اساس تابعیت:</strong></p>
@@ -4396,12 +4387,11 @@ ur:`<p><strong>ٹیوشن فیس بلحاظِ شہریت:</strong></p>
 <p><strong>SU — Statens Uddannelsesstøtte (کمک هزینه تحصیلی دولتی):</strong></p>
 <p>SU یک کمک هزینه ماهانه از دولت دانمارک برای دانشجویان ثبت‌نام‌شده در مؤسسات تأیید شده است. <strong>نیاز به بازپرداخت ندارد.</strong></p>
 <table class="info-table">
-  <tr><th>وضعیت</th><th>SU ماهانه (۲۰۲۵)</th></tr>
-  <tr><td>زیر ۲۰ سال، با والدین</td><td>۸۲۲ DKK</td></tr>
-  <tr><td>زیر ۲۰ سال، مستقل</td><td>۲٬۹۳۶ DKK</td></tr>
-  <tr><td>بالای ۲۰ سال، مستقل (اکثر دانشجویان)</td><td>۶٬۳۲۱ DKK</td></tr>
+  <tr><th>وضعیت</th><th>SU ماهانه (۲۰۲۶)</th></tr>
+  <tr><td>زندگی دور از خانه والدین (اکثر دانشجویان)</td><td>۷٬۴۲۶ DKK</td></tr>
+  <tr><td>زندگی با والدین</td><td>۱٬۱۵۴ DKK، به‌علاوه مبلغی تکمیلی که به درآمد والدین بستگی دارد</td></tr>
 </table>
-<p>دانشجویان همچنین می‌توانند <strong>وام SU</strong> تا ۴٬۲۰۴ DKK/ماه علاوه بر کمک هزینه، با نرخ بهره پایین دریافت کنند.</p>
+<p>دانشجویان همچنین می‌توانند <strong>وام SU</strong> تا ۳٬۷۹۹ DKK/ماه علاوه بر کمک هزینه، با نرخ بهره پایین دریافت کنند.</p>
 <p class="callout-warning">شهروندان اتحادیه اروپا که در دانمارک کار می‌کنند و مالیات می‌پردازند، معمولاً واجد شرایط SU هستند. دانشجویان غیر اتحادیه اروپا واجد شرایط نیستند، مگر اینکه اقامت دائمی یا مجوز خاص داشته باشند.</p>
 <a href="https://www.su.dk/english/" target="_blank" rel="noopener">→ درخواست SU (رسمی، به انگلیسی)</a>` }
       },
@@ -4605,7 +4595,7 @@ ur:`<p>ڈنمارکی یونیورسٹی کی ثقافت زیادہ تر مما�
     subtitle: { en:"The Danish Work World", fr:"Le Monde du Travail Danois", ar:"عالم العمل الدنماركي", es:"El Mundo Laboral Danés", da:"Den Danske Arbejdsverden", de:"Die dänische Arbeitswelt", uk:"Данський Світ Праці", pl:"Duński Świat Pracy", ur:"ڈنمارکی کام کی دنیا", fa:"دنیای کار دانمارکی" },
     intro: { en:"Danish work culture will surprise you. Flat hierarchy, 37-hour weeks, and a culture where leaving at 4pm is not just acceptable — it's expected.", fr:"La culture de travail danoise vous surprendra.", ar:"ثقافة العمل الدنماركية ستفاجئك.", es:"La cultura de trabajo danesa te sorprenderá.", da:"Dansk arbejdskultur vil overraske dig.", de:"Die dänische Arbeitskultur wird Sie überraschen. Flache Hierarchien, 37-Stunden-Wochen und eine Kultur, in der das Büro um 16 Uhr zu verlassen nicht nur akzeptabel ist — sondern erwartet wird.", uk:"Данська робоча культура вас здивує. Горизонтальна ієрархія, 37-годинний робочий тиждень і культура, де піти о 16:00 — не просто прийнятно, а очікувано.", pl:"Duńska kultura pracy Cię zaskoczy. Płaska hierarchia, 37-godzinne tygodnie i kultura, gdzie wyjście o 16:00 jest nie tylko akceptowalne — jest oczekiwane.", ur:"ڈنمارکی کام کی ثقافت آپ کو حیران کر دے گی۔ سپاٹ درجہ بندی، 37 گھنٹے کے ہفتے، اور ایک ایسی ثقافت جہاں شام 4 بجے جانا نہ صرف قابل قبول ہے — بلکہ متوقع ہے۔" },
     readTime: "18 min",
-    lastUpdated: "2025-01",
+    lastUpdated: "2026-12",
     sections: [
       {
         icon: "🛂",
@@ -4617,7 +4607,7 @@ ur:`<p>ڈنمارکی یونیورسٹی کی ثقافت زیادہ تر مما�
   <tr><td><strong>Supplementary Pay Limit Scheme</strong></td><td>Lower threshold (DKK 446,000/yr in 2026) but only for nationals of selected high-income countries with a labour-market need.</td><td>SIRI</td></tr>
   <tr><td><strong>Positive List (high education / labour shortage)</strong></td><td>Your profession appears on the <a href="https://www.nyidanmark.dk/en-GB/You-want-to-apply/Work/Positive-List-Higher-Education" target="_blank" rel="noopener">Positive List</a> (engineers, doctors, certain IT, nurses, etc.). No salary threshold beyond market wage.</td><td>SIRI</td></tr>
   <tr><td><strong>Fast-track Scheme</strong></td><td>Your employer is a SIRI-certified company. Approval in ~1 month vs 1–4 months. 4 sub-tracks: Pay Limit, Educational, Researcher, Short-term.</td><td>Certified employer applies</td></tr>
-  <tr><td><strong>Researcher / Establishment Card</strong></td><td>For researchers and recent graduates from approved Danish universities seeking work after studies.</td><td>SIRI / your university</td></tr>
+  <tr><td><strong>Researcher / Job seeking after a Danish degree</strong></td><td>For researchers, and for graduates of a Danish professional bachelor's, bachelor's, master's or PhD programme looking for work after their studies: 3 years if the student permit was applied for before 1 October 2026, otherwise 1 year (PhD graduates 3 years).</td><td>SIRI / your university</td></tr>
 </table>
 <p><strong>The single most useful site:</strong> <a href="https://www.workindenmark.dk" target="_blank" rel="noopener">workindenmark.dk</a> — Denmark's official portal for foreign job seekers, with vacancies, scheme details, and CV templates aligned to Danish norms.</p>
 <p><strong>Watch out for authorisation-required roles.</strong> Several professions require Danish authorisation/registration before you can work in them legally — these include nurses (DR-godkendelse), doctors (Sundhedsstyrelsen), psychologists, social workers (socialrådgiver), kindergarten teachers (pædagog), schoolteachers, and some legal roles. Check with your professional body before applying for jobs.</p>`,
@@ -4628,7 +4618,7 @@ da:`<p>Er du ikke EU/EØS-borger, kan du kun arbejde i Danmark med en opholds- o
   <tr><td><strong>Supplerende beløbsordning</strong></td><td>Lavere tærskel (446.000 kr./år i 2026), men kun for statsborgere i udvalgte høj-indkomstlande med arbejdsmarkedsbehov.</td><td>SIRI</td></tr>
   <tr><td><strong>Positivlisten</strong></td><td>Dit erhverv fremgår af <a href="https://www.nyidanmark.dk/en-GB/You-want-to-apply/Work/Positive-List-Higher-Education" target="_blank" rel="noopener">Positivlisten</a> (ingeniører, læger, visse IT-profiler, sygeplejersker osv.). Ingen løngrænse ud over markedsløn.</td><td>SIRI</td></tr>
   <tr><td><strong>Greencard-ordningen (Fast-track)</strong></td><td>Din arbejdsgiver er SIRI-certificeret. Godkendelse på ~1 måned vs. 1–4 måneder. 4 spor: Beløb, Uddannelse, Forsker, Kortvarigt.</td><td>Certificeret arbejdsgiver ansøger</td></tr>
-  <tr><td><strong>Forsker / Etableringsbevis</strong></td><td>For forskere og nyuddannede fra godkendte danske universiteter der søger arbejde efter studierne.</td><td>SIRI / dit universitet</td></tr>
+  <tr><td><strong>Forsker / Jobsøgning efter en dansk uddannelse</strong></td><td>For forskere og for dimittender fra en dansk professionsbachelor-, bachelor-, kandidat- eller ph.d.-uddannelse, der søger arbejde efter studierne: 3 år, hvis der blev søgt om studieopholdstilladelse før 1. oktober 2026, ellers 1 år (ph.d.-dimittender 3 år).</td><td>SIRI / dit universitet</td></tr>
 </table>
 <p><strong>Den mest nyttige side:</strong> <a href="https://www.workindenmark.dk" target="_blank" rel="noopener">workindenmark.dk</a> — Danmarks officielle portal for udenlandske jobsøgere, med stillingsopslag, ordningsdetaljer og CV-skabeloner.</p>
 <p><strong>Pas på erhverv der kræver godkendelse.</strong> Flere erhverv kræver dansk autorisation/registrering, inden du lovligt kan arbejde — herunder sygeplejersker, læger, psykologer, socialrådgivere, pædagoger, lærere og visse juridiske roller. Tjek med dit faglige organ, inden du søger jobs.</p>`,
@@ -4639,7 +4629,7 @@ fr:`<p>Si vous êtes un citoyen non-UE/EEE, vous ne pouvez travailler au Danemar
   <tr><td><strong>Régime supplémentaire de plafond salarial</strong></td><td>Seuil plus bas (446 000 DKK/an en 2026) mais réservé aux ressortissants de pays sélectionnés à hauts revenus avec un besoin du marché du travail.</td><td>SIRI</td></tr>
   <tr><td><strong>Liste positive (formation supérieure / pénurie de main-d'œuvre)</strong></td><td>Votre profession figure sur la <a href="https://www.nyidanmark.dk/en-GB/You-want-to-apply/Work/Positive-List-Higher-Education" target="_blank" rel="noopener">Liste positive</a> (ingénieurs, médecins, certains IT, infirmiers, etc.). Pas de seuil salarial au-delà du salaire du marché.</td><td>SIRI</td></tr>
   <tr><td><strong>Régime accéléré (Fast-track)</strong></td><td>Votre employeur est une entreprise certifiée SIRI. Approbation en ~1 mois vs 1–4 mois. 4 sous-filières : Plafond salarial, Formation, Chercheur, Court terme.</td><td>Employeur certifié postule</td></tr>
-  <tr><td><strong>Carte chercheur / d'établissement</strong></td><td>Pour les chercheurs et diplômés récents d'universités danoises approuvées cherchant un emploi après les études.</td><td>SIRI / votre université</td></tr>
+  <tr><td><strong>Chercheur / Recherche d’emploi après un diplôme danois</strong></td><td>Pour les chercheurs et les titulaires d’un diplôme danois de licence professionnelle, de licence, de master ou de doctorat à la recherche d’un emploi après leurs études : 3 ans si la demande de permis de séjour étudiant a été déposée avant le 1er octobre 2026, sinon 1 an (3 ans pour les titulaires d’un doctorat).</td><td>SIRI / votre université</td></tr>
 </table>
 <p><strong>Le site le plus utile :</strong> <a href="https://www.workindenmark.dk" target="_blank" rel="noopener">workindenmark.dk</a> — le portail officiel danois pour les demandeurs d'emploi étrangers, avec des offres, détails des régimes et modèles de CV adaptés aux normes danoises.</p>
 <p><strong>Attention aux professions nécessitant une autorisation.</strong> Plusieurs professions requièrent une autorisation/inscription danoise avant de pouvoir y exercer légalement — infirmiers, médecins, psychologues, travailleurs sociaux, éducateurs de maternelle, enseignants et certains rôles juridiques. Vérifiez auprès de votre ordre professionnel avant de postuler.</p>`,
@@ -4650,7 +4640,7 @@ ar:`<p>إن كنت مواطناً من خارج الاتحاد الأوروبي/
   <tr><td><strong>نظام حد الراتب التكميلي</strong></td><td>حد أدنى أقل (446,000 DKK/سنة في 2026) لكن لمواطني دول ذات دخل مرتفع محددة ذات حاجة سوقية.</td><td>SIRI</td></tr>
   <tr><td><strong>القائمة الإيجابية (تعليم عالٍ / نقص عمالة)</strong></td><td>مهنتك مدرجة في <a href="https://www.nyidanmark.dk/en-GB/You-want-to-apply/Work/Positive-List-Higher-Education" target="_blank" rel="noopener">القائمة الإيجابية</a> (مهندسون، أطباء، تقنية معلومات، ممرضون إلخ). لا حد راتب بخلاف أجر السوق.</td><td>SIRI</td></tr>
   <tr><td><strong>نظام المسار السريع</strong></td><td>صاحب عملك شركة معتمدة من SIRI. موافقة في ~شهر مقابل 1–4 أشهر. 4 مسارات فرعية: راتب، تعليمي، باحث، قصير الأجل.</td><td>صاحب عمل معتمد يتقدم</td></tr>
-  <tr><td><strong>بطاقة باحث / تأسيس</strong></td><td>للباحثين والخريجين الجدد من جامعات دنماركية معتمدة يبحثون عن عمل بعد الدراسة.</td><td>SIRI / جامعتك</td></tr>
+  <tr><td><strong>باحث / البحث عن عمل بعد الحصول على شهادة دنماركية</strong></td><td>للباحثين ولخريجي برامج البكالوريوس المهني أو البكالوريوس أو الماجستير أو الدكتوراه الدنماركية الباحثين عن عمل بعد الدراسة: 3 سنوات إذا قُدّم طلب تصريح إقامة الطالب قبل 1 أكتوبر 2026، وسنة واحدة في غير ذلك (3 سنوات لخريجي الدكتوراه).</td><td>SIRI / جامعتك</td></tr>
 </table>
 <p><strong>الموقع الأكثر فائدة:</strong> <a href="https://www.workindenmark.dk" target="_blank" rel="noopener">workindenmark.dk</a> — البوابة الرسمية الدنماركية للباحثين عن عمل الأجانب، بها وظائف شاغرة وتفاصيل الأنظمة ونماذج السيرة الذاتية.</p>
 <p><strong>احذر المهن التي تستلزم ترخيصاً.</strong> تتطلب عدة مهن ترخيصاً/تسجيلاً دنماركياً قبل ممارسة العمل قانونياً — وتشمل الممرضين والأطباء والنفسيين والعمال الاجتماعيين ومعلمي الروضة والمعلمين وبعض الأدوار القانونية. تحقق مع هيئتك المهنية قبل التقدم للوظائف.</p>`,
@@ -4661,7 +4651,7 @@ es:`<p>Si eres ciudadano de fuera de la UE/EEE, solo puedes trabajar en Dinamarc
   <tr><td><strong>Esquema de Límite Salarial Complementario</strong></td><td>Umbral más bajo (446.000 DKK/año en 2026), pero solo para ciudadanos de países de ingresos altos seleccionados con necesidad en el mercado laboral.</td><td>SIRI</td></tr>
   <tr><td><strong>Lista Positiva (educación superior / escasez de mano de obra)</strong></td><td>Tu profesión aparece en la <a href="https://www.nyidanmark.dk/en-GB/You-want-to-apply/Work/Positive-List-Higher-Education" target="_blank" rel="noopener">Lista Positiva</a> (ingenieros, médicos, ciertos perfiles de TI, enfermeros, etc.). Sin umbral salarial más allá del salario de mercado.</td><td>SIRI</td></tr>
   <tr><td><strong>Esquema Fast-track</strong></td><td>Tu empleador es una empresa certificada por SIRI. Aprobación en ~1 mes frente a 1–4 meses. 4 subvías: Límite salarial, Educativo, Investigador, Corto plazo.</td><td>El empleador certificado solicita</td></tr>
-  <tr><td><strong>Tarjeta de Investigador / Establecimiento</strong></td><td>Para investigadores y recién graduados de universidades danesas aprobadas que buscan trabajo después de sus estudios.</td><td>SIRI / tu universidad</td></tr>
+  <tr><td><strong>Investigador / Búsqueda de empleo tras obtener un título danés</strong></td><td>Para investigadores y titulados de programas daneses de grado profesional, grado universitario, máster o doctorado que buscan empleo tras sus estudios: 3 años si la solicitud del permiso de estudiante se presentó antes del 1 de octubre de 2026; en caso contrario, 1 año (3 años para titulados de doctorado).</td><td>SIRI / tu universidad</td></tr>
 </table>
 <p><strong>El sitio más útil:</strong> <a href="https://www.workindenmark.dk" target="_blank" rel="noopener">workindenmark.dk</a> — el portal oficial danés para candidatos extranjeros, con vacantes, detalles de los esquemas y plantillas de CV adaptadas a las normas danesas.</p>
 <p><strong>Atención a las profesiones que requieren autorización.</strong> Varias profesiones requieren autorización/registro danés antes de poder ejercerlas legalmente — entre ellas enfermeros, médicos, psicólogos, trabajadores sociales, educadores de jardín de infancia, maestros y algunos roles jurídicos. Consulta con tu organismo profesional antes de solicitar empleos.</p>`,
@@ -4672,7 +4662,7 @@ de:`<p>Wenn Sie Staatsangehöriger eines Nicht-EU/EWR-Landes sind, können Sie i
   <tr><td><strong>Ergänzende Gehaltsgrenzregelung</strong></td><td>Niedrigere Schwelle (446.000 DKK/Jahr in 2026), aber nur für Staatsangehörige bestimmter einkommensstarker Länder mit Arbeitskräftebedarf.</td><td>SIRI</td></tr>
   <tr><td><strong>Positivliste (Hochschulbildung / Fachkräftemangel)</strong></td><td>Ihr Beruf erscheint auf der <a href="https://www.nyidanmark.dk/en-GB/You-want-to-apply/Work/Positive-List-Higher-Education" target="_blank" rel="noopener">Positivliste</a> (Ingenieure, Ärzte, bestimmte IT-Profile, Krankenpfleger usw.). Keine Gehaltsschwelle über dem Marktlohn.</td><td>SIRI</td></tr>
   <tr><td><strong>Fast-Track-Regelung</strong></td><td>Ihr Arbeitgeber ist ein SIRI-zertifiziertes Unternehmen. Genehmigung in ~1 Monat statt 1–4 Monate. 4 Unterrouten: Gehaltsgrenze, Bildung, Forscher, Kurzfristig.</td><td>Zertifizierter Arbeitgeber beantragt</td></tr>
-  <tr><td><strong>Forscher- / Gründerkarte</strong></td><td>Für Forscher und Absolventen anerkannter dänischer Universitäten, die nach dem Studium Arbeit suchen.</td><td>SIRI / Ihre Universität</td></tr>
+  <tr><td><strong>Forscher / Arbeitssuche nach einem dänischen Abschluss</strong></td><td>Für Forscher und Absolventen eines dänischen Professionsbachelor-, Bachelor-, Master- oder Promotionsstudiengangs, die nach dem Studium Arbeit suchen: 3 Jahre, wenn der Antrag auf die studentische Aufenthaltserlaubnis vor dem 1. Oktober 2026 gestellt wurde, andernfalls 1 Jahr (3 Jahre für Promovierte).</td><td>SIRI / Ihre Universität</td></tr>
 </table>
 <p><strong>Die nützlichste Website:</strong> <a href="https://www.workindenmark.dk" target="_blank" rel="noopener">workindenmark.dk</a> — Dänemarks offizielles Portal für ausländische Jobsuchende, mit Stellenangeboten, Regelungsdetails und Lebenslaufvorlagen nach dänischen Normen.</p>
 <p><strong>Achtung bei Berufen mit Zulassungspflicht.</strong> Mehrere Berufe erfordern eine dänische Zulassung/Registrierung, bevor Sie legal arbeiten dürfen — darunter Krankenpfleger, Ärzte, Psychologen, Sozialarbeiter, Kindergärtner, Lehrer und bestimmte Rechtspositionen. Erkundigen Sie sich bei Ihrer Berufsorganisation, bevor Sie sich auf Stellen bewerben.</p>`,
@@ -4683,7 +4673,7 @@ de:`<p>Wenn Sie Staatsangehöriger eines Nicht-EU/EWR-Landes sind, können Sie i
   <tr><td><strong>Додаткова схема зарплатного ліміту</strong></td><td>Нижчий поріг (446 000 DKK/рік у 2026), але лише для громадян окремих країн із високим доходом і потребами ринку праці.</td><td>SIRI</td></tr>
   <tr><td><strong>Позитивний список (вища освіта / брак кадрів)</strong></td><td>Ваша професія є в <a href="https://www.nyidanmark.dk/en-GB/You-want-to-apply/Work/Positive-List-Higher-Education" target="_blank" rel="noopener">Позитивному списку</a> (інженери, лікарі, певні IT-фахівці, медсестри тощо). Немає зарплатного порогу понад ринкову ставку.</td><td>SIRI</td></tr>
   <tr><td><strong>Прискорена схема (Fast-track)</strong></td><td>Ваш роботодавець є сертифікованою компанією SIRI. Схвалення ~за 1 місяць проти 1–4 місяців. 4 підтипи: зарплатний ліміт, освіта, дослідник, короткостроковий.</td><td>Сертифікований роботодавець подає</td></tr>
-  <tr><td><strong>Картка дослідника / засновника</strong></td><td>Для дослідників і нещодавніх випускників визнаних данських університетів, що шукають роботу після навчання.</td><td>SIRI / ваш університет</td></tr>
+  <tr><td><strong>Дослідник / Пошук роботи після здобуття данського диплома</strong></td><td>Для дослідників і випускників данських програм професійного бакалаврату, бакалаврату, магістратури або PhD, які шукають роботу після навчання: 3 роки, якщо заяву на студентську посвідку на проживання подано до 1 жовтня 2026 року, інакше 1 рік (для випускників PhD 3 роки).</td><td>SIRI / ваш університет</td></tr>
 </table>
 <p><strong>Найкорисніший сайт:</strong> <a href="https://www.workindenmark.dk" target="_blank" rel="noopener">workindenmark.dk</a> — офіційний данський портал для іноземних шукачів роботи, з вакансіями, деталями схем і шаблонами CV за данськими стандартами.</p>
 <p><strong>Зверніть увагу на професії, що вимагають авторизації.</strong> Кілька професій потребують данської авторизації/реєстрації перед легальною роботою — медсестри, лікарі, психологи, соціальні працівники, вихователі дитсадків, вчителі та окремі юридичні ролі. Проконсультуйтесь у своїй професійній організації перед пошуком роботи.</p>`,
@@ -5023,9 +5013,9 @@ ur:`<p>آپ کی ڈینش تنخواہ کی پرچی (lønseddel) پہلے گی�
         icon: "🛡️",
         title: {en:"A-kasse — Unemployment Insurance (Join Before You Need It)", da:"A-kasse — dagpengeforsikring (tilmeld dig inden du har brug for det)", ar:"A-kasse — تأمين البطالة (انضمّ قبل أن تحتاجه)", de:"A-kasse — Arbeitslosenversicherung (treten Sie bei, bevor Sie sie brauchen)", es:"A-kasse — Seguro de desempleo (afíliate antes de necesitarlo)", fa:"A-kasse — بیمه‌ی بیکاری (پیش از آنکه به آن نیاز پیدا کنید عضو شوید)", fr:"A-kasse — assurance chômage (adhérez avant d'en avoir besoin)", pl:"A-kasse — ubezpieczenie od bezrobocia (zapisz się, zanim go potrzebujesz)", uk:"A-kasse — страхування на випадок безробіття (приєднайтесь до того, як знадобиться)", ur:"A-kasse — بے روزگاری کا انشورنس (ضرورت سے پہلے شامل ہوں)" },
         content: { en:`<p><strong>A-kasse</strong> (arbejdsløshedskasse) is Denmark's unemployment insurance system. It is <strong>voluntary, not automatic</strong> — you must join and pay contributions to receive benefits if you lose your job.</p>
-<p><strong>Key facts (2025):</strong></p>
+<p><strong>Key facts (2026):</strong></p>
 <ul>
-  <li><strong>Maximum benefit:</strong> DKK 21,091/month (2025) — that's the cap. The "90% of salary" rule only applies up to this ceiling, so most full-time earners receive 50–60% of their previous pay, not 90%.</li>
+  <li><strong>Maximum benefit:</strong> DKK 22,041/month (2026) — that's the cap. The "90% of salary" rule only applies up to this ceiling, so most full-time earners receive 50–60% of their previous pay, not 90%.</li>
   <li><strong>Duration:</strong> Up to 2 years of benefits within a 3-year period</li>
   <li><strong>Membership cost:</strong> Typically DKK 400–600/month depending on the a-kasse</li>
   <li><strong>Waiting period:</strong> You must be a member for at least 12 months AND have worked at least 1,924 hours in the last 3 years before you can claim</li>
@@ -5041,9 +5031,9 @@ ur:`<p>آپ کی ڈینش تنخواہ کی پرچی (lønseddel) پہلے گی�
 </ul>
 <a href="https://www.ase.dk/eng" target="_blank" rel="noopener">→ ASE a-kasse (English)</a>`,
 da:`<p><strong>A-kasse</strong> (arbejdsløshedskasse) er Danmarks dagpengesystem. Det er <strong>frivilligt, ikke automatisk</strong> — du skal tilmelde dig og betale bidrag for at modtage dagpenge, hvis du mister dit job.</p>
-<p><strong>Nøglefakta (2025):</strong></p>
+<p><strong>Nøglefakta (2026):</strong></p>
 <ul>
-  <li><strong>Maksimal ydelse:</strong> 21.091 kr./måned (2025) — det er loftet. "90%-reglen" gælder kun op til dette loft, så de fleste fuldtidsansatte modtager 50–60% af deres tidligere løn, ikke 90%.</li>
+  <li><strong>Maksimal ydelse:</strong> 22.041 kr./måned (2026) — det er loftet. "90%-reglen" gælder kun op til dette loft, så de fleste fuldtidsansatte modtager 50–60% af deres tidligere løn, ikke 90%.</li>
   <li><strong>Varighed:</strong> Op til 2 års dagpenge inden for en 3-årig periode</li>
   <li><strong>Medlemskabsomkostning:</strong> Typisk 400–600 kr./måned afhængigt af a-kassen</li>
   <li><strong>Karenstid:</strong> Du skal være medlem i mindst 12 måneder OG have arbejdet mindst 1.924 timer i de seneste 3 år, inden du kan søge dagpenge</li>
@@ -5059,9 +5049,9 @@ da:`<p><strong>A-kasse</strong> (arbejdsløshedskasse) er Danmarks dagpengesyste
 </ul>
 <a href="https://www.ase.dk/eng" target="_blank" rel="noopener">→ ASE a-kasse (engelsk)</a>`,
 fr:`<p>L'<strong>a-kasse</strong> (arbejdsløshedskasse) est le système d'assurance chômage danois. Il est <strong>volontaire, pas automatique</strong> — vous devez adhérer et payer des cotisations pour recevoir des prestations si vous perdez votre emploi.</p>
-<p><strong>Informations clés (2025) :</strong></p>
+<p><strong>Informations clés (2026) :</strong></p>
 <ul>
-  <li><strong>Prestation maximale :</strong> 21 091 DKK/mois (2025) — c'est le plafond. La règle des "90% du salaire" ne s'applique que jusqu'à ce plafond, donc la plupart des travailleurs à temps plein reçoivent 50–60% de leur salaire précédent, pas 90%.</li>
+  <li><strong>Prestation maximale :</strong> 22 041 DKK/mois (2026) — c'est le plafond. La règle des "90% du salaire" ne s'applique que jusqu'à ce plafond, donc la plupart des travailleurs à temps plein reçoivent 50–60% de leur salaire précédent, pas 90%.</li>
   <li><strong>Durée :</strong> Jusqu'à 2 ans de prestations sur une période de 3 ans</li>
   <li><strong>Coût d'adhésion :</strong> Généralement 400–600 DKK/mois selon l'a-kasse</li>
   <li><strong>Délai d'attente :</strong> Vous devez être membre pendant au moins 12 mois ET avoir travaillé au moins 1 924 heures dans les 3 dernières années avant de pouvoir faire une demande</li>
@@ -5077,9 +5067,9 @@ fr:`<p>L'<strong>a-kasse</strong> (arbejdsløshedskasse) est le système d'assur
 </ul>
 <a href="https://www.ase.dk/eng" target="_blank" rel="noopener">→ ASE a-kasse (anglais)</a>`,
 ar:`<p><strong>A-kasse</strong> (arbejdsløshedskasse) هو نظام التأمين ضد البطالة في الدنمارك. وهو <strong>طوعي وليس تلقائياً</strong> — يجب الانضمام ودفع الاشتراكات لاستلام المزايا عند فقدان العمل.</p>
-<p><strong>حقائق أساسية (2025):</strong></p>
+<p><strong>حقائق أساسية (2026):</strong></p>
 <ul>
-  <li><strong>الحد الأقصى للمزايا:</strong> 21,091 DKK/شهر (2025) — هذا هو السقف. قاعدة "90% من الراتب" تنطبق فقط حتى هذا السقف، لذا يتلقى معظم العاملين بدوام كامل 50–60% من راتبهم السابق، لا 90%.</li>
+  <li><strong>الحد الأقصى للمزايا:</strong> 22,041 DKK/شهر (2026) — هذا هو السقف. قاعدة "90% من الراتب" تنطبق فقط حتى هذا السقف، لذا يتلقى معظم العاملين بدوام كامل 50–60% من راتبهم السابق، لا 90%.</li>
   <li><strong>المدة:</strong> حتى سنتين من المزايا خلال فترة 3 سنوات</li>
   <li><strong>تكلفة العضوية:</strong> عادةً 400–600 DKK/شهر حسب الـ a-kasse</li>
   <li><strong>فترة الانتظار:</strong> يجب أن تكون عضواً لمدة 12 شهراً على الأقل وأن تكون قد عملت 1,924 ساعة على الأقل خلال آخر 3 سنوات قبل التقدم بمطالبة</li>
@@ -5095,9 +5085,9 @@ ar:`<p><strong>A-kasse</strong> (arbejdsløshedskasse) هو نظام التأم�
 </ul>
 <a href="https://www.ase.dk/eng" target="_blank" rel="noopener">← ASE a-kasse (إنجليزي)</a>`,
 es:`<p>La <strong>A-kasse</strong> (arbejdsløshedskasse) es el sistema de seguro de desempleo de Dinamarca. Es <strong>voluntario, no automático</strong> — debes inscribirte y pagar contribuciones para recibir prestaciones si pierdes tu trabajo.</p>
-<p><strong>Datos clave (2025):</strong></p>
+<p><strong>Datos clave (2026):</strong></p>
 <ul>
-  <li><strong>Prestación máxima:</strong> 21.091 DKK/mes (2025) — ese es el tope. La regla del "90% del salario" solo aplica hasta este límite, por lo que la mayoría de los trabajadores a tiempo completo reciben entre el 50–60% de su salario anterior, no el 90%.</li>
+  <li><strong>Prestación máxima:</strong> 22.041 DKK/mes (2026) — ese es el tope. La regla del "90% del salario" solo aplica hasta este límite, por lo que la mayoría de los trabajadores a tiempo completo reciben entre el 50–60% de su salario anterior, no el 90%.</li>
   <li><strong>Duración:</strong> Hasta 2 años de prestaciones dentro de un período de 3 años</li>
   <li><strong>Costo de membresía:</strong> Generalmente 400–600 DKK/mes según la a-kasse</li>
   <li><strong>Período de espera:</strong> Debes ser miembro al menos 12 meses Y haber trabajado al menos 1.924 horas en los últimos 3 años antes de poder solicitar prestaciones</li>
@@ -5113,9 +5103,9 @@ es:`<p>La <strong>A-kasse</strong> (arbejdsløshedskasse) es el sistema de segur
 </ul>
 <a href="https://www.ase.dk/eng" target="_blank" rel="noopener">→ ASE a-kasse (inglés)</a>`,
 de:`<p>Die <strong>A-kasse</strong> (arbejdsløshedskasse) ist das dänische Arbeitslosenversicherungssystem. Es ist <strong>freiwillig, nicht automatisch</strong> — Sie müssen beitreten und Beiträge zahlen, um Leistungen zu erhalten, wenn Sie Ihren Job verlieren.</p>
-<p><strong>Wichtige Fakten (2025):</strong></p>
+<p><strong>Wichtige Fakten (2026):</strong></p>
 <ul>
-  <li><strong>Höchstleistung:</strong> 21.091 DKK/Monat (2025) — das ist die Obergrenze. Die "90%-des-Gehalts"-Regel gilt nur bis zu dieser Obergrenze, sodass die meisten Vollzeitbeschäftigten 50–60 % ihres früheren Lohns erhalten, nicht 90 %.</li>
+  <li><strong>Höchstleistung:</strong> 22.041 DKK/Monat (2026) — das ist die Obergrenze. Die "90%-des-Gehalts"-Regel gilt nur bis zu dieser Obergrenze, sodass die meisten Vollzeitbeschäftigten 50–60 % ihres früheren Lohns erhalten, nicht 90 %.</li>
   <li><strong>Dauer:</strong> Bis zu 2 Jahre Leistungen innerhalb eines Zeitraums von 3 Jahren</li>
   <li><strong>Mitgliedschaftskosten:</strong> In der Regel 400–600 DKK/Monat je nach A-kasse</li>
   <li><strong>Wartezeit:</strong> Sie müssen mindestens 12 Monate Mitglied sein UND in den letzten 3 Jahren mindestens 1.924 Stunden gearbeitet haben, bevor Sie Leistungen beantragen können</li>
@@ -5131,9 +5121,9 @@ de:`<p>Die <strong>A-kasse</strong> (arbejdsløshedskasse) ist das dänische Arb
 </ul>
 <a href="https://www.ase.dk/eng" target="_blank" rel="noopener">→ ASE a-kasse (Englisch)</a>`,
           uk:`<p><strong>A-kasse</strong> (arbejdsløshedskasse) — данська система страхування від безробіття. Вона <strong>добровільна, не автоматична</strong> — треба вступити й сплачувати внески, щоб отримати допомогу при втраті роботи.</p>
-<p><strong>Ключові факти (2025):</strong></p>
+<p><strong>Ключові факти (2026):</strong></p>
 <ul>
-  <li><strong>Максимальна виплата:</strong> 21 091 DKK/місяць (2025) — це стеля. Правило «90% зарплати» діє лише до цієї межі, тому більшість штатних працівників отримує 50–60% від попередньої зарплати, а не 90%.</li>
+  <li><strong>Максимальна виплата:</strong> 22 041 DKK/місяць (2026) — це стеля. Правило «90% зарплати» діє лише до цієї межі, тому більшість штатних працівників отримує 50–60% від попередньої зарплати, а не 90%.</li>
   <li><strong>Тривалість:</strong> До 2 років виплат у межах 3-річного періоду</li>
   <li><strong>Вартість членства:</strong> Зазвичай 400–600 DKK/місяць залежно від a-kasse</li>
   <li><strong>Термін очікування:</strong> Потрібно бути членом щонайменше 12 місяців І відпрацювати щонайменше 1 924 години за останні 3 роки перед поданням заяви</li>
@@ -5148,7 +5138,7 @@ de:`<p>Die <strong>A-kasse</strong> (arbejdsløshedskasse) ist das dänische Arb
   <li><strong>ASE</strong> — для самозайнятих і гнучких працівників</li>
 </ul>
 <a href="https://www.ase.dk/eng" target="_blank" rel="noopener">→ ASE a-kasse (англійська)</a>`,
-               pl:`<p><strong>A-kasse</strong> (Arbejdsløshedskasse — kasa bezrobotnych) to dobrowolne ubezpieczenie na wypadek bezrobocia w Danii. Jeśli stracisz pracę i jesteś członkiem A-kasse, możesz otrzymać zasiłek — nawet 90% poprzedniego wynagrodzenia przez pierwsze 3 miesiące (do max. 19 728 DKK/mies. brutto, 2025).</p>
+               pl:`<p><strong>A-kasse</strong> (Arbejdsløshedskasse — kasa bezrobotnych) to dobrowolne ubezpieczenie na wypadek bezrobocia w Danii. Jeśli stracisz pracę i jesteś członkiem A-kasse, możesz otrzymać zasiłek — nawet 90% poprzedniego wynagrodzenia przez pierwsze 3 miesiące (do max. 22 041 DKK/mies. brutto, 2026).</p>
 <p><strong>Jak działa:</strong></p>
 <ul>
   <li>Wstąp do A-kasse odpowiedniej dla swojej branży lub wybierz ogólną (np. ASE, Krifa)</li>
@@ -5158,9 +5148,9 @@ de:`<p>Die <strong>A-kasse</strong> (arbejdsløshedskasse) ist das dänische Arb
 <p class="callout-warning">Zapisz się od razu po przyjeździe — okres oczekiwania wynosi 1 rok. Większość nowo przybyłych czeka zbyt długo.</p>
 <a href="https://www.ase.dk/eng" target="_blank" rel="noopener">→ ASE A-kasse (angielski)</a>`,
 ur:`<p><strong>A-kasse</strong> (بے روزگاری انشورنس فنڈ) ڈنمارک کا بے روزگاری بیمہ نظام ہے۔ یہ <strong>رضاکارانہ، خودکار نہیں</strong> — آپ کو شامل ہونا اور ادائیگی کرنی ہوگی۔</p>
-<p><strong>اہم حقائق (2025):</strong></p>
+<p><strong>اہم حقائق (2026):</strong></p>
 <ul>
-  <li><strong>زیادہ سے زیادہ فائدہ:</strong> 21,091 DKK/ماہ (2025)</li>
+  <li><strong>زیادہ سے زیادہ فائدہ:</strong> 22,041 DKK/ماہ (2026)</li>
   <li><strong>مدت:</strong> 3 سال کی مدت میں 2 سال تک</li>
   <li><strong>رکنیت کی لاگت:</strong> عموماً 400–600 DKK/ماہ</li>
   <li><strong>انتظار کی مدت:</strong> کم از کم 12 ماہ رکنیت اور پچھلے 3 سالوں میں کم از کم 1,924 گھنٹے کام</li>
@@ -5323,7 +5313,7 @@ de:`<p>Dies ist eine der häufigsten Fragen — und die Antwort hängt von Ihrer
 <p class="callout-warning">Робота без права на працю в Данії є серйозним порушенням, яке може призвести до депортації та заборони в'їзду в майбутньому. Якщо ви не впевнені у своєму статусі, зверніться на <a href="https://www.nyidanmark.dk" target="_blank" rel="noopener">nyidanmark.dk</a> перед початком роботи.</p>`,
                pl:`<p>Obywatele spoza UE/EOG zazwyczaj potrzebują pozwolenia na pracę w Danii. Główne ścieżki:</p>
 <ul>
-  <li><strong>Pay Limit Scheme</strong>: dla osób z ofertą pracy powyżej progu wynagrodzenia (~465 000 DKK brutto/rok, 2025)</li>
+  <li><strong>Pay Limit Scheme</strong>: dla osób z ofertą pracy powyżej progu wynagrodzenia (~552 000 DKK brutto/rok, 2026)</li>
   <li><strong>Positive List</strong>: dla zawodów deficytowych — lista aktualizowana co 6 miesięcy</li>
   <li><strong>Fast-track Certification</strong>: dla pracodawców certyfikowanych przez SIRI — szybsze i prostsze</li>
   <li><strong>EU Blue Card</strong>: dla wysoko wykwalifikowanych pracowników</li>
@@ -5353,7 +5343,7 @@ ur:`<p>یہ سب سے عام سوالات میں سے ایک ہے — اور ج�
     subtitle: { en:"Building Something Here", fr:"Construire Quelque Chose Ici", ar:"بناء شيء هنا", es:"Construyendo Algo Aquí", da:"At bygge noget her", de:"Hier etwas aufbauen", uk:"Будуємо Тут", pl:"Budujemy Tutaj", ur:"یہاں کچھ بنانا", fa:"ساختن چیزی اینجا" },
     intro: { en:"Denmark is secretly one of Europe's best places to start a company. Low bureaucracy, high trust, excellent talent.", fr:"Le Danemark est l'un des meilleurs endroits en Europe pour créer une entreprise.", ar:"الدنمارك سراً من أفضل الأماكن في أوروبا لبدء شركة.", es:"Dinamarca es en secreto uno de los mejores lugares de Europa para emprender.", da:"Danmark er hemmeligt et af Europas bedste steder at starte virksomhed.", de:"Dänemark ist im Verborgenen eines der besten Länder Europas für Unternehmensgründungen. Wenig Bürokratie, hohes Vertrauen, exzellente Talente.", uk:"Данія — таємно один із найкращих місць в Європі для заснування компанії. Мінімум бюрократії, висока довіра, чудові таланти.", pl:"Dania jest skrycie jednym z najlepszych miejsc w Europie do zakładania firmy. Minimalna biurokracja, wysokie zaufanie, świetne talenty.", ur:"ڈنمارک خفیہ طور پر یورپ میں کمپنی شروع کرنے کے بہترین مقامات میں سے ایک ہے۔ کم بیوروکریسی، اعلیٰ اعتماد، بہترین ہنر۔" },
     readTime: "15 min",
-    lastUpdated: "2025-01",
+    lastUpdated: "2026-12",
     sections: [
       {
         icon: "🏢",
@@ -5425,7 +5415,7 @@ de:`<p>Dänemark bietet verschiedene Unternehmensformen an. Die richtige Wahl h�
 <table class="info-table">
   <tr><th>Forma</th><th>Opis</th><th>Minimalne wymagania</th></tr>
   <tr><td><strong>Enkeltmandsvirksomhed</strong></td><td>Jednoosobowa działalność gospodarcza</td><td>Brak min. kapitału; właściciel odpowiada całym majątkiem</td></tr>
-  <tr><td><strong>ApS</strong></td><td>Spółka z o.o. (odpowiednik polskiej sp. z o.o.)</td><td>Min. 40 000 DKK kapitału (od 27 lut. 2025: obniżono z 40 000 DKK) + ok. 670 DKK rejestracji</td></tr>
+  <tr><td><strong>ApS</strong></td><td>Spółka z o.o. (odpowiednik polskiej sp. z o.o.)</td><td>Min. 20 000 DKK kapitału (od 27 lut. 2025, wcześniej 40 000 DKK) + ok. 670 DKK rejestracji</td></tr>
   <tr><td><strong>A/S</strong></td><td>Spółka akcyjna</td><td>Min. 400 000 DKK kapitału</td></tr>
   <tr><td><strong>I/S</strong></td><td>Spółka jawna</td><td>Brak min. kapitału; wspólnicy odpowiadają solidarnie</td></tr>
 </table>
@@ -5556,10 +5546,10 @@ ur:`<p>ڈنمارک کا ہر کاروبار منفرد <strong>CVR نمبر</st
         icon: "💰",
         title: {en:"Tax for Self-Employed & Freelancers", da:"Skat for selvstændige og freelancere", ar:"الضرائب لأصحاب الأعمال الحرة والمستقلين", de:"Steuern für Selbstständige & Freelancer", es:"Impuestos para autónomos y freelancers", fa:"مالیات برای خویش‌فرمایان و فریلنسرها", fr:"La fiscalité des indépendants et freelances", pl:"Podatki dla samozatrudnionych i freelancerów", uk:"Податки для самозайнятих та фрілансерів", ur:"خود ملازمت اور فری لانسرز کے لیے ٹیکس" },
         content: { en:`<p>As a self-employed person in Denmark, your tax situation is more complex than being an employee. Here's the essentials:</p>
-<p><strong>Key taxes for self-employed (2025):</strong></p>
+<p><strong>Key taxes for self-employed (2026):</strong></p>
 <ul>
   <li><strong>AM-bidrag:</strong> 8% on gross business income (deducted before income tax)</li>
-  <li><strong>Income tax:</strong> Same rates as employees — personal allowance of DKK 51,600 (2025), then municipal + state tax</li>
+  <li><strong>Income tax:</strong> Same rates as employees — personal allowance of DKK 54,100 (2026), then municipal + state tax</li>
   <li><strong>B-skat:</strong> Self-employed people pay tax in advance via <strong>B-skat</strong> — 10 monthly instalments through the year. Update your forskudsopgørelse at skat.dk to set the right amount.</li>
   <li><strong>Moms (VAT):</strong> 25% on all sales above DKK 50,000/year. File and pay quarterly via virk.dk.</li>
 </ul>
@@ -5567,10 +5557,10 @@ ur:`<p>ڈنمارک کا ہر کاروبار منفرد <strong>CVR نمبر</st
 <p>Consider using an accountant (revisor) for your first year — fees typically DKK 3,000–8,000/year but save you significantly in avoided mistakes and maximised deductions.</p>
 <a href="https://skat.dk/en-us/business/starting-a-business/" target="_blank" rel="noopener">→ Starting a business — SKAT guide (English)</a>`,
 da:`<p>Som selvstændig i Danmark er din skattesituation mere kompleks end som lønmodtager. Her er det væsentligste:</p>
-<p><strong>Vigtigste skatter for selvstændige (2025):</strong></p>
+<p><strong>Vigtigste skatter for selvstændige (2026):</strong></p>
 <ul>
   <li><strong>AM-bidrag:</strong> 8% af bruttoindkomst fra virksomheden (trækkes inden indkomstskat)</li>
-  <li><strong>Indkomstskat:</strong> Samme satser som lønmodtagere — personfradrag på 51.600 kr. (2025), derefter kommunal + statsskat</li>
+  <li><strong>Indkomstskat:</strong> Samme satser som lønmodtagere — personfradrag på 54.100 kr. (2026), derefter kommunal + statsskat</li>
   <li><strong>B-skat:</strong> Selvstændige betaler skat forud via <strong>B-skat</strong> — 10 månedlige rater over året. Opdater din forskudsopgørelse på skat.dk for at sætte det rette beløb.</li>
   <li><strong>Moms:</strong> 25% på alle salg over 50.000 kr./år. Indber og betal kvartalsvis via virk.dk.</li>
 </ul>
@@ -5578,10 +5568,10 @@ da:`<p>Som selvstændig i Danmark er din skattesituation mere kompleks end som l
 <p>Overvej at bruge en revisor i dit første år — gebyrer typisk 3.000–8.000 kr./år, men sparer dig for betydelige fejl og maksimerer fradrag.</p>
 <a href="https://skat.dk/en-us/business/starting-a-business/" target="_blank" rel="noopener">→ Start af virksomhed — SKAT guide (engelsk)</a>`,
 fr:`<p>En tant qu'indépendant au Danemark, votre situation fiscale est plus complexe que celle d'un salarié. Voici les points essentiels :</p>
-<p><strong>Impôts clés pour les indépendants (2025) :</strong></p>
+<p><strong>Impôts clés pour les indépendants (2026) :</strong></p>
 <ul>
   <li><strong>AM-bidrag :</strong> 8% sur le revenu brut de l'entreprise (déduit avant l'impôt sur le revenu)</li>
-  <li><strong>Impôt sur le revenu :</strong> Mêmes taux que les salariés — abattement personnel de 51 600 DKK (2025), puis impôt municipal + étatique</li>
+  <li><strong>Impôt sur le revenu :</strong> Mêmes taux que les salariés — abattement personnel de 54 100 DKK (2026), puis impôt municipal + étatique</li>
   <li><strong>B-skat :</strong> Les indépendants paient l'impôt à l'avance via le <strong>B-skat</strong> — 10 versements mensuels dans l'année. Mettez à jour votre forskudsopgørelse sur skat.dk pour définir le bon montant.</li>
   <li><strong>Moms (TVA) :</strong> 25% sur toutes les ventes dépassant 50 000 DKK/an. Déclarez et payez trimestriellement via virk.dk.</li>
 </ul>
@@ -5589,10 +5579,10 @@ fr:`<p>En tant qu'indépendant au Danemark, votre situation fiscale est plus com
 <p>Envisagez de faire appel à un comptable (revisor) pour votre première année — frais généralement 3 000–8 000 DKK/an mais vous évite des erreurs coûteuses et maximise vos déductions.</p>
 <a href="https://skat.dk/en-us/business/starting-a-business/" target="_blank" rel="noopener">→ Création d'entreprise — guide SKAT (anglais)</a>`,
 ar:`<p>بوصفك عاملاً لحسابك الخاص في الدنمارك، وضعك الضريبي أكثر تعقيداً من كونك موظفاً. إليك الأساسيات:</p>
-<p><strong>الضرائب الرئيسية للعاملين لحسابهم الخاص (2025):</strong></p>
+<p><strong>الضرائب الرئيسية للعاملين لحسابهم الخاص (2026):</strong></p>
 <ul>
   <li><strong>AM-bidrag:</strong> 8% على الدخل الإجمالي للشركة (يُخصم قبل ضريبة الدخل)</li>
-  <li><strong>ضريبة الدخل:</strong> نفس معدلات الموظفين — إعفاء شخصي 51,600 DKK (2025)، ثم ضريبة البلدية + الدولة</li>
+  <li><strong>ضريبة الدخل:</strong> نفس معدلات الموظفين — إعفاء شخصي 54,100 DKK (2026)، ثم ضريبة البلدية + الدولة</li>
   <li><strong>B-skat:</strong> يدفع العاملون لحسابهم الخاص الضريبة مسبقاً عبر <strong>B-skat</strong> — 10 أقساط شهرية خلال العام. حدّث forskudsopgørelse على skat.dk لتحديد المبلغ الصحيح.</li>
   <li><strong>Moms (ضريبة القيمة المضافة):</strong> 25% على جميع المبيعات التي تتجاوز 50,000 DKK/سنة. قدّمها وادفعها ربع سنوياً عبر virk.dk.</li>
 </ul>
@@ -5600,10 +5590,10 @@ ar:`<p>بوصفك عاملاً لحسابك الخاص في الدنمارك، �
 <p>فكّر في الاستعانة بمحاسب (revisor) في سنتك الأولى — الرسوم عادةً 3,000–8,000 DKK/سنة لكنها توفّر عليك أخطاء مكلفة وتعظيم الخصومات.</p>
 <a href="https://skat.dk/en-us/business/starting-a-business/" target="_blank" rel="noopener">← بدء الأعمال — دليل SKAT (إنجليزي)</a>`,
 es:`<p>Como trabajador independiente en Dinamarca, tu situación fiscal es más compleja que siendo empleado. Aquí está lo esencial:</p>
-<p><strong>Impuestos clave para autónomos (2025):</strong></p>
+<p><strong>Impuestos clave para autónomos (2026):</strong></p>
 <ul>
   <li><strong>AM-bidrag:</strong> 8% sobre los ingresos brutos del negocio (deducido antes del impuesto sobre la renta)</li>
-  <li><strong>Impuesto sobre la renta:</strong> Mismas tasas que los empleados — deducción personal de 51.600 DKK (2025), luego impuesto municipal + estatal</li>
+  <li><strong>Impuesto sobre la renta:</strong> Mismas tasas que los empleados — deducción personal de 54.100 DKK (2026), luego impuesto municipal + estatal</li>
   <li><strong>B-skat:</strong> Los autónomos pagan impuestos por adelantado mediante el <strong>B-skat</strong> — 10 cuotas mensuales a lo largo del año. Actualiza tu forskudsopgørelse en skat.dk para establecer el importe correcto.</li>
   <li><strong>Moms (IVA):</strong> 25% sobre todas las ventas superiores a 50.000 DKK/año. Presenta y paga trimestralmente a través de virk.dk.</li>
 </ul>
@@ -5611,10 +5601,10 @@ es:`<p>Como trabajador independiente en Dinamarca, tu situación fiscal es más 
 <p>Considera contratar un contable (revisor) para tu primer año — los honorarios suelen ser 3.000–8.000 DKK/año, pero te ahorran significativos errores y maximizan las deducciones.</p>
 <a href="https://skat.dk/en-us/business/starting-a-business/" target="_blank" rel="noopener">→ Iniciar un negocio — guía de SKAT (inglés)</a>`,
 de:`<p>Als Selbstständiger in Dänemark ist Ihre Steuersituation komplexer als als Angestellter. Hier sind die wesentlichen Punkte:</p>
-<p><strong>Wichtigste Steuern für Selbstständige (2025):</strong></p>
+<p><strong>Wichtigste Steuern für Selbstständige (2026):</strong></p>
 <ul>
   <li><strong>AM-bidrag:</strong> 8 % auf das Bruttobetriebseinkommen (wird vor der Einkommensteuer abgezogen)</li>
-  <li><strong>Einkommensteuer:</strong> Gleiche Sätze wie Angestellte — persönlicher Freibetrag von 51.600 DKK (2025), dann Gemeinde- + Staatssteuer</li>
+  <li><strong>Einkommensteuer:</strong> Gleiche Sätze wie Angestellte — persönlicher Freibetrag von 54.100 DKK (2026), dann Gemeinde- + Staatssteuer</li>
   <li><strong>B-skat:</strong> Selbstständige zahlen die Steuer im Voraus über den <strong>B-skat</strong> — 10 monatliche Raten über das Jahr. Aktualisieren Sie Ihre Forskudsopgørelse auf skat.dk, um den richtigen Betrag festzulegen.</li>
   <li><strong>Moms (MwSt.):</strong> 25 % auf alle Umsätze über 50.000 DKK/Jahr. Vierteljährlich über virk.dk melden und zahlen.</li>
 </ul>
@@ -5622,30 +5612,30 @@ de:`<p>Als Selbstständiger in Dänemark ist Ihre Steuersituation komplexer als 
 <p>Erwägen Sie, im ersten Jahr einen Buchhalter (revisor) hinzuzuziehen — Kosten typischerweise 3.000–8.000 DKK/Jahr, aber es erspart Ihnen erhebliche Fehler und maximiert Ihre Abzüge.</p>
 <a href="https://skat.dk/en-us/business/starting-a-business/" target="_blank" rel="noopener">→ Unternehmen gründen — SKAT-Leitfaden (Englisch)</a>`,
           uk:`<p>Як самозайнята особа в Данії, ваша податкова ситуація складніша, ніж у найманого працівника. Ось основне:</p>
-<p><strong>Ключові податки для самозайнятих (2025):</strong></p>
+<p><strong>Ключові податки для самозайнятих (2026):</strong></p>
 <ul>
   <li><strong>AM-bidrag:</strong> 8% від валового доходу від бізнесу (вираховується до оподаткування прибутку)</li>
-  <li><strong>Прибутковий податок:</strong> Ті ж ставки, що й у найманих працівників — особистий вирахування 51 600 DKK (2025), потім муніципальний + державний податок</li>
+  <li><strong>Прибутковий податок:</strong> Ті ж ставки, що й у найманих працівників — особистий вирахунок 54 100 DKK (2026), потім муніципальний + державний податок</li>
   <li><strong>B-skat:</strong> Самозайняті сплачують податок авансом через <strong>B-skat</strong> — 10 щомісячних платежів протягом року. Оновіть forskudsopgørelse на skat.dk, щоб встановити правильну суму.</li>
   <li><strong>Moms (ПДВ):</strong> 25% на всі продажі понад 50 000 DKK/рік. Подавайте звіт і сплачуйте щоквартально через virk.dk.</li>
 </ul>
 <p><strong>Вираховувані витрати на бізнес:</strong> Обладнання, програмне забезпечення, домашній офіс (якщо використовується переважно для роботи), підвищення кваліфікації, бухгалтерські послуги, відрядження тощо. Зберігайте квитанції на все.</p>
 <p>Розгляньте можливість найняти бухгалтера (revisor) в перший рік — зазвичай 3 000–8 000 DKK/рік, але це вбереже від серйозних помилок і максимізує вирахування.</p>
 <a href="https://skat.dk/en-us/business/starting-a-business/" target="_blank" rel="noopener">→ Відкриття бізнесу — посібник SKAT (англійська)</a>`,
-               pl:`<p>Podatki dla firm w Danii (2025):</p>
+               pl:`<p>Podatki dla firm w Danii (2026):</p>
 <ul>
   <li><strong>Podatek od dochodów spółki (selskabsskat):</strong> 22% od zysku netto</li>
   <li><strong>VAT (moms):</strong> 25% — jeden z najwyższych w Europie. Obowiązkowy przy obrocie powyżej 50 000 DKK rocznie</li>
-  <li><strong>Podatek dywidendowy:</strong> 27% do 61 000 DKK; 42% powyżej tego progu (2025)</li>
+  <li><strong>Podatek dywidendowy:</strong> 27% do 79 400 DKK; 42% powyżej tego progu (2026)</li>
   <li><strong>A-skat i AM-bidrag:</strong> Obowiązek potrącania podatku od wynagrodzeń pracowników</li>
 </ul>
 <p>Jako właściciel ApS: Twoja osobista pensja jako dyrektor jest opodatkowana jak wynagrodzenie pracownicze. Zyski firmy opodatkowane stawką 22%.</p>
 <a href="https://skat.dk/en-us/business/starting-a-business/" target="_blank" rel="noopener">→ Zakładanie firmy — przewodnik SKAT (angielski)</a>`,
 ur:`<p>ڈنمارک میں خود روزگار ہونے کی صورت میں آپ کی ٹیکس کی صورتحال ملازم سے زیادہ پیچیدہ ہے۔ یہاں ضروری باتیں ہیں:</p>
-<p><strong>خود روزگار افراد کے لیے اہم ٹیکس (2025):</strong></p>
+<p><strong>خود روزگار افراد کے لیے اہم ٹیکس (2026):</strong></p>
 <ul>
   <li><strong>AM-bidrag:</strong> کاروباری آمدنی پر 8% (انکم ٹیکس سے پہلے کاٹا جاتا ہے)</li>
-  <li><strong>انکم ٹیکس:</strong> ملازمین جیسی شرحیں — ذاتی الاؤنس 51,600 DKK (2025)</li>
+  <li><strong>انکم ٹیکس:</strong> ملازمین جیسی شرحیں — ذاتی الاؤنس 54,100 DKK (2026)</li>
   <li><strong>B-skat:</strong> خود روزگار افراد <strong>B-skat</strong> کے ذریعے پیشگی ٹیکس ادا کرتے ہیں — سال بھر 10 ماہانہ قسطیں</li>
   <li><strong>Moms (VAT):</strong> 50,000 DKK/سال سے زیادہ فروخت پر 25%۔ virk.dk کے ذریعے سہ ماہی جمع کروائیں</li>
 </ul>
@@ -7603,7 +7593,7 @@ ur:`<p>ڈینش کھانے کی ثقافت نے ایک انقلاب دیکھا �
     subtitle: { en:"Love Under Northern Lights", fr:"L'Amour Sous les Lumières du Nord", ar:"الحب تحت أضواء الشمال", es:"Amor Bajo las Auroras Boreales", da:"Kærlighed under nordlyset", de:"Liebe unter Nordlichtern", uk:"Кохання під Північним Сяйвом", pl:"Miłość pod Zorzą Polarną", ur:"شمالی روشنیوں تلے محبت", fa:"عشق زیر شفق قطبی" },
     intro: { en:"Dating in Denmark is direct, equal, and refreshingly honest. Here's the cultural roadmap.", fr:"Les rencontres au Danemark sont directes, égales et sincères.", ar:"المواعدة في الدنمارك مباشرة ومتساوية وصادقة بشكل منعش.", es:"Las citas en Dinamarca son directas, igualitarias y honestas.", da:"Dating i Danmark er direkte, ligeværdigt og opfriskende ærligt.", de:"Dating in Dänemark ist direkt, gleichberechtigt und erfrischend ehrlich. Hier ist die kulturelle Roadmap.", uk:"Знайомства в Данії — прямі, рівноправні і освіжаюче чесні. Ось культурна дорожня карта.", pl:"Randkowanie w Danii jest bezpośrednie, równe i orzeźwiająco uczciwe. Oto kulturowa mapa drogowa.", ur:"ڈنمارک میں ڈیٹنگ براہ راست، مساوی اور تازگی سے دیانتدار ہے۔ یہاں ثقافتی نقشہ ہے۔", fa:"آشنایی در دانمارک مستقیم، برابر و با صداقت تازه‌بخش است. اینجا نقشه فرهنگی آمده است." },
     readTime: "12 min",
-    lastUpdated: "2025-01",
+    lastUpdated: "2026-12",
     sections: [
       {
         icon: "💬",
@@ -7742,85 +7732,78 @@ ur:`<p>ڈنمارک میں ڈیٹنگ براہ راست اور مساواتی ہ
         icon: "🏛️",
         title: {en:"Family Reunification — Bringing Your Partner to Denmark", fr:"Regroupement Familial — Amener votre partenaire au Danemark", ar:"لم شمل الأسرة — إحضار شريكك إلى الدنمارك", es:"Reagrupación Familiar — Traer a tu pareja a Dinamarca", da:"Familiesammenføring — at hente din partner til Danmark", de:"Familienzusammenführung — den Partner nach Dänemark holen", fa:"پیوستن خانواده — آوردن همسر به دانمارک", pl:"Łączenie rodzin — sprowadzenie partnera do Danii", uk:"Возз'єднання сім'ї — як перевезти партнера до Данії", ur:"خاندانی الحاق — اپنے پارٹنر کو ڈنمارک لانا" },
         content: { en:`<p>If you are in Denmark and want to bring a foreign partner or spouse, the process is called <strong>familiesammenføring</strong> (family reunification). The rules have multiple components and should be understood early.</p>
-<p><strong>Key requirements (2025):</strong></p>
+<p><strong>Key requirements (2026):</strong></p>
 <ul>
   <li><strong>You must be at least 24 years old</strong> (both you and your partner)</li>
   <li><strong>You must be able to support your partner financially</strong> — specifically, you must not have received certain social benefits in the 3 years before the application</li>
-  <li><strong>You must have an attachment to Denmark</strong> that is at least as strong as your combined attachment to any other country (the "tilknytningskrav" — attachment requirement). This is assessed holistically.</li>
   <li><strong>You must have accommodation</strong> of at least 20m² per person living in the dwelling</li>
-  <li><strong>You must post a financial guarantee (sikkerhedsstillelse)</strong> of approx. DKK 57,000 (2025) — halved by the July 2024 reform from the previous DKK ~113,000. Released in stages if your partner does not draw on certain public benefits. <a href="https://www.nyidanmark.dk/en-GB/Words-and-concepts/US/Familie/Collateral-guarantee---Reduction-and-release" target="_blank" rel="noopener">Source: nyidanmark.dk →</a></li>
+  <li><strong>You must post a financial guarantee (sikkerhedsstillelse)</strong> of approx. DKK 61,700 (2026) — halved by the July 2024 reform from the previous DKK ~113,000. Released in stages if your partner does not draw on certain public benefits. <a href="https://www.nyidanmark.dk/en-GB/Words-and-concepts/US/Familie/Collateral-guarantee---Reduction-and-release" target="_blank" rel="noopener">Source: nyidanmark.dk →</a></li>
 </ul>
 <p><strong>EU/EEA citizens:</strong> If you are an EU citizen exercising treaty rights in Denmark (working, studying, or being self-employed), you have the right to bring your partner under EU free movement rules. The process is simpler — apply for an EU residence document at <a href="https://www.nyidanmark.dk" target="_blank" rel="noopener">nyidanmark.dk</a>.</p>
 <p><strong>Processing time:</strong> Typically 6–12 months from application. Your partner can apply for permission to work while the application is being processed.</p>
 <a href="https://www.nyidanmark.dk/en-GB/You-want-to-apply/Family/Family-reunification/Spouse-or-cohabiting-partner" target="_blank" rel="noopener">→ Family reunification guide (nyidanmark.dk, English)</a>`,
 da:`<p>Ønsker du at hente en udenlandsk partner eller ægtefælle til Danmark, hedder processen <strong>familiesammenføring</strong>. Reglerne har flere elementer og bør forstås tidligt.</p>
-<p><strong>Vigtigste krav (2025):</strong></p>
+<p><strong>Vigtigste krav (2026):</strong></p>
 <ul>
   <li><strong>Du skal være mindst 24 år</strong> (begge parter)</li>
   <li><strong>Du skal kunne forsørge din partner</strong> — konkret: du må ikke have modtaget visse sociale ydelser i de 3 år før ansøgningen</li>
-  <li><strong>Du skal have tilknytning til Danmark</strong>, der mindst er lige så stærk som din samlede tilknytning til et andet land (tilknytningskravet). Det vurderes helhedsorienteret.</li>
   <li><strong>Du skal have bolig</strong> på mindst 20 m² per person i husstanden</li>
-  <li><strong>Du skal stille en sikkerhedsstillelse</strong> på ca. 57.000 kr. (2025) — halveret i juli 2024-reformen fra de tidligere ~113.000 kr. Frigives gradvist, hvis din partner ikke trækker på visse offentlige ydelser. <a href="https://www.nyidanmark.dk/en-GB/Words-and-concepts/US/Familie/Collateral-guarantee---Reduction-and-release" target="_blank" rel="noopener">Kilde: nyidanmark.dk →</a></li>
+  <li><strong>Du skal stille en sikkerhedsstillelse</strong> på ca. 61.700 kr. (2026) — halveret i juli 2024-reformen fra de tidligere ~113.000 kr. Frigives gradvist, hvis din partner ikke trækker på visse offentlige ydelser. <a href="https://www.nyidanmark.dk/en-GB/Words-and-concepts/US/Familie/Collateral-guarantee---Reduction-and-release" target="_blank" rel="noopener">Kilde: nyidanmark.dk →</a></li>
 </ul>
 <p><strong>EU/EØS-borgere:</strong> Udøver du traktatrettigheder i Danmark (arbejder, studerer eller er selvstændig), har du ret til at medbringe din partner efter EU's regler om fri bevægelighed. Processen er enklere — ansøg om EU-opholdsdokument på <a href="https://www.nyidanmark.dk" target="_blank" rel="noopener">nyidanmark.dk</a>.</p>
 <p><strong>Behandlingstid:</strong> Typisk 6–12 måneder fra ansøgning. Din partner kan søge om arbejdstilladelse mens sagen behandles.</p>
 <a href="https://www.nyidanmark.dk/en-GB/You-want-to-apply/Family/Family-reunification/Spouse-or-cohabiting-partner" target="_blank" rel="noopener">→ Guide til familiesammenføring (nyidanmark.dk, engelsk)</a>`,
 fr:`<p>Si vous êtes au Danemark et souhaitez amener un partenaire ou conjoint étranger, le processus s'appelle <strong>familiesammenføring</strong> (regroupement familial). Les règles comportent plusieurs éléments et doivent être comprises tôt.</p>
-<p><strong>Conditions principales (2025) :</strong></p>
+<p><strong>Conditions principales (2026) :</strong></p>
 <ul>
   <li><strong>Vous devez avoir au moins 24 ans</strong> (vous et votre partenaire)</li>
   <li><strong>Vous devez être capable de subvenir financièrement à votre partenaire</strong> — concrètement, vous ne devez pas avoir reçu certaines prestations sociales dans les 3 ans précédant la demande</li>
-  <li><strong>Vous devez avoir un attachement au Danemark</strong> au moins aussi fort que votre attachement combiné à tout autre pays (le "tilknytningskrav" — exigence d'attachement). C'est évalué de façon globale.</li>
   <li><strong>Vous devez avoir un logement</strong> d'au moins 20 m² par personne vivant dans le domicile</li>
-  <li><strong>Vous devez verser une garantie financière (sikkerhedsstillelse)</strong> d'environ 57 000 DKK (2025) — réduite de moitié par la réforme de juillet 2024 par rapport aux ~113 000 DKK précédents. Libérée progressivement si votre partenaire ne fait pas appel à certaines prestations publiques. <a href="https://www.nyidanmark.dk/en-GB/Words-and-concepts/US/Familie/Collateral-guarantee---Reduction-and-release" target="_blank" rel="noopener">Source : nyidanmark.dk →</a></li>
+  <li><strong>Vous devez verser une garantie financière (sikkerhedsstillelse)</strong> d'environ 61 700 DKK (2026) — réduite de moitié par la réforme de juillet 2024 par rapport aux ~113 000 DKK précédents. Libérée progressivement si votre partenaire ne fait pas appel à certaines prestations publiques. <a href="https://www.nyidanmark.dk/en-GB/Words-and-concepts/US/Familie/Collateral-guarantee---Reduction-and-release" target="_blank" rel="noopener">Source : nyidanmark.dk →</a></li>
 </ul>
 <p><strong>Citoyens UE/EEE :</strong> Si vous êtes un citoyen de l'UE exerçant des droits conventionnels au Danemark (travaillant, étudiant ou indépendant), vous avez le droit d'amener votre partenaire selon les règles de libre circulation de l'UE. Le processus est plus simple — demandez un document de résidence UE sur <a href="https://www.nyidanmark.dk" target="_blank" rel="noopener">nyidanmark.dk</a>.</p>
 <p><strong>Délai de traitement :</strong> Généralement 6 à 12 mois à partir de la demande. Votre partenaire peut demander l'autorisation de travailler pendant le traitement de la demande.</p>
 <a href="https://www.nyidanmark.dk/en-GB/You-want-to-apply/Family/Family-reunification/Spouse-or-cohabiting-partner" target="_blank" rel="noopener">→ Guide du regroupement familial (nyidanmark.dk, anglais)</a>`,
 ar:`<p>إن كنت في الدنمارك وتريد إحضار شريك أجنبي أو زوج، تسمّى العملية <strong>familiesammenføring</strong> (لم الشمل الأسري). القواعد متعدّدة الجوانب ويجب فهمها مبكراً.</p>
-<p><strong>المتطلبات الرئيسية (2025):</strong></p>
+<p><strong>المتطلبات الرئيسية (2026):</strong></p>
 <ul>
   <li><strong>يجب أن تكون في الـ24 من عمرك على الأقل</strong> (أنت وشريكك)</li>
   <li><strong>يجب أن تكون قادراً على دعم شريكك مالياً</strong> — تحديداً، يجب ألا تكون قد تلقيت بعض المساعدات الاجتماعية في 3 السنوات قبل الطلب</li>
-  <li><strong>يجب أن يكون ارتباطك بالدنمارك</strong> بنفس قوة ارتباطك المشترك بأي بلد آخر على الأقل (tilknytningskrav — شرط الارتباط). يُقيَّم هذا بشكل شامل.</li>
   <li><strong>يجب أن يكون لديك سكن</strong> بمساحة لا تقل عن 20 متر مربع لكل شخص يسكن المسكن</li>
-  <li><strong>يجب تقديم ضمان مالي (sikkerhedsstillelse)</strong> بنحو 57,000 DKK (2025) — خُفّض للنصف بإصلاح يوليو 2024 من 113,000 DKK تقريباً السابقة. يُفرَج عنه مرحلياً إن لم يحتج شريكك إلى بعض المزايا العامة. <a href="https://www.nyidanmark.dk/en-GB/Words-and-concepts/US/Familie/Collateral-guarantee---Reduction-and-release" target="_blank" rel="noopener">المصدر: nyidanmark.dk ←</a></li>
+  <li><strong>يجب تقديم ضمان مالي (sikkerhedsstillelse)</strong> بنحو 61,700 DKK (2026) — خُفّض للنصف بإصلاح يوليو 2024 من 113,000 DKK تقريباً السابقة. يُفرَج عنه مرحلياً إن لم يحتج شريكك إلى بعض المزايا العامة. <a href="https://www.nyidanmark.dk/en-GB/Words-and-concepts/US/Familie/Collateral-guarantee---Reduction-and-release" target="_blank" rel="noopener">المصدر: nyidanmark.dk ←</a></li>
 </ul>
 <p><strong>مواطنو الاتحاد الأوروبي/المنطقة الاقتصادية الأوروبية:</strong> إن كنت مواطناً أوروبياً تمارس حقوقك التعاهدية في الدنمارك (العمل أو الدراسة أو العمل الحر)، فلديك الحق في إحضار شريكك وفق قواعد حرية التنقل الأوروبية. العملية أبسط — تقدم للحصول على وثيقة إقامة أوروبية على <a href="https://www.nyidanmark.dk" target="_blank" rel="noopener">nyidanmark.dk</a>.</p>
 <p><strong>مدة المعالجة:</strong> عادةً 6–12 شهراً من تاريخ الطلب. يمكن لشريكك التقدم للحصول على إذن عمل أثناء معالجة الطلب.</p>
 <a href="https://www.nyidanmark.dk/en-GB/You-want-to-apply/Family/Family-reunification/Spouse-or-cohabiting-partner" target="_blank" rel="noopener">← دليل لم الشمل الأسري (nyidanmark.dk، بالإنجليزية)</a>`,
 es:`<p>Si estás en Dinamarca y quieres traer a un pareja o cónyuge extranjero, el proceso se llama <strong>familiesammenføring</strong> (reagrupación familiar). Las normas son estrictas y deben entenderse con anticipación.</p>
-<p><strong>Requisitos principales (2025):</strong></p>
+<p><strong>Requisitos principales (2026):</strong></p>
 <ul>
   <li><strong>Debes tener al menos 24 años</strong> (tú y tu pareja)</li>
   <li><strong>Debes poder mantener económicamente a tu pareja</strong> — concretamente, no debes haber recibido ciertas prestaciones sociales en los 3 años anteriores a la solicitud</li>
-  <li><strong>Debes tener un vínculo con Dinamarca</strong> que sea al menos tan fuerte como tu vínculo combinado con cualquier otro país (el "tilknytningskrav" — requisito de vinculación). Se evalúa de forma holística.</li>
   <li><strong>Debes tener alojamiento</strong> de al menos 20m² por persona que viva en la vivienda</li>
-  <li><strong>Debes depositar una garantía financiera (sikkerhedsstillelse)</strong> de aprox. 57.000 DKK (2025) — reducida a la mitad por la reforma de julio de 2024 respecto a los anteriores ~113.000 DKK. Se libera gradualmente si tu pareja no utiliza ciertas prestaciones públicas. <a href="https://www.nyidanmark.dk/en-GB/Words-and-concepts/US/Familie/Collateral-guarantee---Reduction-and-release" target="_blank" rel="noopener">Fuente: nyidanmark.dk →</a></li>
+  <li><strong>Debes depositar una garantía financiera (sikkerhedsstillelse)</strong> de aprox. 61.700 DKK (2026) — reducida a la mitad por la reforma de julio de 2024 respecto a los anteriores ~113.000 DKK. Se libera gradualmente si tu pareja no utiliza ciertas prestaciones públicas. <a href="https://www.nyidanmark.dk/en-GB/Words-and-concepts/US/Familie/Collateral-guarantee---Reduction-and-release" target="_blank" rel="noopener">Fuente: nyidanmark.dk →</a></li>
 </ul>
 <p><strong>Ciudadanos de la UE/EEE:</strong> Si eres ciudadano de la UE ejerciendo derechos del tratado en Dinamarca (trabajando, estudiando o siendo autónomo), tienes derecho a traer a tu pareja bajo las normas de libre circulación de la UE. El proceso es más sencillo — solicita un documento de residencia de la UE en <a href="https://www.nyidanmark.dk" target="_blank" rel="noopener">nyidanmark.dk</a>.</p>
 <p><strong>Tiempo de procesamiento:</strong> Generalmente 6–12 meses desde la solicitud. Tu pareja puede solicitar permiso para trabajar mientras se procesa la solicitud.</p>
 <a href="https://www.nyidanmark.dk/en-GB/You-want-to-apply/Family/Family-reunification/Spouse-or-cohabiting-partner" target="_blank" rel="noopener">→ Guía de reagrupación familiar (nyidanmark.dk, inglés)</a>`,
 de:`<p>Wenn Sie in Dänemark sind und einen ausländischen Partner oder Ehepartner nachziehen möchten, heißt der Prozess <strong>Familiesammenføring</strong> (Familienzusammenführung). Die Regeln haben mehrere Komponenten und sollten frühzeitig verstanden werden.</p>
-<p><strong>Wesentliche Voraussetzungen (2025):</strong></p>
+<p><strong>Wesentliche Voraussetzungen (2026):</strong></p>
 <ul>
   <li><strong>Sie müssen mindestens 24 Jahre alt sein</strong> (Sie und Ihr Partner)</li>
   <li><strong>Sie müssen Ihren Partner finanziell unterstützen können</strong> — konkret dürfen Sie in den 3 Jahren vor dem Antrag bestimmte Sozialleistungen nicht erhalten haben</li>
-  <li><strong>Sie müssen eine Bindung an Dänemark haben</strong>, die mindestens genauso stark ist wie Ihre gemeinsame Bindung an ein anderes Land (das "Tilknytningskrav" — Bindungserfordernis). Es wird ganzheitlich bewertet.</li>
   <li><strong>Sie müssen eine Unterkunft haben</strong> mit mindestens 20 m² pro Person im Haushalt</li>
-  <li><strong>Sie müssen eine Finanzbürgschaft (Sikkerhedsstillelse)</strong> von ca. 57.000 DKK (2025) leisten — durch die Reform von Juli 2024 auf die Hälfte reduziert von zuvor ~113.000 DKK. Wird stufenweise freigegeben, wenn Ihr Partner keine bestimmten öffentlichen Leistungen in Anspruch nimmt. <a href="https://www.nyidanmark.dk/en-GB/Words-and-concepts/US/Familie/Collateral-guarantee---Reduction-and-release" target="_blank" rel="noopener">Quelle: nyidanmark.dk →</a></li>
+  <li><strong>Sie müssen eine Finanzbürgschaft (Sikkerhedsstillelse)</strong> von ca. 61.700 DKK (2026) leisten — durch die Reform von Juli 2024 auf die Hälfte reduziert von zuvor ~113.000 DKK. Wird stufenweise freigegeben, wenn Ihr Partner keine bestimmten öffentlichen Leistungen in Anspruch nimmt. <a href="https://www.nyidanmark.dk/en-GB/Words-and-concepts/US/Familie/Collateral-guarantee---Reduction-and-release" target="_blank" rel="noopener">Quelle: nyidanmark.dk →</a></li>
 </ul>
 <p><strong>EU/EWR-Bürger:</strong> Wenn Sie EU-Bürger sind und in Dänemark Vertragsrechte ausüben (arbeiten, studieren oder selbstständig sind), haben Sie das Recht, Ihren Partner nach EU-Freizügigkeitsregeln mitzubringen. Der Prozess ist einfacher — beantragen Sie ein EU-Aufenthaltsdokument auf <a href="https://www.nyidanmark.dk" target="_blank" rel="noopener">nyidanmark.dk</a>.</p>
 <p><strong>Bearbeitungszeit:</strong> In der Regel 6–12 Monate ab Antragstellung. Ihr Partner kann während der Bearbeitung eine Arbeitserlaubnis beantragen.</p>
 <a href="https://www.nyidanmark.dk/en-GB/You-want-to-apply/Family/Family-reunification/Spouse-or-cohabiting-partner" target="_blank" rel="noopener">→ Leitfaden zur Familienzusammenführung (nyidanmark.dk, Englisch)</a>`,
           uk:`<p>Якщо ви перебуваєте в Данії і хочете привезти іноземного партнера або чоловіка/дружину, цей процес називається <strong>familiesammenføring</strong> (возз'єднання сім'ї). Правила мають кілька компонентів і їх слід зрозуміти заздалегідь.</p>
-<p><strong>Ключові вимоги (2025):</strong></p>
+<p><strong>Ключові вимоги (2026):</strong></p>
 <ul>
   <li><strong>Вам має бути не менше 24 років</strong> (вам і вашому партнеру)</li>
   <li><strong>Ви повинні бути здатні фінансово утримувати партнера</strong> — конкретно: ви не повинні були отримувати певні соціальні виплати протягом 3 років до подачі заявки</li>
-  <li><strong>Ваш зв'язок з Данією</strong> має бути принаймні таким же міцним, як ваш спільний зв'язок з будь-якою іншою країною (tilknytningskrav — вимога прив'язаності). Оцінюється комплексно.</li>
   <li><strong>Ви повинні мати житло</strong> площею не менше 20 м² на особу, яка проживає в помешканні</li>
-  <li><strong>Ви повинні надати фінансову гарантію (sikkerhedsstillelse)</strong> прибл. 57 000 DKK (2025) — зменшену вдвічі реформою липня 2024 року від попередніх ~113 000 DKK. Звільняється поетапно, якщо ваш партнер не користується певними державними виплатами. <a href="https://www.nyidanmark.dk/en-GB/Words-and-concepts/US/Familie/Collateral-guarantee---Reduction-and-release" target="_blank" rel="noopener">Джерело: nyidanmark.dk →</a></li>
+  <li><strong>Ви повинні надати фінансову гарантію (sikkerhedsstillelse)</strong> прибл. 61 700 DKK (2026) — зменшену вдвічі реформою липня 2024 року від попередніх ~113 000 DKK. Звільняється поетапно, якщо ваш партнер не користується певними державними виплатами. <a href="https://www.nyidanmark.dk/en-GB/Words-and-concepts/US/Familie/Collateral-guarantee---Reduction-and-release" target="_blank" rel="noopener">Джерело: nyidanmark.dk →</a></li>
 </ul>
 <p><strong>Громадяни ЄС/ЄЕЗ:</strong> Якщо ви є громадянином ЄС і реалізуєте договірні права в Данії (працюєте, навчаєтеся або займаєтеся підприємницькою діяльністю), ви маєте право привезти партнера за правилами вільного пересування ЄС. Процес простіший — зверніться за документом про проживання в ЄС на <a href="https://www.nyidanmark.dk" target="_blank" rel="noopener">nyidanmark.dk</a>.</p>
 <p><strong>Термін розгляду:</strong> Зазвичай 6–12 місяців від подачі заявки. Ваш партнер може подати заявку на дозвіл на роботу під час розгляду заявки.</p>
@@ -7835,13 +7818,12 @@ de:`<p>Wenn Sie in Dänemark sind und einen ausländischen Partner oder Ehepartn
 <p>Czas rozpatrzenia: 3–12 miesięcy. Aplikuj przez <a href="https://www.nyidanmark.dk" target="_blank" rel="noopener">nyidanmark.dk</a>.</p>
 <a href="https://www.nyidanmark.dk/en-GB/You-want-to-apply/Family/Family-reunification/Spouse-or-cohabiting-partner" target="_blank" rel="noopener">→ Przewodnik po łączeniu rodzin (nyidanmark.dk, angielski)</a>`,
 ur:`<p>اگر آپ ڈنمارک میں ہیں اور کسی غیر ملکی پارٹنر کو لانا چاہتے ہیں، تو یہ عمل <strong>familiesammenføring</strong> (خاندان کا اتحاد) کہلاتا ہے۔ قوانین کے کئی اجزاء ہیں اور انہیں جلد سمجھ لینا چاہیے۔</p>
-<p><strong>اہم تقاضے (2025):</strong></p>
+<p><strong>اہم تقاضے (2026):</strong></p>
 <ul>
   <li><strong>آپ کی عمر کم از کم 24 سال ہونی چاہیے</strong> (آپ اور آپ کا پارٹنر دونوں)</li>
   <li><strong>آپ اپنے پارٹنر کی مالی کفالت کر سکتے ہوں</strong></li>
-  <li><strong>ڈنمارک سے آپ کا لگاؤ</strong> کم از کم اتنا مضبوط ہو جتنا کسی دوسرے ملک سے</li>
   <li><strong>رہائش</strong> فی فرد کم از کم 20m² ہو</li>
-  <li><strong>مالی ضمانت (sikkerhedsstillelse):</strong> ~57,000 DKK (2025)</li>
+  <li><strong>مالی ضمانت (sikkerhedsstillelse):</strong> ~61,700 DKK (2026)</li>
 </ul>
 <p><strong>EU/EEA شہری:</strong> اگر آپ ڈنمارک میں EU معاہدے کے حقوق استعمال کر رہے ہیں تو یہ عمل آسان ہے۔</p>
 <a href="https://www.nyidanmark.dk/en-GB/You-want-to-apply/Family/Family-reunification/Spouse-or-cohabiting-partner" target="_blank" rel="noopener">→ خاندانی اتحاد گائیڈ (nyidanmark.dk، انگریزی)</a>`,
@@ -8219,7 +8201,7 @@ ur:`<p><strong>Familieretshuset</strong> ڈنمارک کی سرکاری ایجن
     subtitle: { en:"The Inner Journey", fr:"Le Voyage Intérieur", ar:"الرحلة الداخلية", es:"El Viaje Interior", da:"Den Indre Rejse", de:"Die innere Reise", uk:"Внутрішня Подорож", pl:"Wewnętrzna Podróż", ur:"اندرونی سفر", fa:"سفر درونی" },
     intro: { en:"Moving countries is one of the hardest things a human being can do. Your feelings are valid. Help is available.", fr:"Déménager dans un autre pays est l'une des choses les plus difficiles qu'un être humain puisse faire.", ar:"الانتقال إلى بلد آخر هو أحد أصعب الأشياء التي يمكن للإنسان أن يفعلها. مشاعرك صحيحة. المساعدة متاحة.", es:"Mudarse a otro país es una de las cosas más difíciles que puede hacer un ser humano.", da:"At flytte til et nyt land er noget af det sværeste, et menneske kan gøre. Dine følelser er gyldige. Hjælp er tilgængelig.", de:"In ein anderes Land zu ziehen ist eines der schwierigsten Dinge, die ein Mensch tun kann. Ihre Gefühle sind berechtigt. Hilfe ist verfügbar.", uk:"Переїзд до іншої країни — одна з найважчих речей, яку може зробити людина. Ваші почуття є правомірними. Допомога доступна.", pl:"Przeprowadzka do innego kraju to jedna z najtrudniejszych rzeczy, jakie może zrobić człowiek. Twoje uczucia są uzasadnione. Pomoc jest dostępna.", ur:"ملک بدلنا انسان کے لیے سب سے مشکل کاموں میں سے ایک ہے۔ آپ کے احساسات درست ہیں۔ مدد دستیاب ہے۔", fa:"مهاجرت یکی از سخت‌ترین کارهای انسانی است. احساسات شما درست است. کمک در دسترس است." },
     readTime: "14 min",
-    lastUpdated: "2025-01",
+    lastUpdated: "2026-12",
     sections: [
       {
         icon: "🌊",
@@ -8747,7 +8729,7 @@ ur:`<p>تنہائی ڈنمارک میں نئے آنے والوں کے لیے س�
         content: { en:`<p>Denmark's work culture is designed to protect wellbeing — but burnout is still a significant problem, particularly among high-achieving immigrants trying to prove themselves.</p>
 <p><strong>Your rights when work affects your health:</strong></p>
 <ul>
-  <li><strong>Sick leave (sygedagpenge):</strong> If work stress makes you clinically unwell, you can take sick leave. Your employer pays full salary for the first 30 days. The state (via your municipality) pays sygedagpenge thereafter (up to DKK 4,865/week, 2025).</li>
+  <li><strong>Sick leave (sygedagpenge):</strong> If work stress makes you clinically unwell, you can take sick leave. Your employer pays full salary for the first 30 days. The state (via your municipality) pays sygedagpenge thereafter (up to DKK 5,085/week, 2026).</li>
   <li><strong>Arbejdstilsynet (the Danish Working Environment Authority):</strong> If your workplace creates an unhealthy environment — excessive pressure, harassment, lack of breaks — you can file a complaint. Anonymous reports are accepted. They conduct inspections and have authority to fine employers. <a href="https://at.dk" target="_blank" rel="noopener">at.dk</a></li>
   <li><strong>Occupational psychology support:</strong> Some larger employers have an employee assistance programme (EAP) with free counselling sessions. Check with your HR department.</li>
 </ul>
@@ -8756,7 +8738,7 @@ ur:`<p>تنہائی ڈنمارک میں نئے آنے والوں کے لیے س�
 da:`<p>Danmarks arbejdskultur er designet til at beskytte trivsel — men udbrændthed er stadig et betydeligt problem, særligt blandt højtpresterende indvandrere, der forsøger at bevise sig selv.</p>
 <p><strong>Dine rettigheder når arbejdet påvirker dit helbred:</strong></p>
 <ul>
-  <li><strong>Sygedagpenge:</strong> Hvis arbejdsstress gør dig klinisk syg, kan du tage sygeorlov. Din arbejdsgiver betaler fuld løn de første 30 dage. Derefter betaler staten (via din kommune) sygedagpenge (op til 4.865 kr./uge, 2025).</li>
+  <li><strong>Sygedagpenge:</strong> Hvis arbejdsstress gør dig klinisk syg, kan du tage sygeorlov. Din arbejdsgiver betaler fuld løn de første 30 dage. Derefter betaler staten (via din kommune) sygedagpenge (op til 5.085 kr./uge, 2026).</li>
   <li><strong>Arbejdstilsynet:</strong> Skaber din arbejdsplads et usundt miljø — overdrevent pres, chikane, manglende pauser — kan du indgive en klage. Anonyme anmeldelser accepteres. De fører tilsyn og kan bøde arbejdsgivere. <a href="https://at.dk" target="_blank" rel="noopener">at.dk</a></li>
   <li><strong>Erhvervspsykologisk støtte:</strong> Nogle større arbejdsgivere har et medarbejderhjælpsprogram (EAP) med gratis rådgivningssessioner. Spørg din HR-afdeling.</li>
 </ul>
@@ -8765,7 +8747,7 @@ da:`<p>Danmarks arbejdskultur er designet til at beskytte trivsel — men udbræ
 fr:`<p>La culture de travail danoise est conçue pour protéger le bien-être — mais l'épuisement professionnel reste un problème significatif, en particulier parmi les immigrants ambitieux qui essaient de faire leurs preuves.</p>
 <p><strong>Vos droits lorsque le travail affecte votre santé :</strong></p>
 <ul>
-  <li><strong>Congé maladie (sygedagpenge) :</strong> Si le stress au travail vous rend cliniquement malade, vous pouvez prendre un congé maladie. Votre employeur paie le plein salaire pendant les 30 premiers jours. L'État (via votre municipalité) verse ensuite des sygedagpenge (jusqu'à 4 865 DKK/semaine, 2025).</li>
+  <li><strong>Congé maladie (sygedagpenge) :</strong> Si le stress au travail vous rend cliniquement malade, vous pouvez prendre un congé maladie. Votre employeur paie le plein salaire pendant les 30 premiers jours. L'État (via votre municipalité) verse ensuite des sygedagpenge (jusqu'à 5 085 DKK/semaine, 2026).</li>
   <li><strong>Arbejdstilsynet (l'Autorité danoise pour l'environnement de travail) :</strong> Si votre lieu de travail crée un environnement malsain — pression excessive, harcèlement, manque de pauses — vous pouvez déposer une plainte. Les signalements anonymes sont acceptés. Ils effectuent des inspections et ont le pouvoir d'infliger des amendes aux employeurs. <a href="https://at.dk" target="_blank" rel="noopener">at.dk</a></li>
   <li><strong>Soutien psychologique professionnel :</strong> Certains grands employeurs ont un programme d'aide aux employés (EAP) avec des séances de conseil gratuites. Renseignez-vous auprès de votre service RH.</li>
 </ul>
@@ -8774,7 +8756,7 @@ fr:`<p>La culture de travail danoise est conçue pour protéger le bien-être �
 ar:`<p>ثقافة العمل الدنماركية مصممة لحماية الرفاهية — لكن الإرهاق الوظيفي لا يزال مشكلة كبيرة، خاصة بين المهاجرين المجتهدين الذين يحاولون إثبات أنفسهم.</p>
 <p><strong>حقوقك حين يؤثر العمل على صحتك:</strong></p>
 <ul>
-  <li><strong>إجازة مرضية (sygedagpenge):</strong> إن جعلك ضغط العمل مريضاً سريرياً، يمكنك أخذ إجازة مرضية. يدفع صاحب العمل الراتب كاملاً لأول 30 يوماً. تدفع الدولة (عبر بلديتك) sygedagpenge بعد ذلك (حتى 4,865 DKK/أسبوع، 2025).</li>
+  <li><strong>إجازة مرضية (sygedagpenge):</strong> إن جعلك ضغط العمل مريضاً سريرياً، يمكنك أخذ إجازة مرضية. يدفع صاحب العمل الراتب كاملاً لأول 30 يوماً. تدفع الدولة (عبر بلديتك) sygedagpenge بعد ذلك (حتى 5,085 DKK/أسبوع، 2026).</li>
   <li><strong>Arbejdstilsynet (هيئة بيئة العمل الدنماركية):</strong> إن خلقت بيئة عملك وضعاً غير صحي — ضغط مفرط أو تحرش أو نقص في الاستراحات — يمكنك تقديم شكوى. تُقبل البلاغات المجهولة. يجرون تفتيشات ولديهم صلاحية تغريم أصحاب العمل. <a href="https://at.dk" target="_blank" rel="noopener">at.dk</a></li>
   <li><strong>دعم علم النفس المهني:</strong> بعض أصحاب العمل الكبار لديهم برنامج مساعدة للموظفين (EAP) مع جلسات استشارية مجانية. تحقق مع قسم الموارد البشرية.</li>
 </ul>
@@ -8783,7 +8765,7 @@ ar:`<p>ثقافة العمل الدنماركية مصممة لحماية الر
 es:`<p>La cultura laboral danesa está diseñada para proteger el bienestar — pero el agotamiento laboral (burnout) sigue siendo un problema significativo, en especial entre inmigrantes exigentes consigo mismos que intentan demostrar su valía.</p>
 <p><strong>Tus derechos cuando el trabajo afecta tu salud:</strong></p>
 <ul>
-  <li><strong>Baja por enfermedad (sygedagpenge):</strong> Si el estrés laboral te genera una enfermedad clínica, puedes solicitar baja por enfermedad. Tu empleador paga el salario completo durante los primeros 30 días. El Estado (a través de tu municipio) paga sygedagpenge a partir de entonces (hasta 4.865 DKK/semana, 2025).</li>
+  <li><strong>Baja por enfermedad (sygedagpenge):</strong> Si el estrés laboral te genera una enfermedad clínica, puedes solicitar baja por enfermedad. Tu empleador paga el salario completo durante los primeros 30 días. El Estado (a través de tu municipio) paga sygedagpenge a partir de entonces (hasta 5.085 DKK/semana, 2026).</li>
   <li><strong>Arbejdstilsynet (Autoridad Danesa de Medio Ambiente Laboral):</strong> Si tu lugar de trabajo genera un entorno no saludable — presión excesiva, acoso, falta de descansos — puedes presentar una queja. Se aceptan denuncias anónimas. Realizan inspecciones y tienen autoridad para multar a empleadores. <a href="https://at.dk" target="_blank" rel="noopener">at.dk</a></li>
   <li><strong>Apoyo de psicología ocupacional:</strong> Algunos empleadores grandes tienen un programa de asistencia al empleado (EAP) con sesiones de asesoramiento gratuitas. Consulta con tu departamento de recursos humanos.</li>
 </ul>
@@ -8792,7 +8774,7 @@ es:`<p>La cultura laboral danesa está diseñada para proteger el bienestar — 
 de:`<p>Die dänische Arbeitskultur ist darauf ausgelegt, das Wohlbefinden zu schützen — aber Burnout ist nach wie vor ein erhebliches Problem, insbesondere bei leistungsorientierten Einwanderern, die sich beweisen wollen.</p>
 <p><strong>Ihre Rechte, wenn die Arbeit Ihre Gesundheit beeinträchtigt:</strong></p>
 <ul>
-  <li><strong>Krankschreibung (sygedagpenge):</strong> Wenn Arbeitsstress Sie klinisch krank macht, können Sie Krankenurlaub nehmen. Ihr Arbeitgeber zahlt das volle Gehalt für die ersten 30 Tage. Danach zahlt der Staat (über Ihre Gemeinde) sygedagpenge (bis zu 4.865 DKK/Woche, 2025).</li>
+  <li><strong>Krankschreibung (sygedagpenge):</strong> Wenn Arbeitsstress Sie klinisch krank macht, können Sie Krankenurlaub nehmen. Ihr Arbeitgeber zahlt das volle Gehalt für die ersten 30 Tage. Danach zahlt der Staat (über Ihre Gemeinde) sygedagpenge (bis zu 5.085 DKK/Woche, 2026).</li>
   <li><strong>Arbejdstilsynet (Dänische Arbeitsbehörde für Arbeitsumgebung):</strong> Wenn Ihr Arbeitsplatz eine ungesunde Umgebung schafft — übermäßiger Druck, Belästigung, fehlende Pausen — können Sie eine Beschwerde einreichen. Anonyme Meldungen werden akzeptiert. Sie führen Inspektionen durch und haben die Befugnis, Arbeitgeber zu bestrafen. <a href="https://at.dk" target="_blank" rel="noopener">at.dk</a></li>
   <li><strong>Betriebspsychologische Unterstützung:</strong> Einige größere Arbeitgeber haben ein Mitarbeiter-Hilfsprogramm (EAP) mit kostenlosen Beratungssitzungen. Erkundigen Sie sich bei Ihrer Personalabteilung.</li>
 </ul>
@@ -8801,7 +8783,7 @@ de:`<p>Die dänische Arbeitskultur ist darauf ausgelegt, das Wohlbefinden zu sch
           uk:`<p>Датська культура праці розроблена для захисту добробуту — але вигорання залишається серйозною проблемою, особливо серед амбіційних іммігрантів, які намагаються довести себе.</p>
 <p><strong>Ваші права, коли робота впливає на ваше здоров'я:</strong></p>
 <ul>
-  <li><strong>Лікарняний (sygedagpenge):</strong> Якщо робочий стрес призводить до клінічного захворювання, ви можете взяти лікарняний. Ваш роботодавець виплачує повну зарплату протягом перших 30 днів. Після цього держава (через вашу муніципальну раду) виплачує sygedagpenge (до 4 865 DKK/тиждень, 2025).</li>
+  <li><strong>Лікарняний (sygedagpenge):</strong> Якщо робочий стрес призводить до клінічного захворювання, ви можете взяти лікарняний. Ваш роботодавець виплачує повну зарплату протягом перших 30 днів. Після цього держава (через вашу муніципальну раду) виплачує sygedagpenge (до 5 085 DKK/тиждень, 2026).</li>
   <li><strong>Arbejdstilsynet (Данський орган з охорони праці):</strong> Якщо ваше робоче місце створює нездорове середовище — надмірний тиск, переслідування, відсутність перерв — ви можете подати скаргу. Анонімні повідомлення приймаються. Вони проводять перевірки і мають повноваження штрафувати роботодавців. <a href="https://at.dk" target="_blank" rel="noopener">at.dk</a></li>
   <li><strong>Підтримка виробничої психології:</strong> Деякі великі роботодавці мають програму допомоги працівникам (EAP) з безкоштовними консультаційними сеансами. Зверніться до свого відділу кадрів.</li>
 </ul>

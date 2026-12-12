@@ -86,9 +86,7 @@ The repository includes:
 - `CODE_OF_CONDUCT.md` — community standards (Contributor Covenant 2.1).
 - `SECURITY.md` — responsible disclosure and privacy commitments.
 - `LICENSE` — code license (MIT) and content license (CC BY-SA 4.0).
-- `LEAD_AGENT.md` — operating manual for any agent working on the codebase.
 - `SEO.md` — search engine configuration and indexing notes.
-- `VISION.md` — long-term vision and design principles.
 - `cloudflare-worker/DEPLOY.md` — deployment guide for the AI assistant edge worker.
 - `llms.txt`, `llms-full.txt` — machine-readable summaries for LLM crawlers.
 
@@ -158,7 +156,7 @@ ANKOMMER's users include people in vulnerable situations: asylum seekers, newly 
 
 - **Live application**: https://ankommer.org
 - **Source code**: https://github.com/AliAlMokdad/ankommer
-- **Documentation**: in the repository (`README.md`, `CONTRIBUTING.md`, `LEAD_AGENT.md`, `SECURITY.md`)
+- **Documentation**: in the repository (`README.md`, `CONTRIBUTING.md`, `SECURITY.md`)
 - **Norway fork (in development)**: link to be added once public
 - **EU statement of language gap**: EU Migration and Home Affairs note that Denmark's immigration service does not translate basic newcomer information into common immigrant languages.
 - **Independent press coverage**: pending coverage in The Copenhagen Post, May 2026.
