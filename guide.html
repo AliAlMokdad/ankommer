@@ -13,7 +13,7 @@
       // The chapter's own text is asked for now, ahead of everything else on the page.
       try {
         var n = +location.hash.slice(9), s = document.createElement('script');
-        s.src = 'js/chapters/' + n + '.js?v=38'; s.fetchPriority = 'high';
+        s.src = 'js/chapters/' + n + '.js?v=39'; s.fetchPriority = 'high';
         // The page the reader came from stays on screen until this chapter can be drawn in one go: the browser
         // holds its first picture for this file and for the last script below. After a second the guide shows
         // itself anyway, with its loading line. A script the page reads only after that second is let go as

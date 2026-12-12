@@ -1888,7 +1888,7 @@ const _loadFullChapters = () => {
   if (_chaptersLoadPromise) return _chaptersLoadPromise;
   _chaptersLoadPromise = new Promise((resolve) => {
     const s = document.createElement('script');
-    s.src = 'js/data-chapters.js?v=38';
+    s.src = 'js/data-chapters.js?v=39';
     let settled = false;
     const done = (ok) => {
       if (settled) return;
