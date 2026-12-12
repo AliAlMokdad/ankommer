@@ -11,3 +11,12 @@ compatibility_date = "2025-05-01"
 
 [ai]
 binding = "AI"
+
+# Per-IP limit shared across Worker instances (free).
+[[ratelimits]]
+name = "CHAT_LIMITER"
+namespace_id = "2246"
+
+  [ratelimits.simple]
+  limit = 20
+  period = 60

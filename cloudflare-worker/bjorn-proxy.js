@@ -7,7 +7,7 @@
  *
  * Security:
  *   - Origin allowlist, only requests from the deployed site work
- *   - In-memory rate limit per IP, 60 requests per hour
+ *   - Rate limit per IP: 20 a minute on the platform limiter, 60 an hour in memory
  *   - Provider secrets stay in Worker bindings and secrets, never in source
  *
  * How to deploy: see DEPLOY.md in this folder.
@@ -37,6 +37,44 @@ const HOUR_MS = 60 * 60 * 1000;
 // In-memory bucket, resets when the Worker restarts. Good enough for free tier.
 // If persistent rate limiting is needed later, use Cloudflare KV or Durable Objects.
 const rateLimitBucket = new Map();
+
+// The site's chat sends one system prompt of about 25,000 characters, at most 16 earlier turns,
+// messages typed into boxes capped at 2,000 and 4,000 characters, and asks for 1,024 tokens.
+// These limits sit well above that and stop anything larger reaching the models.
+const MAX_BODY_CHARS = 300000;
+const MAX_MESSAGES = 40;
+const MAX_SYSTEM_CHARS = 60000;
+const MAX_MESSAGE_CHARS = 12000;
+const MAX_TOTAL_CHARS = 150000;
+const MAX_TOKENS = 2048;
+const ROLES = ['system', 'user', 'assistant'];
+
+// What callers are told when a provider fails. Provider details stay on the server.
+const BUSY_MESSAGE = 'Rate limit reached. Please wait a minute and try again.';
+const DOWN_MESSAGE = 'The assistant is unavailable right now. Please try again shortly.';
+
+// Returns a request body the providers can be given, or null when it is not one.
+function cleanBody(body) {
+  if (!body || typeof body !== 'object' || Array.isArray(body)) return null;
+  const { messages } = body;
+  if (!Array.isArray(messages) || messages.length === 0 || messages.length > MAX_MESSAGES) return null;
+  let total = 0;
+  let systems = 0;
+  for (const m of messages) {
+    if (!m || typeof m !== 'object' || !ROLES.includes(m.role) || typeof m.content !== 'string') return null;
+    if (m.role === 'system' && ++systems > 1) return null;
+    if (m.content.length > (m.role === 'system' ? MAX_SYSTEM_CHARS : MAX_MESSAGE_CHARS)) return null;
+    total += m.content.length;
+  }
+  if (total > MAX_TOTAL_CHARS) return null;
+  return {
+    model: body.model,
+    stream: body.stream === true,
+    messages: messages.map(m => ({ role: m.role, content: m.content })),
+    max_tokens: Number.isFinite(body.max_tokens) ? Math.min(Math.max(1, Math.floor(body.max_tokens)), MAX_TOKENS) : undefined,
+    temperature: Number.isFinite(body.temperature) ? Math.min(Math.max(0, body.temperature), 1) : undefined
+  };
+}
 
 function corsHeaders(origin) {
   const allowed = ALLOWED_ORIGINS.includes(origin) ? origin : ALLOWED_ORIGINS[0];
@@ -151,7 +189,7 @@ async function runCloudflareAiStream(body, env) {
 
 async function runGroqFallbackText(body, env) {
   if (!env.GROQ_API_KEY) {
-    throw new Error('Worker fallback is not configured.');
+    throw new Error(DOWN_MESSAGE);
   }
 
   const groqRes = await fetch('https://api.groq.com/openai/v1/chat/completions', {
@@ -174,9 +212,7 @@ async function runGroqFallbackText(body, env) {
   try { data = JSON.parse(text); } catch (_) {}
 
   if (!groqRes.ok) {
-    const rawErr = data && data.error;
-    const msg = (typeof rawErr === 'string' ? rawErr : rawErr?.message) || `Groq fallback failed with ${groqRes.status}`;
-    throw new Error(msg);
+    throw new Error(groqRes.status === 429 ? BUSY_MESSAGE : DOWN_MESSAGE);
   }
 
   const content = data.choices?.[0]?.message?.content;
@@ -189,7 +225,7 @@ async function runGroqFallbackText(body, env) {
 
 async function runGroqFallback(body, env, origin) {
   if (!env.GROQ_API_KEY) {
-    return errorResponse('Worker fallback is not configured, missing GROQ_API_KEY secret.', 502, origin);
+    return errorResponse(DOWN_MESSAGE, 502, origin);
   }
 
   try {
@@ -208,13 +244,16 @@ async function runGroqFallback(body, env, origin) {
       })
     });
 
+    if (!groqRes.ok) {
+      return groqRes.status === 429 ? errorResponse(BUSY_MESSAGE, 429, origin) : errorResponse(DOWN_MESSAGE, 502, origin);
+    }
     const text = await groqRes.text();
     return new Response(text, {
-      status: groqRes.status,
+      status: 200,
       headers: { 'Content-Type': 'application/json', ...corsHeaders(origin) }
     });
   } catch (_) {
-    return errorResponse('Cloudflare Workers AI and Groq fallback are unavailable.', 502, origin);
+    return errorResponse(DOWN_MESSAGE, 502, origin);
   }
 }
 
@@ -240,19 +279,32 @@ export default {
     // Per-IP rate limit
     const ip = request.headers.get('CF-Connecting-IP') || 'unknown';
     if (rateLimited(ip)) {
-      return errorResponse('Rate limit exceeded. Please wait a minute and try again.', 429, origin);
+      return errorResponse(BUSY_MESSAGE, 429, origin);
+    }
+    // The platform limiter is shared across Worker instances, unlike the bucket above.
+    if (env.CHAT_LIMITER) {
+      try {
+        const { success } = await env.CHAT_LIMITER.limit({ key: ip });
+        if (!success) return errorResponse(BUSY_MESSAGE, 429, origin);
+      } catch (_) {}
     }
 
     // Validate body
+    if (Number(request.headers.get('Content-Length')) > MAX_BODY_CHARS * 4) {
+      return errorResponse('Request too large', 413, origin);
+    }
     let body;
     try {
-      body = await request.json();
+      const raw = await request.text();
+      if (raw.length > MAX_BODY_CHARS) return errorResponse('Request too large', 413, origin);
+      body = JSON.parse(raw);
     } catch (_) {
       return errorResponse('Invalid JSON body', 400, origin);
     }
 
-    if (!Array.isArray(body.messages) || body.messages.length === 0) {
-      return errorResponse('messages array is required', 400, origin);
+    body = cleanBody(body);
+    if (!body) {
+      return errorResponse('A messages array of a reasonable size is required', 400, origin);
     }
 
     if (body.stream === true) {
@@ -264,8 +316,7 @@ export default {
           const content = await runGroqFallbackText(body, env);
           return sseTextResponse(content, origin);
         } catch (fallbackErr) {
-          const msg = fallbackErr?.message || 'Streaming providers are unavailable.';
-          return sseErrorResponse(msg, origin);
+          return sseErrorResponse(fallbackErr?.message === BUSY_MESSAGE ? BUSY_MESSAGE : DOWN_MESSAGE, origin);
         }
       }
     }
