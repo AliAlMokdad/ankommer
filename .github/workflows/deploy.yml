@@ -27,10 +27,19 @@ jobs:
       - name: Setup Pages
         uses: actions/configure-pages@v5
 
+      # Publish the site only: worker source, build tools and repository notes stay in the repository.
+      - name: Stage site files
+        run: |
+          mkdir _site
+          rsync -a --exclude='/_site' --exclude='/.git' --exclude='/.github' --exclude='/.gitignore' \
+            --exclude='/cloudflare-worker' --exclude='/tools' --exclude='/_headers' --exclude='/_redirects' \
+            --exclude='/*.md' ./ _site/
+          test -f _site/index.html && test -f _site/guide.html && test -f _site/sw.js && test -f _site/CNAME
+
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: '.'
+          path: '_site'
 
       - name: Deploy to GitHub Pages
         id: deployment

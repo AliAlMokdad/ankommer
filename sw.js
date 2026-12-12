@@ -7,27 +7,27 @@
  *   - Cross-origin APIs:     pass through, never cache (live data only)
  */
 
-const CACHE_NAME = 'ankommer-v156';
+const CACHE_NAME = 'ankommer-v157';
 
 const PRECACHE_URLS = [
   '/',
   '/index.html',
   '/guide.html',
-  '/css/home.css?v=3',
-  '/js/home-app.js?v=3',
-  '/js/home-data.js?v=3',
-  '/js/home-bjorn.js?v=2',
-  '/js/home-calculators.js?v=3',
-  '/js/home-apis.js?v=2',
-  '/css/main.css?v=96',
-  '/js/app.js?v=98',
+  '/css/home.css?v=6',
+  '/js/home-app.js?v=4',
+  '/js/home-data.js?v=4',
+  '/js/home-bjorn.js?v=3',
+  '/js/home-calculators.js?v=4',
+  '/js/home-apis.js?v=3',
+  '/css/main.css?v=97',
+  '/js/app.js?v=99',
   '/js/icons.js?v=3',
-  '/js/data.js?v=49',
-  '/js/data-chapters.js?v=36',
+  '/js/data.js?v=50',
+  '/js/data-chapters.js?v=37',
   '/js/data-chapters-meta.js?v=31',
-  '/js/bjorn.js?v=64',
-  '/js/calculators.js?v=45',
-  '/js/apis.js?v=39',
+  '/js/bjorn.js?v=65',
+  '/js/calculators.js?v=46',
+  '/js/apis.js?v=40',
   '/manifest.json',
   '/icons/icon-192.png',
   '/icons/icon-512.png',
@@ -80,7 +80,7 @@ self.addEventListener('activate', event => {
   event.waitUntil(
     caches.keys().then(names =>
       Promise.all(
-        names.filter(n => n !== CACHE_NAME).map(n => caches.delete(n))
+        names.filter(n => n.startsWith('ankommer-') && n !== CACHE_NAME).map(n => caches.delete(n))
       )
     ).then(() => self.clients.claim())
   );

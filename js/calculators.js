@@ -553,11 +553,11 @@ const Calculators = (() => {
     btn.addEventListener('click', () => {
       const gross = parseMoney(grossInput?.value || '');
       const max = parseMoney(grossInput?.dataset.max || grossInput?.max || '');
-      if (!Number.isFinite(gross) || gross <= 0 || (Number.isFinite(max) && gross > max)) {
+      if (!Number.isFinite(gross) || gross < 1 || (Number.isFinite(max) && gross > max)) {
         lastInputs = null;
         lastDonut = null;
         document.getElementById('salary-result')?.classList.add('hidden');
-        window.App?.showToast(t('enterSalary'), 'warning');
+        window.App?.showToast(Number.isFinite(max) && gross > max ? 'Max. ' + max.toLocaleString('en-US') + ' DKK' : t('enterSalary'), 'warning');
         return;
       }
       lastInputs = { gross, municipality: muniSelect?.value || muniSelect?.options[0]?.value };
@@ -973,7 +973,7 @@ const Calculators = (() => {
           date: fastTrackDate,
           reached: now >= fastTrackDate,
           icon: '⚡',
-          note: 'Requires meeting all 4 supplementary requirements (Danish language at PD2/B1, 3.5 years employment, active citizenship test, and income threshold)'
+          note: 'Requires meeting all 4 supplementary requirements (Danish language test 3 (PD3), 4 years of employment in the last 4.5, active citizenship test, and income threshold)'
         }] : []),
         {
           label: rules.permLabel,
@@ -1104,7 +1104,7 @@ const Calculators = (() => {
   const buildICS = (arrivalDate, lang = 'en') => {
     const events = (typeof TIMELINE_EVENTS !== 'undefined') ? TIMELINE_EVENTS : [];
     const now = new Date();
-    const stamp = `${icsDate(now)}T${padICS(now.getHours())}${padICS(now.getMinutes())}${padICS(now.getSeconds())}Z`;
+    const stamp = now.toISOString().replace(/[-:]/g, '').replace(/\.\d{3}Z$/, 'Z');
     const lines = [
       'BEGIN:VCALENDAR',
       'VERSION:2.0',
@@ -1127,8 +1127,8 @@ const Calculators = (() => {
 
     events.forEach(ev => {
       let start;
-      if (ev.id === 'forskuds-yearly')      start = nextAnnual(arrivalDate, 10, 1);  // Nov 1
-      else if (ev.id === 'aarsopgoerelse')  start = nextAnnual(arrivalDate,  2, 11); // Mar 11
+      if (ev.id === 'forskuds-yearly')      start = nextAnnual(arrivalDate, 11, 1);  // Dec 1, open by then
+      else if (ev.id === 'aarsopgoerelse')  start = nextAnnual(arrivalDate,  2, 25); // Mar 25, open by then
       else                                   start = addDays(arrivalDate, ev.offsetDays);
       const end   = addDays(start, ev.durationDays || 1);   // DTEND is exclusive in all-day form
       const summary = ev.summary[lang] || ev.summary.en;
@@ -1153,12 +1153,24 @@ const Calculators = (() => {
     });
     lines.push('END:VCALENDAR');
     // RFC 5545 requires CRLF line endings
-    return lines.join('\r\n');
+    const encoder = new TextEncoder();
+    return lines.map(line => {
+      let folded = '', octets = 0;
+      for (const char of line) {
+        const size = encoder.encode(char).length;
+        if (octets + size > 75) { folded += '\r\n '; octets = 1; }
+        folded += char;
+        octets += size;
+      }
+      return folded;
+    }).join('\r\n');
   };
 
   const initDeadlineCalendar = () => {
     const btn = document.getElementById('cal-download-btn');
     if (!btn) return;
+
+    let originalLabel, labelTimer, messageTimer;
 
     // Show feedback inline next to the button — never silently fail
     const showCalMsg = (msg, kind = 'error') => {
@@ -1173,7 +1185,8 @@ const Calculators = (() => {
       msgEl.style.background = kind === 'error' ? 'rgba(198,12,48,0.1)' : 'rgba(46,109,164,0.1)';
       msgEl.style.color      = kind === 'error' ? 'var(--brand-red)'    : 'var(--nordic-blue)';
       msgEl.textContent = msg;
-      setTimeout(() => msgEl.remove(), 4000);
+      clearTimeout(messageTimer);
+      messageTimer = setTimeout(() => msgEl.remove(), 4000);
     };
 
     btn.addEventListener('click', async () => {
@@ -1223,9 +1236,10 @@ const Calculators = (() => {
         return;
       }
       // Visible confirmation
-      const orig = [...btn.childNodes];
+      if (!labelTimer) originalLabel = [...btn.childNodes];
+      clearTimeout(labelTimer);
       btn.textContent = '✓ ' + t('calDone');
-      setTimeout(() => { btn.replaceChildren(...orig); }, 2500);
+      labelTimer = setTimeout(() => { btn.replaceChildren(...originalLabel); labelTimer = null; }, 2500);
       } catch (err) {
         console.warn('Calendar download failed:', err);
         showCalMsg(t('calDownloadGuide'), 'info');

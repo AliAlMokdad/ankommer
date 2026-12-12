@@ -57,7 +57,9 @@ const APIs = (() => {
     try {
       const res = await fetch('https://open.er-api.com/v6/latest/DKK', { signal: timeoutSignal(5000) });
       const data = await res.json();
-      if (data.result === 'success') {
+      const r = data && data.rates;
+      const usable = r && ['EUR', 'USD', 'GBP'].every(c => Number.isFinite(r[c]) && r[c] > 0);
+      if (data.result === 'success' && usable) {
         cachedRates = data.rates;
         ratesLastFetched = Date.now();
         window.liveRates = cachedRates;
@@ -108,46 +110,81 @@ const APIs = (() => {
      2. Danish addresses: Adressevælgeren (free, public token)
   ══════════════════════════════════════════════════════ */
 
-  // 2025 municipal tax rates (kommuneskat). Source: Skatteministeriet
-  // satser 2025 + The Local DK 2025 announcement. Bumped from 2024 set
-  // — 8 kommuner raised, 5 cut. Notable: København 23.80 → 23.50,
-  // Gentofte 22.80 → 22.50, Frederikssund 25.30 → 25.20, Fredericia
-  // 25.50 → 25.40, Høje-Taastrup down. Helsingør, Rudersdal, Greve,
-  // Esbjerg, Randers, Lemvig, Vejen, Fanø raised. Most others held.
-  const KOMMUNE_RATES = {
-    'København': 23.50, 'Frederiksberg': 23.40, 'Bornholm': 26.30,
-    'Gentofte': 22.50, 'Lyngby-Taarbæk': 22.50, 'Rudersdal': 22.90,
-    'Aarhus': 24.52, 'Odense': 25.30, 'Aalborg': 25.30,
-    'Randers': 25.50, 'Kolding': 25.20, 'Vejle': 24.10,
-    'Horsens': 25.30, 'Silkeborg': 25.30, 'Herning': 25.20,
-    'Helsingør': 24.60, 'Hillerød': 24.90, 'Hørsholm': 22.40,
-    'Greve': 24.40, 'Roskilde': 24.10, 'Lejre': 25.70,
-    'Esbjerg': 25.70, 'Fredericia': 25.40, 'Viborg': 25.30,
-    'Svendborg': 25.30, 'Næstved': 25.90, 'Holbæk': 25.70,
-    'Slagelse': 25.80, 'Ringsted': 25.80, 'Faxe': 25.80,
-    'Køge': 24.70, 'Ishøj': 24.80, 'Brøndby': 25.00,
-    'Glostrup': 24.80, 'Hvidovre': 24.40, 'Rødovre': 24.50,
-    'Ballerup': 25.40, 'Gladsaxe': 24.50, 'Herlev': 24.80,
-    'Albertslund': 25.50, 'Taarnby': 24.70, 'Dragør': 24.50,
-    'Furesø': 23.80, 'Allerød': 23.80, 'Fredensborg': 24.60,
-    'Gribskov': 25.00, 'Halsnæs': 26.10, 'Frederikssund': 25.20,
-    'Egedal': 25.00, 'Solrød': 24.30, 'Stevns': 25.80,
-    'Vordingborg': 26.70, 'Lolland': 26.90, 'Guldborgsund': 26.40,
-    'Odsherred': 26.40, 'Kalundborg': 26.40, 'Sorø': 25.80,
-    'Middelfart': 25.00, 'Assens': 25.30, 'Faaborg-Midtfyn': 25.50,
-    'Kerteminde': 25.70, 'Nyborg': 25.50, 'Nordfyns': 25.80,
-    'Langeland': 27.00, 'Ærø': 27.20, 'Haderslev': 25.30,
-    'Billund': 24.30, 'Fanø': 24.20, 'Tønder': 26.00,
-    'Aabenraa': 25.10, 'Sønderborg': 25.20, 'Varde': 25.40,
-    'Vejen': 25.40, 'Frederikshavn': 27.00, 'Vesthimmerlands': 26.50,
-    'Rebild': 25.30, 'Mariagerfjord': 26.10, 'Jammerbugt': 26.00,
-    'Thisted': 26.80, 'Morsø': 27.00, 'Struer': 26.80,
-    'Holstebro': 25.90, 'Lemvig': 26.70, 'Skive': 26.60,
-    'Ringkøbing-Skjern': 25.80, 'Ikast-Brande': 25.80, 'Hedensted': 24.60,
-    'Skanderborg': 24.00, 'Favrskov': 24.80, 'Norddjurs': 26.40,
-    'Syddjurs': 25.70,
+  // Municipal rates by income year, excluding church tax.
+  const KOMMUNE_RATES_BY_YEAR = {
+    2026: {
+      'Aabenraa': 25.60, 'Aalborg': 25.60, 'Aarhus': 24.52, 'Albertslund': 25.60,
+      'Allerød': 25.30, 'Assens': 26.10, 'Ballerup': 25.50, 'Billund': 24.00,
+      'Bornholm': 26.20, 'Brøndby': 24.30, 'Brønderslev': 26.30, 'Dragør': 24.80,
+      'Egedal': 25.70, 'Esbjerg': 26.10, 'Faaborg-Midtfyn': 26.10, 'Fanø': 26.10,
+      'Favrskov': 25.70, 'Faxe': 25.80, 'Fredensborg': 25.30, 'Fredericia': 25.50,
+      'Frederiksberg': 24.50, 'Frederikshavn': 26.20, 'Frederikssund': 25.60, 'Furesø': 24.88,
+      'Gentofte': 24.14, 'Gladsaxe': 23.60, 'Glostrup': 24.60, 'Greve': 24.59,
+      'Gribskov': 25.40, 'Guldborgsund': 25.80, 'Haderslev': 26.30, 'Halsnæs': 25.70,
+      'Hedensted': 25.52, 'Helsingør': 25.82, 'Herlev': 23.70, 'Herning': 25.40,
+      'Hillerød': 25.60, 'Hjørring': 26.21, 'Holbæk': 25.30, 'Holstebro': 25.50,
+      'Horsens': 25.69, 'Hvidovre': 25.40, 'Høje-Taastrup': 24.60, 'Hørsholm': 23.70,
+      'Ikast-Brande': 25.10, 'Ishøj': 25.00, 'Jammerbugt': 25.70, 'Kalundborg': 24.20,
+      'Kerteminde': 26.10, 'Kolding': 25.50, 'København': 23.39, 'Køge': 25.26,
+      'Langeland': 26.30, 'Lejre': 25.31, 'Lemvig': 25.70, 'Lolland': 26.30,
+      'Lyngby-Taarbæk': 24.38, 'Læsø': 26.30, 'Mariagerfjord': 25.90, 'Middelfart': 25.80,
+      'Morsø': 25.80, 'Norddjurs': 26.00, 'Nordfyns': 26.00, 'Nyborg': 26.30,
+      'Næstved': 25.00, 'Odder': 25.10, 'Odense': 25.50, 'Odsherred': 26.30,
+      'Randers': 26.00, 'Rebild': 25.83, 'Ringkøbing-Skjern': 25.00, 'Ringsted': 26.10,
+      'Roskilde': 25.20, 'Rudersdal': 23.47, 'Rødovre': 25.70, 'Samsø': 25.90,
+      'Silkeborg': 25.50, 'Skanderborg': 26.00, 'Skive': 25.50, 'Slagelse': 26.10,
+      'Solrød': 24.99, 'Sorø': 26.30, 'Stevns': 26.00, 'Struer': 25.30,
+      'Svendborg': 26.30, 'Syddjurs': 25.90, 'Sønderborg': 25.70, 'Thisted': 25.50,
+      'Tårnby': 24.10, 'Tønder': 25.30, 'Vallensbæk': 25.60, 'Varde': 25.10,
+      'Vejen': 25.80, 'Vejle': 23.40, 'Vesthimmerlands': 26.30, 'Viborg': 25.50,
+      'Vordingborg': 26.30, 'Ærø': 26.10,
+    },
+    2027: {
+      'Aabenraa': 25.60, 'Aalborg': 25.60, 'Aarhus': 24.52, 'Albertslund': 25.60,
+      'Allerød': 25.30, 'Assens': 26.10, 'Ballerup': 25.50, 'Billund': 24.00,
+      'Bornholm': 26.20, 'Brøndby': 24.30, 'Brønderslev': 26.30, 'Dragør': 24.80,
+      'Egedal': 25.70, 'Esbjerg': 26.10, 'Faaborg-Midtfyn': 26.10, 'Fanø': 26.10,
+      'Favrskov': 25.70, 'Faxe': 25.80, 'Fredensborg': 25.90, 'Fredericia': 25.50,
+      'Frederiksberg': 24.50, 'Frederikshavn': 26.20, 'Frederikssund': 25.50, 'Furesø': 24.88,
+      'Gentofte': 24.04, 'Gladsaxe': 23.50, 'Glostrup': 24.60, 'Greve': 24.59,
+      'Gribskov': 25.40, 'Guldborgsund': 25.80, 'Haderslev': 26.30, 'Halsnæs': 25.70,
+      'Hedensted': 25.52, 'Helsingør': 25.82, 'Herlev': 23.70, 'Herning': 25.40,
+      'Hillerød': 25.60, 'Hjørring': 26.30, 'Holbæk': 25.30, 'Holstebro': 26.00,
+      'Horsens': 25.69, 'Hvidovre': 25.40, 'Høje-Taastrup': 24.60, 'Hørsholm': 24.40,
+      'Ikast-Brande': 25.10, 'Ishøj': 25.00, 'Jammerbugt': 25.70, 'Kalundborg': 24.60,
+      'Kerteminde': 26.10, 'Kolding': 25.50, 'København': 23.39, 'Køge': 25.26,
+      'Langeland': 26.30, 'Lejre': 25.31, 'Lemvig': 25.70, 'Lolland': 26.30,
+      'Lyngby-Taarbæk': 24.38, 'Læsø': 26.30, 'Mariagerfjord': 25.90, 'Middelfart': 25.80,
+      'Morsø': 26.05, 'Norddjurs': 26.00, 'Nordfyns': 26.00, 'Nyborg': 26.30,
+      'Næstved': 25.00, 'Odder': 25.60, 'Odense': 25.50, 'Odsherred': 26.30,
+      'Randers': 26.00, 'Rebild': 25.83, 'Ringkøbing-Skjern': 25.00, 'Ringsted': 26.10,
+      'Roskilde': 25.20, 'Rudersdal': 23.47, 'Rødovre': 25.70, 'Samsø': 25.90,
+      'Silkeborg': 25.50, 'Skanderborg': 26.00, 'Skive': 25.50, 'Slagelse': 26.10,
+      'Solrød': 24.99, 'Sorø': 26.30, 'Stevns': 26.00, 'Struer': 25.30,
+      'Svendborg': 26.30, 'Syddjurs': 25.90, 'Sønderborg': 25.70, 'Thisted': 25.50,
+      'Tårnby': 24.10, 'Tønder': 25.30, 'Vallensbæk': 25.60, 'Varde': 25.10,
+      'Vejen': 25.80, 'Vejle': 23.40, 'Vesthimmerlands': 26.30, 'Viborg': 25.70,
+      'Vordingborg': 26.30, 'Ærø': 26.10,
+    },
   };
-  const KOMMUNE_RATES_YEAR = 2025;     // single source of truth, used in UI labels
+  const KOMMUNE_AVERAGE_BY_YEAR = { 2026: 25.05, 2027: 25.07 };
+  const KOMMUNE_RATES_YEAR = (() => {
+    const now = new Date().getFullYear();
+    const years = Object.keys(KOMMUNE_RATES_BY_YEAR).map(Number).sort((x, y) => x - y);
+    return years.filter(y => y <= now).pop() || years[0];
+  })();
+  const KOMMUNE_RATES = KOMMUNE_RATES_BY_YEAR[KOMMUNE_RATES_YEAR];
+  const KOMMUNE_AVERAGE = KOMMUNE_AVERAGE_BY_YEAR[KOMMUNE_RATES_YEAR];
+  // The address service and older lists spell a few names differently.
+  const KOMMUNE_ALIASES = { 'Taarnby': 'Tårnby', 'Copenhagen': 'København' };
+  const kommuneRate = (name) => {
+    const n = String(name || '').replace(/\s+Kommune$/i, '').trim();
+    const key = KOMMUNE_ALIASES[n] || n;
+    if (key in KOMMUNE_RATES) return KOMMUNE_RATES[key];
+    const lower = key.toLocaleLowerCase('da');
+    const hit = Object.keys(KOMMUNE_RATES).find(k => k.toLocaleLowerCase('da') === lower);
+    return hit ? KOMMUNE_RATES[hit] : null;
+  };
 
   const KOMMUNE_INFO = {
     'København':     { region: 'Capital Region',       hospital: 'Rigshospitalet / Bispebjerg',     borgerservice: 'Multiple offices — borger.dk' },
@@ -269,7 +306,9 @@ const APIs = (() => {
       } else if (e.key === 'Enter') {
         const activeItem = suggestions.querySelector('.dawa-item.active');
         if (activeItem) { e.preventDefault(); activeItem.click(); }
-      } else if (e.key === 'Escape') {
+      } else if (e.key === 'Escape' && input.getAttribute('aria-expanded') === 'true') {
+        e.preventDefault();
+        e.stopPropagation();
         collapse();
       }
     });
@@ -400,10 +439,12 @@ const APIs = (() => {
       if (!resultEl) return;
 
       const kommune = addr.kommune;
-      const taxRate = KOMMUNE_RATES[kommune] ?? 25.1;       // 2025 national average fallback
+      const ownRate = kommuneRate(kommune);
+      const known   = ownRate !== null;
+      const taxRate = (known ? ownRate : KOMMUNE_AVERAGE).toFixed(2);
       const info    = getKommuneInfo(kommune);
-      const cheapest = Object.entries(KOMMUNE_RATES).sort((a,b) => a[1]-b[1]).slice(0,3).map(([k,r]) => `${k} (${r}%)`).join(', ');
-      const diff    = (taxRate - 23.50).toFixed(2);          // baseline = København 2025
+      const cheapest = Object.entries(KOMMUNE_RATES).sort((a,b) => a[1]-b[1]).slice(0,3).map(([k,r]) => `${k} (${r.toFixed(2)}%)`).join(', ');
+      const diff    = (taxRate - KOMMUNE_RATES['København']).toFixed(2);
       const vsLabel = parseFloat(diff) >= 0 ? `+${diff}%` : `${diff}%`;
       const vsColor = parseFloat(diff) > 0 ? '#e55' : '#5a5';
 
@@ -419,9 +460,9 @@ const APIs = (() => {
 
           <div class="dawa-stats-grid">
             <div class="dawa-stat-card dawa-stat-tax">
-              <div class="dawa-stat-label">Municipal tax rate</div>
+              <div class="dawa-stat-label">Municipal tax rate ${KOMMUNE_RATES_YEAR}</div>
               <div class="dawa-stat-val">${taxRate}%</div>
-              <div class="dawa-stat-sub" style="color:${vsColor}">${vsLabel} vs Copenhagen</div>
+              <div class="dawa-stat-sub" style="color:${known ? vsColor : 'inherit'}">${known ? `${vsLabel} vs Copenhagen` : document.querySelector('#salary-municipality option')?.textContent.replace(/\s*\([^)]*%\)/, '')}</div>
             </div>
             <div class="dawa-stat-card">
               <div class="dawa-stat-label">Region</div>
@@ -439,9 +480,9 @@ const APIs = (() => {
 
           <div class="dawa-tip">💡 Lowest tax rates in Denmark: ${cheapest}</div>
 
-          <button class="dawa-use-rate-btn" data-rate="${taxRate}" data-kommune="${esc(kommune)}">
+          ${known ? `<button class="dawa-use-rate-btn" data-rate="${taxRate}" data-kommune="${esc(kommune)}">
             → Use ${taxRate}% in Salary Calculator
-          </button>
+          </button>` : ''}
         </div>
       `;
 
@@ -452,15 +493,15 @@ const APIs = (() => {
         const kNavn = e.currentTarget.dataset.kommune;
         const muniSelect = document.getElementById('salary-municipality');
         if (muniSelect) {
-          let found = false;
-          for (let opt of muniSelect.options) {
-            if (parseFloat(opt.value) === parseFloat(rate)) { opt.selected = true; found = true; break; }
-          }
-          if (!found) {
-            const opt = new Option(`${kNavn} (${rate}%)`, rate, true, true);
+          let opt = [...muniSelect.options].find(o => o.dataset.kommune === kNavn);
+          if (!opt) {
+            opt = new Option(`${kNavn} (${rate}%)`, rate);
+            opt.dataset.kommune = kNavn;
             muniSelect.add(opt);
           }
-          document.getElementById('salary-tool')?.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          opt.value = rate;
+          opt.selected = true;
+          document.getElementById('salary-tool')?.scrollIntoView({ behavior: scrollMode(), block: 'center' });
           window.App?.showToast?.(`Tax rate set to ${rate}% (${kNavn} Kommune)`, 'success');
         }
       });
@@ -1221,6 +1262,34 @@ const APIs = (() => {
           .slice(0, 4);
 
         let allItems = localMatches;
+        const renderItems = () => {
+          if (seq !== stationSeq) return;
+          if (!allItems.length) {
+            sugg.innerHTML = '<div class="dawa-no-results">No stations found</div>';
+            sugg.classList.remove('hidden');
+            input.setAttribute('aria-expanded', 'false');
+            input.removeAttribute('aria-activedescendant');
+            return;
+          }
+
+          sugg.innerHTML = allItems.map((s, i) => `
+            <div class="dawa-item" role="option" id="${suggestionsId}-opt-${i}" aria-selected="false" data-stop-id="${esc(s.id)}" data-name="${esc(s.name)}">
+              <span class="dawa-street">🚉 ${esc(s.name)}</span>
+            </div>
+          `).join('');
+          sugg.classList.remove('hidden');
+          input.setAttribute('aria-expanded', 'true');
+
+          sugg.querySelectorAll('.dawa-item').forEach(item => {
+            item.addEventListener('click', () => {
+              input.value     = item.dataset.name;
+              input.dataset.stopId = item.dataset.stopId;
+              collapse();
+            });
+            item.addEventListener('mouseenter', () => setActive(item));
+          });
+        };
+        if (localMatches.length) renderItems();
 
         // Try Rejseplanen via CORS proxy
         try {
@@ -1237,30 +1306,7 @@ const APIs = (() => {
         } catch { /* fallback to local only */ }
         if (seq !== stationSeq) return;
 
-        if (!allItems.length) {
-          sugg.innerHTML = '<div class="dawa-no-results">No stations found</div>';
-          sugg.classList.remove('hidden');
-          input.setAttribute('aria-expanded', 'false');
-          input.removeAttribute('aria-activedescendant');
-          return;
-        }
-
-        sugg.innerHTML = allItems.map((s, i) => `
-          <div class="dawa-item" role="option" id="${suggestionsId}-opt-${i}" aria-selected="false" data-stop-id="${esc(s.id)}" data-name="${esc(s.name)}">
-            <span class="dawa-street">🚉 ${esc(s.name)}</span>
-          </div>
-        `).join('');
-        sugg.classList.remove('hidden');
-        input.setAttribute('aria-expanded', 'true');
-
-        sugg.querySelectorAll('.dawa-item').forEach(item => {
-          item.addEventListener('click', () => {
-            input.value     = item.dataset.name;
-            input.dataset.stopId = item.dataset.stopId;
-            collapse();
-          });
-          item.addEventListener('mouseenter', () => setActive(item));
-        });
+        renderItems();
       }, 300);
     });
 
@@ -1277,7 +1323,9 @@ const APIs = (() => {
         if (prev) setActive(prev);
       } else if (e.key === 'Enter') {
         if (active) { e.preventDefault(); active.click(); }
-      } else if (e.key === 'Escape') {
+      } else if (e.key === 'Escape' && input.getAttribute('aria-expanded') === 'true') {
+        e.preventDefault();
+        e.stopPropagation();
         collapse();
       }
     });
@@ -1371,10 +1419,10 @@ const APIs = (() => {
         </div>
 
         <div class="journey-links">
-          <a href="https://www.rejsekort.dk/en-us" target="_blank">Get Rejsekort</a>
-          <a href="https://www.dsb.dk/en/" target="_blank">DSB Trains</a>
-          <a href="https://dinoffentligetransport.dk/en/" target="_blank">Local Transit (DOT)</a>
-          <a href="https://www.flixbus.com/" target="_blank">FlixBus (budget)</a>
+          <a href="https://www.rejsekort.dk/en-us" target="_blank" rel="noopener noreferrer">Get Rejsekort</a>
+          <a href="https://www.dsb.dk/en/" target="_blank" rel="noopener noreferrer">DSB Trains</a>
+          <a href="https://dinoffentligetransport.dk/en/" target="_blank" rel="noopener noreferrer">Local Transit (DOT)</a>
+          <a href="https://www.flixbus.com/" target="_blank" rel="noopener noreferrer">FlixBus (budget)</a>
         </div>
       </div>
     `;
@@ -1507,10 +1555,10 @@ const APIs = (() => {
         </div>
 
         <div class="jobs-resources-row">
-          <a href="https://workindenmark.dk" target="_blank" class="jobs-res-link">🇩🇰 Work in Denmark (official)</a>
-          <a href="https://www.nyidanmark.dk/en-GB/Words-and-concepts/US/Work" target="_blank" class="jobs-res-link">📋 Work permit guide</a>
-          <a href="https://www.ida.dk/karriere/job" target="_blank" class="jobs-res-link">⚙️ IDA (engineers)</a>
-          <a href="https://hk.dk/job" target="_blank" class="jobs-res-link">📁 HK (office workers)</a>
+          <a href="https://workindenmark.dk" target="_blank" rel="noopener noreferrer" class="jobs-res-link">🇩🇰 Work in Denmark (official)</a>
+          <a href="https://www.nyidanmark.dk/en-GB/Words-and-concepts/US/Work" target="_blank" rel="noopener noreferrer" class="jobs-res-link">📋 Work permit guide</a>
+          <a href="https://www.ida.dk/karriere/job" target="_blank" rel="noopener noreferrer" class="jobs-res-link">⚙️ IDA (engineers)</a>
+          <a href="https://hk.dk/job" target="_blank" rel="noopener noreferrer" class="jobs-res-link">📁 HK (office workers)</a>
         </div>
       </div>
     `;

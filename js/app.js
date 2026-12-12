@@ -31,7 +31,7 @@ const _urlLang = (() => {
     return v && _SUPPORTED_LANGS.includes(v) ? v : null;
   } catch (_) { return null; }
 })();
-window.currentLang = _urlLang || _savedLang
+window.currentLang = _urlLang || (_SUPPORTED_LANGS.includes(_savedLang) ? _savedLang : null)
   || (_SUPPORTED_LANGS.includes(_detectedLang) ? _detectedLang : 'en');
 
 // Sync <html lang/dir> immediately so screen readers + RTL work from first paint
@@ -323,6 +323,7 @@ const t_ = (key, lang, ...args) => {
 const safeParseJSON = (str, fallback) => {
   try { const r = JSON.parse(str); return r ?? fallback; } catch (e) { return fallback; }
 };
+const plainObject = value => value !== null && typeof value === 'object' && Object.getPrototypeOf(value) === Object.prototype ? value : {};
 const safeGetJSON = (key, fallback) =>
   safeParseJSON(safeGetItem(key), fallback);
 
@@ -472,8 +473,8 @@ const initProgressReset = () => {
 
 /* ── APP STATE ─────────────────────────────────────── */
 const AppState = {
-  xp: (() => { const n = parseInt(safeGetItem('ankommer_xp', '0'), 10); return Number.isFinite(n) ? n : 0; })(),
-  completedTasks: safeGetJSON('ankommer_tasks', {}),
+  xp: (() => { const n = parseInt(safeGetItem('ankommer_xp', '0'), 10); return Number.isFinite(n) ? Math.max(0, n) : 0; })(),
+  completedTasks: plainObject(safeGetJSON('ankommer_tasks', {})),
   currentChapter: null,
   wizardDone: !!safeGetItem('ankommer_wizard'),
   profile: safeGetJSON('ankommer_profile', {}),
@@ -501,6 +502,7 @@ const FocusTrap = (container, { onEscape } = {}) => {
       lastFocused = triggerEl || document.activeElement;
       keyHandler = (e) => {
         if (e.key === 'Escape' && onEscape && !e.defaultPrevented) {
+          if (e.target.matches('[role="combobox"][aria-expanded="true"]')) return;
           e.preventDefault();
           onEscape(e);
           return;
@@ -1583,7 +1585,7 @@ const Wizard = {
       p.push({ title:'Activate MitID & set up e-Boks', desc:'Your digital identity and official mail. Missing a letter from SKAT can be very costly.', chapter:'Chapter 2: First 72 Hours', chapterIndex:1 });
     }
     if (a.timing === 'pre_arrival') {
-      p.push({ title:'Apply for your visa / residence permit', desc:'Start today at newtodenmark.dk — processing takes 1–4 months. Don\'t book a one-way ticket yet.', chapter:'Chapter 1: Before You Land', chapterIndex:0 });
+      if (a.passport !== 'eu' && a.passport !== 'nordic') p.push({ title:'Apply for your visa / residence permit', desc:'Start today at newtodenmark.dk — processing takes 1–4 months. Don\'t book a one-way ticket yet.', chapter:'Chapter 1: Before You Land', chapterIndex:0 });
       p.push({ title:'Start your housing search now', desc:'BoligPortal.dk and Lejebolig.dk — the Copenhagen market is competitive. Earlier is always better.', chapter:'Chapter 1: Before You Land', chapterIndex:0 });
       p.push({ title:'Set up Wise or Revolut', desc:'International banking sorted before you land. Bring funds for 2+ months of expenses as a buffer.', chapter:'Chapter 1: Before You Land', chapterIndex:0 });
     }
@@ -1666,7 +1668,7 @@ const buildRailNav = () => {
   const lang = window.currentLang || 'en';
 
   // Detect first visit: no tasks done and no chapter opened yet
-  const totalDone = Object.values(AppState.completedTasks).filter(Boolean).length;
+  const totalDone = Object.values(AppState.completedTasks).filter(value => value === true).length;
   const isFirstVisit = totalDone === 0 && AppState.currentChapter === null;
 
   // Top of the rail: a "Home" entry so users always have a clear path
@@ -2081,7 +2083,7 @@ const _loadFullChapters = () => {
   if (_chaptersLoadPromise) return _chaptersLoadPromise;
   _chaptersLoadPromise = new Promise((resolve) => {
     const s = document.createElement('script');
-    s.src = 'js/data-chapters.js?v=36';
+    s.src = 'js/data-chapters.js?v=37';
     let settled = false;
     const done = (ok) => {
       if (settled) return;
@@ -2123,7 +2125,7 @@ const _loadChapter = (index) => {
     const early = window.__chapterText?.index === index ? window.__chapterText.ready : null;
     const own = early || new Promise((resolve) => {
       const s = document.createElement('script');
-      s.src = `js/chapters/${index}.js?v=36`;
+      s.src = `js/chapters/${index}.js?v=37`;
       s.onload = () => resolve(true);
       s.onerror = () => resolve(false);
       document.head.appendChild(s);
@@ -2413,6 +2415,13 @@ window.toggleTask = (taskId, xp) => {
   const progress = syncChecklistUI();
   // Celebrate completion
   if (progress && !wasComplete && progress.total > 0 && progress.done === progress.total) {
+    const awarded = plainObject(AppState.completedTasks._awardedChapters);
+    if (!awarded[AppState.currentChapter]) {
+      awarded[AppState.currentChapter] = true;
+      AppState.completedTasks._awardedChapters = awarded;
+      safeSetItem('ankommer_tasks', JSON.stringify(AppState.completedTasks));
+      XPSystem.add(50);
+    }
     App.showToast(i18n.t('complete_msg'), 'success');
     launchConfetti();
   }
@@ -3335,6 +3344,7 @@ const Search = (() => {
   let pointerAt = '';
   let hoverArmed = false;
   let debounce = null;
+  let pendingQuery = false;
 
   const buildIndex = () => {
     searchIndex = [];
@@ -3404,17 +3414,17 @@ const Search = (() => {
     .replace(/'/g, '&#039;');
 
   const highlight = (text, q) => {
-    if (!q) return escapeHtml(text);
-    // Escape the source text first, then wrap matches in <mark>
-    const safeText = escapeHtml(text);
-    const terms = q.split(/\s+/).filter(Boolean);
-    let out = safeText;
-    terms.forEach(t => {
-      if (t.length < 2) return;
-      const safeT = escapeHtml(t).replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-      out = out.replace(new RegExp(`(${safeT})`, 'gi'), '<mark>$1</mark>');
-    });
-    return out;
+    const terms = q.split(/\s+/).filter(t => t.length >= 2)
+      .sort((a, b) => b.length - a.length)
+      .map(t => t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'));
+    if (!terms.length) return escapeHtml(text);
+    const pattern = new RegExp(terms.join('|'), 'gi');
+    let out = '', end = 0;
+    for (const match of String(text).matchAll(pattern)) {
+      out += escapeHtml(String(text).slice(end, match.index)) + '<mark>' + escapeHtml(match[0]) + '</mark>';
+      end = match.index + match[0].length;
+    }
+    return out + escapeHtml(String(text).slice(end));
   };
 
   const render = (results, q) => {
@@ -3454,7 +3464,7 @@ const Search = (() => {
           <div class="sri-icon">${r.icon}</div>
           <div class="sri-body">
             <div class="sri-title">${highlight(r.title, q)}</div>
-            <div class="sri-sub">${highlight(r.sub, q)} <span class="sri-type">${typeLabel[r.type]}</span></div>
+            <div class="sri-sub"><span class="sri-context">${highlight(r.sub, q)}</span> <span class="sri-type">${typeLabel[r.type]}</span></div>
           </div>
           <div class="sri-arrow">→</div>
         </li>
@@ -3592,7 +3602,8 @@ const Search = (() => {
     document.getElementById('search-input')?.addEventListener('input', (e) => {
       clearTimeout(debounce);
       const q = e.target.value.trim();
-      debounce = setTimeout(() => render(query(q), q), 140);
+      pendingQuery = true;
+      debounce = setTimeout(() => { pendingQuery = false; render(query(q), q); }, 140);
     });
 
     document.addEventListener('mousemove', (e) => {
@@ -3602,6 +3613,12 @@ const Search = (() => {
 
     // Keyboard navigation inside overlay
     document.getElementById('search-overlay')?.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter' && pendingQuery && !(e.target instanceof Element && e.target.closest('button, a'))) {
+        clearTimeout(debounce);
+        pendingQuery = false;
+        const q = (document.getElementById('search-input')?.value || '').trim();
+        render(query(q), q);
+      }
       const items = document.querySelectorAll('.search-result-item');
       if (!items.length) return;
       if (e.key === 'ArrowDown') {
@@ -4375,7 +4392,7 @@ document.addEventListener('DOMContentLoaded', () => {
         if (unsavedXp) saveXp(0);
         XPSystem.updateUI();
       } else if (e.key === 'ankommer_tasks') {
-        try { AppState.completedTasks = JSON.parse(e.newValue || '{}') || {}; } catch { /* keep current */ }
+        try { AppState.completedTasks = plainObject(JSON.parse(e.newValue || '{}')); } catch { /* keep current */ }
         if (AppState.currentChapter !== null) syncChecklistUI();
       } else if (e.key === 'ankommer_profile') {
         try { AppState.profile = JSON.parse(e.newValue || '{}') || {}; } catch { /* keep current */ }

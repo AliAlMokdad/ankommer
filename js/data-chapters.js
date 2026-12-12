@@ -1235,7 +1235,7 @@ de:`<table class="info-table">
   <tr><td><strong>EU Registration</strong></td><td>EU/EEA citizens</td><td>Unlimited</td><td>5 years (then permanent)</td></tr>
   <tr><td><strong>Positive List</strong></td><td>High-demand professions</td><td>Full</td><td>Up to 4 years</td></tr>
   <tr><td><strong>Pay Limit Scheme</strong></td><td>Salary &gt; DKK 552,000/yr (2026)</td><td>Full</td><td>Up to 4 years</td></tr>
-  <tr><td><strong>Student Permit</strong></td><td>Enrolled students</td><td>15 hrs/week</td><td>Duration of study</td></tr>
+  <tr><td><strong>Student Permit</strong></td><td>Enrolled students</td><td>90 hrs/month</td><td>Duration of study</td></tr>
   <tr><td><strong>Family Reunification</strong></td><td>Joining family member</td><td>Full (usually)</td><td>2 years initially</td></tr>
   <tr><td><strong>International protection (§7)</strong></td><td>People granted protection under Udlændingeloven §7</td><td>Varies</td><td>Varies</td></tr>
 </table>`,
@@ -1245,7 +1245,7 @@ da:`<p>Din opholdstilladelse bestemmer dine rettigheder i Danmark. Her er et kla
   <tr><td><strong>EU-registrering</strong></td><td>EU/EØS-borgere</td><td>Ubegrænset</td><td>5 år (derefter permanent)</td></tr>
   <tr><td><strong>Positivlisten</strong></td><td>Efterspurgte erhverv</td><td>Fuld</td><td>Op til 4 år</td></tr>
   <tr><td><strong>Beløbsordningen</strong></td><td>Løn &gt; 552.000 kr./år (2026)</td><td>Fuld</td><td>Op til 4 år</td></tr>
-  <tr><td><strong>Studietilladelse</strong></td><td>Indskrevne studerende</td><td>15 timer/uge</td><td>Studieperioden</td></tr>
+  <tr><td><strong>Studietilladelse</strong></td><td>Indskrevne studerende</td><td>90 timer/måned</td><td>Studieperioden</td></tr>
   <tr><td><strong>Familiesammenføring</strong></td><td>Genforening med familiemedlem</td><td>Fuld (normalt)</td><td>2 år indledningsvis</td></tr>
   <tr><td><strong>International beskyttelse (§7)</strong></td><td>Personer med beskyttelse efter Udlændingeloven §7</td><td>Varierer</td><td>Varierer</td></tr>
 </table>`,
@@ -1255,7 +1255,7 @@ fr:`<p>Votre titre de séjour détermine vos droits au Danemark. Voici un aperç
   <tr><td><strong>Enregistrement UE</strong></td><td>Citoyens UE/EEE</td><td>Illimité</td><td>5 ans (puis permanent)</td></tr>
   <tr><td><strong>Liste positive</strong></td><td>Professions en tension</td><td>Plein</td><td>Jusqu'à 4 ans</td></tr>
   <tr><td><strong>Régime de plafond salarial</strong></td><td>Salaire &gt; 552 000 DKK/an (2026)</td><td>Plein</td><td>Jusqu'à 4 ans</td></tr>
-  <tr><td><strong>Titre étudiant</strong></td><td>Étudiants inscrits</td><td>15h/semaine</td><td>Durée des études</td></tr>
+  <tr><td><strong>Titre étudiant</strong></td><td>Étudiants inscrits</td><td>90h/mois</td><td>Durée des études</td></tr>
   <tr><td><strong>Regroupement familial</strong></td><td>Rejoindre un membre de la famille</td><td>Plein (généralement)</td><td>2 ans initialement</td></tr>
   <tr><td><strong>Protection internationale (§7)</strong></td><td>Personnes bénéficiant de la protection au titre de Udlændingeloven §7</td><td>Variable</td><td>Variable</td></tr>
 </table>`,
@@ -1265,7 +1265,7 @@ ar:`<p>تحدد تصريح إقامتك حقوقك في الدنمارك. إلي
   <tr><td><strong>تسجيل الاتحاد الأوروبي</strong></td><td>مواطنو الاتحاد الأوروبي / المنطقة الاقتصادية الأوروبية</td><td>غير محدود</td><td>5 سنوات (ثم دائم)</td></tr>
   <tr><td><strong>القائمة الإيجابية</strong></td><td>المهن عالية الطلب</td><td>كامل</td><td>حتى 4 سنوات</td></tr>
   <tr><td><strong>نظام سقف الراتب</strong></td><td>الراتب &gt; 552,000 DKK/سنة (2026)</td><td>كامل</td><td>حتى 4 سنوات</td></tr>
-  <tr><td><strong>تصريح الطالب</strong></td><td>الطلاب المسجلون</td><td>15 ساعة/أسبوع</td><td>مدة الدراسة</td></tr>
+  <tr><td><strong>تصريح الطالب</strong></td><td>الطلاب المسجلون</td><td>90 ساعة/شهر</td><td>مدة الدراسة</td></tr>
   <tr><td><strong>لم شمل الأسرة</strong></td><td>الانضمام لأحد أفراد الأسرة</td><td>كامل (عادةً)</td><td>سنتان في البداية</td></tr>
   <tr><td><strong>وضع اللاجئ</strong></td><td>طالبو اللجوء</td><td>متفاوت</td><td>متفاوت</td></tr>
 </table>`,
@@ -1275,7 +1275,7 @@ es:`<p>Tu permiso de residencia determina tus derechos en Dinamarca. Un resumen 
   <tr><td><strong>Registro UE</strong></td><td>Ciudadanos UE/EEE</td><td>Ilimitado</td><td>5 años (luego permanente)</td></tr>
   <tr><td><strong>Lista Positiva</strong></td><td>Profesiones con alta demanda</td><td>Completo</td><td>Hasta 4 años</td></tr>
   <tr><td><strong>Esquema de Límite Salarial</strong></td><td>Salario &gt; 552.000 DKK/año (2026)</td><td>Completo</td><td>Hasta 4 años</td></tr>
-  <tr><td><strong>Permiso de estudiante</strong></td><td>Estudiantes matriculados</td><td>15 h/semana</td><td>Duración de los estudios</td></tr>
+  <tr><td><strong>Permiso de estudiante</strong></td><td>Estudiantes matriculados</td><td>90 h/mes</td><td>Duración de los estudios</td></tr>
   <tr><td><strong>Reagrupación familiar</strong></td><td>Reunirse con un familiar</td><td>Completo (generalmente)</td><td>2 años inicialmente</td></tr>
   <tr><td><strong>Protección internacional (§7)</strong></td><td>Personas con protección conforme a Udlændingeloven §7</td><td>Variable</td><td>Variable</td></tr>
 </table>`,
@@ -1285,7 +1285,7 @@ de:`<p>Ihre Aufenthaltserlaubnis bestimmt Ihre Rechte in Daenemark. Hier eine kl
   <tr><td><strong>EU-Registrierung</strong></td><td>EU/EWR-Staatsangehoerige</td><td>Unbegrenzt</td><td>5 Jahre (dann dauerhaft)</td></tr>
   <tr><td><strong>Positivliste</strong></td><td>Gefragte Berufe</td><td>Vollstaendig</td><td>Bis zu 4 Jahre</td></tr>
   <tr><td><strong>Gehaltsgrenzregelung</strong></td><td>Gehalt &gt; 552.000 DKK/Jahr (2026)</td><td>Vollstaendig</td><td>Bis zu 4 Jahre</td></tr>
-  <tr><td><strong>Studentenerlaubnis</strong></td><td>Eingeschriebene Studenten</td><td>15 Std./Woche</td><td>Studiendauer</td></tr>
+  <tr><td><strong>Studentenerlaubnis</strong></td><td>Eingeschriebene Studenten</td><td>90 Std./Monat</td><td>Studiendauer</td></tr>
   <tr><td><strong>Familienzusammenfuehrung</strong></td><td>Familienmitglied beitreten</td><td>Vollstaendig (in der Regel)</td><td>Anfaenglich 2 Jahre</td></tr>
   <tr><td><strong>Fluechtlingsstatus</strong></td><td>Asylbewerber</td><td>Variiert</td><td>Variiert</td></tr>
 </table>`,
@@ -1295,7 +1295,7 @@ de:`<p>Ihre Aufenthaltserlaubnis bestimmt Ihre Rechte in Daenemark. Hier eine kl
   <tr><td><strong>Реєстрація ЄС</strong></td><td>Громадяни ЄС/ЄЕП</td><td>Необмежено</td><td>5 років (потім постійний)</td></tr>
   <tr><td><strong>Позитивний список</strong></td><td>Затребувані професії</td><td>Повне</td><td>До 4 років</td></tr>
   <tr><td><strong>Схема граничної зарплати</strong></td><td>Зарплата &gt; 552 000 DKK/рік (2026)</td><td>Повне</td><td>До 4 років</td></tr>
-  <tr><td><strong>Студентський дозвіл</strong></td><td>Зараховані студенти</td><td>15 год/тиждень</td><td>На термін навчання</td></tr>
+  <tr><td><strong>Студентський дозвіл</strong></td><td>Зараховані студенти</td><td>90 год/місяць</td><td>На термін навчання</td></tr>
   <tr><td><strong>Возз'єднання сім'ї</strong></td><td>Для приєднання до члена сім'ї</td><td>Повне (зазвичай)</td><td>Спочатку 2 роки</td></tr>
   <tr><td><strong>Міжнародний захист (§7)</strong></td><td>Особи зі статусом захисту згідно з Udlændingeloven §7</td><td>Варіюється</td><td>Варіюється</td></tr>
 </table>`,
@@ -1305,7 +1305,7 @@ de:`<p>Ihre Aufenthaltserlaubnis bestimmt Ihre Rechte in Daenemark. Hier eine kl
   <tr><td><strong>Rejestracja UE</strong></td><td>Obywatele UE/EOG</td><td>Nieograniczone</td><td>5 lat (potem stały)</td></tr>
   <tr><td><strong>Lista pozytywna</strong></td><td>Poszukiwane zawody</td><td>Pełne</td><td>Do 4 lat</td></tr>
   <tr><td><strong>System limitów płacowych</strong></td><td>Wynagrodzenie &gt; 552 000 DKK/rok (2026)</td><td>Pełne</td><td>Do 4 lat</td></tr>
-  <tr><td><strong>Zezwolenie studenckie</strong></td><td>Zapisani studenci</td><td>15 godz./tydzień</td><td>Na czas studiów</td></tr>
+  <tr><td><strong>Zezwolenie studenckie</strong></td><td>Zapisani studenci</td><td>90 godz./miesiąc</td><td>Na czas studiów</td></tr>
   <tr><td><strong>Łączenie rodzin</strong></td><td>Dołączenie do członka rodziny</td><td>Pełne (zazwyczaj)</td><td>Początkowo 2 lata</td></tr>
   <tr><td><strong>Ochrona międzynarodowa (§7)</strong></td><td>Osoby z ochroną na podstawie Udlændingeloven §7</td><td>Różnie</td><td>Różnie</td></tr>
 </table>`,
@@ -1315,7 +1315,7 @@ de:`<p>Ihre Aufenthaltserlaubnis bestimmt Ihre Rechte in Daenemark. Hier eine kl
   <tr><td><strong>EU رجسٹریشن</strong></td><td>EU/EEA شہری</td><td>غیر محدود</td><td>5 سال (پھر مستقل)</td></tr>
   <tr><td><strong>Positive List</strong></td><td>زیادہ طلب والے پیشے</td><td>مکمل</td><td>4 سال تک</td></tr>
   <tr><td><strong>Pay Limit Scheme</strong></td><td>تنخواہ &gt; DKK 552,000/سال (2026)</td><td>مکمل</td><td>4 سال تک</td></tr>
-  <tr><td><strong>اسٹوڈنٹ پرمٹ</strong></td><td>داخل طلباء</td><td>15 گھنٹے/ہفتہ</td><td>تعلیم کی مدت</td></tr>
+  <tr><td><strong>اسٹوڈنٹ پرمٹ</strong></td><td>داخل طلباء</td><td>90 گھنٹے/ماہ</td><td>تعلیم کی مدت</td></tr>
   <tr><td><strong>خاندانی ملاپ</strong></td><td>خاندانی رکن سے ملنے کے لیے</td><td>مکمل (عام طور پر)</td><td>ابتداء میں 2 سال</td></tr>
   <tr><td><strong>مہاجر حیثیت</strong></td><td>پناہ کے متقاضی</td><td>مختلف</td><td>مختلف</td></tr>
 </table>`,
@@ -5289,37 +5289,37 @@ ur:`<p>ڈنمارک میں یونین رکنیت کی شرح دنیا کی سب 
         content: { en:`<p>This is one of the most common questions — and the answer depends on your citizenship:</p>
 <p><strong>EU/EEA citizens:</strong> Yes. You have the right to work in Denmark immediately. You can start a job while your CPR registration is being processed. Your employer can file an emergency tax deduction. However, without a CPR number, your employer may default to the 55% emergency tax rate temporarily.</p>
 <p><strong>Non-EU citizens with a work permit:</strong> You can work once your permit is approved and active. Some permit types allow work during processing — check your specific permit conditions at <a href="https://www.nyidanmark.dk" target="_blank" rel="noopener">nyidanmark.dk</a>.</p>
-<p><strong>Students:</strong> Student permit holders can work up to <strong>15 hours per week</strong> during term time, and full-time during June/July/August.</p>
+<p><strong>Students:</strong> Student permit holders can work up to <strong>90 hours per month</strong> during term time, and full-time during June/July/August.</p>
 <p class="callout-warning">Working without the right to work in Denmark is a serious violation that can result in deportation and a ban on future entry. If you're unsure about your status, contact <a href="https://www.nyidanmark.dk" target="_blank" rel="noopener">nyidanmark.dk</a> before starting work.</p>`,
 da:`<p>Det er et af de mest almindelige spørgsmål — og svaret afhænger af dit statsborgerskab:</p>
 <p><strong>EU/EØS-borgere:</strong> Ja. Du har ret til at arbejde i Danmark med det samme. Du kan starte et job, mens din CPR-registrering behandles. Din arbejdsgiver kan indgive en nødskattenedsættelse. Uden CPR-nummer kan din arbejdsgiver dog midlertidigt bruge den 55% nødsatsats.</p>
 <p><strong>Ikke-EU-borgere med arbejdstilladelse:</strong> Du kan arbejde, når din tilladelse er godkendt og aktiv. Nogle tilladelsestyper tillader arbejde under behandling — tjek dine specifikke betingelser på <a href="https://www.nyidanmark.dk" target="_blank" rel="noopener">nyidanmark.dk</a>.</p>
-<p><strong>Studerende:</strong> Indehavere af studietilladelse kan arbejde op til <strong>15 timer per uge</strong> i semestret og på fuld tid i juni/juli/august.</p>
+<p><strong>Studerende:</strong> Indehavere af studietilladelse kan arbejde op til <strong>90 timer per måned</strong> i semestret og på fuld tid i juni/juli/august.</p>
 <p class="callout-warning">At arbejde uden ret til at arbejde i Danmark er en alvorlig overtrædelse, der kan resultere i udvisning og indrejseforbud. Er du usikker på din status, kontakt <a href="https://www.nyidanmark.dk" target="_blank" rel="noopener">nyidanmark.dk</a> inden du begynder at arbejde.</p>`,
 fr:`<p>C'est l'une des questions les plus fréquentes — et la réponse dépend de votre nationalité :</p>
 <p><strong>Citoyens UE/EEE :</strong> Oui. Vous avez le droit de travailler au Danemark immédiatement. Vous pouvez commencer un emploi pendant que votre inscription CPR est en cours de traitement. Votre employeur peut déposer une déduction fiscale d'urgence. Cependant, sans numéro CPR, votre employeur peut temporairement appliquer le taux d'imposition d'urgence de 55%.</p>
 <p><strong>Citoyens non-UE avec permis de travail :</strong> Vous pouvez travailler une fois votre permis approuvé et actif. Certains types de permis permettent de travailler pendant le traitement — vérifiez vos conditions spécifiques sur <a href="https://www.nyidanmark.dk" target="_blank" rel="noopener">nyidanmark.dk</a>.</p>
-<p><strong>Étudiants :</strong> Les titulaires d'un permis étudiant peuvent travailler jusqu'à <strong>15 heures par semaine</strong> pendant les cours, et à plein temps en juin/juillet/août.</p>
+<p><strong>Étudiants :</strong> Les titulaires d'un permis étudiant peuvent travailler jusqu'à <strong>90 heures par mois</strong> pendant les cours, et à plein temps en juin/juillet/août.</p>
 <p class="callout-warning">Travailler sans droit de travailler au Danemark est une infraction grave qui peut entraîner l'expulsion et une interdiction d'entrée future. Si vous n'êtes pas sûr de votre statut, contactez <a href="https://www.nyidanmark.dk" target="_blank" rel="noopener">nyidanmark.dk</a> avant de commencer à travailler.</p>`,
 ar:`<p>هذا من أكثر الأسئلة شيوعاً — والإجابة تعتمد على جنسيتك:</p>
 <p><strong>مواطنو الاتحاد الأوروبي/المنطقة الاقتصادية الأوروبية:</strong> نعم. لك حق العمل في الدنمارك فوراً. يمكنك بدء وظيفة بينما يُعالَج تسجيل CPR الخاص بك. قد يطبّق صاحب عملك مؤقتاً نسبة الطوارئ 55% حتى يصلك رقم CPR.</p>
 <p><strong>مواطنو خارج الاتحاد الأوروبي بتصريح عمل:</strong> يمكنك العمل بمجرد الموافقة على تصريحك وتفعيله. بعض أنواع التصاريح تسمح بالعمل أثناء المعالجة — تحقق من شروط تصريحك المحدد على <a href="https://www.nyidanmark.dk" target="_blank" rel="noopener">nyidanmark.dk</a>.</p>
-<p><strong>الطلاب:</strong> يمكن لحاملي تصريح الطالب العمل حتى <strong>15 ساعة أسبوعياً</strong> خلال الفصل الدراسي، وبدوام كامل خلال يونيو/يوليو/أغسطس.</p>
+<p><strong>الطلاب:</strong> يمكن لحاملي تصريح الطالب العمل حتى <strong>90 ساعة شهرياً</strong> خلال الفصل الدراسي، وبدوام كامل خلال يونيو/يوليو/أغسطس.</p>
 <p class="callout-warning">العمل دون حق العمل في الدنمارك مخالفة جسيمة قد تُفضي إلى الترحيل وحظر الدخول مستقبلاً. إن لم تكن متيقناً من وضعك، تواصل مع <a href="https://www.nyidanmark.dk" target="_blank" rel="noopener">nyidanmark.dk</a> قبل البدء في العمل.</p>`,
 es:`<p>Esta es una de las preguntas más frecuentes — y la respuesta depende de tu ciudadanía:</p>
 <p><strong>Ciudadanos de la UE/EEE:</strong> Sí. Tienes derecho a trabajar en Dinamarca de inmediato. Puedes comenzar un trabajo mientras se procesa tu registro de CPR. Tu empleador puede solicitar una deducción de emergencia. Sin embargo, sin número de CPR, tu empleador puede aplicar temporalmente la tasa de emergencia del 55%.</p>
 <p><strong>Ciudadanos no pertenecientes a la UE con permiso de trabajo:</strong> Puedes trabajar una vez que tu permiso haya sido aprobado y esté activo. Algunos tipos de permiso permiten trabajar durante el procesamiento — verifica las condiciones específicas de tu permiso en <a href="https://www.nyidanmark.dk" target="_blank" rel="noopener">nyidanmark.dk</a>.</p>
-<p><strong>Estudiantes:</strong> Los titulares de permiso de estudiante pueden trabajar hasta <strong>15 horas por semana</strong> durante el curso académico, y a tiempo completo en junio/julio/agosto.</p>
+<p><strong>Estudiantes:</strong> Los titulares de permiso de estudiante pueden trabajar hasta <strong>90 horas por mes</strong> durante el curso académico, y a tiempo completo en junio/julio/agosto.</p>
 <p class="callout-warning">Trabajar sin derecho a trabajar en Dinamarca es una infracción grave que puede resultar en deportación y prohibición de entrada futura. Si no estás seguro de tu situación, contacta <a href="https://www.nyidanmark.dk" target="_blank" rel="noopener">nyidanmark.dk</a> antes de comenzar a trabajar.</p>`,
 de:`<p>Dies ist eine der häufigsten Fragen — und die Antwort hängt von Ihrer Staatsbürgerschaft ab:</p>
 <p><strong>EU/EWR-Bürger:</strong> Ja. Sie haben das Recht, sofort in Dänemark zu arbeiten. Sie können eine Stelle antreten, während Ihre CPR-Registrierung bearbeitet wird. Ihr Arbeitgeber kann eine Notsteuerregelung beantragen. Ohne CPR-Nummer kann Ihr Arbeitgeber vorübergehend den Notfallsteuersatz von 55 % anwenden.</p>
 <p><strong>Nicht-EU-Bürger mit Arbeitserlaubnis:</strong> Sie können arbeiten, sobald Ihre Erlaubnis genehmigt und aktiv ist. Einige Erlaubnisarten erlauben die Arbeit während der Bearbeitung — prüfen Sie Ihre spezifischen Bedingungen auf <a href="https://www.nyidanmark.dk" target="_blank" rel="noopener">nyidanmark.dk</a>.</p>
-<p><strong>Studierende:</strong> Inhaber einer Studienerlaubnis dürfen während des Semesters bis zu <strong>15 Stunden pro Woche</strong> arbeiten, in den Monaten Juni/Juli/August in Vollzeit.</p>
+<p><strong>Studierende:</strong> Inhaber einer Studienerlaubnis dürfen während des Semesters bis zu <strong>90 Stunden pro Monat</strong> arbeiten, in den Monaten Juni/Juli/August in Vollzeit.</p>
 <p class="callout-warning">Ohne Arbeitsberechtigung in Dänemark zu arbeiten ist ein schwerwiegender Verstoß, der zur Ausweisung und einem künftigen Einreiseverbot führen kann. Wenn Sie sich über Ihren Status unsicher sind, wenden Sie sich vor Arbeitsbeginn an <a href="https://www.nyidanmark.dk" target="_blank" rel="noopener">nyidanmark.dk</a>.</p>`,
           uk:`<p>Це одне з найпоширеніших запитань — і відповідь залежить від вашого громадянства:</p>
 <p><strong>Громадяни ЄС/ЄЕП:</strong> Так. Ви маєте право працювати в Данії негайно. Можна розпочати роботу ще під час обробки реєстрації CPR. Роботодавець може подати заяву на екстрений податковий вирахування. Проте без CPR-номера роботодавець може тимчасово застосовувати надзвичайну ставку 55%.</p>
 <p><strong>Громадяни не-ЄС з дозволом на роботу:</strong> Ви можете працювати після затвердження та активації дозволу. Деякі типи дозволів дозволяють роботу під час розгляду — перевірте конкретні умови свого дозволу на <a href="https://www.nyidanmark.dk" target="_blank" rel="noopener">nyidanmark.dk</a>.</p>
-<p><strong>Студенти:</strong> Власники студентського дозволу можуть працювати до <strong>15 годин на тиждень</strong> під час семестру і на повний робочий день у червні/липні/серпні.</p>
+<p><strong>Студенти:</strong> Власники студентського дозволу можуть працювати до <strong>90 годин на місяць</strong> під час семестру і на повний робочий день у червні/липні/серпні.</p>
 <p class="callout-warning">Робота без права на працю в Данії є серйозним порушенням, яке може призвести до депортації та заборони в'їзду в майбутньому. Якщо ви не впевнені у своєму статусі, зверніться на <a href="https://www.nyidanmark.dk" target="_blank" rel="noopener">nyidanmark.dk</a> перед початком роботи.</p>`,
                pl:`<p>Obywatele spoza UE/EOG zazwyczaj potrzebują pozwolenia na pracę w Danii. Główne ścieżki:</p>
 <ul>
@@ -5333,7 +5333,7 @@ de:`<p>Dies ist eine der häufigsten Fragen — und die Antwort hängt von Ihrer
 ur:`<p>یہ سب سے عام سوالات میں سے ایک ہے — اور جواب آپ کی شہریت پر منحصر ہے:</p>
 <p><strong>EU/EEA شہری:</strong> ہاں۔ آپ کو فوری طور پر ڈنمارک میں کام کرنے کا حق ہے۔ آپ CPR رجسٹریشن کی پروسیسنگ کے دوران نوکری شروع کر سکتے ہیں۔</p>
 <p><strong>غیر EU شہری ورک پرمٹ کے ساتھ:</strong> آپ پرمٹ منظور اور فعال ہونے کے بعد کام کر سکتے ہیں۔</p>
-<p><strong>طلبہ:</strong> سٹوڈنٹ پرمٹ ہولڈر سیمسٹر کے دوران <strong>15 گھنٹے/ہفتہ</strong> کام کر سکتے ہیں، جون/جولائی/اگست میں پوری بنیاد پر۔</p>
+<p><strong>طلبہ:</strong> سٹوڈنٹ پرمٹ ہولڈر سیمسٹر کے دوران <strong>90 گھنٹے/ماہ</strong> کام کر سکتے ہیں، جون/جولائی/اگست میں پوری بنیاد پر۔</p>
 <p class="callout-warning">ڈنمارک میں کام کے حق کے بغیر کام کرنا سنگین خلاف ورزی ہے جس سے ملک بدری اور مستقبل میں داخلے پر پابندی ہو سکتی ہے۔</p>`,
           fa:`<p>این یکی از رایج‌ترین سؤالات است — و پاسخ به تابعیت شما بستگی دارد:</p>` }
       }

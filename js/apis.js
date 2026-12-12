@@ -62,7 +62,9 @@ const APIs = (() => {
     try {
       const res = await request('https://open.er-api.com/v6/latest/DKK', { signal: timeoutSignal(5000) });
       const data = await res.json();
-      if (data.result === 'success') {
+      const r = data && data.rates;
+      const usable = r && ['EUR', 'USD', 'GBP'].every(c => Number.isFinite(r[c]) && r[c] > 0);
+      if (data.result === 'success' && usable) {
         cachedRates = data.rates;
         ratesLastFetched = Date.now();
         window.liveRates = cachedRates;
@@ -310,7 +312,9 @@ const APIs = (() => {
       } else if (e.key === 'Enter') {
         const activeItem = suggestions.querySelector('.dawa-item.active');
         if (activeItem) { e.preventDefault(); activeItem.click(); }
-      } else if (e.key === 'Escape') {
+      } else if (e.key === 'Escape' && input.getAttribute('aria-expanded') === 'true') {
+        e.preventDefault();
+        e.stopPropagation();
         collapse();
       }
     });
@@ -1267,6 +1271,34 @@ const APIs = (() => {
           .slice(0, 4);
 
         let allItems = localMatches;
+        const renderItems = () => {
+          if (seq !== stationSeq) return;
+          if (!allItems.length) {
+            sugg.innerHTML = '<div class="dawa-no-results">No stations found</div>';
+            sugg.classList.remove('hidden');
+            input.setAttribute('aria-expanded', 'false');
+            input.removeAttribute('aria-activedescendant');
+            return;
+          }
+
+          sugg.innerHTML = allItems.map((s, i) => `
+            <div class="dawa-item" role="option" id="${suggestionsId}-opt-${i}" aria-selected="false" data-stop-id="${esc(s.id)}" data-name="${esc(s.name)}">
+              <span class="dawa-street">🚉 ${esc(s.name)}</span>
+            </div>
+          `).join('');
+          sugg.classList.remove('hidden');
+          input.setAttribute('aria-expanded', 'true');
+
+          sugg.querySelectorAll('.dawa-item').forEach(item => {
+            item.addEventListener('click', () => {
+              input.value     = item.dataset.name;
+              input.dataset.stopId = item.dataset.stopId;
+              collapse();
+            });
+            item.addEventListener('mouseenter', () => setActive(item));
+          });
+        };
+        if (localMatches.length) renderItems();
 
         // Try Rejseplanen via CORS proxy
         try {
@@ -1283,30 +1315,7 @@ const APIs = (() => {
         } catch { /* fallback to local only */ }
         if (seq !== stationSeq) return;
 
-        if (!allItems.length) {
-          sugg.innerHTML = '<div class="dawa-no-results">No stations found</div>';
-          sugg.classList.remove('hidden');
-          input.setAttribute('aria-expanded', 'false');
-          input.removeAttribute('aria-activedescendant');
-          return;
-        }
-
-        sugg.innerHTML = allItems.map((s, i) => `
-          <div class="dawa-item" role="option" id="${suggestionsId}-opt-${i}" aria-selected="false" data-stop-id="${esc(s.id)}" data-name="${esc(s.name)}">
-            <span class="dawa-street">🚉 ${esc(s.name)}</span>
-          </div>
-        `).join('');
-        sugg.classList.remove('hidden');
-        input.setAttribute('aria-expanded', 'true');
-
-        sugg.querySelectorAll('.dawa-item').forEach(item => {
-          item.addEventListener('click', () => {
-            input.value     = item.dataset.name;
-            input.dataset.stopId = item.dataset.stopId;
-            collapse();
-          });
-          item.addEventListener('mouseenter', () => setActive(item));
-        });
+        renderItems();
       }, 300);
     });
 
@@ -1323,7 +1332,9 @@ const APIs = (() => {
         if (prev) setActive(prev);
       } else if (e.key === 'Enter') {
         if (active) { e.preventDefault(); active.click(); }
-      } else if (e.key === 'Escape') {
+      } else if (e.key === 'Escape' && input.getAttribute('aria-expanded') === 'true') {
+        e.preventDefault();
+        e.stopPropagation();
         collapse();
       }
     });
@@ -1417,10 +1428,10 @@ const APIs = (() => {
         </div>
 
         <div class="journey-links">
-          <a href="https://www.rejsekort.dk/en-us" target="_blank">Get Rejsekort</a>
-          <a href="https://www.dsb.dk/en/" target="_blank">DSB Trains</a>
-          <a href="https://dinoffentligetransport.dk/en/" target="_blank">Local Transit (DOT)</a>
-          <a href="https://www.flixbus.com/" target="_blank">FlixBus (budget)</a>
+          <a href="https://www.rejsekort.dk/en-us" target="_blank" rel="noopener noreferrer">Get Rejsekort</a>
+          <a href="https://www.dsb.dk/en/" target="_blank" rel="noopener noreferrer">DSB Trains</a>
+          <a href="https://dinoffentligetransport.dk/en/" target="_blank" rel="noopener noreferrer">Local Transit (DOT)</a>
+          <a href="https://www.flixbus.com/" target="_blank" rel="noopener noreferrer">FlixBus (budget)</a>
         </div>
       </div>
     `;
@@ -1553,10 +1564,10 @@ const APIs = (() => {
         </div>
 
         <div class="jobs-resources-row">
-          <a href="https://workindenmark.dk" target="_blank" class="jobs-res-link">🇩🇰 Work in Denmark (official)</a>
-          <a href="https://www.nyidanmark.dk/en-GB/Words-and-concepts/US/Work" target="_blank" class="jobs-res-link">📋 Work permit guide</a>
-          <a href="https://www.ida.dk/karriere/job" target="_blank" class="jobs-res-link">⚙️ IDA (engineers)</a>
-          <a href="https://hk.dk/job" target="_blank" class="jobs-res-link">📁 HK (office workers)</a>
+          <a href="https://workindenmark.dk" target="_blank" rel="noopener noreferrer" class="jobs-res-link">🇩🇰 Work in Denmark (official)</a>
+          <a href="https://www.nyidanmark.dk/en-GB/Words-and-concepts/US/Work" target="_blank" rel="noopener noreferrer" class="jobs-res-link">📋 Work permit guide</a>
+          <a href="https://www.ida.dk/karriere/job" target="_blank" rel="noopener noreferrer" class="jobs-res-link">⚙️ IDA (engineers)</a>
+          <a href="https://hk.dk/job" target="_blank" rel="noopener noreferrer" class="jobs-res-link">📁 HK (office workers)</a>
         </div>
       </div>
     `;

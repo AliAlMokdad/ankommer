@@ -2345,6 +2345,7 @@ body:has(.bjorn-widget.fullscreen) .pwa-install-banner { display: none; }
   max-height: 240px; overflow-y: auto;
 }
 .dawa-item {
+  min-height: 44px;
   padding: var(--s-2) var(--s-3); cursor: pointer; transition: background var(--d-2);
   border-bottom: 1px solid var(--border); font-size: var(--fs-2);
 }
@@ -2747,10 +2748,13 @@ body:has(.bjorn-widget.fullscreen) .pwa-install-banner { display: none; }
 }
 .sri-title mark { background: rgba(198, 12, 48, 0.15); background: color-mix(in srgb, var(--flag-red) 15%, transparent); color: var(--flag-red); border-radius: var(--r-1); }
 .sri-sub {
+  display: flex; align-items: baseline;
   font-size: var(--fs-2); color: var(--text-muted); margin-top: 1px;
   white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
 }
+.sri-context { min-width: 0; overflow: hidden; text-overflow: ellipsis; }
 .sri-type {
+  flex-shrink: 0;
   display: inline-block; font-size: var(--fs-2); font-weight: 700;
   text-transform: uppercase; letter-spacing: 0.05em;
   background: var(--bg-secondary); color: var(--text-faint);
@@ -3312,12 +3316,13 @@ body:has(.bjorn-widget.fullscreen) .pwa-install-banner { display: none; }
   .chapter-rail, .hamburger, .bjorn-widget, .bjorn-panel,
   .wizard-overlay, .search-overlay, .my-roadmap-strip,
   #pwa-install-banner, .chapter-read-bar,
-  .rating-prompt, .print-chapter-btn { display: none !important; }
+  .rating-prompt, .print-chapter-btn, .tabbar, .ask-bjorn-btn { display: none !important; }
 
   #app-layout { display: block !important; }
   .main-content { margin: 0 !important; padding: 0 !important; max-width: 100% !important; }
 
-  body { font-size: 11pt; color: #000; background: #fff; }
+  body { font-size: 11pt; color: #000 !important; background: #fff !important; }
+  #main-content, #main-content * { color: #000 !important; background: transparent !important; }
 
   h1, h2, h3 { color: #000; page-break-after: avoid; }
   .chapter-num { color: #1A1A2E; color: color-mix(in srgb, var(--ch-accent) 55%, #1A1A2E); }
@@ -4921,6 +4926,7 @@ h3 { letter-spacing: -0.012em; }
   .weather-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .weather-metric { min-width: 0; }
   .weather-metric-lbl, .weather-pack-chip { hyphens: auto; overflow-wrap: normal; }
+  .weather-metric-lbl { overflow-wrap: anywhere; }
   .weather-pack-chip { white-space: normal; max-width: 100%; }
   .ch-preview-card { overflow-wrap: normal; hyphens: auto; }
 }
@@ -5988,6 +5994,7 @@ body.app-active #my-roadmap-strip:not(.hidden) { position: relative; inset-block
 #main-content .section-body :is(ul, ol):not(.step-list) { padding-inline-start: var(--s-5); }
 #main-content .section-body li::marker { color: var(--ink-2); }
 #main-content .section-body strong { color: var(--ink); font-weight: 600; }
+:root:not([data-theme="dark"]) #main-content .section-body .callout-warning a { color: #2C69A0; }
 #main-content .section-body a { color: var(--accent); font-weight: 500; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
 /* A link on its own line (the official-source links) is a full touch target */
 #main-content .section-body > a { display: inline-flex; align-items: center; min-block-size: 44px; margin-block-start: 0; }

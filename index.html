@@ -5,11 +5,30 @@
     // Chapters open in the guide. A chapter link that lands here goes straight there.
     if (/^#chapter-\d+$/.test(location.hash)) location.replace('guide.html' + location.search + location.hash);
     // A tool address (a tool link in the guide) lands with the tool below the top bar, not under it.
-    addEventListener('load', function () {
-      if (!/^#[a-z]+-tool$/.test(location.hash)) return;
-      var el = document.getElementById(location.hash.slice(1)), nav = document.getElementById('main-nav');
-      if (el) scrollTo(0, el.getBoundingClientRect().top + scrollY - (nav ? nav.offsetHeight : 0) - 16);
-    });
+    (function () {
+      var job = 0;
+      function reveal() {
+        var mine = ++job;
+        var el = /^#[a-z]+-tool$/.test(location.hash) && document.getElementById(location.hash.slice(1));
+        document.documentElement.classList.toggle('home-tool-open', !!el);
+        if (!el) return;
+        // The sections above keep settling after load, so hold the tool under the top bar
+        // for a moment, and let go as soon as the reader touches the page.
+        var nav = document.getElementById('main-nav'), until = Date.now() + 3000;
+        ['wheel', 'touchstart', 'keydown', 'pointerdown'].forEach(function (t) {
+          addEventListener(t, function () { if (mine === job) job++; }, { once: true, passive: true });
+        });
+        (function align() {
+          if (mine !== job) return;
+          var d = el.getBoundingClientRect().top - (nav ? nav.offsetHeight : 0) - 16;
+          if (Math.abs(d) > 2) scrollTo({ top: scrollY + d, behavior: 'instant' });
+          if (Date.now() < until) setTimeout(align, 120);
+        })();
+      }
+      if (/^#[a-z]+-tool$/.test(location.hash)) document.documentElement.classList.add('home-tool-open');
+      addEventListener('load', reveal);
+      addEventListener('hashchange', reveal);
+    })();
     // The main page and the guide are two documents. A language or theme chosen in one holds in the other
     // when the reader steps back with the browser.
     (function () {
@@ -52,7 +71,7 @@
     } catch (e) {}
   </script>
   <meta charset="UTF-8" />
-  <link rel="preload" href="css/home.css?v=3" as="style" />
+  <link rel="preload" href="css/home.css?v=6" as="style" />
   <meta http-equiv="content-language" content="en" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
 
@@ -337,7 +356,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=Inter:wght@300;400;500;600;700&family=Lora:ital,wght@1,400;1,600&family=DM+Mono:wght@400;500&family=Cairo:wght@400;600;700&family=Noto+Nastaliq+Urdu:wght@400;500;600;700&family=Vazirmatn:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/home.css?v=3" />
+  <link rel="stylesheet" href="css/home.css?v=6" />
 </head>
 <body>
 <svg xmlns="http://www.w3.org/2000/svg" class="icon-sprite" aria-hidden="true" focusable="false" style="display:none">
@@ -536,7 +555,7 @@
     <div class="hero-tagline-wrap">
       <p class="hero-tagline" id="hero-line1" data-i18n="hero_line1">You just landed.</p>
       <p class="hero-tagline hero-tagline-2" id="hero-line2" data-i18n="hero_line2">Or you're about to.</p>
-      <h1 class="hero-title" id="hero-line3" data-i18n="hero_title">Either way — we've got you.</h1>
+      <h1 class="hero-title" id="hero-line3"><span class="hero-title-line" data-i18n="hero_title">Either way — we've got you.</span><span class="hero-title-name" translate="no">ANKOMMER</span></h1>
       <p class="hero-sub" id="hero-line4" data-i18n="hero_sub">A free, multilingual guide to building your life in Denmark. Chapter by chapter, in your language.</p>
     </div>
     <div class="hero-ctas" id="hero-ctas">
@@ -729,17 +748,17 @@
       <div class="tool-body">
         <div class="tool-field">
           <label for="salary-input" data-i18n="tool_salary_gross">Gross monthly salary (DKK)</label>
-          <input type="number" id="salary-input" value="45000" placeholder="45000" min="0" max="999999" step="500" inputmode="numeric" />
+          <input type="text" id="salary-input" value="45000" placeholder="45000" data-max="999999" data-step="500" inputmode="decimal" autocomplete="off" spellcheck="false" />
         </div>
         <div class="tool-field">
           <label for="salary-municipality" data-i18n="tool_salary_city">Municipality</label>
           <select id="salary-municipality">
-            <option value="25.10">Average Denmark (25.10%)</option>
-            <option value="23.50">Copenhagen (23.50%)</option>
-            <option value="24.52">Aarhus (24.52%)</option>
-            <option value="25.30">Odense (25.30%)</option>
-            <option value="25.30">Aalborg (25.30%)</option>
-            <option value="26.30">Bornholm (26.30%)</option>
+            <option value="25.05" data-kommune="" data-rate-2026="25.05" data-rate-2027="25.07">Average Denmark (25.05%)</option>
+            <option value="23.39" data-kommune="København" data-rate-2026="23.39" data-rate-2027="23.39">Copenhagen (23.39%)</option>
+            <option value="24.52" data-kommune="Aarhus" data-rate-2026="24.52" data-rate-2027="24.52">Aarhus (24.52%)</option>
+            <option value="25.50" data-kommune="Odense" data-rate-2026="25.50" data-rate-2027="25.50">Odense (25.50%)</option>
+            <option value="25.60" data-kommune="Aalborg" data-rate-2026="25.60" data-rate-2027="25.60">Aalborg (25.60%)</option>
+            <option value="26.20" data-kommune="Bornholm" data-rate-2026="26.20" data-rate-2027="26.20">Bornholm (26.20%)</option>
           </select>
         </div>
         <button class="btn-primary" id="salary-calc-btn" data-i18n="tool_calc">Calculate</button>
@@ -1248,17 +1267,17 @@
      since /js/* historically had a 1-year immutable cache header. Bump the
      query string in lockstep with sw.js CACHE_NAME on every release. -->
 <script defer src="js/icons.js?v=3"></script>
-<script defer src="js/home-data.js?v=3"></script>
+<script defer src="js/home-data.js?v=4"></script>
 <script defer src="js/data-chapters-meta.js?v=31"></script>
 <!-- Removed prefetch tag: js/data-chapters.js is dynamically injected on
      first openChapter() call. The prefetch caused a duplicate fetch in
      some browsers (Firefox especially) that didn't reliably coalesce the
      prefetched response with the script-src request. -->
 
-<script defer src="js/home-bjorn.js?v=2"></script>
-<script defer src="js/home-calculators.js?v=3"></script>
-<script defer src="js/home-apis.js?v=2"></script>
-<script defer src="js/home-app.js?v=3"></script>
+<script defer src="js/home-bjorn.js?v=3"></script>
+<script defer src="js/home-calculators.js?v=4"></script>
+<script defer src="js/home-apis.js?v=3"></script>
+<script defer src="js/home-app.js?v=4"></script>
 <!-- Shared backdrop for mobile modals (lang dropdown, Bjørn panel) -->
 <div id="mobile-overlay" class="mobile-overlay" aria-hidden="true"></div>
 </body>

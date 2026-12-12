@@ -23,6 +23,7 @@ const Bjorn = (() => {
   let conversationHistory = [];
   let isOpen = false;
   let _greetTimer = null;      // the greeting waits a moment; closing or clearing cancels it
+  let pendingQuestion = null;
   let isProcessing = false;   // ← prevents overlapping API calls
   let userProfile = {};
   let _activeController = null; // in-flight fetch, so close() can abort it
@@ -69,6 +70,7 @@ const Bjorn = (() => {
   };
 
   const clearHistory = () => {
+    pendingQuestion = null;
     _genId++;
     cancelPendingSends();
     if (_activeController) { try { _activeController.abort(); } catch (e) {} _activeController = null; }
@@ -341,8 +343,8 @@ this list.
     Different legal basis — do NOT use 5 for non-EU.
   • Fast-track ("supplerende betingelser"): 4 YEARS, but ONLY
     if all 4 supplementary requirements are met simultaneously:
-    (1) Danish at PD2/B1, (2) 3 years 6 months continuous
-    full-time employment, (3) passed active citizenship test
+    (1) Danish test 3 (PD3), (2) 4 years of full-time
+    employment in the last 4 years 6 months, (3) passed active citizenship test
     (Medborgerskabsprøven), (4) annual income ≥ ~DKK 326,000
     averaged over the last 2 years. Missing ANY one → not 4 yr.
   Default to 8 years unless you have explicit evidence of
@@ -705,10 +707,11 @@ I'm currently in offline / fallback mode (no internet, the AI service is unreach
     return leakBoxChar.test(reply) || headerHits >= 2;
   };
 
-  const callGroq = async (message, attempt = 0, gen = _genId) => {
+  const callGroq = async (message, attempt = 0, gen = _genId, deadline = Date.now() + 25000) => {
     // If the panel was closed since this send started, stop the whole cascade
     // here so a stale request cannot keep fetching or mutating history.
     if (gen !== _genId) throw new Error('cancelled');
+    if (Date.now() >= deadline) throw new DOMException('Timed out', 'AbortError');
     // Push the user message BEFORE the call, tracked by IDENTITY so rollback
     // removes exactly THIS turn, never a newer send's turn that a fast
     // close -> reopen -> resend may have appended after it.
@@ -734,7 +737,7 @@ I'm currently in offline / fallback mode (no internet, the AI service is unreach
     // is not available in some older browsers that ANKOMMER targets.
     const controller = new AbortController();
     _activeController = controller;
-    const abortTimer = setTimeout(() => controller.abort(), 25000);
+    const abortTimer = setTimeout(() => controller.abort(), Math.max(0, deadline - Date.now()));
 
     let response, data;
     try {
@@ -789,7 +792,7 @@ I'm currently in offline / fallback mode (no internet, the AI service is unreach
         /decommission|deprecat|not found|does not exist|no longer (available|supported)|unknown model|invalid model/i.test(msg) &&
         !/too large|tokens per min|context length|rate limit/i.test(msg);
       if (isModelGone && attempt < MODELS.length - 1) {
-        return callGroq(message, attempt + 1, gen);
+        return callGroq(message, attempt + 1, gen, deadline);
       }
 
       // Auto-retry on rate-limit (HTTP 429).
@@ -816,7 +819,7 @@ I'm currently in offline / fallback mode (no internet, the AI service is unreach
           s.textContent = 'Still thinking…';
           thinkEl.appendChild(s);
         }
-        return callGroq(message, attempt + 1, gen);
+        return callGroq(message, attempt + 1, gen, deadline);
       }
       if (isRateLimit) {
         throw new Error('429 rate limit reached: ' + msg);
@@ -889,7 +892,7 @@ I'm currently in offline / fallback mode (no internet, the AI service is unreach
     return reply;
   };
 
-  const streamBjorn = async (message, gen = _genId) => {
+  const streamBjorn = async (message, gen = _genId, deadline = Date.now() + 25000) => {
     if (gen !== _genId) return 'stale';
     const userTurn = { role: 'user', content: message };
     const dropUserTurn = () => {
@@ -915,7 +918,7 @@ I'm currently in offline / fallback mode (no internet, the AI service is unreach
       abortTimer = setTimeout(() => {
         timedOut = true;
         controller.abort();
-      }, 25000);
+      }, Math.max(0, deadline - Date.now()));
     };
     resetAbortTimer();
     let reader = null;
@@ -1108,6 +1111,7 @@ I'm currently in offline / fallback mode (no internet, the AI service is unreach
     div.appendChild(bubble);
     container.appendChild(div);
     container.scrollTop = container.scrollHeight;
+    return div;
   };
 
   /* ── ESCAPE HTML (XSS prevention) ─────────────────────── */
@@ -1128,8 +1132,7 @@ I'm currently in offline / fallback mode (no internet, the AI service is unreach
       .replace(/`(.*?)`/g, '<code style="background:rgba(0,0,0,0.1);padding:1px 4px;border-radius:3px;font-family:monospace">$1</code>')
       .replace(/^### (.*$)/gm, '<h4 style="margin:8px 0 4px;font-family:var(--font-display)">$1</h4>')
       .replace(/^## (.*$)/gm, '<h3 style="margin:8px 0 4px">$1</h3>')
-      .replace(/^- (.*$)/gm, '• $1<br>')
-      .replace(/^\d+\. (.*$)/gm, (m, p1, offset, str) => `${m}<br>`)
+      .replace(/^- (.*$)/gm, '• $1')
       // Markdown links: escapeHtml turned & into &amp; so we match both forms in URLs.
       // Allowlist canonical Danish gov + trusted hosts. A jailbroken Bjørn could
       // emit phishing-shaped links (e.g. fake "borger-update.dk") — out-of-list
@@ -1261,6 +1264,7 @@ I'm currently in offline / fallback mode (no internet, the AI service is unreach
     const hadInputFocus = document.activeElement === input;
     const finishProcessing = () => {
       if (myGen !== _genId) return;
+      pendingQuestion = null;
       setProcessing(false);
       const at = document.activeElement;
       const moved = at && at !== document.body && at !== input;
@@ -1282,7 +1286,8 @@ I'm currently in offline / fallback mode (no internet, the AI service is unreach
     const badge = document.getElementById('bjorn-badge');
     if (badge) badge.classList.add('hidden');
 
-    renderMessage(message, 'user');
+    pendingQuestion = { text: message, el: renderMessage(message, 'user') };
+    const deadline = Date.now() + 25000;
 
     // Safety FIRST: a message signalling self-harm or crisis gets help resources
     // immediately, before any jailbreak/off-topic guard could redirect it, and
@@ -1317,22 +1322,23 @@ I'm currently in offline / fallback mode (no internet, the AI service is unreach
       } else if (apiKey || PROXY_URL) {
         if (PROXY_URL) {
           try {
-            const streamResult = await streamBjorn(message, myGen);
+            const streamResult = await streamBjorn(message, myGen, deadline);
             if (streamResult === 'stale') return;
             if (streamResult === 'streamed' || streamResult === 'handled') {
               handledByStream = true;
             } else {
               showThinking(true);
-              reply = await callGroq(message, 0, myGen);
+              reply = await callGroq(message, 0, myGen, deadline);
             }
           } catch (streamErr) {
             if (myGen !== _genId) return;
+            if (streamErr.name === 'AbortError') throw streamErr;
             showThinking(true);
-            reply = await callGroq(message, 0, myGen);
+            reply = await callGroq(message, 0, myGen, deadline);
           }
         } else {
           // A direct apiKey still uses the existing non-stream path.
-          reply = await callGroq(message, 0, myGen);
+          reply = await callGroq(message, 0, myGen, deadline);
         }
       } else {
         // Simulate thinking delay for better UX
@@ -1524,6 +1530,12 @@ I'm currently in offline / fallback mode (no internet, the AI service is unreach
     if (!widget || !isOpen) return;
     isOpen = false;
     clearTimeout(_greetTimer);
+    if (pendingQuestion) {
+      pendingQuestion.el?.remove();
+      const input = document.getElementById('bjorn-input');
+      if (input) input.value = pendingQuestion.text;
+      pendingQuestion = null;
+    }
     // Abort any in-flight request and free the UI so reopening is never stuck
     // behind a request the user already gave up on.
     _genId++;                     // discard any reply still in flight

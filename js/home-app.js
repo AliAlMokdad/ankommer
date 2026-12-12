@@ -20,7 +20,7 @@ const _urlLang = (() => {
     return v && _SUPPORTED_LANGS.includes(v) ? v : null;
   } catch (_) { return null; }
 })();
-window.currentLang = _urlLang || _savedLang
+window.currentLang = _urlLang || (_SUPPORTED_LANGS.includes(_savedLang) ? _savedLang : null)
   || (_SUPPORTED_LANGS.includes(_detectedLang) ? _detectedLang : 'en');
 
 // Sync <html lang/dir> immediately so screen readers + RTL work from first paint
@@ -312,6 +312,7 @@ const t_ = (key, lang, ...args) => {
 const safeParseJSON = (str, fallback) => {
   try { const r = JSON.parse(str); return r ?? fallback; } catch (e) { return fallback; }
 };
+const plainObject = value => value !== null && typeof value === 'object' && Object.getPrototypeOf(value) === Object.prototype ? value : {};
 const safeGetJSON = (key, fallback) =>
   safeParseJSON(safeGetItem(key), fallback);
 
@@ -461,8 +462,8 @@ const initProgressReset = () => {
 
 /* ── APP STATE ─────────────────────────────────────── */
 const AppState = {
-  xp: (() => { const n = parseInt(safeGetItem('ankommer_xp', '0'), 10); return Number.isFinite(n) ? n : 0; })(),
-  completedTasks: safeGetJSON('ankommer_tasks', {}),
+  xp: (() => { const n = parseInt(safeGetItem('ankommer_xp', '0'), 10); return Number.isFinite(n) ? Math.max(0, n) : 0; })(),
+  completedTasks: plainObject(safeGetJSON('ankommer_tasks', {})),
   currentChapter: null,
   wizardDone: !!safeGetItem('ankommer_wizard'),
   profile: safeGetJSON('ankommer_profile', {}),
@@ -490,6 +491,7 @@ const FocusTrap = (container, { onEscape } = {}) => {
       lastFocused = triggerEl || document.activeElement;
       keyHandler = (e) => {
         if (e.key === 'Escape' && onEscape) {
+          if (e.target.matches('[role="combobox"][aria-expanded="true"]')) return;
           e.preventDefault();
           onEscape(e);
           return;
@@ -519,6 +521,95 @@ const FocusTrap = (container, { onEscape } = {}) => {
 
 // Expose so bjorn.js (separate file) can use it
 window.FocusTrap = FocusTrap;
+
+const ScrollLock = (() => {
+  const owners = new Set();
+  let y = 0;
+  const clearStyles = () => {
+    document.body.style.position = '';
+    document.body.style.top = '';
+    document.body.style.insetInline = '';
+    document.body.style.width = '';
+  };
+  return {
+    lock: owner => {
+      if (owners.has(owner)) return;
+      if (!owners.size) {
+        y = window.scrollY || document.documentElement.scrollTop || 0;
+        document.body.style.position = 'fixed';
+        document.body.style.top = `${-y}px`;
+        document.body.style.insetInline = '0';
+        document.body.style.width = '100%';
+      }
+      owners.add(owner);
+    },
+    unlock: owner => {
+      owners.delete(owner);
+      if (!owners.size) {
+        clearStyles();
+        window.scrollTo({ top: y, behavior: 'instant' });
+      }
+    },
+    clear: ({ restore = false } = {}) => {
+      owners.clear();
+      clearStyles();
+      if (restore) window.scrollTo({ top: y, behavior: 'instant' });
+    }
+  };
+})();
+window.ScrollLock = ScrollLock;
+
+const Isolate = (() => {
+  const changed = [];
+  const skip = el => el.matches('script, style, #mobile-overlay, #toast-container, #loader');
+  const off = () => {
+    changed.splice(0).reverse().forEach(item => {
+      if ('inert' in item.el) item.el.inert = item.inert;
+      if (item.aria === null) item.el.removeAttribute('aria-hidden');
+      else item.el.setAttribute('aria-hidden', item.aria);
+    });
+  };
+  return {
+    on: el => {
+      off();
+      let node = el;
+      while (node && node !== document.body) {
+        const parent = node.parentElement;
+        if (!parent) break;
+        [...parent.children].forEach(sibling => {
+          if (sibling === node || skip(sibling) || sibling.inert || sibling.getAttribute('aria-hidden') === 'true') return;
+          const item = { el: sibling, inert: !!sibling.inert, aria: sibling.getAttribute('aria-hidden') };
+          if ('inert' in sibling) sibling.inert = true;
+          else sibling.setAttribute('aria-hidden', 'true');
+          changed.push(item);
+        });
+        node = parent;
+      }
+    },
+    off
+  };
+})();
+window.Isolate = Isolate;
+
+const Layer = (() => {
+  let current = null;
+  return {
+    open: (name, { el, close }) => {
+      if (current?.name === name) return;
+      if (current) current.close();
+      current = { name, close };
+      ScrollLock.lock(name);
+      Isolate.on(el);
+    },
+    closed: name => {
+      if (current?.name !== name) return;
+      current = null;
+      Isolate.off();
+      ScrollLock.unlock(name);
+    }
+  };
+})();
+window.Layer = Layer;
 
 /* ── XP RANKS ──────────────────────────────────────── */
 /* `label` was originally Danish-only and shown to users in every locale.
@@ -1062,14 +1153,10 @@ const Wizard = {
 
   open: () => {
     const overlay = document.getElementById('wizard-overlay');
-    if (!overlay) return;
+    if (!overlay || !overlay.classList.contains('hidden')) return;
     const trigger = document.activeElement;
     overlay.classList.remove('hidden');
-    // Lock body scroll on phones so iOS rubber-band can't scroll the page
-    // behind the opaque overlay (matches rail / Bjørn / search behaviour).
-    if (window.matchMedia('(max-width: 600px)').matches) {
-      document.body.style.overflow = 'hidden';
-    }
+    Layer.open('wizard', { el: overlay, close: Wizard.close });
     wizardState = { step: 0, answers: {}, direction: 'forward' };
     // Reset progress wrap visibility
     const pw = document.getElementById('wiz-progress-wrap');
@@ -1104,6 +1191,8 @@ const Wizard = {
     if (!overlay) return;
     clearTimeout(Wizard._advanceTimer);
     Wizard._advanceTimer = null;
+    overlay.classList.add('hidden');
+    Layer.closed('wizard');
     // Tear down focus trap and restore focus to opener
     Wizard._focusTrap?.deactivate();
     Wizard._focusTrap = null;
@@ -1112,14 +1201,6 @@ const Wizard = {
       document.removeEventListener('keydown', Wizard._escHandler);
       Wizard._escHandler = null;
     }
-    // Release body scroll lock (safe to clear unconditionally)
-    document.body.style.overflow = '';
-    // Animate out before hiding
-    overlay.classList.add('closing');
-    setTimeout(() => {
-      overlay.classList.remove('closing');
-      overlay.classList.add('hidden');
-    }, 250);
   },
 
   updateProgress: (stepIndex) => {
@@ -1236,6 +1317,7 @@ const Wizard = {
             selectedSet.add(val);
             btn.classList.add('selected');
           }
+          wizardState.answers[q.id] = [...selectedSet];
           // Update counter + next button live
           const nextBtn = document.getElementById('wiz-next');
           const selText = document.getElementById('wiz-sel-text');
@@ -1441,7 +1523,7 @@ const Wizard = {
       p.push({ title:'Activate MitID & set up e-Boks', desc:'Your digital identity and official mail. Missing a letter from SKAT can be very costly.', chapter:'Chapter 2: First 72 Hours', chapterIndex:1 });
     }
     if (a.timing === 'pre_arrival') {
-      p.push({ title:'Apply for your visa / residence permit', desc:'Start today at newtodenmark.dk — processing takes 1–4 months. Don\'t book a one-way ticket yet.', chapter:'Chapter 1: Before You Land', chapterIndex:0 });
+      if (a.passport !== 'eu' && a.passport !== 'nordic') p.push({ title:'Apply for your visa / residence permit', desc:'Start today at newtodenmark.dk — processing takes 1–4 months. Don\'t book a one-way ticket yet.', chapter:'Chapter 1: Before You Land', chapterIndex:0 });
       p.push({ title:'Start your housing search now', desc:'BoligPortal.dk and Lejebolig.dk — the Copenhagen market is competitive. Earlier is always better.', chapter:'Chapter 1: Before You Land', chapterIndex:0 });
       p.push({ title:'Set up Wise or Revolut', desc:'International banking sorted before you land. Bring funds for 2+ months of expenses as a buffer.', chapter:'Chapter 1: Before You Land', chapterIndex:0 });
     }
@@ -1524,7 +1606,7 @@ const buildRailNav = () => {
   const lang = window.currentLang || 'en';
 
   // Detect first visit: no tasks done and no chapter opened yet
-  const totalDone = Object.values(AppState.completedTasks).filter(Boolean).length;
+  const totalDone = Object.values(AppState.completedTasks).filter(value => value === true).length;
   const isFirstVisit = totalDone === 0 && AppState.currentChapter === null;
 
   // Top of the rail: a "Home" entry so users always have a clear path
@@ -1806,7 +1888,7 @@ const _loadFullChapters = () => {
   if (_chaptersLoadPromise) return _chaptersLoadPromise;
   _chaptersLoadPromise = new Promise((resolve) => {
     const s = document.createElement('script');
-    s.src = 'js/data-chapters.js?v=36';
+    s.src = 'js/data-chapters.js?v=37';
     let settled = false;
     const done = (ok) => {
       if (settled) return;
@@ -2088,6 +2170,13 @@ window.toggleTask = (taskId, xp) => {
     buildRailNav();
     // Celebrate completion
     if (!wasComplete && allTasks.length > 0 && done === allTasks.length) {
+      const awarded = plainObject(AppState.completedTasks._awardedChapters);
+      if (!awarded[AppState.currentChapter]) {
+        awarded[AppState.currentChapter] = true;
+        AppState.completedTasks._awardedChapters = awarded;
+        safeSetItem('ankommer_tasks', JSON.stringify(AppState.completedTasks));
+        XPSystem.add(50);
+      }
       App.showToast(i18n.t('complete_msg'), 'success');
       launchConfetti();
     }
@@ -2243,7 +2332,7 @@ window.scrollToTop = () => {
   document.getElementById('mobile-overlay')?.classList.remove('visible');
   document.body.style.overflow = '';
   // Scroll to top
-  window.scrollTo({ top: 0, behavior: 'smooth' });
+  window.scrollTo({ top: 0, behavior: scrollMode() });
 };
 // Public alias — clearer name for future callers
 window.goHome = window.scrollToTop;
@@ -2382,7 +2471,7 @@ document.addEventListener('DOMContentLoaded', () => {
     // interfere with focus() in some Chromium builds — focus would
     // silently bail back to <body>. Synchronous focus is rock-solid.
     target.focus({ preventScroll: true });
-    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    target.scrollIntoView({ behavior: scrollMode(), block: 'start' });
   });
 });
 
@@ -2501,6 +2590,7 @@ const StatsTracker = (() => {
     // Synchronous final value FIRST — rAF is icing.
     el.textContent = n.toLocaleString();
     if (fromRaw === n) return;
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
     const dur = 1600;
     const start = performance.now();
     // Reset to start value for the animation if rAF is alive (will overwrite
@@ -2660,12 +2750,14 @@ const initHeroFit = () => {
 const initMobileSidebar = () => {
   const hamburger = document.getElementById('hamburger');
   const rail = document.getElementById('chapter-rail');
+  let railTrigger = null;
 
   // Expose a direct rail toggle that doesn't depend on the hamburger being
   // visible — used by "📚 Browse all 16 chapters" on home and "Pick another
   // chapter" inside chapters. The hamburger is display:none above 768px,
   // so .click()-ing it silently fails on tablets.
   window.openChapterRail = () => {
+    railTrigger = document.activeElement;
     // First, dismiss any other open mobile modal that shares the overlay
     // so we never end up with two stacked panels.
     const langSel = document.querySelector('.lang-selector');
@@ -2693,13 +2785,14 @@ const initMobileSidebar = () => {
       // chapter list lives — otherwise "Pick another chapter" feels
       // broken (audit: Maria reported it "scrolled to top instead of
       // opening a picker"). The pulse class is removed automatically.
-      rail?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      rail?.scrollIntoView({ behavior: scrollMode(), block: 'start' });
       rail?.classList.add('pulse-attn');
       setTimeout(() => rail?.classList.remove('pulse-attn'), 1400);
     }
   };
 
   hamburger?.addEventListener('click', () => {
+    railTrigger = hamburger;
     const opened = hamburger.classList.toggle('open');
     rail?.classList.toggle('open', opened);
     hamburger.setAttribute('aria-expanded', opened ? 'true' : 'false');
@@ -2721,7 +2814,7 @@ const initMobileSidebar = () => {
     if (rail?.classList.contains('open')) focusRail();
   });
   document.addEventListener('keydown', (e) => {
-    if (!rail?.classList.contains('open') || !window.matchMedia('(max-width: 768px)').matches) return;
+    if (!rail?.classList.contains('open')) return;
     if ([...document.querySelectorAll('[role="dialog"], [aria-modal="true"]')].some(isShown)) return;
     if (e.key === 'Escape') {
       e.preventDefault();
@@ -2730,7 +2823,7 @@ const initMobileSidebar = () => {
       hamburger?.setAttribute('aria-expanded', 'false');
       document.getElementById('mobile-overlay')?.classList.remove('visible');
       document.body.style.overflow = '';
-      hamburger?.focus({ preventScroll: true });
+      railTrigger?.focus({ preventScroll: true });
     } else if (e.key === 'Tab') {
       const items = [...rail.querySelectorAll('button:not([disabled]), a[href], [tabindex="0"]')].filter(isShown);
       const first = items[0], last = items[items.length - 1];
@@ -2740,6 +2833,16 @@ const initMobileSidebar = () => {
         e.preventDefault(); last?.focus();
       }
     }
+  });
+
+  window.matchMedia('(max-width: 768px)').addEventListener('change', () => {
+    if (!rail?.classList.contains('open')) return;
+    rail.classList.remove('open');
+    hamburger?.classList.remove('open');
+    hamburger?.setAttribute('aria-expanded', 'false');
+    document.getElementById('mobile-overlay')?.classList.remove('visible');
+    document.body.style.overflow = '';
+    railTrigger?.focus({ preventScroll: true });
   });
 
   // Close on outside click
@@ -2927,10 +3030,15 @@ const initBeginBtn = () => {
   const btn = document.getElementById('begin-btn');
   if (!btn) return;
 
-  if (AppState.wizardDone) btn.textContent = t_('continueJourney', window.currentLang || 'en');
+  const refresh = () => {
+    btn.textContent = AppState.wizardDone ? t_('continueJourney', window.currentLang || 'en') : i18n.t('hero_cta_begin');
+  };
+  refresh();
+  window.addEventListener('langChange', refresh);
+  window.addEventListener('wizardComplete', refresh);
   // Decided when pressed: the wizard may have been finished since the page loaded.
   btn.addEventListener('click', () => {
-    if (AppState.wizardDone) openChapter(1);
+    if (AppState.wizardDone) openChapter(AppState.profile.timing === 'pre_arrival' ? 0 : 1);
     else Wizard.open();
   });
 };
@@ -2954,6 +3062,11 @@ const initWizardClose = () => {
 const Search = (() => {
   let searchIndex = [];
   let selectedIdx = -1;
+  let hoverArmed = false;
+  let debounce = null;
+  let pendingQuery = false;
+  let focusFrames = [];
+  let focusTimer = null;
 
   const buildIndex = () => {
     searchIndex = [];
@@ -3023,17 +3136,17 @@ const Search = (() => {
     .replace(/'/g, '&#039;');
 
   const highlight = (text, q) => {
-    if (!q) return escapeHtml(text);
-    // Escape the source text first, then wrap matches in <mark>
-    const safeText = escapeHtml(text);
-    const terms = q.split(/\s+/).filter(Boolean);
-    let out = safeText;
-    terms.forEach(t => {
-      if (t.length < 2) return;
-      const safeT = escapeHtml(t).replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-      out = out.replace(new RegExp(`(${safeT})`, 'gi'), '<mark>$1</mark>');
-    });
-    return out;
+    const terms = q.split(/\s+/).filter(t => t.length >= 2)
+      .sort((a, b) => b.length - a.length)
+      .map(t => t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'));
+    if (!terms.length) return escapeHtml(text);
+    const pattern = new RegExp(terms.join('|'), 'gi');
+    let out = '', end = 0;
+    for (const match of String(text).matchAll(pattern)) {
+      out += escapeHtml(String(text).slice(end, match.index)) + '<mark>' + escapeHtml(match[0]) + '</mark>';
+      end = match.index + match[0].length;
+    }
+    return out + escapeHtml(String(text).slice(end));
   };
 
   const render = (results, q) => {
@@ -3041,6 +3154,7 @@ const Search = (() => {
     if (!el) return;
     const cbInput = document.getElementById('search-input');
     selectedIdx = -1;
+    hoverArmed = false;
     // Combobox: a fresh render rebuilds the option list, so clear any
     // previously-tracked active descendant. Arrow keys re-establish it.
     if (cbInput) cbInput.removeAttribute('aria-activedescendant');
@@ -3072,7 +3186,7 @@ const Search = (() => {
           <div class="sri-icon" style="background:${r.color}20;color:${r.color}">${r.icon}</div>
           <div class="sri-body">
             <div class="sri-title">${highlight(r.title, q)}</div>
-            <div class="sri-sub">${highlight(r.sub, q)} <span class="sri-type">${typeLabel[r.type]}</span></div>
+            <div class="sri-sub"><span class="sri-context">${highlight(r.sub, q)}</span> <span class="sri-type">${typeLabel[r.type]}</span></div>
           </div>
           <div class="sri-arrow">→</div>
         </li>
@@ -3083,7 +3197,8 @@ const Search = (() => {
       item.addEventListener('click', () => {
         activateResult(item);
       });
-      item.addEventListener('mouseenter', () => {
+      item.addEventListener('mousemove', () => {
+        if (!hoverArmed || selectedIdx === parseInt(item.dataset.idx)) return;
         el.querySelectorAll('.search-result-item').forEach(i => { i.classList.remove('active'); i.setAttribute('aria-selected', 'false'); });
         item.classList.add('active');
         item.setAttribute('aria-selected', 'true');
@@ -3107,7 +3222,7 @@ const Search = (() => {
       const sec = document.getElementById(`ch-sec-${chapter}-${parseInt(section)}`);
       if (sec) {
         if (!sec.classList.contains('open')) toggleSection(sec.id);
-        sec.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        sec.scrollIntoView({ behavior: scrollMode(), block: 'start' });
         sec.querySelector('.section-toggle')?.focus({ preventScroll: true });
       }
     }
@@ -3119,6 +3234,15 @@ const Search = (() => {
     const overlay = document.getElementById('search-overlay');
     const input   = document.getElementById('search-input');
     if (!overlay || !overlay.classList.contains('hidden')) return;
+    // Search takes over from an open language menu.
+    const langMenu = document.querySelector('.lang-selector.open');
+    if (langMenu) {
+      langMenu.classList.remove('open');
+      langMenu.setAttribute('aria-expanded', 'false');
+      document.getElementById('mobile-overlay')?.classList.remove('visible');
+      document.body.style.overflow = '';
+    }
+    const trigger = document.activeElement.closest('#bjorn-widget, #wizard-overlay, .lang-selector') ? document.getElementById('search-open-btn') : document.activeElement;
     // Search takes over from the mobile rail before installing its focus trap.
     if (document.getElementById('chapter-rail')?.classList.contains('open')) {
       document.getElementById('chapter-rail').classList.remove('open');
@@ -3132,34 +3256,44 @@ const Search = (() => {
     _loadFullChapters().then(() => {
       if (overlay.classList.contains('hidden')) return;
       buildIndex();
+      if (selectedIdx >= 0) return;
       const q = input.value.trim();
       render(query(q), q);
     });
     overlay.classList.remove('hidden');
-    document.body.style.overflow = 'hidden';
+    Layer.open('search', { el: overlay, close });
     // Defer focus so the overlay is painted first — prevents dropped
     // keystrokes. Belt-and-suspenders: two rAF frames AND a timeout
     // fallback because audit found the rAF path occasionally raced with
     // the click event handler returning focus to the trigger.
-    requestAnimationFrame(() => requestAnimationFrame(() => {
+    const focusInput = () => {
+      if (overlay.classList.contains('hidden')) return;
       input?.focus();
       input?.select();
+    };
+    focusFrames = [];
+    focusFrames.push(requestAnimationFrame(() => {
+      focusFrames.push(requestAnimationFrame(focusInput));
     }));
-    setTimeout(() => {
-      if (document.activeElement !== input) {
-        input?.focus();
-        input?.select();
-      }
+    focusTimer = setTimeout(() => {
+      if (document.activeElement !== input) focusInput();
     }, 100);
     render([], '');
     // Focus trap: Tab cycles inside, Escape closes, focus returns to trigger
     focusTrap = FocusTrap(overlay, { onEscape: close });
-    focusTrap.activate(document.activeElement);
+    focusTrap.activate(trigger);
   };
 
   const close = () => {
     const overlay = document.getElementById('search-overlay');
     if (!overlay || overlay.classList.contains('hidden')) return;
+    focusFrames.forEach(cancelAnimationFrame);
+    focusFrames = [];
+    clearTimeout(focusTimer);
+    focusTimer = null;
+    clearTimeout(debounce);
+    debounce = null;
+    Layer.closed('search');
     overlay.classList.add('hidden');
     document.body.style.overflow = '';
     const input = document.getElementById('search-input');
@@ -3192,16 +3326,28 @@ const Search = (() => {
       }
     });
 
+    let pointerAt = '';
+    document.addEventListener('mousemove', e => {
+      const at = e.clientX + ',' + e.clientY;
+      if (at !== pointerAt) { pointerAt = at; hoverArmed = true; }
+    }, true);
+
     // Input handler
-    let debounce;
     document.getElementById('search-input')?.addEventListener('input', (e) => {
       clearTimeout(debounce);
       const q = e.target.value.trim();
-      debounce = setTimeout(() => render(query(q), q), 140);
+      pendingQuery = true;
+      debounce = setTimeout(() => { pendingQuery = false; render(query(q), q); }, 140);
     });
 
     // Keyboard navigation inside overlay
     document.getElementById('search-overlay')?.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter' && pendingQuery && !(e.target instanceof Element && e.target.closest('button, a'))) {
+        clearTimeout(debounce);
+        pendingQuery = false;
+        const q = (document.getElementById('search-input')?.value || '').trim();
+        render(query(q), q);
+      }
       const items = document.querySelectorAll('.search-result-item');
       if (!items.length) return;
       if (e.key === 'ArrowDown') {
@@ -3540,13 +3686,40 @@ const Timeline = (() => {
   };
 
   const init = () => {
-    document.querySelectorAll('.tl-tab').forEach(tab => {
-      tab.addEventListener('click', () => {
-        document.querySelectorAll('.tl-tab').forEach(t => { t.classList.remove('active'); t.setAttribute('aria-selected', 'false'); });
-        tab.classList.add('active');
-        tab.setAttribute('aria-selected', 'true');
-        render(tab.dataset.phase);
+    const tabs = [...document.querySelectorAll('.tl-tab')];
+    const tabList = document.getElementById('timeline-tabs');
+    const activate = tab => {
+      tabs.forEach(t => {
+        const selected = t === tab;
+        t.classList.toggle('active', selected);
+        t.setAttribute('aria-selected', selected ? 'true' : 'false');
+        t.tabIndex = selected ? 0 : -1;
       });
+      document.getElementById('timeline-content')?.setAttribute('aria-labelledby', tab.id);
+      render(tab.dataset.phase);
+      requestAnimationFrame(() => tab.scrollIntoView({ behavior: scrollMode(), block: 'nearest', inline: 'nearest' }));
+    };
+    tabs.forEach((tab, index) => {
+      tab.id = 'tl-tab-' + tab.dataset.phase;
+      tab.tabIndex = index === 0 ? 0 : -1;
+      tab.addEventListener('click', () => {
+        activate(tab);
+      });
+    });
+    tabList?.addEventListener('keydown', e => {
+      const current = e.target.closest('.tl-tab');
+      if (!current) return;
+      const index = tabs.indexOf(current);
+      let next = index;
+      if (e.key === 'ArrowRight') next += document.dir === 'rtl' ? -1 : 1;
+      else if (e.key === 'ArrowLeft') next += document.dir === 'rtl' ? 1 : -1;
+      else if (e.key === 'Home') next = 0;
+      else if (e.key === 'End') next = tabs.length - 1;
+      else return;
+      e.preventDefault();
+      next = (next + tabs.length) % tabs.length;
+      tabs[next].focus();
+      tabs[next].click();
     });
     render('week1');
     window.addEventListener('storage', (e) => {
@@ -3646,7 +3819,7 @@ document.addEventListener('DOMContentLoaded', () => {
         if (unsavedXp) saveXp(0);
         XPSystem.updateUI();
       } else if (e.key === 'ankommer_tasks') {
-        try { AppState.completedTasks = JSON.parse(e.newValue || '{}') || {}; } catch { /* keep current */ }
+        try { AppState.completedTasks = plainObject(JSON.parse(e.newValue || '{}')); } catch { /* keep current */ }
         if (AppState.currentChapter !== null) renderChapter(AppState.currentChapter);
       } else if (e.key === 'ankommer_profile') {
         try { AppState.profile = JSON.parse(e.newValue || '{}') || {}; } catch { /* keep current */ }
@@ -3737,7 +3910,15 @@ document.addEventListener('DOMContentLoaded', () => {
       const target = document.querySelector(a.getAttribute('href'));
       if (target) {
         e.preventDefault();
-        target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        if (target.closest('#tools-section')) {
+          document.documentElement.classList.add('home-tool-open');
+          history.replaceState(history.state, '', a.getAttribute('href'));
+          target.setAttribute('tabindex', '-1');
+          target.focus({ preventScroll: true });
+          window.dispatchEvent(new Event('hashchange'));
+          return;
+        }
+        target.scrollIntoView({ behavior: scrollMode(), block: 'start' });
       }
     });
   });

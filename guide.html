@@ -13,7 +13,7 @@
       // The chapter's own text is asked for now, ahead of everything else on the page.
       try {
         var n = +location.hash.slice(9), s = document.createElement('script');
-        s.src = 'js/chapters/' + n + '.js?v=36'; s.fetchPriority = 'high';
+        s.src = 'js/chapters/' + n + '.js?v=37'; s.fetchPriority = 'high';
         // The page the reader came from stays on screen until this chapter can be drawn in one go: the browser
         // holds its first picture for this file and for the last script below. After a second the guide shows
         // itself anyway, with its loading line. A script the page reads only after that second is let go as
@@ -205,26 +205,26 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 
-  <link rel="preload" href="css/main.css?v=96" as="style" fetchpriority="high" />
-  <link rel="preload" href="js/data.js?v=49" as="script" fetchpriority="high" />
-  <link rel="preload" href="js/app.js?v=98" as="script" fetchpriority="high" />
+  <link rel="preload" href="css/main.css?v=97" as="style" fetchpriority="high" />
+  <link rel="preload" href="js/data.js?v=50" as="script" fetchpriority="high" />
+  <link rel="preload" href="js/app.js?v=99" as="script" fetchpriority="high" />
   <!-- The page cannot start before these are in. A deferred script is fetched at low priority on its own, so
        each is also named here and fetched with the first files. -->
   <link rel="preload" href="js/icons.js?v=3" as="script" />
   <link rel="preload" href="js/data-chapters-meta.js?v=31" as="script" />
-  <link rel="preload" href="js/bjorn.js?v=64" as="script" />
-  <link rel="preload" href="js/calculators.js?v=45" as="script" />
-  <link rel="preload" href="js/apis.js?v=39" as="script" />
+  <link rel="preload" href="js/bjorn.js?v=65" as="script" />
+  <link rel="preload" href="js/calculators.js?v=46" as="script" />
+  <link rel="preload" href="js/apis.js?v=40" as="script" />
   <!-- The scripts are deferred: they run in this order once the page is read. They sit here, and not at the end
        of the page, so the last one can hold the first picture until it has run (see the first script above).
        Bump the query string with sw.js CACHE_NAME on every release. -->
   <script defer src="js/icons.js?v=3"></script>
-  <script defer src="js/data.js?v=49" fetchpriority="high"></script>
+  <script defer src="js/data.js?v=50" fetchpriority="high"></script>
   <script defer src="js/data-chapters-meta.js?v=31"></script>
-  <script defer src="js/bjorn.js?v=64"></script>
-  <script defer src="js/calculators.js?v=45"></script>
-  <script defer src="js/apis.js?v=39"></script>
-  <script defer src="js/app.js?v=98" fetchpriority="high" blocking="render"></script>
+  <script defer src="js/bjorn.js?v=65"></script>
+  <script defer src="js/calculators.js?v=46"></script>
+  <script defer src="js/apis.js?v=40"></script>
+  <script defer src="js/app.js?v=99" fetchpriority="high" blocking="render"></script>
   <script>if (window.ankShow) window.ankShow();</script>
 
   <script>
@@ -561,7 +561,7 @@
   </script>
 
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@400;600;700&family=DM+Mono:wght@400&display=swap" rel="stylesheet" onload="if (window.ankFonts) window.ankFonts.listed(this, 0)" />
-  <link rel="stylesheet" href="css/main.css?v=96" />
+  <link rel="stylesheet" href="css/main.css?v=97" />
 </head>
 <body>
 <svg xmlns="http://www.w3.org/2000/svg" class="icon-sprite" aria-hidden="true" focusable="false" style="display:none">
