@@ -113,7 +113,7 @@ const Bjorn = (() => {
     // Clear greeting placeholder if any
     msgs.innerHTML = '';
     conversationHistory.forEach(m => {
-      renderMessage(m.content, m.role === 'assistant' ? 'bjorn' : 'user');
+      renderMessage(m.content, m.role === 'assistant' ? 'bjorn' : 'user', true);
     });
     // After the user has sent at least one message, collapse the starter
     // chips down to just the "Translate a document" affordance. Starter
@@ -950,6 +950,7 @@ I'm currently in offline / fallback mode (no internet, the AI service is unreach
 
       const div = document.createElement('div');
       div.className = 'msg bjorn';
+      arrive(div);
       div.setAttribute('lang', window.currentLang || 'en');
 
       const avatar = document.createElement('div');
@@ -1096,13 +1097,30 @@ I'm currently in offline / fallback mode (no internet, the AI service is unreach
     }
   };
 
+  // The arrival class comes off once its animation has run, so a panel that is hidden and shown again does not replay it.
+  const arrive = (el) => {
+    // With less motion asked for there is no animation to end, so the class is never added.
+    if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    el.classList.add('msg-in');
+    const done = (e) => {
+      if (e.target !== el) return;
+      el.classList.remove('msg-in');
+      el.removeEventListener('animationend', done);
+      el.removeEventListener('animationcancel', done);
+    };
+    el.addEventListener('animationend', done);
+    el.addEventListener('animationcancel', done);
+  };
+
   /* ── RENDER MESSAGE ──────────────────────────────────── */
-  const renderMessage = (text, role) => {
+  const renderMessage =(text, role, restored) => {
     const container = document.getElementById('bjorn-messages');
     if (!container) return;
 
     const div = document.createElement('div');
     div.className = `msg ${role}`;
+    // A new message arrives with a short rise; a conversation brought back from earlier is simply there.
+    if (!restored) arrive(div);
     // Set lang so screen readers use the right voice for each message
     div.setAttribute('lang', window.currentLang || 'en');
 

@@ -1806,7 +1806,7 @@ const renderChapter = (index) => {
     <div class="chapter-section" id="ch-sec-${index}-${si}">
       <h3 class="section-heading" id="ch-sec-${index}-${si}-heading">
         <button class="section-toggle"
-                onclick="toggleSection('ch-sec-${index}-${si}')"
+                onclick="toggleSection('ch-sec-${index}-${si}', true)"
                 aria-expanded="false"
                 aria-controls="ch-sec-body-${index}-${si}">
           <span class="section-toggle-icon" aria-hidden="true">${sec.icon || '📌'}</span>
@@ -1952,7 +1952,10 @@ const renderChapter = (index) => {
     _openDefaultSections();
     placeChecklist();
     main.scrollTop = 0;
-    window.scrollTo({ top: 0, behavior: scrollMode() });
+    // A chapter that arrives starts at its top at once: scrolling up through it would hide the arrival.
+    // The page's own smooth scrolling is set aside for that one jump.
+    if (_chapterArriving) _jumpToTop();
+    else window.scrollTo({ top: 0, behavior: scrollMode() });
     if (mainHadFocus) {
       const heading = main.querySelector('.chapter-title');
       if (heading) { heading.tabIndex = -1; heading.focus({ preventScroll: true }); }
@@ -2153,11 +2156,51 @@ const _loadChapter = (index) => {
   return _chapterLoads[index];
 };
 
+/* A chapter that is opened arrives: its heading rises into place line by line and the text follows.
+   The move adds to whatever the page itself sets, and nothing is left on the page when it ends. */
+var _chapterArriving = false;
+// To the top at once: the page's own smooth scrolling is set aside for this one jump.
+function _jumpToTop() {
+  const rootStyle = document.documentElement.style;
+  const was = rootStyle.scrollBehavior;
+  rootStyle.scrollBehavior = 'auto';
+  // Read back so the browser applies the setting before the jump.
+  void getComputedStyle(document.documentElement).scrollBehavior;
+  window.scrollTo(0, 0);
+  rootStyle.scrollBehavior = was;
+}
+const _chapterCanArrive = () => typeof Element.prototype.animate === 'function'
+  && !document.hidden && !matchMedia('(prefers-reduced-motion: reduce)').matches;
+const _chapterArrival = () => {
+  const main = document.getElementById('main-content');
+  if (!main) return;
+  const css = getComputedStyle(document.documentElement);
+  // The fade is over quickly so the page is never blank; the lift keeps settling a little longer.
+  const duration = parseFloat(css.getPropertyValue('--d-3')) || 560;
+  const fadeFor = (parseFloat(css.getPropertyValue('--d-2')) || 240) + 120;
+  const easing = 'cubic-bezier(.22, 1, .36, 1)';
+  const shown = el => el && el.getClientRects().length > 0;
+  const head = [...main.querySelectorAll('.chapter-page > .chapter-header > *')].filter(shown);
+  const rest = [...main.querySelectorAll('.chapter-page > :not(.chapter-header)')].filter(shown).slice(0, 3);
+  const aside = document.getElementById('chapter-aside');
+  if (shown(aside) && aside.childElementCount) rest.push(aside);
+  const rise = (el, distance, delay) => {
+    el.animate([{ opacity: 0 }, { opacity: 1 }], { duration: fadeFor, delay, easing, fill: 'backwards' });
+    el.animate([{ transform: `translateY(${distance}px)` }, { transform: 'translateY(0)' }], { duration, delay, easing, fill: 'backwards', composite: 'add' });
+  };
+  head.forEach((el, i) => rise(el, 14, i * 35));
+  rest.forEach((el, i) => rise(el, 10, 90 + head.length * 25 + i * 50));
+};
+
 const _finishOpenChapter = (index) => {
   document.documentElement.classList.remove('will-enter', 'is-entering');
   Layer.reset();
   showAppLayout();
+  const arriving = _chapterCanArrive();
+  _chapterArriving = arriving;
   renderChapter(index);
+  _chapterArriving = false;
+  if (arriving) _chapterArrival();
   // Use pushState so each chapter open creates a real browser-history
   // entry — pressing the back button goes to the PREVIOUS chapter (or
   // home), not off the site. Skip the push when the hash already
@@ -2201,7 +2244,9 @@ window.openChapter = (index) => {
       const lang = window.currentLang || 'en';
       const loadingMsg = {en:'Loading chapter…',fr:'Chargement du chapitre…',ar:'جارٍ تحميل الفصل…',es:'Cargando capítulo…',da:'Indlæser kapitel…',de:'Kapitel wird geladen…',uk:'Завантаження розділу…',pl:'Wczytywanie rozdziału…',ur:'باب لوڈ ہو رہا ہے…',fa:'در حال بارگذاری فصل…'}[lang] || 'Loading chapter…';
       if (main.contains(document.activeElement)) _carryTitleFocus = true;
-      main.innerHTML = `<div style="padding:3rem;text-align:center;opacity:.6">${loadingMsg}</div>`;
+      main.innerHTML = `<div style="padding:3rem;text-align:center;opacity:.6;min-block-size:100vh">${loadingMsg}</div>`;
+      // The short loading note sits at the top and holds the page's height: left where the reader was, the page would show only its footer.
+      _jumpToTop();
     }
     return _loadChapter(index).then((loaded) => {
       if (navigation !== _chapterNavigation) return false;
@@ -2370,15 +2415,59 @@ const PWAInstall = (() => {
   return { init, showBanner };
 })();
 
-window.toggleSection = (id) => {
+// A section the reader opens or closes grows open and folds shut; one opened from search or a link is simply there.
+const _sectionFolds = new WeakMap();
+window.toggleSection = (id, animate) => {
   const sec = document.getElementById(id);
   if (!sec) return;
-  const opened = sec.classList.toggle('open');
+  const body = sec.querySelector('.section-body');
+  const fold = _sectionFolds.get(sec);
+  // A section still folding shut keeps its open class until the fold ends, so the fold in progress says which way it is going.
+  const opened = fold ? !fold.opening : !sec.classList.contains('open');
   // Keep aria-expanded in sync so screen-reader users know the state
   // (audit caught: button had no aria-expanded — SR users couldn't tell
   // whether the section was open or closed).
   const btn = sec.querySelector('.section-toggle');
   if (btn) btn.setAttribute('aria-expanded', opened ? 'true' : 'false');
+  // A fold turned round halfway starts the new one from the height and fade it had reached.
+  const fromHeight = sec.getBoundingClientRect().height;
+  const fromOpacity = fold && body ? Number(getComputedStyle(body).opacity) : (opened ? 0 : 1);
+  if (fold) { _sectionFolds.delete(sec); fold.anims.forEach(a => a.cancel()); }
+  sec.classList.remove('closing');
+  sec.style.removeProperty('overflow');
+  if (!animate || !body || typeof sec.animate !== 'function' || matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    sec.classList.toggle('open', opened);
+    return;
+  }
+  sec.classList.remove('open');
+  const shutHeight = sec.getBoundingClientRect().height;
+  sec.classList.add('open');
+  const openHeight = sec.getBoundingClientRect().height;
+  if (!opened) sec.classList.add('closing');
+  // A long section takes a little longer than a short one, so neither one rushes nor drags.
+  const travel = Math.abs((opened ? openHeight : shutHeight) - fromHeight);
+  const duration = opened ? Math.min(520, 300 + travel * 0.12) : Math.min(420, 240 + travel * 0.08);
+  const easing = opened ? 'cubic-bezier(.22, 1, .36, 1)' : 'cubic-bezier(.65, .05, .36, 1)';
+  // Older Safari has no clip and keeps hidden.
+  sec.style.overflow = 'hidden';
+  sec.style.overflow = 'clip';
+  const grow = sec.animate([{ height: fromHeight + 'px' }, { height: (opened ? openHeight : shutHeight) + 'px' }], { duration, easing, fill: 'forwards' });
+  const fade = body.animate(opened
+    ? [{ opacity: fromOpacity, transform: `translateY(${(1 - fromOpacity) * -6}px)` }, { opacity: 1, transform: 'none' }]
+    : [{ opacity: fromOpacity }, { opacity: 0 }],
+    { duration: opened ? duration : duration * 0.7, easing, fill: 'forwards' });
+  const record = { opening: opened, anims: [grow, fade] };
+  _sectionFolds.set(sec, record);
+  grow.finished.then(() => {
+    if (_sectionFolds.get(sec) !== record) return;
+    _sectionFolds.delete(sec);
+    // The open class, the overflow and the held end frame all change in one go, so no frame shows the section in between.
+    if (!opened) sec.classList.remove('open');
+    sec.classList.remove('closing');
+    sec.style.removeProperty('overflow');
+    grow.cancel();
+    fade.cancel();
+  }, () => {});
 };
 
 // Bring one checklist task into view and put keyboard focus on it (a task picked in search).
@@ -2704,7 +2793,7 @@ const App = {
     toast.textContent = msg;
     container.appendChild(toast);
     setTimeout(() => {
-      toast.style.animation = 'toast-out 0.3s ease forwards';
+      toast.style.animation = 'toast-out var(--d-2) var(--ease-in) forwards';
       setTimeout(() => toast.remove(), 300);
     }, 3000);
   }

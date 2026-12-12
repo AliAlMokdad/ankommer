@@ -1011,7 +1011,7 @@ body.app-active .footer-top {
 .wiz-next-btn:disabled { opacity: 0.38; cursor: not-allowed; }
 
 /* ── RESULT SCREEN ─────────────────────────────── */
-.wizard-result { animation: fade-in 0.45s ease; overflow-y: auto; flex: 1; }
+.wizard-result { animation: fade-in var(--d-3) var(--ease-out); overflow-y: auto; flex: 1; }
 .wizard-result.hidden { display: none; }
 
 .result-hero {
@@ -1045,7 +1045,7 @@ body.app-active .footer-top {
   background: var(--bg-secondary); border: 1px solid var(--border);
   border-radius: var(--r-2); padding: var(--s-1) var(--s-3);
   font-size: var(--fs-2); font-weight: 600; color: var(--text-muted);
-  animation: chip-in 0.3s ease both;
+  animation: chip-in calc(var(--d-2) + 120ms) var(--ease-spring) both;
 }
 @keyframes chip-in { from { opacity:0; transform:scale(0.85); } }
 .result-chip:nth-child(2) { animation-delay: 0.05s; }
@@ -1367,6 +1367,8 @@ body.app-active .footer-top {
   transition: transform var(--t-med);
 }
 .chapter-section.open .section-toggle-arrow { transform: rotate(180deg); }
+/* A section folding shut keeps its open class until the fold ends; the arrow turns back at the first touch. */
+.chapter-section.closing .section-toggle-arrow { transform: none; }
 
 .section-body {
   display: none; padding: 0 var(--s-4) var(--s-4);
@@ -1379,7 +1381,7 @@ body.app-active .footer-top {
 }
 .chapter-section.open .section-body {
   display: block;
-  animation: section-expand 0.28s ease;
+  animation: section-expand var(--d-2) var(--ease-out);
 }
 @keyframes section-expand {
   from { opacity: 0; transform: translateY(-6px); }
@@ -1973,7 +1975,7 @@ body.app-active .footer-top {
   position: fixed; inset: 0;
   background: rgba(10, 14, 28, 0.55);
   z-index: 1099;
-  animation: bjorn-fs-fade 0.26s ease;
+  animation: bjorn-fs-fade var(--d-2) var(--ease-out);
 }
 @keyframes bjorn-fs-fade { from { opacity: 0; } to { opacity: 1; } }
 /* The floating toggle button is redundant while the panel is expanded (and on
@@ -2142,13 +2144,31 @@ body:has(.bjorn-widget.fullscreen) .pwa-install-banner { display: none; }
   padding: 0 var(--s-4) var(--s-2);
 }
 .bjorn-thinking.hidden { display: none; }
-.bjorn-thinking span {
+.bjorn-thinking:not(.hidden) { animation: bjorn-think-in var(--d-2) var(--ease-out) both; }
+/* The three dots only: the "still thinking" note that can join them is text and keeps its own width. */
+.bjorn-thinking > span:not(.thinking-hint) {
   width: 7px; height: 7px; border-radius: var(--r-pill);
   background: var(--text-muted);
-  animation: none;
+  animation: bjorn-dot 1.2s var(--ease-move) infinite;
 }
-.bjorn-thinking span:nth-child(2) { animation-delay: 0.2s; }
-.bjorn-thinking span:nth-child(3) { animation-delay: 0.4s; }
+.bjorn-thinking > span:nth-child(2) { animation-delay: 0.15s; }
+.bjorn-thinking > span:nth-child(3) { animation-delay: 0.3s; }
+@keyframes bjorn-think-in { from { opacity: 0; transform: translateY(4px); } }
+@keyframes bjorn-dot {
+  0%, 56%, 100% { transform: translateY(0); opacity: 0.5; }
+  28% { transform: translateY(-4px); opacity: 1; }
+}
+/* A new message arrives: Bjørn's rises from below, the reader's own comes in from their side. */
+.msg.msg-in { animation: msg-rise calc(var(--d-2) + 80ms) var(--ease-out) both; }
+.msg.user.msg-in { animation: msg-send var(--d-2) var(--ease-out) both; }
+:root[dir="rtl"] .msg.user.msg-in { animation-name: msg-send-rtl; }
+@keyframes msg-rise { from { opacity: 0; transform: translateY(10px); } }
+@keyframes msg-send { from { opacity: 0; transform: translate(14px, 4px); } }
+@keyframes msg-send-rtl { from { opacity: 0; transform: translate(-14px, 4px); } }
+@media (prefers-reduced-motion: reduce) {
+  .bjorn-thinking > span:not(.thinking-hint) { animation: none; opacity: 0.7; }
+  .bjorn-thinking:not(.hidden), .msg.msg-in { animation: none; }
+}
 
 
 .bjorn-quick {
@@ -2196,7 +2216,7 @@ body:has(.bjorn-widget.fullscreen) .pwa-install-banner { display: none; }
   padding: var(--s-3) var(--s-5); border-radius: var(--r-lg);
   font-size: var(--fs-2); font-weight: 500;
   box-shadow: var(--shadow-md);
-  animation: toast-in 0.3s ease;
+  animation: toast-in calc(var(--d-2) + 120ms) var(--ease-spring);
   text-align: center;
 }
 /* Sage at #6A9E6A vs white = 3.1:1 contrast (fails WCAG AA at 4.5:1).
@@ -2204,8 +2224,8 @@ body:has(.bjorn-widget.fullscreen) .pwa-install-banner { display: none; }
    base sage token stays unchanged for everything else. */
 .toast.success { background: #3F7A3F; }
 .toast.warning { background: var(--amber); color: #1a1a2e; }
-@keyframes toast-in { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
-@keyframes toast-out { to { opacity: 0; transform: translateY(-20px); } }
+@keyframes toast-in { from { opacity: 0; transform: translateY(14px) scale(0.96); } to { opacity: 1; transform: translateY(0); } }
+@keyframes toast-out { to { opacity: 0; transform: translateY(-6px) scale(0.98); } }
 
 /* ── 18. UTILITIES ─────────────────────────────────── */
 .hidden { display: none !important; }
@@ -6201,6 +6221,9 @@ body.app-active #my-roadmap-strip:not(.hidden) { position: relative; inset-block
   #main-content .chapter-end-nav { display: none; }
   #main-content .chapter-section .section-body { display: block; }
   #main-content .section-toggle-arrow { display: none; }
+  /* Printed mid-fold or mid-arrival, the page still prints whole and solid. */
+  #main-content .chapter-section { height: auto !important; overflow: visible !important; }
+  #main-content :is(.chapter-section .section-body, .chapter-page > *, .chapter-header > *), #chapter-aside { opacity: 1 !important; transform: none !important; }
 }
 
 /* Home sky: deep where the text sits, the warm light kept to the horizon behind the rooftops.
