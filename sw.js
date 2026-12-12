@@ -7,7 +7,7 @@
  *   - Cross-origin APIs:     pass through, never cache (live data only)
  */
 
-const CACHE_NAME = 'ankommer-v155';
+const CACHE_NAME = 'ankommer-v156';
 
 const PRECACHE_URLS = [
   '/',
@@ -19,15 +19,15 @@ const PRECACHE_URLS = [
   '/js/home-bjorn.js?v=2',
   '/js/home-calculators.js?v=3',
   '/js/home-apis.js?v=2',
-  '/css/main.css?v=95',
-  '/js/app.js?v=97',
+  '/css/main.css?v=96',
+  '/js/app.js?v=98',
   '/js/icons.js?v=3',
   '/js/data.js?v=49',
   '/js/data-chapters.js?v=36',
   '/js/data-chapters-meta.js?v=31',
-  '/js/bjorn.js?v=63',
-  '/js/calculators.js?v=44',
-  '/js/apis.js?v=38',
+  '/js/bjorn.js?v=64',
+  '/js/calculators.js?v=45',
+  '/js/apis.js?v=39',
   '/manifest.json',
   '/icons/icon-192.png',
   '/icons/icon-512.png',
@@ -128,6 +128,9 @@ async function networkFirst(request) {
       (path.endsWith('/') && path !== '/' ? await cache.match(path + 'index.html') : undefined);
     if (cached) return cached;
     const root = await cache.match('/');
+    // The home page's links are relative, so it only works at the top level. From a deeper
+    // address, send the browser to it rather than showing it with its styles missing.
+    if (root && path.lastIndexOf('/') > 0) return Response.redirect(new URL('/', self.location.origin).href, 302);
     if (root) return root;
     throw _;
   }

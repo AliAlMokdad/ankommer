@@ -533,11 +533,27 @@ const FocusTrap = (container, { onEscape } = {}) => {
       if (focusHandler) document.removeEventListener('focusin', focusHandler, true);
       keyHandler = null;
       focusHandler = null;
-      // Restore focus to whatever opened us
-      try {
-        if (lastFocused?.isConnected && !lastFocused.closest('[inert]')) lastFocused.focus({ preventScroll: true });
-      } catch (_) {}
+      // Restore focus to whatever opened us. A control that is still coming back into view
+      // cannot take focus yet (with reduced motion every change of visibility is a very short
+      // transition), so when the first try does not land, try again once it has been drawn.
+      const back = lastFocused;
       lastFocused = null;
+      const restore = () => {
+        try {
+          if (back?.isConnected && !back.closest('[inert]')) back.focus({ preventScroll: true });
+        } catch (_) {}
+      };
+      restore();
+      if (back && document.activeElement !== back) {
+        let tries = 0;
+        const retry = () => {
+          const at = document.activeElement;
+          if (at && at !== document.body && !container.contains(at)) return; // landed, or the reader moved on
+          restore();
+          if (document.activeElement !== back && ++tries < 10) requestAnimationFrame(retry);
+        };
+        requestAnimationFrame(retry);
+      }
     }
   };
 };
@@ -1687,7 +1703,10 @@ const buildRailNav = () => {
     </button>`;
   }).join('');
 
+  // Rebuilding the list must not drop keyboard focus from it: put it back on the same row.
+  const focusedRow = [...nav.querySelectorAll('.rail-item')].indexOf(document.activeElement);
   nav.innerHTML = homeBtn + chapterButtons;
+  if (focusedRow >= 0) nav.querySelectorAll('.rail-item')[focusedRow]?.focus({ preventScroll: true });
 };
 
 /* The current row of the chapter list, scrolled into view inside the list only:
@@ -2391,38 +2410,42 @@ window.toggleTask = (taskId, xp) => {
   }
   safeSetItem('ankommer_tasks', JSON.stringify(AppState.completedTasks));
 
-  // Update the checklist IN PLACE rather than re-rendering the whole chapter.
-  // A full renderChapter() here destroyed the focused <li> and scrolled the
-  // user to the top of the chapter on every toggle — a keyboard-a11y
-  // regression — so mutate only the affected node + the progress bar/count.
-  const nowDone = !!AppState.completedTasks[taskId];
-  const li = document.querySelector(`.check-item[onclick*="'${taskId}'"]`);
-  if (li) {
-    li.classList.toggle('done', nowDone);
-    li.setAttribute('aria-checked', nowDone ? 'true' : 'false');
-    const box = li.querySelector('.check-box');
-    if (box) box.textContent = nowDone ? '✓' : '';
-  }
-
-  const ch = CHAPTERS[AppState.currentChapter];
-  if (ch) {
-    const allTasks = ch.checklist || [];
-    const done = allTasks.filter(t => AppState.completedTasks[t.id]).length;
-    const pct = allTasks.length ? Math.round((done / allTasks.length) * 100) : 0;
-    const fill = document.getElementById('ch-progress-fill');
-    if (fill) fill.style.width = pct + '%';
-    const cnt = document.getElementById('ch-progress-count');
-    if (cnt) cnt.textContent = t_('tasksComplete', window.currentLang || 'en', done, allTasks.length);
-    document.getElementById('ch-complete-badge')?.classList.toggle('hidden', pct !== 100);
-    buildRailNav();
-    // Celebrate completion
-    if (!wasComplete && allTasks.length > 0 && done === allTasks.length) {
-      App.showToast(i18n.t('complete_msg'), 'success');
-      launchConfetti();
-    }
+  const progress = syncChecklistUI();
+  // Celebrate completion
+  if (progress && !wasComplete && progress.total > 0 && progress.done === progress.total) {
+    App.showToast(i18n.t('complete_msg'), 'success');
+    launchConfetti();
   }
   XPSystem.updateUI();
 };
+
+// Show the saved ticks on the open chapter IN PLACE rather than re-rendering it.
+// A full renderChapter() destroys the focused <li>, closes the sections the reader
+// opened and scrolls to the top, so only the ticks, the bar and the count change.
+// Used for a tick here and for a tick made in another tab.
+function syncChecklistUI() {
+  document.querySelectorAll('.check-item').forEach(li => {
+    const id = (li.getAttribute('onclick') || '').match(/toggleTask\('([\w-]+)'/)?.[1];
+    if (!id) return;
+    const done = !!AppState.completedTasks[id];
+    li.classList.toggle('done', done);
+    li.setAttribute('aria-checked', done ? 'true' : 'false');
+    const box = li.querySelector('.check-box');
+    if (box) box.textContent = done ? '✓' : '';
+  });
+  const ch = CHAPTERS[AppState.currentChapter];
+  if (!ch) return null;
+  const allTasks = ch.checklist || [];
+  const done = allTasks.filter(t => AppState.completedTasks[t.id]).length;
+  const pct = allTasks.length ? Math.round((done / allTasks.length) * 100) : 0;
+  const fill = document.getElementById('ch-progress-fill');
+  if (fill) fill.style.width = pct + '%';
+  const cnt = document.getElementById('ch-progress-count');
+  if (cnt) cnt.textContent = t_('tasksComplete', window.currentLang || 'en', done, allTasks.length);
+  document.getElementById('ch-complete-badge')?.classList.toggle('hidden', pct !== 100);
+  buildRailNav();
+  return { done, total: allTasks.length };
+}
 
 /* ══════════════════════════════════════════════════════
    CONFETTI
@@ -3311,6 +3334,7 @@ const Search = (() => {
   let selectedIdx = -1;
   let pointerAt = '';
   let hoverArmed = false;
+  let debounce = null;
 
   const buildIndex = () => {
     searchIndex = [];
@@ -3483,6 +3507,9 @@ const Search = (() => {
     _loadFullChapters().then(() => {
       if (overlay.classList.contains('hidden')) return;
       buildIndex();
+      // Once the reader has picked a result, the list stays as it is until they type again,
+      // so the full index arriving cannot move or remove their choice.
+      if (selectedIdx >= 0) return;
       const q = input.value.trim();
       render(query(q), q);
     });
@@ -3526,6 +3553,9 @@ const Search = (() => {
     focusFrames = [];
     clearTimeout(focusTimer);
     focusTimer = null;
+    // A search typed just before closing must not fill the next, empty search.
+    clearTimeout(debounce);
+    debounce = null;
     Layer.closed('search');
     focusTrap?.deactivate();
     focusTrap = null;
@@ -3559,7 +3589,6 @@ const Search = (() => {
     });
 
     // Input handler
-    let debounce;
     document.getElementById('search-input')?.addEventListener('input', (e) => {
       clearTimeout(debounce);
       const q = e.target.value.trim();
@@ -4347,7 +4376,7 @@ document.addEventListener('DOMContentLoaded', () => {
         XPSystem.updateUI();
       } else if (e.key === 'ankommer_tasks') {
         try { AppState.completedTasks = JSON.parse(e.newValue || '{}') || {}; } catch { /* keep current */ }
-        if (AppState.currentChapter !== null) renderChapter(AppState.currentChapter);
+        if (AppState.currentChapter !== null) syncChecklistUI();
       } else if (e.key === 'ankommer_profile') {
         try { AppState.profile = JSON.parse(e.newValue || '{}') || {}; } catch { /* keep current */ }
       }

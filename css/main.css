@@ -6461,6 +6461,12 @@ html.sky-ready #hero :is(.sky-layer, .sky-moon, #hero-stars, #hero-aurora) { tra
 #bjorn-widget #bjorn-panel .bjorn-status { grid-area: status; display: block; margin-block-start: -6px; color: var(--ink-2); font-size: 13px; line-height: 1.35; }
 #bjorn-widget #bjorn-panel .bjorn-header-actions { grid-area: act; display: flex; gap: 0; margin: 0; }
 #bjorn-widget #bjorn-panel .bjorn-header-actions :is(.bjorn-icon-btn, .bjorn-close-btn) { border-radius: 50%; }
+/* The narrowest phones: a smaller portrait and tighter gaps keep the name on one line beside the buttons */
+@media (max-width: 359px) {
+  #bjorn-widget #bjorn-panel .bjorn-panel-header { grid-template-columns: 36px minmax(0, 1fr) auto; column-gap: var(--s-2); padding-inline: 12px 4px; }
+  #bjorn-widget #bjorn-panel .bjorn-panel-avatar { inline-size: 36px; block-size: 36px; }
+  #bjorn-widget #bjorn-panel .bjorn-panel-avatar :is(svg, img) { inline-size: 28px; block-size: 28px; }
+}
 #bjorn-widget #bjorn-panel .bjorn-messages { background: var(--page); }
 #bjorn-widget #bjorn-panel .msg.bjorn .msg-bubble { border: 1px solid var(--line); border-radius: 20px; border-end-start-radius: 6px; background: var(--surface); box-shadow: 0 1px 2px rgb(15 27 45 / .06); }
 #bjorn-widget #bjorn-panel .bjorn-quick { background: var(--page); box-shadow: inset 0 1px 0 var(--line); -webkit-mask-image: linear-gradient(to right, #000 82%, transparent); mask-image: linear-gradient(to right, #000 82%, transparent); }

@@ -22,6 +22,7 @@ const Bjorn = (() => {
   let apiKey = _k;
   let conversationHistory = [];
   let isOpen = false;
+  let _greetTimer = null;      // the greeting waits a moment; closing or clearing cancels it
   let isProcessing = false;   // ← prevents overlapping API calls
   let userProfile = {};
   let _activeController = null; // in-flight fetch, so close() can abort it
@@ -95,7 +96,8 @@ const Bjorn = (() => {
       ur: `ہیج! میں بیورن ہوں — ڈنمارک میں زندگی کا آپ کا رہنما۔\n\nمیں یہاں تقریباً 1,200 سال سے رہ رہا ہوں، تو مجھے کچھ معلوم ہے۔ کچھ بھی پوچھیں — CPR نمبر، کرایہ نامے، ڈینش کام کی ثقافت، ڈاکٹر کیسے ڈھونڈیں۔\n\n*Hvad kan jeg hjælpe dig med?* (میں آپ کی کیا مدد کر سکتا ہوں؟)`,
       fa: `سلام! من بیورن هستم — راهنمای شما برای زندگی در دانمارک.\n\nحدود ۱۲۰۰ سال است که اینجا زندگی می‌کنم، پس چیزهایی می‌دانم. هر چیزی بپرسید — شماره CPR، قراردادهای اجاره، فرهنگ کار در دانمارک، چطور پزشک پیدا کنیم.\n\n*Hvad kan jeg hjælpe dig med?* (چطور می‌توانم کمکتان کنم؟)`
     };
-    setTimeout(() => renderMessage(greetings[lang] || greetings.en, 'bjorn'), 200);
+    clearTimeout(_greetTimer);
+    _greetTimer = setTimeout(() => renderMessage(greetings[lang] || greetings.en, 'bjorn'), 200);
   };
 
   /* ── RENDER STORED HISTORY ──────────────────────────── */
@@ -1513,13 +1515,15 @@ I'm currently in offline / fallback mode (no internet, the AI service is unreach
       ur: `ہیج! میں بیورن ہوں — ڈنمارک میں زندگی کا آپ کا رہنما۔\n\nمیں یہاں تقریباً 1,200 سال سے رہ رہا ہوں، تو مجھے کافی کچھ معلوم ہے۔ کچھ بھی پوچھیں — CPR نمبر، کرایہ نامے، ڈینش کام کی ثقافت، ڈاکٹر کیسے ڈھونڈیں۔ سب سوال جائز ہیں۔\n\n*Hvad kan jeg hjælpe dig med?* (میں آپ کی کیا مدد کر سکتا ہوں؟)`,
       fa: `سلام! من بیورن هستم — راهنمای شما برای زندگی در دانمارک.\n\nحدود ۱۲۰۰ سال است که اینجا زندگی می‌کنم، پس چیزهایی می‌دانم. هر چیزی بپرسید — شماره CPR، قراردادهای اجاره، فرهنگ کار در دانمارک، چطور پزشک پیدا کنیم. همه چیز آزاد است.\n\n*Hvad kan jeg hjælpe dig med?* (چطور می‌توانم کمکتان کنم؟)`
     };
-    setTimeout(() => renderMessage(greetings[lang] || greetings.en, 'bjorn'), 400);
+    clearTimeout(_greetTimer);
+    _greetTimer = setTimeout(() => renderMessage(greetings[lang] || greetings.en, 'bjorn'), 400);
   };
 
   const close = () => {
     const widget = document.getElementById('bjorn-widget');
     if (!widget || !isOpen) return;
     isOpen = false;
+    clearTimeout(_greetTimer);
     // Abort any in-flight request and free the UI so reopening is never stuck
     // behind a request the user already gave up on.
     _genId++;                     // discard any reply still in flight

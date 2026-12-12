@@ -14,7 +14,7 @@ const Calculators = (() => {
   const CALC_I18N = {
     en: {
       enterSalary:'Enter a salary amount first', enterArrival:'Please select your arrival date',
-      gross:'Gross salary', amBidrag:'AM-bidrag (8%)', incomeTax:'Income tax', topTax:'Top tax (15%)',
+      gross:'Gross salary', amBidrag:'AM-bidrag (8%)', incomeTax:'Income tax', topTax:'Higher-rate tax (mellemskat, topskat)',
       netMonthly:'Net monthly pay', effRate:'Effective tax rate', netAnnual:'Net annual',
       payslipLink:'📖 Want to understand your payslip, pension and skattekort in detail?',
       readCh4:'Read Chapter 5 — Money & Banking →',
@@ -48,7 +48,7 @@ const Calculators = (() => {
       col_tip_city:'💡 Moving to Aarhus cuts rent by ~25% with similar job opportunities.',
       col_tip_food:'💡 Cooking at home 4× more per week could save ~5,000 kr/month.',
     },
-    fr: { enterSalary:'Entrez d\'abord un salaire', enterArrival:'Veuillez choisir votre date d\'arrivée', gross:'Salaire brut', amBidrag:'AM-bidrag (8 %)', incomeTax:'Impôt sur le revenu', topTax:'Top tax (15 %)', netMonthly:'Salaire net mensuel', effRate:'Taux d\'imposition effectif', netAnnual:'Net annuel', payslipLink:'📖 Comprendre votre fiche de paie, pension et skattekort en détail ?', readCh4:'Lire le chapitre 5 — Argent et banques →', copyResult:'📋 Copier le résultat', median:'Le salaire brut médian danois est d\'environ 44 500 DKK/mois.', medianAbove:'Votre salaire est au-dessus du brut médian danois (~44 500 DKK/mois).', rentComfortable:'Vous pouvez vous offrir confortablement la plupart des appartements à Copenhague.', rentAvg:'Vous pouvez vous offrir des loyers moyens à Copenhague, mais cela représentera une part importante du revenu.', rentTight:'Des choix économiques seront importants. Envisagez Aarhus ou Odense.', euYes:'Oui — Citoyen UE/EEE', euNo:'Non — Hors UE', arrived:'Arrivée au Danemark', fastTrack:'Résidence permanente accélérée possible', citizenship:'Citoyenneté danoise éligible', planArrive:'📋 Anticipation — vous arrivez dans', roadmapFromDate:'. Voici votre feuille de route à partir de cette date.', beenIn:'Vous êtes au Danemark depuis', nextMilestone:' Prochaine étape dans', allMilestones:'Vous avez atteint toutes les étapes majeures ! 🎉', lessThanMonth:'moins d\'un mois', month:'mois', months:'mois', years:'ans', yearsAfter:'Après', yearsResidence:'ans de résidence', calNoDate:'Veuillez d\'abord entrer votre date d\'arrivée.', calBadDate:'Cette date semble invalide. Réessayez.', calOutOfRange:'Choisissez une date dans les 50 prochaines années.', calDone:'Calendrier téléchargé', arrivalOutOfRange:'Choisissez une date d\'arrivée dans les ±50 ans.', arrivalInvalid:'Cette date semble invalide.',
+    fr: { enterSalary:'Entrez d\'abord un salaire', enterArrival:'Veuillez choisir votre date d\'arrivée', gross:'Salaire brut', amBidrag:'AM-bidrag (8 %)', incomeTax:'Impôt sur le revenu', topTax:'Impôt sur les hauts revenus (mellemskat, topskat)', netMonthly:'Salaire net mensuel', effRate:'Taux d\'imposition effectif', netAnnual:'Net annuel', payslipLink:'📖 Comprendre votre fiche de paie, pension et skattekort en détail ?', readCh4:'Lire le chapitre 5 — Argent et banques →', copyResult:'📋 Copier le résultat', median:'Le salaire brut médian danois est d\'environ 44 500 DKK/mois.', medianAbove:'Votre salaire est au-dessus du brut médian danois (~44 500 DKK/mois).', rentComfortable:'Vous pouvez vous offrir confortablement la plupart des appartements à Copenhague.', rentAvg:'Vous pouvez vous offrir des loyers moyens à Copenhague, mais cela représentera une part importante du revenu.', rentTight:'Des choix économiques seront importants. Envisagez Aarhus ou Odense.', euYes:'Oui — Citoyen UE/EEE', euNo:'Non — Hors UE', arrived:'Arrivée au Danemark', fastTrack:'Résidence permanente accélérée possible', citizenship:'Citoyenneté danoise éligible', planArrive:'📋 Anticipation — vous arrivez dans', roadmapFromDate:'. Voici votre feuille de route à partir de cette date.', beenIn:'Vous êtes au Danemark depuis', nextMilestone:' Prochaine étape dans', allMilestones:'Vous avez atteint toutes les étapes majeures ! 🎉', lessThanMonth:'moins d\'un mois', month:'mois', months:'mois', years:'ans', yearsAfter:'Après', yearsResidence:'ans de résidence', calNoDate:'Veuillez d\'abord entrer votre date d\'arrivée.', calBadDate:'Cette date semble invalide. Réessayez.', calOutOfRange:'Choisissez une date dans les 50 prochaines années.', calDone:'Calendrier téléchargé', arrivalOutOfRange:'Choisissez une date d\'arrivée dans les ±50 ans.', arrivalInvalid:'Cette date semble invalide.',
       apt_room:'Chambre / colocation', apt_studio:'Studio', apt_1bed:'1 chambre', apt_2bed:'2 chambres', apt_3bed:'3+ chambres',
       trans_bike:'🚲 Vélo', trans_public:'🚌 Transport en commun', trans_car:'🚗 Voiture',
       food_budget:'🥦 Cuisine économique', food_normal:'🍳 Cuisine maison', food_mixed:'🍝 Mix: maison + resto', food_dine:'🍽️ Surtout restaurants',
@@ -61,7 +61,7 @@ const Calculators = (() => {
       col_tip_car:'💡 Passer aux transports en commun pourrait économiser ~4 400 kr/mois.',
       col_tip_city:'💡 Déménager à Aarhus réduit le loyer d\'environ 25% avec des opportunités similaires.',
       col_tip_food:'💡 Cuisiner 4 fois de plus par semaine pourrait économiser ~5 000 kr/mois.' },
-    ar: { enterSalary:'أدخل قيمة الراتب أولاً', enterArrival:'يرجى اختيار تاريخ وصولك', gross:'الراتب الإجمالي', amBidrag:'مساهمة سوق العمل (8٪)', incomeTax:'ضريبة الدخل', topTax:'الضريبة العليا (15٪)', netMonthly:'صافي الراتب الشهري', effRate:'المعدل الضريبي الفعلي', netAnnual:'الصافي السنوي', payslipLink:'📖 هل تريد فهم قسيمة الراتب والمعاش والـ skattekort بالتفصيل؟', readCh4:'اقرأ الفصل 5 — المال والمصارف ←', copyResult:'📋 نسخ النتيجة', median:'متوسط الراتب الإجمالي الدنماركي حوالي 44,500 كرونة شهرياً.', medianAbove:'راتبك أعلى من المتوسط الدنماركي (~44,500 كرونة).', rentComfortable:'يمكنك تحمل معظم شقق كوبنهاغن بشكل مريح.', rentAvg:'يمكنك تحمل متوسط الإيجارات في كوبنهاغن، لكنها ستمثل جزءاً كبيراً من دخلك.', rentTight:'الاختيارات الاقتصادية مهمة. فكّر في آرهوس أو أودنسه.', euYes:'نعم — مواطن الاتحاد الأوروبي/الإيكسا', euNo:'لا — من خارج الاتحاد الأوروبي', arrived:'الوصول إلى الدنمارك', fastTrack:'الإقامة الدائمة السريعة ممكنة', citizenship:'مؤهل للجنسية الدنماركية', planArrive:'📋 التخطيط مسبقاً — تصل خلال', roadmapFromDate:'. هذه خارطة طريق إقامتك من ذلك التاريخ.', beenIn:'أنت في الدنمارك منذ', nextMilestone:' الإنجاز التالي خلال', allMilestones:'لقد حققت جميع الإنجازات الكبرى! 🎉', lessThanMonth:'أقل من شهر', month:'شهر', months:'أشهر', years:'سنوات', yearsAfter:'بعد', yearsResidence:'سنوات من الإقامة', calNoDate:'يرجى إدخال تاريخ وصولك أولاً.', calBadDate:'يبدو هذا التاريخ غير صالح. يرجى الاختيار مرة أخرى.', calOutOfRange:'اختر تاريخاً ضمن الخمسين سنة القادمة.', calDone:'تم تنزيل التقويم', arrivalOutOfRange:'اختر تاريخ وصول ضمن ±50 سنة.', arrivalInvalid:'هذا التاريخ غير صالح.',
+    ar: { enterSalary:'أدخل قيمة الراتب أولاً', enterArrival:'يرجى اختيار تاريخ وصولك', gross:'الراتب الإجمالي', amBidrag:'مساهمة سوق العمل (8٪)', incomeTax:'ضريبة الدخل', topTax:'ضريبة الدخل المرتفع (mellemskat، topskat)', netMonthly:'صافي الراتب الشهري', effRate:'المعدل الضريبي الفعلي', netAnnual:'الصافي السنوي', payslipLink:'📖 هل تريد فهم قسيمة الراتب والمعاش والـ skattekort بالتفصيل؟', readCh4:'اقرأ الفصل 5 — المال والمصارف ←', copyResult:'📋 نسخ النتيجة', median:'متوسط الراتب الإجمالي الدنماركي حوالي 44,500 كرونة شهرياً.', medianAbove:'راتبك أعلى من المتوسط الدنماركي (~44,500 كرونة).', rentComfortable:'يمكنك تحمل معظم شقق كوبنهاغن بشكل مريح.', rentAvg:'يمكنك تحمل متوسط الإيجارات في كوبنهاغن، لكنها ستمثل جزءاً كبيراً من دخلك.', rentTight:'الاختيارات الاقتصادية مهمة. فكّر في آرهوس أو أودنسه.', euYes:'نعم — مواطن الاتحاد الأوروبي/الإيكسا', euNo:'لا — من خارج الاتحاد الأوروبي', arrived:'الوصول إلى الدنمارك', fastTrack:'الإقامة الدائمة السريعة ممكنة', citizenship:'مؤهل للجنسية الدنماركية', planArrive:'📋 التخطيط مسبقاً — تصل خلال', roadmapFromDate:'. هذه خارطة طريق إقامتك من ذلك التاريخ.', beenIn:'أنت في الدنمارك منذ', nextMilestone:' الإنجاز التالي خلال', allMilestones:'لقد حققت جميع الإنجازات الكبرى! 🎉', lessThanMonth:'أقل من شهر', month:'شهر', months:'أشهر', years:'سنوات', yearsAfter:'بعد', yearsResidence:'سنوات من الإقامة', calNoDate:'يرجى إدخال تاريخ وصولك أولاً.', calBadDate:'يبدو هذا التاريخ غير صالح. يرجى الاختيار مرة أخرى.', calOutOfRange:'اختر تاريخاً ضمن الخمسين سنة القادمة.', calDone:'تم تنزيل التقويم', arrivalOutOfRange:'اختر تاريخ وصول ضمن ±50 سنة.', arrivalInvalid:'هذا التاريخ غير صالح.',
       apt_room:'غرفة / شقة مشتركة', apt_studio:'استوديو', apt_1bed:'غرفة نوم', apt_2bed:'غرفتا نوم', apt_3bed:'3+ غرف',
       trans_bike:'🚲 دراجة', trans_public:'🚌 مواصلات عامة', trans_car:'🚗 سيارة',
       food_budget:'🥦 طبخ اقتصادي', food_normal:'🍳 طبخ منزلي', food_mixed:'🍝 مزيج: منزل + مطاعم', food_dine:'🍽️ غالباً مطاعم',
@@ -74,7 +74,7 @@ const Calculators = (() => {
       col_tip_car:'💡 التحول إلى المواصلات العامة قد يوفر ~4,400 كرونة شهرياً.',
       col_tip_city:'💡 الانتقال إلى آرهوس يخفض الإيجار بنحو 25٪ مع فرص عمل مماثلة.',
       col_tip_food:'💡 الطبخ في المنزل 4 مرات أكثر أسبوعياً قد يوفر ~5,000 كرونة شهرياً.' },
-    es: { enterSalary:'Introduce un salario primero', enterArrival:'Por favor selecciona tu fecha de llegada', gross:'Salario bruto', amBidrag:'AM-bidrag (8 %)', incomeTax:'Impuesto sobre la renta', topTax:'Top tax (15 %)', netMonthly:'Salario neto mensual', effRate:'Tipo impositivo efectivo', netAnnual:'Neto anual', payslipLink:'📖 ¿Quieres entender tu nómina, pensión y skattekort en detalle?', readCh4:'Leer capítulo 5 — Dinero y bancos →', copyResult:'📋 Copiar resultado', median:'El salario bruto medio danés es ~44.500 DKK/mes.', medianAbove:'Tu salario está por encima de la media danesa (~44.500 DKK/mes).', rentComfortable:'Puedes permitirte cómodamente la mayoría de pisos en Copenhague.', rentAvg:'Puedes permitirte alquileres medios en Copenhague, pero ocuparán una parte significativa de tus ingresos.', rentTight:'Las decisiones económicas serán importantes. Considera Aarhus u Odense.', euYes:'Sí — Ciudadano UE/EEE', euNo:'No — Fuera de la UE', arrived:'Llegada a Dinamarca', fastTrack:'Residencia permanente acelerada posible', citizenship:'Elegible para la ciudadanía danesa', planArrive:'📋 Planificando — llegas en', roadmapFromDate:'. Aquí tienes tu hoja de ruta desde esa fecha.', beenIn:'Llevas en Dinamarca', nextMilestone:' Próximo hito en', allMilestones:'¡Has alcanzado todos los hitos importantes! 🎉', lessThanMonth:'menos de un mes', month:'mes', months:'meses', years:'años', yearsAfter:'Tras', yearsResidence:'años de residencia', calNoDate:'Por favor introduce tu fecha de llegada.', calBadDate:'Esa fecha no parece válida. Inténtalo de nuevo.', calOutOfRange:'Elige una fecha dentro de los próximos 50 años.', calDone:'Calendario descargado', arrivalOutOfRange:'Elige una fecha de llegada dentro de ±50 años.', arrivalInvalid:'Fecha no válida.',
+    es: { enterSalary:'Introduce un salario primero', enterArrival:'Por favor selecciona tu fecha de llegada', gross:'Salario bruto', amBidrag:'AM-bidrag (8 %)', incomeTax:'Impuesto sobre la renta', topTax:'Impuesto sobre rentas altas (mellemskat, topskat)', netMonthly:'Salario neto mensual', effRate:'Tipo impositivo efectivo', netAnnual:'Neto anual', payslipLink:'📖 ¿Quieres entender tu nómina, pensión y skattekort en detalle?', readCh4:'Leer capítulo 5 — Dinero y bancos →', copyResult:'📋 Copiar resultado', median:'El salario bruto medio danés es ~44.500 DKK/mes.', medianAbove:'Tu salario está por encima de la media danesa (~44.500 DKK/mes).', rentComfortable:'Puedes permitirte cómodamente la mayoría de pisos en Copenhague.', rentAvg:'Puedes permitirte alquileres medios en Copenhague, pero ocuparán una parte significativa de tus ingresos.', rentTight:'Las decisiones económicas serán importantes. Considera Aarhus u Odense.', euYes:'Sí — Ciudadano UE/EEE', euNo:'No — Fuera de la UE', arrived:'Llegada a Dinamarca', fastTrack:'Residencia permanente acelerada posible', citizenship:'Elegible para la ciudadanía danesa', planArrive:'📋 Planificando — llegas en', roadmapFromDate:'. Aquí tienes tu hoja de ruta desde esa fecha.', beenIn:'Llevas en Dinamarca', nextMilestone:' Próximo hito en', allMilestones:'¡Has alcanzado todos los hitos importantes! 🎉', lessThanMonth:'menos de un mes', month:'mes', months:'meses', years:'años', yearsAfter:'Tras', yearsResidence:'años de residencia', calNoDate:'Por favor introduce tu fecha de llegada.', calBadDate:'Esa fecha no parece válida. Inténtalo de nuevo.', calOutOfRange:'Elige una fecha dentro de los próximos 50 años.', calDone:'Calendario descargado', arrivalOutOfRange:'Elige una fecha de llegada dentro de ±50 años.', arrivalInvalid:'Fecha no válida.',
       apt_room:'Habitación / piso compartido', apt_studio:'Estudio', apt_1bed:'1 habitación', apt_2bed:'2 habitaciones', apt_3bed:'3+ habitaciones',
       trans_bike:'🚲 Bicicleta', trans_public:'🚌 Transporte público', trans_car:'🚗 Coche',
       food_budget:'🥦 Cocina económica', food_normal:'🍳 Cocina casera', food_mixed:'🍝 Mix: casa + restaurantes', food_dine:'🍽️ Sobre todo restaurantes',
@@ -87,7 +87,7 @@ const Calculators = (() => {
       col_tip_car:'💡 Cambiar a transporte público podría ahorrar ~4.400 kr/mes.',
       col_tip_city:'💡 Mudarse a Aarhus reduce el alquiler ~25% con oportunidades similares.',
       col_tip_food:'💡 Cocinar en casa 4 veces más por semana podría ahorrar ~5.000 kr/mes.' },
-    da: { enterSalary:'Indtast først en lønbeløb', enterArrival:'Vælg din ankomstdato', gross:'Bruttoløn', amBidrag:'AM-bidrag (8 %)', incomeTax:'Indkomstskat', topTax:'Topskat (15 %)', netMonthly:'Nettoløn pr. måned', effRate:'Effektiv skatteprocent', netAnnual:'Netto årligt', payslipLink:'📖 Vil du forstå din lønseddel, pension og skattekort i detaljer?', readCh4:'Læs kapitel 5 — Penge & bank →', copyResult:'📋 Kopiér resultat', median:'Median bruttoløn i Danmark er ~44.500 DKK/md.', medianAbove:'Din løn er over den danske median (~44.500 DKK/md).', rentComfortable:'Du kan komfortabelt betale de fleste lejligheder i København.', rentAvg:'Du kan betale gennemsnitlig husleje i København, men det fylder meget i budgettet.', rentTight:'Budgetbevidste valg er vigtige. Overvej Aarhus eller Odense.', euYes:'Ja — EU/EØS-borger', euNo:'Nej — ikke-EU', arrived:'Ankommet til Danmark', fastTrack:'Hurtig permanent opholdstilladelse mulig', citizenship:'Berettiget til dansk statsborgerskab', planArrive:'📋 Planlægning — du ankommer om', roadmapFromDate:'. Her er din opholdsplan fra den dato.', beenIn:'Du har været i Danmark i', nextMilestone:' Næste milepæl om', allMilestones:'Du har nået alle store milepæle! 🎉', lessThanMonth:'mindre end en måned', month:'måned', months:'måneder', years:'år', yearsAfter:'Efter', yearsResidence:'års ophold', calNoDate:'Indtast din ankomstdato først.', calBadDate:'Denne dato ser ikke gyldig ud.', calOutOfRange:'Vælg en dato inden for de næste 50 år.', calDone:'Kalender hentet', arrivalOutOfRange:'Vælg en dato inden for ±50 år.', arrivalInvalid:'Dato ikke gyldig.',
+    da: { enterSalary:'Indtast først en lønbeløb', enterArrival:'Vælg din ankomstdato', gross:'Bruttoløn', amBidrag:'AM-bidrag (8 %)', incomeTax:'Indkomstskat', topTax:'Mellemskat og topskat', netMonthly:'Nettoløn pr. måned', effRate:'Effektiv skatteprocent', netAnnual:'Netto årligt', payslipLink:'📖 Vil du forstå din lønseddel, pension og skattekort i detaljer?', readCh4:'Læs kapitel 5 — Penge & bank →', copyResult:'📋 Kopiér resultat', median:'Median bruttoløn i Danmark er ~44.500 DKK/md.', medianAbove:'Din løn er over den danske median (~44.500 DKK/md).', rentComfortable:'Du kan komfortabelt betale de fleste lejligheder i København.', rentAvg:'Du kan betale gennemsnitlig husleje i København, men det fylder meget i budgettet.', rentTight:'Budgetbevidste valg er vigtige. Overvej Aarhus eller Odense.', euYes:'Ja — EU/EØS-borger', euNo:'Nej — ikke-EU', arrived:'Ankommet til Danmark', fastTrack:'Hurtig permanent opholdstilladelse mulig', citizenship:'Berettiget til dansk statsborgerskab', planArrive:'📋 Planlægning — du ankommer om', roadmapFromDate:'. Her er din opholdsplan fra den dato.', beenIn:'Du har været i Danmark i', nextMilestone:' Næste milepæl om', allMilestones:'Du har nået alle store milepæle! 🎉', lessThanMonth:'mindre end en måned', month:'måned', months:'måneder', years:'år', yearsAfter:'Efter', yearsResidence:'års ophold', calNoDate:'Indtast din ankomstdato først.', calBadDate:'Denne dato ser ikke gyldig ud.', calOutOfRange:'Vælg en dato inden for de næste 50 år.', calDone:'Kalender hentet', arrivalOutOfRange:'Vælg en dato inden for ±50 år.', arrivalInvalid:'Dato ikke gyldig.',
       apt_room:'Værelse / bofællesskab', apt_studio:'Studiebolig', apt_1bed:'1 værelse', apt_2bed:'2 værelser', apt_3bed:'3+ værelser',
       trans_bike:'🚲 Cykel', trans_public:'🚌 Offentlig transport', trans_car:'🚗 Bil',
       food_budget:'🥦 Billig hjemmemad', food_normal:'🍳 Hjemmemad', food_mixed:'🍝 Mix: hjem + restaurant', food_dine:'🍽️ Mest restaurant',
@@ -100,7 +100,7 @@ const Calculators = (() => {
       col_tip_car:'💡 Skift til offentlig transport og spar ~4.400 kr/md.',
       col_tip_city:'💡 Flytning til Aarhus sænker huslejen ~25% med lignende jobmuligheder.',
       col_tip_food:'💡 Madlav 4 gange mere om ugen og spar ~5.000 kr/md.' },
-    de: { enterSalary:'Geben Sie zuerst ein Gehalt ein', enterArrival:'Bitte wählen Sie Ihr Ankunftsdatum', gross:'Bruttogehalt', amBidrag:'AM-bidrag (8 %)', incomeTax:'Einkommensteuer', topTax:'Topskat (15 %)', netMonthly:'Netto pro Monat', effRate:'Effektiver Steuersatz', netAnnual:'Netto jährlich', payslipLink:'📖 Möchten Sie Lohnzettel, Rente und skattekort verstehen?', readCh4:'Kapitel 5 lesen — Geld & Banken →', copyResult:'📋 Ergebnis kopieren', median:'Das dänische Bruttomedian-Gehalt liegt bei ~44.500 DKK/Monat.', medianAbove:'Ihr Gehalt liegt über dem dänischen Median (~44.500 DKK/Monat).', rentComfortable:'Sie können sich die meisten Wohnungen in Kopenhagen problemlos leisten.', rentAvg:'Sie können durchschnittliche Mieten in Kopenhagen tragen, sie machen aber einen großen Teil aus.', rentTight:'Sparsame Entscheidungen sind wichtig. Aarhus oder Odense erwägen.', euYes:'Ja — EU/EWR-Bürger', euNo:'Nein — Nicht-EU', arrived:'Ankunft in Dänemark', fastTrack:'Beschleunigte Daueraufenthaltserlaubnis möglich', citizenship:'Berechtigt für dänische Staatsbürgerschaft', planArrive:'📋 Planung — Sie kommen in', roadmapFromDate:'. Hier ist Ihre Aufenthaltskarte ab diesem Datum.', beenIn:'Sie sind in Dänemark seit', nextMilestone:' Nächster Meilenstein in', allMilestones:'Sie haben alle Hauptmeilensteine erreicht! 🎉', lessThanMonth:'weniger als einem Monat', month:'Monat', months:'Monaten', years:'Jahren', yearsAfter:'Nach', yearsResidence:'Jahren Aufenthalt', calNoDate:'Bitte zuerst Ankunftsdatum eingeben.', calBadDate:'Datum scheint ungültig.', calOutOfRange:'Wählen Sie ein Datum in den nächsten 50 Jahren.', calDone:'Kalender heruntergeladen', arrivalOutOfRange:'Datum innerhalb ±50 Jahre.', arrivalInvalid:'Datum nicht gültig.',
+    de: { enterSalary:'Geben Sie zuerst ein Gehalt ein', enterArrival:'Bitte wählen Sie Ihr Ankunftsdatum', gross:'Bruttogehalt', amBidrag:'AM-bidrag (8 %)', incomeTax:'Einkommensteuer', topTax:'Mellemskat und Topskat', netMonthly:'Netto pro Monat', effRate:'Effektiver Steuersatz', netAnnual:'Netto jährlich', payslipLink:'📖 Möchten Sie Lohnzettel, Rente und skattekort verstehen?', readCh4:'Kapitel 5 lesen — Geld & Banken →', copyResult:'📋 Ergebnis kopieren', median:'Das dänische Bruttomedian-Gehalt liegt bei ~44.500 DKK/Monat.', medianAbove:'Ihr Gehalt liegt über dem dänischen Median (~44.500 DKK/Monat).', rentComfortable:'Sie können sich die meisten Wohnungen in Kopenhagen problemlos leisten.', rentAvg:'Sie können durchschnittliche Mieten in Kopenhagen tragen, sie machen aber einen großen Teil aus.', rentTight:'Sparsame Entscheidungen sind wichtig. Aarhus oder Odense erwägen.', euYes:'Ja — EU/EWR-Bürger', euNo:'Nein — Nicht-EU', arrived:'Ankunft in Dänemark', fastTrack:'Beschleunigte Daueraufenthaltserlaubnis möglich', citizenship:'Berechtigt für dänische Staatsbürgerschaft', planArrive:'📋 Planung — Sie kommen in', roadmapFromDate:'. Hier ist Ihre Aufenthaltskarte ab diesem Datum.', beenIn:'Sie sind in Dänemark seit', nextMilestone:' Nächster Meilenstein in', allMilestones:'Sie haben alle Hauptmeilensteine erreicht! 🎉', lessThanMonth:'weniger als einem Monat', month:'Monat', months:'Monaten', years:'Jahren', yearsAfter:'Nach', yearsResidence:'Jahren Aufenthalt', calNoDate:'Bitte zuerst Ankunftsdatum eingeben.', calBadDate:'Datum scheint ungültig.', calOutOfRange:'Wählen Sie ein Datum in den nächsten 50 Jahren.', calDone:'Kalender heruntergeladen', arrivalOutOfRange:'Datum innerhalb ±50 Jahre.', arrivalInvalid:'Datum nicht gültig.',
       apt_room:'Zimmer / WG', apt_studio:'Einzimmerwohnung', apt_1bed:'1-Zimmer', apt_2bed:'2-Zimmer', apt_3bed:'3+ Zimmer',
       trans_bike:'🚲 Fahrrad', trans_public:'🚌 Öffentlicher Nahverkehr', trans_car:'🚗 Auto',
       food_budget:'🥦 Günstiges Kochen', food_normal:'🍳 Heimkochen', food_mixed:'🍝 Mix: Zuhause + Restaurant', food_dine:'🍽️ Hauptsächlich Restaurants',
@@ -113,7 +113,7 @@ const Calculators = (() => {
       col_tip_car:'💡 Wechsel zu öffentlichen Verkehrsmitteln spart ~4.400 kr/Monat.',
       col_tip_city:'💡 Umzug nach Aarhus senkt die Miete ~25% bei ähnlichen Jobchancen.',
       col_tip_food:'💡 Viermal mehr zu Hause kochen spart ~5.000 kr/Monat.' },
-    uk: { enterSalary:'Спочатку введіть зарплату', enterArrival:'Будь ласка, оберіть дату прибуття', gross:'Брутто-зарплата', amBidrag:'AM-bidrag (8 %)', incomeTax:'Податок на дохід', topTax:'Topskat (15 %)', netMonthly:'Чиста зарплата/міс.', effRate:'Ефективна ставка', netAnnual:'Чиста на рік', payslipLink:'📖 Хочете розібратися з розрахунковим листом і skattekort?', readCh4:'Читати розділ 5 — Гроші та банки →', copyResult:'📋 Копіювати результат', median:'Медіанна брутто-зарплата в Данії ~44 500 DKK/міс.', medianAbove:'Ваша зарплата вища за медіану (~44 500 DKK/міс).', rentComfortable:'Ви комфортно можете дозволити собі більшість квартир у Копенгагені.', rentAvg:'Середні орендні плати в Копенгагені посядуть значну частку доходу.', rentTight:'Економний вибір буде важливим. Розгляньте Орхус або Оденсе.', euYes:'Так — громадянин ЄС/ЄЕЗ', euNo:'Ні — не з ЄС', arrived:'Прибуття до Данії', fastTrack:'Прискорене постійне проживання можливе', citizenship:'Право на громадянство Данії', planArrive:'📋 Планування — ви прибуваєте через', roadmapFromDate:'. Ось ваша дорожня карта проживання від цієї дати.', beenIn:'Ви у Данії вже', nextMilestone:' Наступний рубіж через', allMilestones:'Ви досягли всіх ключових рубежів! 🎉', lessThanMonth:'менше місяця', month:'місяць', months:'місяців', years:'років', yearsAfter:'Після', yearsResidence:'років проживання', calNoDate:'Спочатку введіть дату прибуття.', calBadDate:'Дата виглядає некоректно.', calOutOfRange:'Оберіть дату протягом наступних 50 років.', calDone:'Календар завантажено', arrivalOutOfRange:'Оберіть дату ±50 років.', arrivalInvalid:'Дата некоректна.',
+    uk: { enterSalary:'Спочатку введіть зарплату', enterArrival:'Будь ласка, оберіть дату прибуття', gross:'Брутто-зарплата', amBidrag:'AM-bidrag (8 %)', incomeTax:'Податок на дохід', topTax:'Mellemskat і topskat', netMonthly:'Чиста зарплата/міс.', effRate:'Ефективна ставка', netAnnual:'Чиста на рік', payslipLink:'📖 Хочете розібратися з розрахунковим листом і skattekort?', readCh4:'Читати розділ 5 — Гроші та банки →', copyResult:'📋 Копіювати результат', median:'Медіанна брутто-зарплата в Данії ~44 500 DKK/міс.', medianAbove:'Ваша зарплата вища за медіану (~44 500 DKK/міс).', rentComfortable:'Ви комфортно можете дозволити собі більшість квартир у Копенгагені.', rentAvg:'Середні орендні плати в Копенгагені посядуть значну частку доходу.', rentTight:'Економний вибір буде важливим. Розгляньте Орхус або Оденсе.', euYes:'Так — громадянин ЄС/ЄЕЗ', euNo:'Ні — не з ЄС', arrived:'Прибуття до Данії', fastTrack:'Прискорене постійне проживання можливе', citizenship:'Право на громадянство Данії', planArrive:'📋 Планування — ви прибуваєте через', roadmapFromDate:'. Ось ваша дорожня карта проживання від цієї дати.', beenIn:'Ви у Данії вже', nextMilestone:' Наступний рубіж через', allMilestones:'Ви досягли всіх ключових рубежів! 🎉', lessThanMonth:'менше місяця', month:'місяць', months:'місяців', years:'років', yearsAfter:'Після', yearsResidence:'років проживання', calNoDate:'Спочатку введіть дату прибуття.', calBadDate:'Дата виглядає некоректно.', calOutOfRange:'Оберіть дату протягом наступних 50 років.', calDone:'Календар завантажено', arrivalOutOfRange:'Оберіть дату ±50 років.', arrivalInvalid:'Дата некоректна.',
       apt_room:'Кімната / спільне житло', apt_studio:'Студія', apt_1bed:'1 кімната', apt_2bed:'2 кімнати', apt_3bed:'3+ кімнати',
       trans_bike:'🚲 Велосипед', trans_public:'🚌 Громадський транспорт', trans_car:'🚗 Авто',
       food_budget:'🥦 Економна їжа', food_normal:'🍳 Домашня їжа', food_mixed:'🍝 Мікс: дома + ресторан', food_dine:'🍽️ Переважно ресторани',
@@ -126,7 +126,7 @@ const Calculators = (() => {
       col_tip_car:'💡 Перехід на громадський транспорт заощадить ~4 400 kr/міс.',
       col_tip_city:'💡 Переїзд до Орхуса знижує оренду ~25% з аналогічними вакансіями.',
       col_tip_food:'💡 Готувати вдома 4 рази більше на тиждень заощадить ~5 000 kr/міс.' },
-    pl: { enterSalary:'Wpisz najpierw kwotę wynagrodzenia', enterArrival:'Wybierz datę przyjazdu', gross:'Wynagrodzenie brutto', amBidrag:'AM-bidrag (8 %)', incomeTax:'Podatek dochodowy', topTax:'Topskat (15 %)', netMonthly:'Netto miesięcznie', effRate:'Efektywna stopa podatku', netAnnual:'Netto rocznie', payslipLink:'📖 Chcesz zrozumieć pasek wypłaty, emeryturę i skattekort?', readCh4:'Przeczytaj rozdział 5 — Pieniądze i banki →', copyResult:'📋 Kopiuj wynik', median:'Mediana wynagrodzenia brutto w Danii to ~44 500 DKK/mies.', medianAbove:'Twoje wynagrodzenie jest powyżej duńskiej mediany (~44 500 DKK/mies).', rentComfortable:'Możesz wygodnie pozwolić sobie na większość mieszkań w Kopenhadze.', rentAvg:'Czynsze średnie w Kopenhadze pochłoną znaczną część dochodu.', rentTight:'Ważne będą oszczędne wybory. Rozważ Aarhus lub Odense.', euYes:'Tak — obywatel UE/EOG', euNo:'Nie — spoza UE', arrived:'Przyjazd do Danii', fastTrack:'Możliwy szybki pobyt stały', citizenship:'Możliwość duńskiego obywatelstwa', planArrive:'📋 Planowanie — przyjeżdżasz za', roadmapFromDate:'. Oto Twoja mapa pobytu od tej daty.', beenIn:'Jesteś w Danii od', nextMilestone:' Kolejny kamień milowy za', allMilestones:'Osiągnąłeś wszystkie główne kamienie milowe! 🎉', lessThanMonth:'mniej niż miesiąc', month:'miesiąc', months:'miesięcy', years:'lat', yearsAfter:'Po', yearsResidence:'latach pobytu', calNoDate:'Wpisz najpierw datę przyjazdu.', calBadDate:'Ta data wygląda niepoprawnie.', calOutOfRange:'Wybierz datę w ciągu najbliższych 50 lat.', calDone:'Kalendarz pobrany', arrivalOutOfRange:'Wybierz datę ±50 lat.', arrivalInvalid:'Data niepoprawna.',
+    pl: { enterSalary:'Wpisz najpierw kwotę wynagrodzenia', enterArrival:'Wybierz datę przyjazdu', gross:'Wynagrodzenie brutto', amBidrag:'AM-bidrag (8 %)', incomeTax:'Podatek dochodowy', topTax:'Mellemskat i topskat', netMonthly:'Netto miesięcznie', effRate:'Efektywna stopa podatku', netAnnual:'Netto rocznie', payslipLink:'📖 Chcesz zrozumieć pasek wypłaty, emeryturę i skattekort?', readCh4:'Przeczytaj rozdział 5 — Pieniądze i banki →', copyResult:'📋 Kopiuj wynik', median:'Mediana wynagrodzenia brutto w Danii to ~44 500 DKK/mies.', medianAbove:'Twoje wynagrodzenie jest powyżej duńskiej mediany (~44 500 DKK/mies).', rentComfortable:'Możesz wygodnie pozwolić sobie na większość mieszkań w Kopenhadze.', rentAvg:'Czynsze średnie w Kopenhadze pochłoną znaczną część dochodu.', rentTight:'Ważne będą oszczędne wybory. Rozważ Aarhus lub Odense.', euYes:'Tak — obywatel UE/EOG', euNo:'Nie — spoza UE', arrived:'Przyjazd do Danii', fastTrack:'Możliwy szybki pobyt stały', citizenship:'Możliwość duńskiego obywatelstwa', planArrive:'📋 Planowanie — przyjeżdżasz za', roadmapFromDate:'. Oto Twoja mapa pobytu od tej daty.', beenIn:'Jesteś w Danii od', nextMilestone:' Kolejny kamień milowy za', allMilestones:'Osiągnąłeś wszystkie główne kamienie milowe! 🎉', lessThanMonth:'mniej niż miesiąc', month:'miesiąc', months:'miesięcy', years:'lat', yearsAfter:'Po', yearsResidence:'latach pobytu', calNoDate:'Wpisz najpierw datę przyjazdu.', calBadDate:'Ta data wygląda niepoprawnie.', calOutOfRange:'Wybierz datę w ciągu najbliższych 50 lat.', calDone:'Kalendarz pobrany', arrivalOutOfRange:'Wybierz datę ±50 lat.', arrivalInvalid:'Data niepoprawna.',
       apt_room:'Pokój / współlokatorzy', apt_studio:'Kawalerka', apt_1bed:'1 pokój', apt_2bed:'2 pokoje', apt_3bed:'3+ pokoje',
       trans_bike:'🚲 Rower', trans_public:'🚌 Transport publiczny', trans_car:'🚗 Samochód',
       food_budget:'🥦 Tanie gotowanie', food_normal:'🍳 Domowe gotowanie', food_mixed:'🍝 Mix: dom + restauracje', food_dine:'🍽️ Głównie restauracje',
@@ -139,7 +139,7 @@ const Calculators = (() => {
       col_tip_car:'💡 Przesiadka na transport publiczny zaoszczędzi ~4 400 kr/mies.',
       col_tip_city:'💡 Przeprowadzka do Aarhus obniża czynsz ~25% przy podobnych szansach zawodowych.',
       col_tip_food:'💡 Gotowanie w domu 4 razy więcej na tydzień zaoszczędzi ~5 000 kr/mies.' },
-    ur: { enterSalary:'پہلے تنخواہ درج کریں', enterArrival:'اپنی آمد کی تاریخ منتخب کریں', gross:'مجموعی تنخواہ', amBidrag:'AM-bidrag (8٪)', incomeTax:'انکم ٹیکس', topTax:'Topskat (15٪)', netMonthly:'ماہانہ خالص تنخواہ', effRate:'مؤثر ٹیکس کی شرح', netAnnual:'سالانہ خالص', payslipLink:'📖 اپنی پے سلپ، پنشن اور skattekort کو تفصیل سے سمجھنا چاہتے ہیں؟', readCh4:'باب 5 پڑھیں — پیسہ اور بینکنگ ←', copyResult:'📋 نتیجہ کاپی کریں', median:'ڈنمارک کی اوسط تنخواہ ~44,500 DKK/ماہ ہے۔', medianAbove:'آپ کی تنخواہ ڈنمارک کی اوسط سے زیادہ ہے (~44,500 DKK/ماہ)۔', rentComfortable:'آپ کوپن ہیگن کے زیادہ تر اپارٹمنٹس آرام سے برداشت کر سکتے ہیں۔', rentAvg:'کوپن ہیگن کے اوسط کرائے آپ کی آمدنی کا بڑا حصہ لیں گے۔', rentTight:'بجٹ پر دھیان دینا اہم ہے۔ Aarhus یا Odense پر غور کریں۔', euYes:'ہاں — EU/EEA شہری', euNo:'نہیں — غیر-EU', arrived:'ڈنمارک پہنچے', fastTrack:'تیز رفتار مستقل قیام ممکن', citizenship:'ڈینش شہریت کے اہل', planArrive:'📋 منصوبہ بندی — آپ پہنچتے ہیں', roadmapFromDate:'. اس تاریخ سے آپ کا قیام پلان یہ ہے۔', beenIn:'آپ ڈنمارک میں ہیں', nextMilestone:' اگلا سنگ میل', allMilestones:'آپ نے تمام بڑے سنگ میل حاصل کر لیے! 🎉', lessThanMonth:'ایک ماہ سے کم', month:'ماہ', months:'ماہ', years:'سال', yearsAfter:'بعد', yearsResidence:'سال کا قیام', calNoDate:'پہلے اپنی آمد کی تاریخ درج کریں۔', calBadDate:'یہ تاریخ درست نہیں لگتی۔', calOutOfRange:'اگلے 50 سال کے اندر تاریخ منتخب کریں۔', calDone:'کیلنڈر ڈاؤنلوڈ ہو گیا', arrivalOutOfRange:'±50 سال کی حد میں تاریخ۔', arrivalInvalid:'تاریخ درست نہیں۔',
+    ur: { enterSalary:'پہلے تنخواہ درج کریں', enterArrival:'اپنی آمد کی تاریخ منتخب کریں', gross:'مجموعی تنخواہ', amBidrag:'AM-bidrag (8٪)', incomeTax:'انکم ٹیکس', topTax:'Mellemskat اور topskat', netMonthly:'ماہانہ خالص تنخواہ', effRate:'مؤثر ٹیکس کی شرح', netAnnual:'سالانہ خالص', payslipLink:'📖 اپنی پے سلپ، پنشن اور skattekort کو تفصیل سے سمجھنا چاہتے ہیں؟', readCh4:'باب 5 پڑھیں — پیسہ اور بینکنگ ←', copyResult:'📋 نتیجہ کاپی کریں', median:'ڈنمارک کی اوسط تنخواہ ~44,500 DKK/ماہ ہے۔', medianAbove:'آپ کی تنخواہ ڈنمارک کی اوسط سے زیادہ ہے (~44,500 DKK/ماہ)۔', rentComfortable:'آپ کوپن ہیگن کے زیادہ تر اپارٹمنٹس آرام سے برداشت کر سکتے ہیں۔', rentAvg:'کوپن ہیگن کے اوسط کرائے آپ کی آمدنی کا بڑا حصہ لیں گے۔', rentTight:'بجٹ پر دھیان دینا اہم ہے۔ Aarhus یا Odense پر غور کریں۔', euYes:'ہاں — EU/EEA شہری', euNo:'نہیں — غیر-EU', arrived:'ڈنمارک پہنچے', fastTrack:'تیز رفتار مستقل قیام ممکن', citizenship:'ڈینش شہریت کے اہل', planArrive:'📋 منصوبہ بندی — آپ پہنچتے ہیں', roadmapFromDate:'. اس تاریخ سے آپ کا قیام پلان یہ ہے۔', beenIn:'آپ ڈنمارک میں ہیں', nextMilestone:' اگلا سنگ میل', allMilestones:'آپ نے تمام بڑے سنگ میل حاصل کر لیے! 🎉', lessThanMonth:'ایک ماہ سے کم', month:'ماہ', months:'ماہ', years:'سال', yearsAfter:'بعد', yearsResidence:'سال کا قیام', calNoDate:'پہلے اپنی آمد کی تاریخ درج کریں۔', calBadDate:'یہ تاریخ درست نہیں لگتی۔', calOutOfRange:'اگلے 50 سال کے اندر تاریخ منتخب کریں۔', calDone:'کیلنڈر ڈاؤنلوڈ ہو گیا', arrivalOutOfRange:'±50 سال کی حد میں تاریخ۔', arrivalInvalid:'تاریخ درست نہیں۔',
       apt_room:'کمرہ / شیئرڈ فلیٹ', apt_studio:'اسٹوڈیو', apt_1bed:'1 بیڈروم', apt_2bed:'2 بیڈروم', apt_3bed:'3+ کمرے',
       trans_bike:'🚲 سائیکل', trans_public:'🚌 عوامی نقل و حمل', trans_car:'🚗 کار',
       food_budget:'🥦 سستا کھانا', food_normal:'🍳 گھریلو کھانا', food_mixed:'🍝 مکس: گھر + ریستوراں', food_dine:'🍽️ زیادہ تر ریستوراں',
@@ -152,7 +152,7 @@ const Calculators = (() => {
       col_tip_car:'💡 عوامی نقل و حمل پر جانا ~4,400 kr/ماہ بچا سکتا ہے۔',
       col_tip_city:'💡 Aarhus منتقلی کرائے میں ~25٪ کمی کر سکتی ہے۔',
       col_tip_food:'💡 ہر ہفتے 4 بار زیادہ گھر میں کھانا پکانا ~5,000 kr/ماہ بچا سکتا ہے۔' },
-    fa: { enterSalary:'ابتدا مبلغ حقوق را وارد کنید', enterArrival:'لطفاً تاریخ ورود خود را انتخاب کنید', gross:'حقوق ناخالص', amBidrag:'AM-bidrag (۸٪)', incomeTax:'مالیات بر درآمد', topTax:'Topskat (۱۵٪)', netMonthly:'حقوق خالص ماهانه', effRate:'نرخ مؤثر مالیات', netAnnual:'خالص سالانه', payslipLink:'📖 می‌خواهید فیش حقوقی، بازنشستگی و skattekort را با جزئیات بفهمید؟', readCh4:'فصل ۵ را بخوانید — پول و بانک ←', copyResult:'📋 کپی نتیجه', median:'میانه حقوق ناخالص دانمارک حدود ۴۴,۵۰۰ کرون در ماه است.', medianAbove:'حقوق شما بالاتر از میانه دانمارک است (~۴۴,۵۰۰ کرون).', rentComfortable:'بیشتر آپارتمان‌های کپنهاگ را به‌راحتی می‌توانید تأمین کنید.', rentAvg:'اجاره‌های متوسط کپنهاگ بخش زیادی از درآمد را خواهد گرفت.', rentTight:'انتخاب‌های اقتصادی مهم است. Aarhus یا Odense را در نظر بگیرید.', euYes:'بله — شهروند EU/EEA', euNo:'خیر — خارج از EU', arrived:'ورود به دانمارک', fastTrack:'اقامت دائم سریع ممکن است', citizenship:'واجد شرایط شهروندی دانمارک', planArrive:'📋 برنامه‌ریزی — شما تا', roadmapFromDate:' وارد می‌شوید. این نقشه راه اقامت شماست.', beenIn:'شما در دانمارک هستید', nextMilestone:' نقطه عطف بعدی', allMilestones:'به همه نقاط عطف بزرگ رسیدید! 🎉', lessThanMonth:'کمتر از یک ماه', month:'ماه', months:'ماه', years:'سال', yearsAfter:'پس از', yearsResidence:'سال اقامت', calNoDate:'ابتدا تاریخ ورود را وارد کنید.', calBadDate:'این تاریخ معتبر نیست.', calOutOfRange:'تاریخی در ۵۰ سال آینده انتخاب کنید.', calDone:'تقویم دانلود شد', arrivalOutOfRange:'تاریخ در محدوده ±۵۰ سال.', arrivalInvalid:'تاریخ نامعتبر.',
+    fa: { enterSalary:'ابتدا مبلغ حقوق را وارد کنید', enterArrival:'لطفاً تاریخ ورود خود را انتخاب کنید', gross:'حقوق ناخالص', amBidrag:'AM-bidrag (۸٪)', incomeTax:'مالیات بر درآمد', topTax:'Mellemskat و topskat', netMonthly:'حقوق خالص ماهانه', effRate:'نرخ مؤثر مالیات', netAnnual:'خالص سالانه', payslipLink:'📖 می‌خواهید فیش حقوقی، بازنشستگی و skattekort را با جزئیات بفهمید؟', readCh4:'فصل ۵ را بخوانید — پول و بانک ←', copyResult:'📋 کپی نتیجه', median:'میانه حقوق ناخالص دانمارک حدود ۴۴,۵۰۰ کرون در ماه است.', medianAbove:'حقوق شما بالاتر از میانه دانمارک است (~۴۴,۵۰۰ کرون).', rentComfortable:'بیشتر آپارتمان‌های کپنهاگ را به‌راحتی می‌توانید تأمین کنید.', rentAvg:'اجاره‌های متوسط کپنهاگ بخش زیادی از درآمد را خواهد گرفت.', rentTight:'انتخاب‌های اقتصادی مهم است. Aarhus یا Odense را در نظر بگیرید.', euYes:'بله — شهروند EU/EEA', euNo:'خیر — خارج از EU', arrived:'ورود به دانمارک', fastTrack:'اقامت دائم سریع ممکن است', citizenship:'واجد شرایط شهروندی دانمارک', planArrive:'📋 برنامه‌ریزی — شما تا', roadmapFromDate:' وارد می‌شوید. این نقشه راه اقامت شماست.', beenIn:'شما در دانمارک هستید', nextMilestone:' نقطه عطف بعدی', allMilestones:'به همه نقاط عطف بزرگ رسیدید! 🎉', lessThanMonth:'کمتر از یک ماه', month:'ماه', months:'ماه', years:'سال', yearsAfter:'پس از', yearsResidence:'سال اقامت', calNoDate:'ابتدا تاریخ ورود را وارد کنید.', calBadDate:'این تاریخ معتبر نیست.', calOutOfRange:'تاریخی در ۵۰ سال آینده انتخاب کنید.', calDone:'تقویم دانلود شد', arrivalOutOfRange:'تاریخ در محدوده ±۵۰ سال.', arrivalInvalid:'تاریخ نامعتبر.',
       apt_room:'اتاق / خانه اشتراکی', apt_studio:'استودیو', apt_1bed:'۱ خوابه', apt_2bed:'۲ خوابه', apt_3bed:'۳+ خوابه',
       trans_bike:'🚲 دوچرخه', trans_public:'🚌 حمل‌ونقل عمومی', trans_car:'🚗 خودرو',
       food_budget:'🥦 آشپزی اقتصادی', food_normal:'🍳 آشپزی خانگی', food_mixed:'🍝 ترکیب: خانه + رستوران', food_dine:'🍽️ عمدتاً رستوران',
@@ -314,16 +314,29 @@ const Calculators = (() => {
   const downloadHelper = () => window.AnkommerDownloadHelper || LocalDownloadHelper;
 
   /* ══════════════════════════════════════════════════════
-     1. SALARY CALCULATOR — Real Danish Tax Logic (2025 rates)
+     1. SALARY CALCULATOR: Danish income tax on a monthly wage
      ──────────────────────────────────────────────────────
-     Source: Skattestyrelsen 2025 satser
-     - AM-bidrag 8% (deducted first from gross)
-     - Bundskat 12.01% (down from 12.06% in 2024)
-     - Topskat 15% above 611,800 DKK/yr personal income (after AM)
-     - Personfradrag 51,600 DKK/yr — applied as a TAX CREDIT against
-       (bundskat + kommuneskat), NOT as a base deduction
-     - Skatteloft (combined cap, excl AM/church): 52.07%
+     Rates and limits: Skatteministeriet, personskatteloven and ligningsloven, 2026 and 2027.
+     The year in force is picked from today's date. Church tax is not included.
+     - AM-bidrag: 8% of gross pay
+     - Beskæftigelsesfradrag and jobfradrag lower the income that kommuneskat is charged on
+     - Personfradrag counts as a credit at the kommune rate and at the bundskat rate
+     - Mellemskat, topskat and toptopskat on personal income after AM-bidrag above their limits;
+       the tax ceiling (skatteloft) lowers mellemskat where kommuneskat is high
   ══════════════════════════════════════════════════════ */
+  const TAX_RULES = {
+    2026: { am: 0.08, bund: 0.1201, personfradrag: 54100, ceiling: 0.4457,
+            employment: { rate: 0.1275, max: 63300 }, job: { rate: 0.045, from: 235200, max: 3100 },
+            mellem: { rate: 0.075, from: 641200 }, top: { rate: 0.075, from: 777900 }, toptop: { rate: 0.05, from: 2592700 } },
+    2027: { am: 0.08, bund: 0.1201, personfradrag: 55700, ceiling: 0.4457,
+            employment: { rate: 0.1275, max: 65200 }, job: { rate: 0.045, from: 242100, max: 3200 },
+            mellem: { rate: 0.075, from: 659900 }, top: { rate: 0.075, from: 800500 }, toptop: { rate: 0.05, from: 2668200 } },
+  };
+  const TAX_YEAR = (() => {
+    const now = new Date().getFullYear();
+    const years = Object.keys(TAX_RULES).map(Number).sort((x, y) => x - y);
+    return years.filter(y => y <= now).pop() || years[0];
+  })();
   // An amount as people write it: 45000, 45.000, 45,000, 45 000, 45.000,50, 45,000.50, 45.000,-,
   // 1,25,000, 45000 kr, and in Arabic-Indic or Persian digits. Anything else is refused, never guessed.
   const parseMoney = (amount) => {
@@ -347,57 +360,43 @@ const Calculators = (() => {
     return Number(sign + m[1].replace(/[.,]/g, '') + (m[2] ? '.' + m[2] : ''));
   };
 
-  const calcSalary = (gross, kommuneSkatPct) => {
+  const calcSalary = (gross, kommuneSkatPct, year = TAX_YEAR) => {
     const grossM = parseMoney(gross);
-    if (!Number.isFinite(grossM) || grossM <= 0) return null;
+    const k = parseFloat(kommuneSkatPct) / 100;
+    const R = TAX_RULES[year];
+    if (!R || !Number.isFinite(grossM) || grossM <= 0 || !Number.isFinite(k)) return null;
 
-    // 1) AM-bidrag (labour-market contribution) comes off the top
-    const amBidrag        = grossM * 0.08;
-    const afterAM         = grossM - amBidrag;     // "personlig indkomst"
+    // The limits are yearly, so the year is worked out and then shown per month.
+    const grossYear  = grossM * 12;
+    const am         = grossYear * R.am;
+    const personal   = grossYear - am;                                     // personlig indkomst
+    const employment = Math.min(grossYear * R.employment.rate, R.employment.max);
+    const job        = Math.min(Math.max(0, grossYear - R.job.from) * R.job.rate, R.job.max);
+    const taxable    = personal - employment - job;                        // skattepligtig indkomst
 
-    // 2) Base tax = (bundskat + kommuneskat) × afterAM,
-    //    minus the personfradrag tax credit at the same rate.
-    //    Personfradrag is a CREDIT, not a base deduction — it doesn't
-    //    reduce the topskat-eligible base.
-    const bundskat        = 0.1201;                // 2025 bundskat rate
-    const kommuneSkat     = parseFloat(kommuneSkatPct) / 100;
-    const baseTaxRate     = bundskat + kommuneSkat;
-    const personfradragM  = 51600 / 12;            // 2025 monthly personal allowance
-    const personfradragCredit = personfradragM * baseTaxRate;
-    const baseTaxGross    = afterAM * baseTaxRate;
-    const baseTax         = Math.max(0, baseTaxGross - personfradragCredit);
+    const kommune    = k * Math.max(0, taxable - R.personfradrag);
+    const bund       = R.bund * Math.max(0, personal - R.personfradrag);
+    const mellemRate = Math.min(R.mellem.rate, Math.max(0, R.ceiling - R.bund - k));
+    const higher     = mellemRate * Math.max(0, personal - R.mellem.from)
+                     + R.top.rate * Math.max(0, personal - R.top.from)
+                     + R.toptop.rate * Math.max(0, personal - R.toptop.from);
 
-    // 3) Topskat: 15% on the slice of afterAM above the 2025 threshold
-    //    (611,800 DKK/yr ÷ 12 ≈ 50,983/mo). Topskat ignores personfradrag.
-    const topTaxThreshold = 611800 / 12;
-    const topTaxBase      = Math.max(0, afterAM - topTaxThreshold);
-
-    // 4) Skatteloft (tax ceiling) — combined marginal rate (excl. AM and
-    //    church tax) is capped at 52.07% in 2025. If kommuneskat is high,
-    //    cap topskat so total marginal stays <= 52.07%.
-    const SKATTELOFT      = 0.5207;
-    const topTaxRate      = Math.min(0.15, Math.max(0, SKATTELOFT - baseTaxRate));
-    const topTax          = topTaxBase * topTaxRate;
-
-    const totalTax        = amBidrag + baseTax + topTax;
-    const netMonthly      = grossM - totalTax;
-
-    // Annual
-    const grossAnnual     = grossM * 12;
-    const netAnnual       = netMonthly * 12;
-    const effectiveRate   = (totalTax / grossM) * 100;
+    const baseTax    = kommune + bund;
+    const totalTax   = am + baseTax + higher;
+    const netYear    = grossYear - totalTax;
 
     return {
+      year,
       gross:          Math.round(grossM),
-      amBidrag:       Math.round(amBidrag),
-      afterAM:        Math.round(afterAM),
-      baseTax:        Math.round(baseTax),
-      topTax:         Math.round(topTax),
-      totalTax:       Math.round(totalTax),
-      net:            Math.round(netMonthly),
-      netAnnual:      Math.round(netAnnual),
-      grossAnnual:    Math.round(grossAnnual),
-      effectiveRate:  effectiveRate.toFixed(1),
+      amBidrag:       Math.round(am / 12),
+      afterAM:        Math.round(personal / 12),
+      baseTax:        Math.round(baseTax / 12),
+      topTax:         Math.round(higher / 12),
+      totalTax:       Math.round(totalTax / 12),
+      net:            Math.round(netYear / 12),
+      netAnnual:      Math.round(netYear),
+      grossAnnual:    Math.round(grossYear),
+      effectiveRate:  ((totalTax / grossYear) * 100).toFixed(1),
     };
   };
 
@@ -477,6 +476,15 @@ const Calculators = (() => {
     const grossInput = document.getElementById('salary-input');
     let lastInputs = null;
 
+    // The kommune list follows the tax year in force: each entry carries its rate for every year in the tables.
+    const muniSelect = document.getElementById('salary-municipality');
+    for (const opt of muniSelect?.options || []) {
+      const rate = opt.getAttribute('data-rate-' + TAX_YEAR);
+      if (!rate) continue;
+      opt.value = rate;
+      opt.textContent = opt.textContent.replace(/\([^)]*%\)/, `(${rate}%)`);
+    }
+
     const renderResult = ({ gross, municipality }, animate = true) => {
       const resultDiv  = document.getElementById('salary-result');
       const breakdown  = document.getElementById('salary-breakdown');
@@ -552,7 +560,7 @@ const Calculators = (() => {
         window.App?.showToast(t('enterSalary'), 'warning');
         return;
       }
-      lastInputs = { gross, municipality: document.getElementById('salary-municipality')?.value || '25.10' };
+      lastInputs = { gross, municipality: muniSelect?.value || muniSelect?.options[0]?.value };
       renderResult(lastInputs);
     });
 

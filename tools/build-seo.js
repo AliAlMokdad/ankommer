@@ -115,7 +115,7 @@ function buildJsonLd(ch, slug, idx, allChapters) {
     "@type": "BreadcrumbList",
     "itemListElement": [
       { "@type": "ListItem", "position": 1, "name": "Home", "item": `${SITE_URL}/` },
-      { "@type": "ListItem", "position": 2, "name": "Chapters", "item": `${SITE_URL}/#chapters` },
+      { "@type": "ListItem", "position": 2, "name": "Chapters", "item": `${SITE_URL}/chapter/` },
       { "@type": "ListItem", "position": 3, "name": title, "item": url }
     ]
   };
