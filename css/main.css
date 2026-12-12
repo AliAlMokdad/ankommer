@@ -5547,7 +5547,13 @@ body.app-active #main-footer { padding-block-start: 12px; }
 #bjorn-widget.fullscreen::before { display: none; }
 
 .pwa-install-banner { inset-block-end: calc(var(--tab-h) + var(--sab) + 20px); z-index: calc(var(--z-tabbar) - 1); }
-.toast-container { inset-block-end: calc(var(--tab-h) + var(--sab) + 24px); z-index: 3000; }
+.toast-container { inset-block-end: calc(var(--tab-h) + var(--sab) + 24px); z-index: 3000; inline-size: max-content; max-inline-size: calc(100vw - 2 * var(--s-4)); }
+/* With Bjørn's chat open, a toast drops in at the top over the bar, clear of the chat's buttons and box. */
+#bjorn-widget:not(.closed) ~ .toast-container { inset-block: calc(var(--sat) + var(--s-2)) auto; max-inline-size: calc(100vw - 2 * var(--s-2)); }
+/* A longer message stays above the chat's own title and buttons on a phone. */
+#bjorn-widget:not(.closed) ~ .toast-container .toast { animation-name: toast-drop; padding: 10px var(--s-4); line-height: 1.45; }
+:root[dir="rtl"] #bjorn-widget:not(.closed) ~ .toast-container .toast { line-height: 1.5; }
+@keyframes toast-drop { from { opacity: 0; transform: translateY(-14px) scale(0.96); } }
 .skip-to-content:focus { z-index: 10001; }
 .rail-item, .dock-tab, .tabbar .tab, .tl-tab, .ch-preview-card, .quick-btn, .lang-btn { letter-spacing: normal; }
 :lang(ur) :is(.tab, .tl-tab, .dock-tab, .ch-preview-card, .quick-btn, .lang-btn, #begin-btn, .chapter-meta-tag) { block-size: auto; min-block-size: 44px; line-height: var(--lh-body); }

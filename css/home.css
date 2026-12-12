@@ -2344,7 +2344,7 @@ body:has(.bjorn-widget.fullscreen) .pwa-install-banner { display: none; }
   padding: 0 16px 8px;
 }
 .bjorn-thinking.hidden { display: none; }
-.bjorn-thinking span {
+.bjorn-thinking > span:not(.thinking-hint) {
   width: 7px; height: 7px; border-radius: 50%;
   background: var(--text-muted);
   animation: thinking-bounce 1.2s ease-in-out infinite;
@@ -4020,7 +4020,12 @@ body { overflow-wrap: break-word; }
 /* Toast container: clear of Bjørn floating toggle (with safe-area) */
 .toast-container {
   bottom: max(100px, calc(env(safe-area-inset-bottom) + 100px));
+  width: max-content; max-width: calc(100vw - 32px);
 }
+/* With Bjørn's chat open, a toast drops in at the top over the bar, clear of the chat's buttons and box. */
+#bjorn-widget:not(.closed) ~ .toast-container { top: calc(env(safe-area-inset-top, 0px) + 8px); bottom: auto; }
+#bjorn-widget:not(.closed) ~ .toast-container .toast { animation-name: toast-drop; }
+@keyframes toast-drop { from { opacity: 0; transform: translateY(-14px); } }
 
 /* Tools-grid on tablets: stay at 2 columns so the Weather card (which
    spans 1 / -1) does not leave an empty cell beside Salary + Budget.
