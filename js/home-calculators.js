@@ -562,6 +562,8 @@ const Calculators = (() => {
       if (e.isComposing || e.keyCode === 229 || e.altKey || e.ctrlKey || e.metaKey || e.shiftKey) return;
       if (e.key === 'Enter') { e.preventDefault(); btn.click(); return; }
       if (e.key !== 'ArrowUp' && e.key !== 'ArrowDown') return;
+      // A number field steps by itself.
+      if (grossInput.type === 'number') return;
       const step = parseMoney(grossInput.dataset.step || '') || 500;
       const top = parseMoney(grossInput.dataset.max || '') || Infinity;
       const now = parseMoney(grossInput.value);

@@ -748,7 +748,7 @@
       <div class="tool-body">
         <div class="tool-field">
           <label for="salary-input" data-i18n="tool_salary_gross">Gross monthly salary (DKK)</label>
-          <input type="text" id="salary-input" value="45000" placeholder="45000" data-max="999999" data-step="500" inputmode="decimal" autocomplete="off" spellcheck="false" />
+          <input type="number" id="salary-input" value="45000" placeholder="45000" min="0" max="999999" step="500" inputmode="numeric" />
         </div>
         <div class="tool-field">
           <label for="salary-municipality" data-i18n="tool_salary_city">Municipality</label>
@@ -1275,7 +1275,7 @@
      prefetched response with the script-src request. -->
 
 <script defer src="js/home-bjorn.js?v=3"></script>
-<script defer src="js/home-calculators.js?v=4"></script>
+<script defer src="js/home-calculators.js?v=5"></script>
 <script defer src="js/home-apis.js?v=3"></script>
 <script defer src="js/home-app.js?v=4"></script>
 <!-- Shared backdrop for mobile modals (lang dropdown, Bjørn panel) -->
