@@ -2476,25 +2476,206 @@ document.addEventListener('DOMContentLoaded', () => {
 });
 
 /* ══════════════════════════════════════════════════════
-   SCROLL ANIMATIONS (Intersection Observer)
+   MOTION AND LAPTOP LAYOUT (round 18)
+   Reveals that follow the content, the tools packing, the back row's drift, the start button's arrow.
+   Nothing here is needed to read or use the page: if it fails, everything stays visible where it is.
 ══════════════════════════════════════════════════════ */
-const initScrollAnimations = () => {
-  const observer = new IntersectionObserver((entries) => {
-    entries.forEach(e => {
-      if (e.isIntersecting) {
-        e.target.style.opacity = '1';
-        e.target.style.transform = 'translateY(0)';
-        observer.unobserve(e.target);
-      }
-    });
-  }, { threshold: 0.1 });
+const HomeMotion = (() => {
+  const reduced = () => window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const rtl = () => document.documentElement.dir === 'rtl';
+  let io = null;
+  let on = false;
 
-  ['.tool-card', '.story-card', '.daily-card', '.section-header'].forEach(sel => {
-    document.querySelectorAll(sel).forEach((el, i) => {
-      el.style.cssText += `;opacity:0;transform:translateY(28px);transition:opacity 0.5s ${i * 0.07}s ease,transform 0.5s ${i * 0.07}s ease`;
-      observer.observe(el);
+  const settle = el => {
+    el.classList.remove('rv', 'rv-in', 'rv-side');
+    el.style.removeProperty('--rv-delay');
+  };
+  const show = (el, delay) => {
+    if (!el.classList.contains('rv')) return;
+    if (delay != null) el.style.setProperty('--rv-delay', delay + 'ms');
+    el.classList.add('rv-in');
+    let done = false;
+    const finish = () => { if (!done) { done = true; settle(el); } };
+    el.addEventListener('transitionend', e => { if (e.target === el && e.propertyName === 'opacity') finish(); });
+    setTimeout(finish, 1800 + (delay || 0));
+  };
+  // Each watched target runs its own callback once, when it first comes into view.
+  const watch = (target, run) => {
+    if (!io) {
+      io = new IntersectionObserver(entries => entries.forEach(e => {
+        if (!e.isIntersecting) return;
+        io.unobserve(e.target);
+        const fn = e.target._rvRun;
+        delete e.target._rvRun;
+        if (fn) fn();
+      }), { threshold: 0.08, rootMargin: '0px 0px -5% 0px' });
+    }
+    target._rvRun = run;
+    io.observe(target);
+  };
+  const hide = (el, side) => {
+    el.classList.add('rv');
+    if (side) el.classList.add('rv-side');
+  };
+  // Column and row of each element as laid out, counted from the reading start.
+  const cells = nodes => {
+    const lefts = [...new Set(nodes.map(n => Math.round(n.offsetLeft)))].sort((a, b) => a - b);
+    const tops = [...new Set(nodes.map(n => Math.round(n.offsetTop)))].sort((a, b) => a - b);
+    return nodes.map(n => {
+      let col = lefts.indexOf(Math.round(n.offsetLeft));
+      if (rtl()) col = lefts.length - 1 - col;
+      return { col, row: tops.indexOf(Math.round(n.offsetTop)) };
     });
-  });
+  };
+
+  const chapters = grid => {
+    if (!on || !grid || grid.dataset.rvDone) return;
+    grid.dataset.rvDone = '1';
+    const cards = [...grid.children];
+    if (!cards.length) return;
+    cards.forEach(c => hide(c));
+    watch(grid, () => {
+      const pos = cells(cards);
+      cards.forEach((c, i) => show(c, (pos[i].row + pos[i].col) * 55));
+    });
+  };
+
+  const init = () => {
+    if (reduced() || !('IntersectionObserver' in window)) return;
+    on = true;
+    document.documentElement.classList.add('rv-on');
+
+    document.querySelectorAll('#timeline-section .section-header, #chapters-preview-section .section-header, #tools-section .section-header')
+      .forEach(h => { hide(h); watch(h, () => show(h, 0)); });
+
+    const tl = document.getElementById('timeline-section');
+    if (tl) {
+      const tabs = [...tl.querySelectorAll('.tl-tab')];
+      const card = document.getElementById('timeline-content');
+      const vertical = window.matchMedia('(min-width: 1024px)').matches;
+      tabs.forEach(t => hide(t, vertical));
+      if (card) hide(card);
+      watch(tl, () => {
+        tabs.forEach((t, i) => show(t, 80 + i * 60));
+        if (card) show(card, vertical ? 160 : 120);
+      });
+    }
+
+    const grid = document.getElementById('chapters-preview-grid');
+    if (grid && grid.children.length) chapters(grid);
+
+    document.querySelectorAll('.tools-grid > .tool-card').forEach(card => {
+      hide(card);
+      watch(card, () => {
+        const g = card.parentElement;
+        const mid = g.getBoundingClientRect().left + g.clientWidth / 2;
+        const r = card.getBoundingClientRect();
+        let col = r.left + r.width / 2 > mid ? 1 : 0;
+        if (rtl()) col = 1 - col;
+        show(card, col * 110);
+      });
+    });
+
+    const daily = document.querySelector('.daily-inner');
+    if (daily) {
+      const cardsD = [...daily.querySelectorAll('.daily-card')];
+      cardsD.forEach(c => hide(c));
+      watch(daily, () => {
+        const pos = cells(cardsD);
+        cardsD.forEach((c, i) => show(c, (pos[i].row + pos[i].col) * 70));
+      });
+    }
+  };
+
+  return { init, chapters };
+})();
+window.HomeMotion = HomeMotion;
+
+/* Tools on a laptop: each card spans as many 4px rows as its height, so the two columns pack without holes.
+   Placement stays in page order; below 1024px the ordinary grid returns. */
+const ToolsMasonry = (() => {
+  const ROW = 4;
+  const GAP = 16;
+  let grid = null;
+  let mq = null;
+  const cards = () => [...grid.children].filter(el => el.nodeType === 1);
+  const measure = () => {
+    if (!mq.matches) return;
+    const list = cards();
+    const heights = list.map(el => el.getBoundingClientRect().height);
+    if (!heights.length || heights.some(h => !h)) return;     // hidden while a chapter is open
+    list.forEach((el, i) => {
+      const span = 'span ' + Math.ceil((heights[i] + GAP) / ROW);
+      if (el.style.gridRowEnd !== span) el.style.gridRowEnd = span;
+    });
+  };
+  const sync = () => {
+    if (mq.matches) {
+      grid.classList.add('is-masonry');
+      measure();
+    } else {
+      grid.classList.remove('is-masonry');
+      cards().forEach(el => el.style.removeProperty('grid-row-end'));
+    }
+  };
+  const init = () => {
+    grid = document.querySelector('.tools-grid');
+    if (!grid || !('ResizeObserver' in window)) return;
+    mq = window.matchMedia('(min-width: 1024px)');
+    // Measures inside the observer's callback, before paint, so a growing card never overlaps the next one.
+    const ro = new ResizeObserver(() => { if (grid.classList.contains('is-masonry')) measure(); });
+    cards().forEach(el => ro.observe(el));
+    if (mq.addEventListener) mq.addEventListener('change', sync); else mq.addListener(sync);
+    sync();
+  };
+  return { init };
+})();
+
+/* The back row of the skyline lags the scroll a little, so it reads as farther away.
+   Only its drawing moves; the cut-out of the front houses stays put. */
+const SkyDepth = (() => {
+  const init = () => {
+    const back = document.querySelector('.hero-skyline-back');
+    const hero = document.getElementById('hero');
+    if (!back || !hero) return;
+    const mq = window.matchMedia('(prefers-reduced-motion: reduce)');
+    let queued = false;
+    let last = '';
+    const update = () => {
+      queued = false;
+      if (mq.matches || document.body.classList.contains('app-active')) {
+        if (last) { back.style.removeProperty('--sky-px'); last = ''; }
+        return;
+      }
+      const y = Math.max(0, window.scrollY);
+      if (y > hero.offsetHeight + 200) return;
+      const v = Math.min(48, y * 0.06).toFixed(1) + 'px';
+      if (v !== last) { back.style.setProperty('--sky-px', v); last = v; }
+    };
+    window.addEventListener('scroll', () => { if (!queued) { queued = true; requestAnimationFrame(update); } }, { passive: true });
+    update();
+  };
+  return { init };
+})();
+
+/* The start button's arrow, in its own span so it can step forward on hover. The translations put it
+   at the end (→ in most languages, ← in Arabic) or at the start (← in Urdu and Farsi). */
+const wrapCtaArrow = el => {
+  if (!el || el.querySelector('.cta-arrow')) return;
+  const text = el.textContent;
+  let m = text.match(/^\s*([←→])\s*/);
+  const lead = !!m;
+  if (!m) m = text.match(/\s*([←→])\s*$/);
+  if (!m) return;
+  const rest = lead ? text.slice(m[0].length) : text.slice(0, m.index);
+  const arrow = document.createElement('span');
+  arrow.className = 'cta-arrow';
+  arrow.setAttribute('aria-hidden', 'true');
+  arrow.dataset.dir = m[1] === '→' ? 'right' : 'left';
+  arrow.textContent = m[1];
+  el.textContent = '';
+  if (lead) el.append(arrow, ' ' + rest);
+  else el.append(rest + ' ', arrow);
 };
 
 /* ══════════════════════════════════════════════════════
@@ -2540,6 +2721,7 @@ const renderChaptersPreview = () => {
       <span class="ch-qr-tap">✈️ ${i18n.t('tg_qr_open')}</span>
       <span class="ch-qr-label">${i18n.t('tg_qr_label')}</span>
     </a>`;
+  HomeMotion.chapters(grid);
 };
 window.renderChaptersPreview = renderChaptersPreview;
 
@@ -2864,16 +3046,53 @@ const initMobileSidebar = () => {
    LOADING SCREEN
 ══════════════════════════════════════════════════════ */
 const hideLoader = () => {
+  const root = document.documentElement;
+  const el = document.getElementById('loader');
+  let finished = false;
+  // One way out, whichever path gets here first: the flight ending, its safety timer, or the head script's timer.
+  const finish = () => {
+    if (finished) return;
+    finished = true;
+    root.classList.add('intro-done');
+    root.classList.remove('logo-wait');
+    root.style.removeProperty('background');
+    el?.remove();
+  };
+  if (!el || !root.classList.contains('intro') || root.classList.contains('intro-done')) { finish(); return; }
+  // The wordmark has had time to appear (0.6s); leave as soon as the page is ready, never before 0.8s.
   setTimeout(() => {
-    const el = document.getElementById('loader');
-    if (!el) return;
-    el.classList.add('done');
-    // Remove the loader from the DOM after the fade-out transition so
-    // the position:fixed full-screen z-index:9999 node can't catch
-    // hover/scroll events on slow devices. Matches the 600ms transition
-    // declared on #loader.done.
-    setTimeout(() => { el.remove(); }, 700);
-  }, 1800);
+    if (root.classList.contains('intro-done')) { finish(); return; }
+    const word = el.querySelector('.loader-wordmark');
+    const logo = document.querySelector('.nav-logo');
+    const a = word?.getBoundingClientRect();
+    const b = logo?.getBoundingClientRect();
+    el.classList.add('leaving');
+    const still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (still || !word || !logo || typeof word.animate !== 'function' || !a?.width || !b?.width) {
+      root.classList.add('intro-done');
+      root.classList.remove('logo-wait');
+      setTimeout(finish, 450);
+      return;
+    }
+    // Fly the wordmark onto the logo: same left edge, same vertical centre, scaled to the logo's type size.
+    const s = parseFloat(getComputedStyle(logo).fontSize) / parseFloat(getComputedStyle(word).fontSize);
+    const dx = b.left - a.left;
+    const dy = (b.top + b.height / 2) - (a.top + (a.height * s) / 2);
+    // It also takes on the logo's colour on the way (dark on the light bar), so the hand-over is seamless.
+    const from = getComputedStyle(word).color;
+    const to = getComputedStyle(logo).color;
+    word.style.transformOrigin = '0 0';
+    const flight = word.animate([
+      { transform: 'translate(0, 0) scale(1)', opacity: 1, color: from },
+      { transform: `translate(${dx}px, ${dy}px) scale(${s})`, opacity: 1, color: to, offset: 0.72 },
+      { transform: `translate(${dx}px, ${dy}px) scale(${s})`, opacity: 0, color: to }
+    ], { duration: 780, easing: 'cubic-bezier(.65, 0, .35, 1)', fill: 'forwards' });
+    // The hero starts once the wordmark has risen clear of the headline.
+    setTimeout(() => root.classList.add('intro-done'), 300);
+    setTimeout(() => root.classList.remove('logo-wait'), 520);
+    flight.finished.then(finish, finish);
+    setTimeout(finish, 1500);
+  }, Math.max(0, 800 - performance.now()));
 };
 
 /* ══════════════════════════════════════════════════════
@@ -3032,6 +3251,7 @@ const initBeginBtn = () => {
 
   const refresh = () => {
     btn.textContent = AppState.wizardDone ? t_('continueJourney', window.currentLang || 'en') : i18n.t('hero_cta_begin');
+    wrapCtaArrow(btn);
   };
   refresh();
   window.addEventListener('langChange', refresh);
@@ -3706,12 +3926,19 @@ const Timeline = (() => {
         activate(tab);
       });
     });
+    const vertical = window.matchMedia('(min-width: 1024px)');
+    const orient = () => tabList?.setAttribute('aria-orientation', vertical.matches ? 'vertical' : 'horizontal');
+    orient();
+    if (vertical.addEventListener) vertical.addEventListener('change', orient); else vertical.addListener(orient);
+    if (tabs[0]) document.getElementById('timeline-content')?.setAttribute('aria-labelledby', tabs[0].id);
     tabList?.addEventListener('keydown', e => {
       const current = e.target.closest('.tl-tab');
       if (!current) return;
       const index = tabs.indexOf(current);
       let next = index;
-      if (e.key === 'ArrowRight') next += document.dir === 'rtl' ? -1 : 1;
+      if (vertical.matches && e.key === 'ArrowDown') next += 1;
+      else if (vertical.matches && e.key === 'ArrowUp') next -= 1;
+      else if (e.key === 'ArrowRight') next += document.dir === 'rtl' ? -1 : 1;
       else if (e.key === 'ArrowLeft') next += document.dir === 'rtl' ? 1 : -1;
       else if (e.key === 'Home') next = 0;
       else if (e.key === 'End') next = tabs.length - 1;
@@ -3763,7 +3990,6 @@ document.addEventListener('DOMContentLoaded', () => {
   _try('pageTitle',    () => updatePageTitle());
 
   // UI
-  _try('hideLoader',       () => hideLoader());
   _try('initLangButtons',  () => initLangButtons());
   _try('initBeginBtn',     () => initBeginBtn());
   _try('initWizardClose',  () => initWizardClose());
@@ -3828,7 +4054,9 @@ document.addEventListener('DOMContentLoaded', () => {
   });
 
   // Scroll animations (small delay for layout settle)
-  _try('scrollAnimations', () => setTimeout(initScrollAnimations, 500));
+  _try('reveals',          () => HomeMotion.init());
+  _try('toolsMasonry',     () => ToolsMasonry.init());
+  _try('skyDepth',         () => SkyDepth.init());
   _try('heroStats',        () => animateHeroStats());
 
   // Resume journey if wizard was completed
@@ -3868,6 +4096,7 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   };
   _openFromHash(location.hash);
+  _try('hideLoader', () => hideLoader());
   window.addEventListener('hashchange', () => _openFromHash(location.hash));
   // popstate fires for browser back/forward across pushState entries
   // even when the hash doesn't change (e.g. ?query swaps). Belt-and-

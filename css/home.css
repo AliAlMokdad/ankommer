@@ -709,6 +709,15 @@ body.app-active .footer-top {
   50%      { opacity: 0.9; }
 }
 
+/* Back row of the skyline: a second drawing behind the original, which stays as it is. */
+.hero-skyline-back { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.sky-back-houses { fill: rgba(14, 30, 56, 0.34); }
+.sky-back-windows { fill: rgba(240, 186, 84, 0.55); }
+.sky-back-trees { fill: rgba(12, 40, 46, 0.46); }
+[data-time="night"] .sky-back-houses, [data-time="evening"] .sky-back-houses { fill: rgba(8, 18, 36, 0.5); }
+[data-time="night"] .sky-back-windows, [data-time="evening"] .sky-back-windows { fill: rgba(246, 196, 92, 0.75); }
+[data-time="night"] .sky-back-trees, [data-time="evening"] .sky-back-trees { fill: rgba(6, 16, 28, 0.62); }
+
 /* Rain canvas */
 .rain-canvas {
   position: absolute; inset: 0;
@@ -5100,6 +5109,16 @@ h3 { letter-spacing: -0.012em; }
   mix-blend-mode: screen;
   z-index: 1;
 }
+@media (min-width: 1024px) {
+  /* Twice the strip's height, reaching up into the sky, so the glow is round instead of cut flat at the
+     top of the strip. Same centre and size as before: 59% of this box is 18% of the strip. */
+  :root[data-weather="clear"] .hero-skyline-wrap::before {
+    inset: -100% 0 0 0;
+    background:
+      radial-gradient(circle 29.4vw at 80% 59%, rgba(255,224,150,0.28) 0%, rgba(255,224,150,0.10) 50%, transparent 100%),
+      radial-gradient(circle 6.5vw at 80% 59%, rgba(255,255,255,0.20) 0%, transparent 100%);
+  }
+}
 
 /* Fog: low-contrast horizontal mist over the skyline */
 :root[data-weather="fog"] .hero-skyline-wrap::after {
@@ -5372,4 +5391,265 @@ svg.icon.icon-gap,
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto !important; }
+}
+
+/* ═════════════════════════════════════════════════
+   THE CITY CONTINUES DOWN THE PAGE (round 18)
+   ANTI_SLOP_BRIEF
+     bold move:  scrolling down walks out of the skyline: its reflection in the harbour opens the timeline,
+                 and the page closes on the same city at dusk, its rooftops running into the footer.
+     type:       unchanged, the site's own faces.
+     colour:     taken from the hero's own sky and water for the current time of day; no new hues.
+     shape:      timeline = a sequence (a stepper beside the week's tasks); chapters = a set of equals
+                 (six columns, no empty slot); tools = independent objects of unequal size (packed, no holes).
+     verifiable: nothing claimed; drawings only.
+   Backgrounds and layout apply from 1024px up; motion applies everywhere except under reduced motion.
+═════════════════════════════════════════════════ */
+:root { --sky-end: #1f3854; --sky-band: linear-gradient(180deg, #1B3A5C 0%, #2a4a6e 60%, #1f3854 100%); }
+:root[data-time="morning"] { --sky-end: #c47030; --sky-band: linear-gradient(180deg, #2E6DA4 0%, #e8a550 66%, #c47030 100%); }
+:root[data-time="day"]     { --sky-end: #5ba0d0; --sky-band: linear-gradient(180deg, #2E6DA4 0%, #5ba0d0 100%); }
+:root[data-time="evening"] { --sky-end: #C47030; --sky-band: linear-gradient(180deg, #8B3A62 0%, #E8A020 58%, #C47030 100%); }
+
+.harbour, .quay-row, .city-rooftops { display: none; }
+
+@media (min-width: 1024px) {
+  /* Harbour: the same water as the bottom of the hero (the water's colour over the sky's last colour),
+     carrying the skyline's reflection, fading into the page. */
+  .harbour {
+    display: block;
+    position: absolute; top: 0; left: 0; right: 0;
+    height: 300px;
+    pointer-events: none;
+    z-index: 0;
+    background: linear-gradient(rgba(30,60,100,0.8), rgba(30,60,100,0.8)), var(--sky-end);
+    -webkit-mask-image: linear-gradient(180deg, #000 0%, rgba(0,0,0,0.78) 26%, rgba(0,0,0,0.3) 62%, transparent 100%);
+            mask-image: linear-gradient(180deg, #000 0%, rgba(0,0,0,0.78) 26%, rgba(0,0,0,0.3) 62%, transparent 100%);
+  }
+  :root[data-weather="fog"] .harbour {
+    background: linear-gradient(rgba(220,228,238,0.18), rgba(220,228,238,0.18)),
+                linear-gradient(rgba(30,60,100,0.8), rgba(30,60,100,0.8)), var(--sky-end);
+  }
+  .harbour-reflection {
+    display: block; width: 100%; height: auto;
+    opacity: 0.42;
+    -webkit-mask-image: repeating-linear-gradient(180deg, #000 0 4px, rgba(0,0,0,0.2) 4px 6px);
+            mask-image: repeating-linear-gradient(180deg, #000 0 4px, rgba(0,0,0,0.2) 4px 6px);
+  }
+  .harbour-reflection .rf-back { fill: rgba(14, 30, 56, 0.55); }
+
+  /* Timeline: the heading and a vertical stepper on the left, the week's tasks on the right. */
+  #timeline-section {
+    max-width: none; margin: 0;
+    padding: 132px 40px 104px;
+    display: grid;
+    grid-template-columns: minmax(0, 330px) minmax(0, 780px);
+    grid-template-rows: auto 1fr;
+    column-gap: 64px;
+    justify-content: center;
+    align-items: start;
+  }
+  #timeline-section > .section-header,
+  #timeline-section > .timeline-tabs,
+  #timeline-section > #timeline-content { position: relative; z-index: 1; }
+  #timeline-section > .section-header {
+    grid-column: 1; grid-row: 1;
+    text-align: start;
+    max-width: none;
+    margin: 0 0 30px;
+    padding: 0;
+  }
+  #timeline-section .section-title { display: block; font-size: clamp(2rem, 2.7vw, 2.45rem); }
+  #timeline-section .section-title::after { margin: 18px 0 0; }
+  #timeline-section .section-sub { margin-inline: 0; }
+  #timeline-section > #timeline-content { grid-column: 2; grid-row: 1 / span 2; }
+  #timeline-section .tl-phase-card { box-shadow: 0 24px 48px -28px rgba(15, 27, 45, 0.45); }
+
+  #timeline-section > .timeline-tabs {
+    grid-column: 1; grid-row: 2;
+    flex-direction: column; flex-wrap: nowrap;
+    gap: 2px;
+    margin: 0;
+  }
+  #timeline-section > .timeline-tabs::before {
+    content: "";
+    position: absolute;
+    inset-inline-start: 15px;
+    top: 24px; bottom: 24px;
+    width: 2px;
+    background: var(--border-strong);
+    border-radius: 2px;
+  }
+  #timeline-section .tl-tab {
+    position: relative;
+    display: flex; align-items: center; gap: 16px;
+    width: 100%;
+    padding-block: 12px;
+    padding-inline: 8px 14px;
+    border: 0; border-radius: 12px;
+    background: transparent; box-shadow: none;
+    color: var(--text-muted);
+    font-size: 1rem; font-weight: 600;
+    text-align: start;
+  }
+  #timeline-section .tl-tab::before {
+    content: "";
+    flex: none;
+    width: 16px; height: 16px;
+    border-radius: 50%;
+    border: 2px solid var(--border-strong);
+    background: var(--bg);
+    transition: background-color .2s ease, border-color .2s ease, box-shadow .2s ease;
+  }
+  #timeline-section .tl-tab:hover { color: var(--nordic-blue); background: color-mix(in srgb, var(--nordic-blue) 6%, transparent); }
+  #timeline-section .tl-tab:hover::before { border-color: var(--nordic-blue); }
+  #timeline-section .tl-tab.active { color: var(--text); font-weight: 800; background: transparent; box-shadow: none; }
+  #timeline-section .tl-tab.active::before {
+    background: var(--nordic-blue-fill);
+    border-color: var(--nordic-blue-fill);
+    box-shadow: 0 0 0 5px color-mix(in srgb, var(--nordic-blue) 20%, transparent);
+  }
+
+  /* Chapters: six equal columns; the Telegram tile takes the last two, so the grid ends square. */
+  .chapters-preview-grid { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+  .ch-preview-title, .ch-preview-sub { -webkit-hyphens: auto; hyphens: auto; }
+  .ch-qr-card {
+    grid-column: span 2;
+    flex-direction: row;
+    justify-content: center;
+    gap: 22px;
+    text-align: start;
+  }
+  .ch-qr-card .ch-qr-chip { flex: 0 0 auto; width: 136px; max-width: 46%; }
+  .ch-qr-card .ch-qr-label { font-size: 1.2rem; max-width: 8em; }
+  .ch-qr-card .ch-qr-tap { width: auto; }
+
+  /* A row of harbour houses along the foot of the chapters, drawn quietly. */
+  #chapters-preview-section { padding-bottom: 148px; }
+  .quay-row {
+    display: block;
+    position: absolute; left: 0; right: 0; bottom: 0;
+    width: 100%; height: 110px;
+    pointer-events: none;
+  }
+  .quay-row .q-red    { fill: rgba(198, 12, 48, 0.065); }
+  .quay-row .q-yellow { fill: rgba(232, 160, 32, 0.09); }
+  .quay-row .q-blue   { fill: rgba(46, 109, 164, 0.07); }
+  .quay-row .q-ochre  { fill: rgba(196, 112, 48, 0.075); }
+  .quay-row .q-green  { fill: rgba(106, 158, 106, 0.08); }
+  .quay-row .q-win    { fill: rgba(255, 255, 255, 0.45); }
+  .quay-row .q-quay   { fill: rgba(26, 26, 46, 0.1); }
+  [data-theme="dark"] .quay-row .q-red    { fill: rgba(255, 77, 106, 0.07); }
+  [data-theme="dark"] .quay-row .q-yellow { fill: rgba(232, 160, 32, 0.075); }
+  [data-theme="dark"] .quay-row .q-blue   { fill: rgba(91, 155, 213, 0.08); }
+  [data-theme="dark"] .quay-row .q-ochre  { fill: rgba(196, 112, 48, 0.075); }
+  [data-theme="dark"] .quay-row .q-green  { fill: rgba(106, 158, 106, 0.075); }
+  [data-theme="dark"] .quay-row .q-win    { fill: rgba(246, 196, 92, 0.16); }
+  [data-theme="dark"] .quay-row .q-quay   { fill: rgba(255, 255, 255, 0.08); }
+
+  /* Tools: squared paper under the calculators; the cards pack without holes (home-app.js sets each card's span). */
+  #tools-section {
+    --grid-line: rgba(46, 109, 164, 0.075);
+    background:
+      linear-gradient(180deg, var(--bg) 0, transparent 180px, transparent calc(100% - 180px), var(--bg) 100%),
+      linear-gradient(var(--grid-line) 1px, transparent 1px) 50% 0 / 24px 24px,
+      linear-gradient(90deg, var(--grid-line) 1px, transparent 1px) 50% 0 / 24px 24px,
+      var(--bg);
+    padding-bottom: 80px;
+  }
+  [data-theme="dark"] #tools-section { --grid-line: rgba(91, 155, 213, 0.07); }
+  #tools-section .section-header,
+  #chapters-preview-section .section-header { padding-top: 84px; }
+  .tools-grid.is-masonry { grid-auto-rows: 4px; gap: 0 16px; align-items: start; }
+  .tools-grid.is-masonry > * { margin-bottom: 16px; }
+  .tools-grid.is-masonry #weather-tool { grid-column: auto; }
+  .tools-grid.is-masonry #weather-tool .weather-card { display: block; }
+
+  /* Today: a band of the live sky; the city's rooftops at its foot run into the footer. */
+  body:not(.app-active) #daily-section {
+    background: var(--sky-band);
+    padding-top: 72px;
+    padding-bottom: 148px;
+  }
+  #daily-section::before { display: none; }
+  .daily-inner { grid-template-columns: repeat(5, minmax(0, 1fr)); position: relative; z-index: 1; }
+  .daily-card { box-shadow: 0 18px 40px -24px rgba(8, 18, 36, 0.55); }
+  .city-rooftops {
+    display: block;
+    position: absolute; left: 0; right: 0; bottom: -1px;
+    width: 100%; height: 100px;
+    pointer-events: none;
+  }
+  .city-rooftops .roof-shapes { fill: var(--danish-night); }
+  .city-rooftops .roof-win { fill: rgba(246, 196, 92, 0.85); }
+  [data-time="day"] .city-rooftops .roof-win,
+  [data-time="morning"] .city-rooftops .roof-win { fill: rgba(246, 196, 92, 0.28); }
+  body:not(.app-active) #main-footer {
+    margin-top: 0;
+    background:
+      radial-gradient(ellipse 80% 60% at 50% 42%, rgba(46,109,164,0.16) 0%, transparent 65%),
+      var(--danish-night);
+  }
+  body:not(.app-active) #main-footer::before { display: none; }
+}
+
+/* ═════════════════════════════════════════════════
+   MOTION (round 18): a quick opening, the back row rising and drifting, reveals that follow the content.
+═════════════════════════════════════════════════ */
+/* Opening: the loader's wordmark flies into the bar's logo (home-app.js); the hero waits for it, then runs fast. */
+.loader-rest { animation-duration: 0.5s; animation-delay: 0.1s; }
+.loader-fill { animation-duration: 0.8s; }
+#loader { transition: opacity 0.6s ease, visibility 0.6s ease, background-color 0.5s ease; }
+#loader.leaving { background-color: transparent; }
+#loader.leaving .loader-sub,
+#loader.leaving .loader-bar { opacity: 0; transition: opacity 0.25s ease; }
+html.intro-done #loader:not(.leaving) { opacity: 0; visibility: hidden; pointer-events: none; }
+html.logo-wait .nav-logo { opacity: 0; }
+.nav-logo { transition: color var(--t-fast), opacity 0.28s ease; }
+
+.hero-tagline   { animation: fade-up 0.7s cubic-bezier(.16,1,.3,1) forwards; }
+.hero-tagline-2 { animation-delay: 0.1s; }
+.hero-title     { animation: fade-up 0.7s 0.2s cubic-bezier(.16,1,.3,1) forwards; }
+.hero-sub       { animation: fade-up 0.7s 0.34s cubic-bezier(.16,1,.3,1) forwards; }
+.hero-ctas      { animation: fade-up 0.7s 0.46s cubic-bezier(.16,1,.3,1) forwards; }
+.hero-stats     { animation: fade-up 0.7s 0.58s cubic-bezier(.16,1,.3,1) forwards; }
+.scroll-indicator { animation: fade-up 0.8s 1.4s ease forwards; }
+html.intro:not(.intro-done) :is(.hero-tagline, .hero-title, .hero-sub, .hero-ctas, .hero-stats, .scroll-indicator, .sky-back-move) {
+  animation-play-state: paused;
+}
+
+/* Back row: rises behind the skyline on arrival, then lags the scroll a little (home-app.js sets --sky-px). */
+.sky-back-move {
+  transform: translate3d(0, var(--sky-px, 0px), 0);
+  animation: sky-back-rise 1.2s 0.15s cubic-bezier(.16,1,.3,1) both;
+}
+@keyframes sky-back-rise {
+  from { translate: 0 30px; opacity: 0; }
+  to   { translate: 0 0; opacity: 1; }
+}
+
+/* Reveals by content (home-app.js adds .rv and the delay; it removes both when done). */
+html.rv-on .rv { opacity: 0; transform: translateY(24px); }
+html.rv-on .rv.rv-in {
+  opacity: 1; transform: none;
+  transition: opacity 0.6s cubic-bezier(.16,1,.3,1) var(--rv-delay, 0ms), transform 0.75s cubic-bezier(.16,1,.3,1) var(--rv-delay, 0ms);
+}
+html.rv-on .rv.rv-side { transform: translateX(-18px); }
+html[dir="rtl"].rv-on .rv.rv-side { transform: translateX(18px); }
+html.rv-on .rv.rv-side.rv-in { transform: none; }
+html.rv-on .rv:focus-within, html.rv-on .rv:focus { opacity: 1; transform: none; transition: none; }
+@media print { html.rv-on .rv { opacity: 1 !important; transform: none !important; } }
+
+/* Hover: the chapter's icon nudges, the start button's arrow steps forward. */
+.cta-arrow { display: inline-block; }
+@media (prefers-reduced-motion: no-preference) {
+  .ch-preview-icon { transition: transform 320ms cubic-bezier(.16,1,.3,1); }
+  .ch-preview-card:hover .ch-preview-icon { transform: translateY(-2px) rotate(-7deg) scale(1.06); }
+  .cta-arrow { transition: transform 0.28s cubic-bezier(.16,1,.3,1); }
+  #begin-btn:hover .cta-arrow[data-dir="right"], #begin-btn:focus-visible .cta-arrow[data-dir="right"] { transform: translateX(5px); }
+  #begin-btn:hover .cta-arrow[data-dir="left"], #begin-btn:focus-visible .cta-arrow[data-dir="left"] { transform: translateX(-5px); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sky-back-move { transform: none; animation: none; }
+  html.rv-on .rv { opacity: 1; transform: none; }
 }
