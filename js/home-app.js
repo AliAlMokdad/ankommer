@@ -2595,7 +2595,6 @@ window.HomeMotion = HomeMotion;
    Placement stays in page order; below 1024px the ordinary grid returns. */
 const ToolsMasonry = (() => {
   const ROW = 4;
-  const GAP = 16;
   let grid = null;
   let mq = null;
   const cards = () => [...grid.children].filter(el => el.nodeType === 1);
@@ -2604,6 +2603,7 @@ const ToolsMasonry = (() => {
     const list = cards();
     const heights = list.map(el => el.getBoundingClientRect().height);
     if (!heights.length || heights.some(h => !h)) return;     // hidden while a chapter is open
+    const GAP = parseFloat(getComputedStyle(list[0]).marginBottom) || 0;
     list.forEach((el, i) => {
       const span = 'span ' + Math.ceil((heights[i] + GAP) / ROW);
       if (el.style.gridRowEnd !== span) el.style.gridRowEnd = span;
@@ -2658,6 +2658,61 @@ const SkyDepth = (() => {
   return { init };
 })();
 
+/* The lower backgrounds on a laptop: their animations run only while on screen, the rooftop windows come on
+   when the rooftops come into view, and the quay and rooftop rows slide a little against the scroll. */
+const LiveBackdrop = (() => {
+  const init = () => {
+    const live = [document.querySelector('.harbour'), document.getElementById('daily-section')].filter(Boolean);
+    const roofs = document.querySelector('.city-rooftops');
+    if (!('IntersectionObserver' in window)) {
+      live.forEach(el => el.classList.add('is-live'));
+      roofs?.classList.add('lit');
+      return;
+    }
+    const liveIO = new IntersectionObserver(entries => entries.forEach(e => e.target.classList.toggle('is-live', e.isIntersecting)));
+    live.forEach(el => liveIO.observe(el));
+    if (roofs) {
+      // Judge by visible height: the row is wider than the window, so its area share never reaches a full ratio.
+      const litIO = new IntersectionObserver(entries => {
+        if (entries.some(e => e.isIntersecting && e.intersectionRect.height >= 0.45 * e.boundingClientRect.height)) { roofs.classList.add('lit'); litIO.disconnect(); }
+      }, { threshold: [0, 0.15, 0.3, 0.45, 0.6] });
+      litIO.observe(roofs);
+    }
+    const still = window.matchMedia('(prefers-reduced-motion: reduce)');
+    const wide = window.matchMedia('(min-width: 1024px)');
+    const rows = [...document.querySelectorAll('.quay-row, .city-rooftops')];
+    if (!rows.length) return;
+    const seen = new Set();
+    let queued = false;
+    const queue = () => { if (!queued) { queued = true; requestAnimationFrame(update); } };
+    const update = () => {
+      queued = false;
+      if (still.matches || !wide.matches || document.body.classList.contains('app-active')) {
+        rows.forEach(el => el.style.removeProperty('--drift'));
+        return;
+      }
+      const vh = window.innerHeight;
+      const next = [...seen].map(el => {
+        const r = el.getBoundingClientRect();
+        const p = Math.min(1, Math.max(0, (vh - r.top) / (vh + r.height)));
+        const amp = el.classList.contains('quay-row') ? 20 : -16;
+        return [el, ((p - 0.5) * 2 * amp).toFixed(1) + 'px'];
+      });
+      next.forEach(([el, v]) => el.style.setProperty('--drift', v));
+    };
+    // A row coming into view gets its position at once, not on the next scroll.
+    const rowIO = new IntersectionObserver(entries => {
+      entries.forEach(e => (e.isIntersecting ? seen.add(e.target) : seen.delete(e.target)));
+      queue();
+    });
+    rows.forEach(el => rowIO.observe(el));
+    window.addEventListener('scroll', queue, { passive: true });
+    [still, wide].forEach(m => (m.addEventListener ? m.addEventListener('change', queue) : m.addListener(queue)));
+    update();
+  };
+  return { init };
+})();
+
 /* The start button's arrow, in its own span so it can step forward on hover. The translations put it
    at the end (→ in most languages, ← in Arabic) or at the start (← in Urdu and Farsi). */
 const wrapCtaArrow = el => {
@@ -2691,8 +2746,16 @@ const renderChaptersPreview = () => {
   const lang = window.currentLang || 'en';
   const L = l => (l && (l[lang] || l.en)) || '';
 
+  // Long compound words get a soft hyphen at their join, so a narrow card breaks them there and nowhere else.
+  const SOFT = { Gesundheitsversorgung: 'Gesundheits\u00ADversorgung', Interessenvertretung: 'Interessen\u00ADvertretung',
+                 Fortalervirksomhed: 'Fortaler\u00ADvirksomhed', '\u041F\u0440\u0430\u0446\u0435\u0432\u043B\u0430\u0448\u0442\u0443\u0432\u0430\u043D\u043D\u044F': '\u041F\u0440\u0430\u0446\u0435\u00AD\u0432\u043B\u0430\u0448\u0442\u0443\u0432\u0430\u043D\u043D\u044F' };
+  const shy = s => s.replace(/[^\s]+/g, w => SOFT[w] || w);
+
   grid.innerHTML = chapData.map(ch => {
-    const title    = L(ch.title);
+    const plain    = L(ch.title);
+    const soft     = shy(plain);
+    // The hyphenated form is for the eye only; assistive tech reads the plain title.
+    const title    = soft === plain ? plain : `<span aria-hidden="true">${soft}</span><span class="ch-sr">${plain}</span>`;
     const subtitle = L(ch.subtitle);
     const readTimeRaw = ch.readTime || '';
     const readTime    = readTimeRaw
@@ -4057,6 +4120,7 @@ document.addEventListener('DOMContentLoaded', () => {
   _try('reveals',          () => HomeMotion.init());
   _try('toolsMasonry',     () => ToolsMasonry.init());
   _try('skyDepth',         () => SkyDepth.init());
+  _try('backdrop',         () => LiveBackdrop.init());
   _try('heroStats',        () => animateHeroStats());
 
   // Resume journey if wizard was completed

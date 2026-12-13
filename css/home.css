@@ -5435,7 +5435,7 @@ svg.icon.icon-gap,
     -webkit-mask-image: repeating-linear-gradient(180deg, #000 0 4px, rgba(0,0,0,0.2) 4px 6px);
             mask-image: repeating-linear-gradient(180deg, #000 0 4px, rgba(0,0,0,0.2) 4px 6px);
   }
-  .harbour-reflection .rf-back { fill: rgba(14, 30, 56, 0.55); }
+  .harbour-reflection .rf-back { fill: rgb(14, 30, 56); opacity: 0.55; }
 
   /* Timeline: the heading and a vertical stepper on the left, the week's tasks on the right. */
   #timeline-section {
@@ -5527,8 +5527,9 @@ svg.icon.icon-gap,
   #chapters-preview-section { padding-bottom: 148px; }
   .quay-row {
     display: block;
-    position: absolute; left: 0; right: 0; bottom: 0;
-    width: 100%; height: 110px;
+    position: absolute; left: -24px; right: auto; bottom: 0;
+    width: calc(100% + 48px); max-width: none; height: 110px;
+    transform: translate3d(var(--drift, 0px), 0, 0);
     pointer-events: none;
   }
   .quay-row .q-red    { fill: rgba(198, 12, 48, 0.065); }
@@ -5548,19 +5549,20 @@ svg.icon.icon-gap,
 
   /* Tools: squared paper under the calculators; the cards pack without holes (home-app.js sets each card's span). */
   #tools-section {
-    --grid-line: rgba(46, 109, 164, 0.075);
+    --grid-line: rgba(46, 109, 164, 0.06);
     background:
       linear-gradient(180deg, var(--bg) 0, transparent 180px, transparent calc(100% - 180px), var(--bg) 100%),
-      linear-gradient(var(--grid-line) 1px, transparent 1px) 50% 0 / 24px 24px,
-      linear-gradient(90deg, var(--grid-line) 1px, transparent 1px) 50% 0 / 24px 24px,
+      linear-gradient(var(--grid-line) 1px, transparent 1px) 50% 0 / 32px 32px,
+      linear-gradient(90deg, var(--grid-line) 1px, transparent 1px) 50% 0 / 32px 32px,
       var(--bg);
-    padding-bottom: 80px;
+    padding-bottom: 128px;
   }
-  [data-theme="dark"] #tools-section { --grid-line: rgba(91, 155, 213, 0.07); }
+  #tools-section .section-header { padding-bottom: 64px; }
+  [data-theme="dark"] #tools-section { --grid-line: rgba(91, 155, 213, 0.055); }
   #tools-section .section-header,
   #chapters-preview-section .section-header { padding-top: 84px; }
-  .tools-grid.is-masonry { grid-auto-rows: 4px; gap: 0 16px; align-items: start; }
-  .tools-grid.is-masonry > * { margin-bottom: 16px; }
+  .tools-grid.is-masonry { grid-auto-rows: 4px; gap: 0 40px; align-items: start; max-width: 1160px; }
+  .tools-grid.is-masonry > * { margin-bottom: 40px; }
   .tools-grid.is-masonry #weather-tool { grid-column: auto; }
   .tools-grid.is-masonry #weather-tool .weather-card { display: block; }
 
@@ -5575,8 +5577,9 @@ svg.icon.icon-gap,
   .daily-card { box-shadow: 0 18px 40px -24px rgba(8, 18, 36, 0.55); }
   .city-rooftops {
     display: block;
-    position: absolute; left: 0; right: 0; bottom: -1px;
-    width: 100%; height: 100px;
+    position: absolute; left: -24px; right: auto; bottom: -1px;
+    width: calc(100% + 48px); max-width: none; height: 100px;
+    transform: translate3d(var(--drift, 0px), 0, 0);
     pointer-events: none;
   }
   .city-rooftops .roof-shapes { fill: var(--danish-night); }
@@ -5653,3 +5656,100 @@ html.rv-on .rv:focus-within, html.rv-on .rv:focus { opacity: 1; transform: none;
   .sky-back-move { transform: none; animation: none; }
   html.rv-on .rv { opacity: 1; transform: none; }
 }
+
+/* ═══════════════════════════════════════════════════════════════════════════
+   Round 19: real trees as one soft layer, the sky band's stars and clouds, light on the harbour water,
+   and the city's windows coming on in the evening. Laptop only, except the hero's tree layer.
+   ═══════════════════════════════════════════════════════════════════════════ */
+.sky-back-trees { fill: rgb(12, 40, 46); opacity: 0.46; }
+[data-time="night"] .sky-back-trees, [data-time="evening"] .sky-back-trees { fill: rgb(6, 16, 28); opacity: 0.62; }
+.band-sky { display: none; }
+
+@media (min-width: 1024px) {
+  .band-sky { display: block; position: absolute; inset: 0; overflow: hidden; pointer-events: none; z-index: 0; }
+  #chapters-preview-section, #daily-section { overflow-x: clip; }
+  .band-starfield { position: absolute; inset: 0; opacity: 0; transition: opacity 0.6s ease; }
+  [data-time="night"] .band-starfield { opacity: 0.9; }
+  [data-time="evening"] .band-starfield { opacity: 0.4; }
+  .band-stars { position: absolute; left: 0; top: 0; width: 100%; height: 100%; fill: #fff; }
+  .band-cloud {
+    position: absolute; left: 0; width: 360px; height: 110px; opacity: 0;
+    background:
+      radial-gradient(ellipse 34% 42% at 32% 60%, rgba(255,255,255,0.9), rgba(255,255,255,0) 70%),
+      radial-gradient(ellipse 30% 48% at 54% 46%, rgba(255,255,255,0.85), rgba(255,255,255,0) 70%),
+      radial-gradient(ellipse 34% 36% at 74% 62%, rgba(255,255,255,0.8), rgba(255,255,255,0) 70%);
+  }
+  .bc1 { top: -18px; transform: translate3d(9vw, 0, 0); }
+  .bc2 { top: auto; bottom: 96px; width: 300px; height: 84px; transform: translate3d(66vw, 0, 0); }
+  [data-time="day"] .band-cloud { opacity: 0.5; }
+  [data-time="morning"] .band-cloud { opacity: 0.32; }
+
+  .glint {
+    position: absolute; height: 2px; border-radius: 2px; opacity: 0;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.7), transparent);
+  }
+  [data-time="night"] .glint, [data-time="evening"] .glint {
+    background: linear-gradient(90deg, transparent, rgba(246, 196, 92, 0.75), transparent);
+  }
+  .gl1 { top: 7%;  left: 12%; width: 74px; }
+  .gl2 { top: 12%; left: 31%; width: 48px; }
+  .gl3 { top: 6%;  left: 52%; width: 90px; }
+  .gl4 { top: 15%; left: 68%; width: 56px; }
+  .gl5 { top: 9%;  left: 84%; width: 70px; }
+  .gl6 { top: 21%; left: 22%; width: 60px; }
+  .gl7 { top: 24%; left: 58%; width: 44px; }
+}
+
+@media (min-width: 1024px) and (prefers-reduced-motion: no-preference) {
+  /* The water breathes: the reflection sways a few pixels and light glints come and go. */
+  .harbour-reflection { transform-origin: 50% 0; animation: water-sway 7s ease-in-out infinite alternate; }
+  .glint { animation: glint 6.5s ease-in-out infinite; }
+  .gl2 { animation-duration: 7.8s; animation-delay: -2.1s; }
+  .gl3 { animation-duration: 8.6s; animation-delay: -4.4s; }
+  .gl4 { animation-duration: 6.1s; animation-delay: -1.2s; }
+  .gl5 { animation-duration: 7.2s; animation-delay: -5.3s; }
+  .gl6 { animation-duration: 9.1s; animation-delay: -3.3s; }
+  .gl7 { animation-duration: 8.1s; animation-delay: -6.2s; }
+
+  /* The sky band: stars twinkle out of step, clouds cross slowly. */
+  .band-stars { will-change: opacity; animation: twinkle 4.4s ease-in-out infinite; }
+  .band-stars.st2 { animation-duration: 5.9s; animation-delay: -2s; }
+  .band-stars.st3 { animation-duration: 7.3s; animation-delay: -3.6s; }
+  .band-cloud { animation: cloud-drift 170s linear infinite; }
+  .bc1 { animation-delay: -46s; }
+  .bc2 { animation-duration: 230s; animation-delay: -150s; }
+
+  /* Paused while off screen. */
+  .harbour:not(.is-live) .harbour-reflection, .harbour:not(.is-live) .glint,
+  #daily-section:not(.is-live) .band-sky * { animation-play-state: paused; }
+
+  /* Evening and night: the windows come on along the street when the rooftops come into view,
+     and a few keep switching on and off. */
+  html.rv-on:is([data-time="night"], [data-time="evening"]) .city-rooftops:not(.lit) .roof-win rect { opacity: 0.08; }
+  .city-rooftops .roof-win rect { transition: opacity 0.7s ease; }
+  .city-rooftops .roof-win .rw1 { transition-delay: 0.15s; } .city-rooftops .roof-win .rw2 { transition-delay: 0.3s; }
+  .city-rooftops .roof-win .rw3 { transition-delay: 0.45s; } .city-rooftops .roof-win .rw4 { transition-delay: 0.6s; }
+  .city-rooftops .roof-win .rw5 { transition-delay: 0.75s; } .city-rooftops .roof-win .rw6 { transition-delay: 0.9s; }
+  .city-rooftops .roof-win .rw7 { transition-delay: 1.05s; }
+  html[dir="rtl"] .city-rooftops .roof-win .rw0 { transition-delay: 1.05s; } html[dir="rtl"] .city-rooftops .roof-win .rw1 { transition-delay: 0.9s; }
+  html[dir="rtl"] .city-rooftops .roof-win .rw2 { transition-delay: 0.75s; } html[dir="rtl"] .city-rooftops .roof-win .rw3 { transition-delay: 0.6s; }
+  html[dir="rtl"] .city-rooftops .roof-win .rw4 { transition-delay: 0.45s; } html[dir="rtl"] .city-rooftops .roof-win .rw5 { transition-delay: 0.3s; }
+  html[dir="rtl"] .city-rooftops .roof-win .rw6 { transition-delay: 0.15s; } html[dir="rtl"] .city-rooftops .roof-win .rw7 { transition-delay: 0s; }
+  :is([data-time="night"], [data-time="evening"]) #daily-section.is-live .city-rooftops.lit .rf { animation: win-flick var(--flick, 14s) step-end var(--flick-wait, 2s) infinite; }
+  .city-rooftops .rf:nth-child(3n) { --flick: 17s; --flick-wait: 5.5s; }
+  .city-rooftops .rf:nth-child(3n + 1) { --flick: 11s; --flick-wait: 3.2s; }
+}
+
+@keyframes water-sway { from { transform: translate3d(-3px, 0, 0) scaleY(1); } to { transform: translate3d(3px, 0, 0) scaleY(1.025); } }
+@keyframes glint {
+  0%, 100% { opacity: 0; transform: translate3d(-12px, 0, 0); }
+  40%, 55% { opacity: 0.9; }
+  85% { opacity: 0; transform: translate3d(16px, 0, 0); }
+}
+@keyframes twinkle { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
+@keyframes cloud-drift { from { transform: translate3d(-400px, 0, 0); } to { transform: translate3d(calc(100vw + 40px), 0, 0); } }
+@keyframes win-flick { 0% { opacity: 1; } 24% { opacity: 0.12; } 33% { opacity: 1; } 61% { opacity: 0.12; } 66% { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) {
+  .quay-row, .city-rooftops { transform: none; }
+}
+.ch-sr { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; }
