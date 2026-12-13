@@ -5753,3 +5753,16 @@ html.rv-on .rv:focus-within, html.rv-on .rv:focus { opacity: 1; transform: none;
   .quay-row, .city-rooftops { transform: none; }
 }
 .ch-sr { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; }
+
+/* The timeline eyebrow in the reader's language; Arabic script must not be letter-spaced. */
+#timeline-section .section-title[data-eyebrow]::before { content: attr(data-eyebrow); }
+html[dir="rtl"] #timeline-section .section-title::before { letter-spacing: 0; }
+/* Hero numbers stay on one row on a laptop. The strip may use the hero's side padding; if it still
+   runs short, a long label breaks onto two lines instead of pushing a number down. */
+@media (min-width: 900px) {
+  .hero-stats { display: inline-flex; vertical-align: top; margin-inline: -24px; flex-wrap: nowrap; align-items: flex-start; }
+  .hero-stat-divider { align-self: center; }
+  .hero-stat span:last-child { text-align: center; text-wrap: balance; }
+}
+/* The exchange rate reads left to right in every language. */
+html[dir="rtl"] #daily-exchange-val { direction: ltr; unicode-bidi: isolate; text-align: right; }

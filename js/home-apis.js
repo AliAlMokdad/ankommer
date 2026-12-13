@@ -1591,7 +1591,8 @@ const APIs = (() => {
     } catch {
       const month = new Date().getMonth();
       const m     = CLIMATE.cph.months[month];
-      weatherVal.textContent = `~${m.avg}°C avg · ${m.rain}mm this month`;
+      weatherVal.dataset.avg = m.avg; weatherVal.dataset.rain = m.rain;
+      weatherVal.textContent = dailyText.weather(window.currentLang || 'en', m.avg, m.rain);
     }
   };
 

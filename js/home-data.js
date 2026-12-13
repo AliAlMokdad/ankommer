@@ -115,6 +115,8 @@ const TRANSLATIONS = {
     daily_fact: "Culture fact",
     daily_light: "Daylight today",
     timeline_title: "Your First Year — Week by Week",
+    timeline_eyebrow: "Your first year",
+    footer_rights: "All rights reserved.",
     timeline_sub: "What to do and when. Tap any task to mark it done.",
     tl_tab_week1: "Week 1", tl_tab_month1: "Month 1", tl_tab_month3: "Month 3", tl_tab_month6: "Month 6", tl_tab_year1: "Year 1",
     eyebrow_guide: "THE GUIDE · 16 CHAPTERS",
@@ -301,6 +303,8 @@ const TRANSLATIONS = {
     daily_fact: "Fait culturel",
     daily_light: "Ensoleillement aujourd'hui",
     timeline_title: "Votre Première Année — Semaine par Semaine",
+    timeline_eyebrow: "Votre première année",
+    footer_rights: "Tous droits réservés.",
     timeline_sub: "Quoi faire et quand. Tapez sur une tâche pour la marquer comme faite.",
     tl_tab_week1: "Semaine 1", tl_tab_month1: "Mois 1", tl_tab_month3: "Mois 3", tl_tab_month6: "Mois 6", tl_tab_year1: "An 1",
     eyebrow_guide: "LE GUIDE · 16 CHAPITRES",
@@ -487,6 +491,8 @@ const TRANSLATIONS = {
     daily_fact: "حقيقة ثقافية",
     daily_light: "ضوء النهار اليوم",
     timeline_title: "سنتك الأولى — أسبوعاً بأسبوع",
+    timeline_eyebrow: "سنتك الأولى",
+    footer_rights: "جميع الحقوق محفوظة.",
     timeline_sub: "ماذا تفعل ومتى. اضغط على أي مهمة لتحديدها كمكتملة.",
     tl_tab_week1: "الأسبوع 1", tl_tab_month1: "الشهر 1", tl_tab_month3: "الشهر 3", tl_tab_month6: "الشهر 6", tl_tab_year1: "السنة 1",
     eyebrow_guide: "الدليل · ١٦ فصلاً",
@@ -673,6 +679,8 @@ const TRANSLATIONS = {
     daily_fact: "Dato cultural",
     daily_light: "Horas de luz hoy",
     timeline_title: "Tu Primer Año — Semana a Semana",
+    timeline_eyebrow: "Tu primer año",
+    footer_rights: "Todos los derechos reservados.",
     timeline_sub: "Qué hacer y cuándo. Toca cualquier tarea para marcarla como completada.",
     tl_tab_week1: "Semana 1", tl_tab_month1: "Mes 1", tl_tab_month3: "Mes 3", tl_tab_month6: "Mes 6", tl_tab_year1: "Año 1",
     eyebrow_guide: "LA GUÍA · 16 CAPÍTULOS",
@@ -859,6 +867,8 @@ const TRANSLATIONS = {
     daily_fact: "Kulturfact",
     daily_light: "Dagslys i dag",
     timeline_title: "Dit Første År — Uge for Uge",
+    timeline_eyebrow: "Dit første år",
+    footer_rights: "Alle rettigheder forbeholdes.",
     timeline_sub: "Hvad du skal gøre og hvørnår. Tryk på en opgave for at markere den som udført.",
     tl_tab_week1: "Uge 1", tl_tab_month1: "Måned 1", tl_tab_month3: "Måned 3", tl_tab_month6: "Måned 6", tl_tab_year1: "År 1",
     eyebrow_guide: "GUIDEN · 16 KAPITLER",
@@ -1047,6 +1057,8 @@ const TRANSLATIONS = {
     daily_fact: "Kulturfakt",
     daily_light: "Tageslicht heute",
     timeline_title: "Dein Erstes Jahr — Woche für Woche",
+    timeline_eyebrow: "Dein erstes Jahr",
+    footer_rights: "Alle Rechte vorbehalten.",
     timeline_sub: "Was wann zu tun ist. Tippe auf eine Aufgabe, um sie als erledigt zu markieren.",
     tl_tab_week1: "Woche 1", tl_tab_month1: "Monat 1", tl_tab_month3: "Monat 3", tl_tab_month6: "Monat 6", tl_tab_year1: "Jahr 1",
     eyebrow_guide: "DER LEITFADEN · 16 KAPITEL",
@@ -1235,6 +1247,8 @@ const TRANSLATIONS = {
     daily_fact: "Культурний факт",
     daily_light: "Тривалість дня сьогодні",
     timeline_title: "Твій Перший Рік — Тиждень за Тижднем",
+    timeline_eyebrow: "Твій перший рік",
+    footer_rights: "Усі права захищено.",
     timeline_sub: "Що робити і коли. Торкніться завдання, щоб позначити його виконаним.",
     tl_tab_week1: "Тиждень 1", tl_tab_month1: "Місяць 1", tl_tab_month3: "Місяць 3", tl_tab_month6: "Місяць 6", tl_tab_year1: "Рік 1",
     eyebrow_guide: "ПОСІБНИК · 16 РОЗДІЛІВ",
@@ -1423,6 +1437,8 @@ const TRANSLATIONS = {
     daily_fact: "Ciekawostka kulturalna",
     daily_light: "Długość dnia dzisiaj",
     timeline_title: "Twój Pierwszy Rok — Tydzień po Tygodniu",
+    timeline_eyebrow: "Twój pierwszy rok",
+    footer_rights: "Wszelkie prawa zastrzeżone.",
     timeline_sub: "Co robić i kiedy. Dotknąj zadania, aby oznaczyć je jako ukończone.",
     tl_tab_week1: "Tydzień 1", tl_tab_month1: "Miesiąc 1", tl_tab_month3: "Miesiąc 3", tl_tab_month6: "Miesiąc 6", tl_tab_year1: "Rok 1",
     eyebrow_guide: "PRZEWODNIK · 16 ROZDZIAŁÓW",
@@ -1610,6 +1626,8 @@ const TRANSLATIONS = {
     daily_fact: "ثقافتی حقیقت",
     daily_light: "آج کی روشنی",
     timeline_title: "آپ کا پہلا سال — ہفتہ بہ ہفتہ",
+    timeline_eyebrow: "آپ کا پہلا سال",
+    footer_rights: "جملہ حقوق محفوظ ہیں۔",
     timeline_sub: "کیا کرنا ہے اور کب۔ مکمل کرنے کے لیے کسی بھی کام پر ٹیپ کریں۔",
     tl_tab_week1: "ہفتہ 1", tl_tab_month1: "مہینہ 1", tl_tab_month3: "مہینہ 3", tl_tab_month6: "مہینہ 6", tl_tab_year1: "سال 1",
     eyebrow_guide: "گائیڈ · ۱۶ ابواب",
@@ -1797,6 +1815,8 @@ const TRANSLATIONS = {
     daily_fact: "واقعیت فرهنگی",
     daily_light: "روشنایی امروز",
     timeline_title: "اولین سال شما — هفته به هفته",
+    timeline_eyebrow: "اولین سال شما",
+    footer_rights: "تمامی حقوق محفوظ است.",
     timeline_sub: "چه کاری انجام دهید و چه زمانی. برای علامت‌گذاری هر وظیفه روی آن ضربه بزنید.",
     tl_tab_week1: "هفته ۱", tl_tab_month1: "ماه ۱", tl_tab_month3: "ماه ۳", tl_tab_month6: "ماه ۶", tl_tab_year1: "سال ۱",
     eyebrow_guide: "راهنما · ۱۶ فصل",
@@ -2128,6 +2148,445 @@ const CULTURE_FACTS = [
   "Danes celebrate Constitution Day (Grundlovsdag) on June 5 with picnics, speeches, and a surprising amount of beer.",
   "The Danish healthcare system is free at point of use for all residents — including you, once you have your yellow card.",
 ];
+
+/* ── DAILY STRIP IN EVERY LANGUAGE ──────────────────
+   English stays in DAILY_PHRASES / CULTURE_FACTS above and in updateDailyFeed.
+   phrases: [meaning, context] in the same order as DAILY_PHRASES; facts follow CULTURE_FACTS;
+   light: the daylight note for January to December. */
+const DAILY_I18N = {
+  fr: {
+    pron: "Prononciation",
+    phrases: [
+      ["Merci pour le repas", "Se dit après chaque repas, à la personne qui reçoit. Une règle essentielle de savoir-vivre."],
+      ["Excusez-moi / Pardon", "S'utilise sans arrêt : quand on bouscule quelqu'un, pour attirer l'attention ou pour s'excuser."],
+      ["Santé !", "Regardez toujours l'autre dans les yeux en trinquant. Détourner le regard, c'est 7 ans de mauvais sexe, paraît-il."],
+      ["Combien ça coûte ?", "Une phrase indispensable pour faire ses courses."],
+      ["Je ne comprends pas", "Tout à fait acceptable. Les Danois passeront aussitôt à l'anglais."],
+      ["Puis-je payer ?", "Au restaurant ou en magasin."],
+      ["Bonjour", "Salutation du matin. Le danois avale beaucoup de syllabes."],
+      ["Chaleureux / Agréable !", "Le plus beau compliment que l'on puisse faire sur une ambiance ou une soirée."],
+      ["Ce n'est rien / Pas de souci", "La façon danoise de dire « de rien » ou « je vous en prie »."],
+      ["Pouvez-vous m'aider ?", "Quand on est perdu, déboussolé ou simplement face à l'administration danoise."],
+      ["Je m'appelle…", "Pour se présenter."],
+      ["Où sont les toilettes ?", "Une phrase de survie indispensable."]
+    ],
+    facts: [
+      "Les Danois n'appellent presque jamais sans envoyer d'abord un message. Un appel imprévu est un peu inquiétant.",
+      "Quitter le travail à 16 h pile n'a rien de paresseux : c'est le signe d'une bonne gestion du temps et d'une vie équilibrée.",
+      "Les parents danois laissent couramment leur bébé dehors dans sa poussette pendant qu'ils prennent un café à l'intérieur. Le bébé va bien. C'est voulu.",
+      "Partager l'addition à parts égales est la norme, même lors d'un rendez-vous amoureux. Ce n'est pas de l'impolitesse, c'est de l'égalité.",
+      "Les Danois ont des « foreninger » (associations) pour tout : clubs de colombophilie, jardins familiaux, chorales amateurs. C'est ainsi que naissent les amitiés.",
+      "Janteloven : la loi non écrite selon laquelle personne n'est meilleur que les autres. Ne vous vantez pas. Ne vous mettez pas en avant. Ne vous croyez pas spécial.",
+      "Le hygge est une vraie notion, pas seulement un mot marketing. Il s'agit de créer une ambiance chaleureuse et douillette où chacun se sent inclus.",
+      "Les Danois font davantage confiance à leur gouvernement et à leurs institutions que presque tous les autres peuples. Ce n'est pas de la naïveté : cette confiance est méritée.",
+      "Le système scolaire danois ne donne pas de notes avant la 8e année. C'est voulu et fondé sur des décennies de recherche pédagogique.",
+      "Les Danois bénéficient de l'un des congés parentaux les plus généreux au monde : 52 semaines rémunérées, partagées entre les parents.",
+      "Le concept d'« arbejdsglæde » (la joie au travail) existe en danois mais n'a pas d'équivalent direct dans la plupart des langues.",
+      "Au Danemark, le vélo n'est pas un choix de mode de vie, c'est une infrastructure. Il y a plus de vélos que d'habitants à Copenhague.",
+      "Les Danois fêtent le jour de la Constitution (Grundlovsdag) le 5 juin avec des pique-niques, des discours et une quantité étonnante de bière.",
+      "Le système de santé danois est gratuit au moment des soins pour tous les résidents, vous compris, dès que vous avez votre carte jaune."
+    ],
+    light: [
+      "Saison sombre. Procurez-vous une lampe de luminothérapie.", "La lumière revient. Tenez bon !",
+      "Le printemps est là. Les cyclistes se réjouissent.", "De belles soirées dorées.",
+      "La magie de la Saint-Jean approche.", "La Saint-Jean ! Il fait à peine nuit à minuit.",
+      "Le cœur de l'été danois. Tout le monde est à la plage.", "Toujours magnifique.",
+      "Les couleurs de l'automne arrivent.", "La saison cosy commence. C'est l'heure du hygge.",
+      "La nuit tombe tôt. Sortez les bougies.", "Jul (Noël). Magique, malgré le froid."
+    ],
+    seasons: { spring: "Nuageux avec éclaircies · Temps idéal pour le vélo", summer: "Partiellement ensoleillé · Parfait pour la plage", autumn: "Pluie probable · Prenez une veste", winter: "Froid, neige possible · Couvrez-vous bien" }
+  },
+  ar: {
+    pron: "النطق",
+    phrases: [
+      ["شكرًا على الطعام", "تُقال بعد كل وجبة لصاحب الدعوة. من أساسيات اللباقة الاجتماعية."],
+      ["عفوًا / آسف", "تُستخدم طوال الوقت: عند الاصطدام بأحد، أو لجذب الانتباه، أو للاعتذار."],
+      ["في صحتك!", "انظر دائمًا في عيني الشخص عند قرع الكؤوس. ويُقال إن تجنّب النظر يجلب سبع سنوات من سوء الحظ في الفراش."],
+      ["كم سعره؟", "عبارة أساسية عند التسوّق."],
+      ["لا أفهم", "عبارة مقبولة تمامًا، وسيتحوّل الدنماركيون فورًا إلى الإنجليزية."],
+      ["هل يمكنني الدفع؟", "في المطعم أو المتجر."],
+      ["صباح الخير", "تحية الصباح. في الدنماركية مقاطع كثيرة تُبتلع عند النطق."],
+      ["دافئ / لطيف!", "أجمل مديح يمكن أن تقوله عن جوّ أو لقاء."],
+      ["لا شيء / لا مشكلة", "الطريقة الدنماركية لقول «عفوًا» أو «لا شكر على واجب»."],
+      ["هل يمكنك مساعدتي؟", "حين تضيع أو تحتار، أو حين تتعامل ببساطة مع البيروقراطية الدنماركية."],
+      ["اسمي…", "للتعريف بنفسك."],
+      ["أين الحمّام؟", "عبارة لا غنى عنها للنجاة."]
+    ],
+    facts: [
+      "نادرًا ما يتصل الدنماركيون دون إرسال رسالة أولًا، فالمكالمة المفاجئة تثير شيئًا من القلق.",
+      "مغادرة العمل في الرابعة تمامًا ليست كسلًا، بل دليل على حسن إدارة الوقت وحياة صحية.",
+      "يترك الآباء الدنماركيون رُضّعهم عادةً نائمين في عرباتهم في الخارج بينما يشربون القهوة في الداخل. الطفل بخير، وهذا مقصود.",
+      "تقسيم الفاتورة بالتساوي هو القاعدة، حتى في المواعيد الغرامية. ليس ذلك قلة ذوق، بل مساواة.",
+      "لدى الدنماركيين جمعيات (foreninger) لكل شيء: نوادٍ لتربية الحمام، وحدائق مشتركة، وجوقات هواة. وهكذا تنشأ الصداقات.",
+      "قانون يانته (Janteloven): القانون غير المكتوب الذي يقول إن لا أحد أفضل من غيره. لا تتباهَ، ولا تستعرض، ولا تعتبر نفسك مميزًا.",
+      "الهيغه (hygge) مفهوم حقيقي وليس مجرد كلمة تسويقية، ويعني صنع جوّ دافئ ومريح يشعر فيه الجميع بالانتماء.",
+      "يثق الدنماركيون بحكومتهم ومؤسساتهم أكثر من أي شعب آخر تقريبًا في العالم. وليست هذه سذاجة، بل ثقة مُستحقة.",
+      "لا يعطي النظام المدرسي الدنماركي درجات قبل الصف الثامن. وهذا مقصود ومبني على عقود من البحث التربوي.",
+      "يحظى الدنماركيون بواحدة من أسخى إجازات الوالدين في العالم: 52 أسبوعًا مدفوعة الأجر يتقاسمها الوالدان.",
+      "مفهوم «البهجة في العمل» (arbejdsglæde) موجود في الدنماركية، لكن لا مقابل مباشرًا له في معظم اللغات.",
+      "ركوب الدراجات في الدنمارك ليس أسلوب حياة، بل بنية تحتية. ففي كوبنهاغن دراجات أكثر من السكان.",
+      "يحتفل الدنماركيون بيوم الدستور (Grundlovsdag) في 5 يونيو بالنزهات والخطب وكمية مدهشة من البيرة.",
+      "النظام الصحي الدنماركي مجاني عند تلقي الخدمة لجميع المقيمين، وأنت منهم بمجرد حصولك على بطاقتك الصفراء."
+    ],
+    light: [
+      "موسم العتمة. احصل على مصباح ضوء النهار.", "الضوء يعود. اصبر قليلًا!",
+      "حلّ الربيع. راكبو الدراجات سعداء.", "أمسيات ذهبية جميلة.",
+      "سحر منتصف الصيف يقترب.", "منتصف الصيف! بالكاد يحلّ الظلام عند منتصف الليل.",
+      "ذروة الصيف الدنماركي. الجميع على الشاطئ.", "ما زال الطقس رائعًا.",
+      "ألوان الخريف تصل.", "يبدأ موسم الدفء والأُلفة. وقت الهيغه (hygge).",
+      "الظلام يحلّ مبكرًا. أخرِج الشموع.", "عيد الميلاد (Jul). أجواء ساحرة رغم البرد."
+    ],
+    seasons: { spring: "غائم مع بعض الشمس · طقس مناسب لركوب الدراجة", summer: "مشمس جزئيًا · يوم مثالي للشاطئ", autumn: "أمطار محتملة · خذ معك سترة", winter: "بارد وقد تتساقط الثلوج · ارتدِ ملابس دافئة" }
+  },
+  es: {
+    pron: "Pronunciación",
+    phrases: [
+      ["Gracias por la comida", "Se dice después de cada comida, a quien te invita. Una norma social básica."],
+      ["Perdón / Disculpa", "Se usa todo el tiempo: al chocar con alguien, para llamar la atención o para disculparse."],
+      ["¡Salud!", "Mira siempre a los ojos al brindar. Dicen que apartar la mirada trae 7 años de mal sexo."],
+      ["¿Cuánto cuesta?", "Frase imprescindible para ir de compras."],
+      ["No entiendo", "Totalmente aceptable. Los daneses cambiarán enseguida al inglés."],
+      ["¿Puedo pagar?", "En un restaurante o una tienda."],
+      ["Buenos días", "Saludo de la mañana. El danés está lleno de sílabas que se tragan."],
+      ["¡Acogedor / Qué agradable!", "El mayor cumplido que puedes hacer sobre un ambiente o una reunión."],
+      ["No es nada / No hay problema", "La forma danesa de decir «de nada» o «no hay de qué»."],
+      ["¿Me puedes ayudar?", "Cuando estás perdido, confundido o simplemente lidiando con la burocracia danesa."],
+      ["Me llamo…", "Para presentarte."],
+      ["¿Dónde está el baño?", "Frase de supervivencia imprescindible."]
+    ],
+    facts: [
+      "Los daneses casi nunca llaman sin escribir antes un mensaje. Una llamada sin aviso resulta algo alarmante.",
+      "Salir del trabajo a las 16:00 en punto no es pereza: es señal de buena gestión del tiempo y de una vida sana.",
+      "Los padres daneses suelen dejar al bebé fuera en el cochecito mientras toman un café dentro. El bebé está bien. Es a propósito.",
+      "Dividir la cuenta a partes iguales es lo normal, incluso en una cita. No es descortesía: es igualdad.",
+      "Los daneses tienen «foreninger» (asociaciones) para todo: clubes de palomas, huertos urbanos, coros aficionados. Así nacen las amistades.",
+      "Janteloven: la ley no escrita que dice que nadie es mejor que nadie. No presumas. No alardees. No te creas especial.",
+      "El hygge es un concepto real y no solo una palabra de marketing. Significa crear un ambiente cálido y acogedor donde todos se sientan incluidos.",
+      "Los daneses confían en su gobierno y sus instituciones más que casi cualquier otro país del mundo. No es ingenuidad: es una confianza ganada.",
+      "En el sistema escolar danés no hay notas hasta 8.º curso. Es intencionado y se basa en décadas de investigación pedagógica.",
+      "Los daneses tienen uno de los permisos parentales más generosos del mundo: 52 semanas remuneradas que se reparten entre los padres.",
+      "El concepto de «arbejdsglæde» (alegría en el trabajo) existe en danés, pero no tiene equivalente directo en la mayoría de los idiomas.",
+      "En Dinamarca, la bicicleta no es un estilo de vida: es infraestructura. En Copenhague hay más bicicletas que personas.",
+      "Los daneses celebran el Día de la Constitución (Grundlovsdag) el 5 de junio con pícnics, discursos y una cantidad sorprendente de cerveza.",
+      "La sanidad danesa es gratuita en el momento de la atención para todos los residentes, también para ti en cuanto tengas tu tarjeta amarilla."
+    ],
+    light: [
+      "Temporada oscura. Hazte con una lámpara de luz diurna.", "Vuelve la luz. ¡Aguanta!",
+      "Llegó la primavera. Los ciclistas lo celebran.", "Preciosas tardes doradas.",
+      "Casi llega la magia de San Juan.", "¡San Juan! A medianoche apenas oscurece.",
+      "Pleno verano danés. Todo el mundo está en la playa.", "Sigue siendo espléndido.",
+      "Llegan los colores del otoño.", "Empieza la temporada acogedora. Hora del hygge.",
+      "Oscurece temprano. Saca las velas.", "Jul (Navidad). Mágico, a pesar del frío."
+    ],
+    seasons: { spring: "Nublado con algo de sol · Buen tiempo para ir en bici", summer: "Parcialmente soleado · Día perfecto de playa", autumn: "Probable lluvia · Lleva chaqueta", winter: "Frío, posible nieve · Abrígate bien" }
+  },
+  da: {
+    pron: "Udtale",
+    phrases: [
+      ["", "Siges efter hvert måltid til værten. En vigtig social regel."],
+      ["", "Bruges hele tiden: når man støder ind i nogen, vil fange opmærksomheden eller beklager noget."],
+      ["", "Hold altid øjenkontakt, når I skåler. Bryder du den, venter der efter sigende 7 års dårlig sex."],
+      ["", "En vigtig sætning, når du handler."],
+      ["", "Helt i orden at sige. Danskerne skifter straks til engelsk."],
+      ["", "På en restaurant eller i en butik."],
+      ["", "Hilsen om morgenen. Dansk er fuld af slugte stavelser."],
+      ["", "Den største ros, du kan give en stemning eller et samvær."],
+      ["", "Bruges som »selv tak« eller »det var så lidt«."],
+      ["", "Når du er faret vild, er forvirret eller bare skal igennem dansk bureaukrati."],
+      ["", "Sådan præsenterer du dig selv."],
+      ["", "En helt afgørende overlevelsessætning."]
+    ],
+    facts: [
+      "Danskere ringer næsten aldrig uden at skrive først. Et uanmeldt opkald er en smule foruroligende.",
+      "At gå fra arbejde præcis klokken 16 er ikke dovenskab. Det er et tegn på god tidsstyring og et sundt liv.",
+      "Danske forældre lader helt normalt babyen sove udenfor i barnevognen, mens de drikker kaffe indenfor. Barnet har det fint. Det er med vilje.",
+      "Det er normalt at dele regningen ligeligt, også på dates. Det er ikke uhøfligt. Det er ligestilling.",
+      "Danskere har foreninger for alt: brevdueklubber, kolonihaver, amatørkor. Det er sådan, venskaber opstår.",
+      "Janteloven: den uskrevne lov om, at ingen er bedre end andre. Lad være med at prale. Lad være med at vise dig frem. Tro ikke, du er noget særligt.",
+      "Hygge er et ægte begreb og ikke bare et markedsføringsord. Det handler om at skabe en varm stemning, hvor alle føler sig inkluderet.",
+      "Danskere har større tillid til deres regering og institutioner end næsten noget andet folk i verden. Det er ikke naivitet. Tilliden er fortjent.",
+      "I den danske skole gives der ikke karakterer før 8. klasse. Det er bevidst og bygger på årtiers pædagogisk forskning.",
+      "Danmark har en af verdens mest generøse barselsordninger: 52 ugers betalt orlov, som forældrene deler.",
+      "Ordet »arbejdsglæde« findes på dansk, men har ikke noget direkte modstykke i de fleste sprog.",
+      "Cykling i Danmark er ikke en livsstil. Det er infrastruktur. Der er flere cykler end mennesker i København.",
+      "Danskerne fejrer grundlovsdag den 5. juni med picnic, taler og en overraskende mængde øl.",
+      "Det danske sundhedsvæsen er gratis ved brug for alle, der bor her. Også for dig, så snart du har dit gule sundhedskort."
+    ],
+    light: [
+      "Mørketid. Skaf dig en dagslyslampe.", "Lyset vender tilbage. Hold ud!",
+      "Foråret er her. Cyklisterne jubler.", "Smukke gyldne aftener.",
+      "Snart midsommermagi.", "Sankthans! Næsten ikke mørkt ved midnat.",
+      "Dansk højsommer. Alle er på stranden.", "Stadig herligt.",
+      "Efterårsfarverne kommer.", "Hyggesæsonen begynder.",
+      "Mørket kommer tidligt. Frem med stearinlysene.", "Jul. Magisk, trods kulden."
+    ],
+    seasons: { spring: "Skyet med lidt sol · Godt cykelvejr", summer: "Delvis sol · Perfekt stranddag", autumn: "Regn sandsynlig · Tag en jakke med", winter: "Koldt, måske sne · Tag flere lag tøj på" }
+  },
+  de: {
+    pron: "Aussprache",
+    phrases: [
+      ["Danke für das Essen", "Wird nach jeder Mahlzeit zum Gastgeber gesagt. Eine wichtige soziale Regel."],
+      ["Entschuldigung / Sorry", "Ständig im Gebrauch: wenn man jemanden anrempelt, um Aufmerksamkeit bittet oder sich entschuldigt."],
+      ["Prost!", "Beim Anstoßen immer Blickkontakt halten. Wer wegschaut, hat angeblich 7 Jahre schlechten Sex."],
+      ["Was kostet das?", "Ein unverzichtbarer Satz beim Einkaufen."],
+      ["Ich verstehe nicht", "Völlig in Ordnung. Dänen wechseln dann sofort ins Englische."],
+      ["Kann ich bezahlen?", "Im Restaurant oder im Geschäft."],
+      ["Guten Morgen", "Morgengruß. Im Dänischen werden viele Silben verschluckt."],
+      ["Gemütlich / Schön!", "Das größte Kompliment für eine Atmosphäre oder ein Beisammensein."],
+      ["Nicht der Rede wert / Kein Problem", "So sagt man auf Dänisch „gern geschehen“ oder „keine Ursache“."],
+      ["Kannst du mir helfen?", "Wenn du dich verlaufen hast, verwirrt bist oder einfach mit der dänischen Bürokratie kämpfst."],
+      ["Ich heiße…", "So stellst du dich vor."],
+      ["Wo ist die Toilette?", "Ein überlebenswichtiger Satz."]
+    ],
+    facts: [
+      "Dänen rufen fast nie an, ohne vorher eine Nachricht zu schreiben. Ein unangekündigter Anruf ist leicht beunruhigend.",
+      "Pünktlich um 16 Uhr Feierabend zu machen ist keine Faulheit, sondern ein Zeichen für gutes Zeitmanagement und ein gesundes Leben.",
+      "Dänische Eltern lassen ihr Baby ganz selbstverständlich draußen im Kinderwagen, während sie drinnen Kaffee trinken. Dem Baby geht es gut. Das ist Absicht.",
+      "Die Rechnung gleichmäßig zu teilen ist der Normalfall, selbst beim Date. Das ist nicht unhöflich, sondern Gleichberechtigung.",
+      "Dänen haben „foreninger“ (Vereine) für alles: Taubenzüchter, Kleingärten, Laienchöre. So entstehen Freundschaften.",
+      "Janteloven: das ungeschriebene Gesetz, dass niemand besser ist als andere. Nicht angeben. Nicht protzen. Sich nicht für etwas Besonderes halten.",
+      "Hygge ist ein echtes Konzept und nicht nur ein Marketingwort. Es bedeutet, eine gemütliche, warme Atmosphäre zu schaffen, in der sich alle dazugehörig fühlen.",
+      "Dänen vertrauen ihrer Regierung und ihren Institutionen mehr als fast jedes andere Volk der Welt. Das ist keine Naivität, sondern verdientes Vertrauen.",
+      "Im dänischen Schulsystem gibt es bis zur 8. Klasse keine Noten. Das ist Absicht und beruht auf jahrzehntelanger pädagogischer Forschung.",
+      "Dänemark hat eine der großzügigsten Elternzeiten der Welt: 52 bezahlte Wochen, die sich die Eltern teilen.",
+      "Den Begriff „arbejdsglæde“ (Freude an der Arbeit) gibt es im Dänischen, in den meisten Sprachen aber keine direkte Entsprechung.",
+      "Radfahren ist in Dänemark kein Lebensstil, sondern Infrastruktur. In Kopenhagen gibt es mehr Fahrräder als Menschen.",
+      "Die Dänen feiern den Verfassungstag (Grundlovsdag) am 5. Juni mit Picknicks, Reden und erstaunlich viel Bier.",
+      "Das dänische Gesundheitssystem ist für alle Einwohner bei der Behandlung kostenlos, auch für dich, sobald du deine gelbe Karte hast."
+    ],
+    light: [
+      "Dunkle Jahreszeit. Besorg dir eine Tageslichtlampe.", "Das Licht kehrt zurück. Halte durch!",
+      "Der Frühling ist da. Radfahrer jubeln.", "Wunderschöne goldene Abende.",
+      "Bald Mittsommerzauber.", "Mittsommer! Um Mitternacht kaum dunkel.",
+      "Dänischer Hochsommer. Alle sind am Strand.", "Immer noch herrlich.",
+      "Die Herbstfarben kommen.", "Die gemütliche Zeit beginnt. Zeit für Hygge.",
+      "Es wird früh dunkel. Kerzen raus.", "Jul (Weihnachten). Zauberhaft, trotz der Kälte."
+    ],
+    seasons: { spring: "Bewölkt mit etwas Sonne · Gutes Radwetter", summer: "Teilweise sonnig · Perfekter Strandtag", autumn: "Regen wahrscheinlich · Jacke mitnehmen", winter: "Kalt, eventuell Schnee · Warm anziehen" }
+  },
+  uk: {
+    pron: "Вимова",
+    phrases: [
+      ["Дякую за їжу", "Кажуть після кожного прийому їжі господарям. Важливе правило етикету."],
+      ["Перепрошую / Вибачте", "Вживається постійно: коли когось зачепили, хочете привернути увагу або просите вибачення."],
+      ["Будьмо!", "Цокаючись, завжди дивіться в очі. Кажуть, хто відведе погляд, матиме 7 років поганого сексу."],
+      ["Скільки це коштує?", "Незамінна фраза для покупок."],
+      ["Я не розумію", "Цілком нормально. Данці одразу перейдуть на англійську."],
+      ["Можна розрахуватися?", "У ресторані чи магазині."],
+      ["Доброго ранку", "Ранкове привітання. У данській безліч «проковтнутих» складів."],
+      ["Затишно / Чудово!", "Найвищий комплімент атмосфері чи зустрічі."],
+      ["Це нічого / Без проблем", "Так по-данськи кажуть «будь ласка» або «нема за що»."],
+      ["Чи можете ви мені допомогти?", "Коли заблукали, розгубилися або просто маєте справу з данською бюрократією."],
+      ["Мене звати…", "Як представитися."],
+      ["Де туалет?", "Життєво необхідна фраза."]
+    ],
+    facts: [
+      "Данці майже ніколи не телефонують, не написавши спершу повідомлення. Несподіваний дзвінок трохи насторожує.",
+      "Піти з роботи рівно о 16:00 не означає лінуватися. Це ознака вміння керувати часом і здорового життя.",
+      "Данські батьки зазвичай залишають немовлят у візочках надворі, поки самі п'ють каву всередині. З дитиною все гаразд. Так задумано.",
+      "Ділити рахунок порівну тут нормально, навіть на побаченні. Це не неввічливість, а рівність.",
+      "У данців є «foreninger» (товариства) для всього: клуби голубівників, городні ділянки, аматорські хори. Саме так і заводять друзів.",
+      "Janteloven: неписаний закон, за яким ніхто не кращий за інших. Не хизуйтеся. Не випинайтеся. Не вважайте себе особливим.",
+      "Hygge є справжнім поняттям, а не маркетинговим словом. Воно означає створювати затишну, теплу атмосферу, де кожен почувається своїм.",
+      "Данці довіряють своєму уряду та установам більше, ніж майже будь-яка інша нація у світі. Це не наївність: цю довіру заслужено.",
+      "У данських школах не ставлять оцінок до 8-го класу. Це зроблено свідомо й ґрунтується на десятиліттях педагогічних досліджень.",
+      "У Данії одна з найщедріших у світі батьківських відпусток: 52 оплачувані тижні, які батьки ділять між собою.",
+      "Поняття «arbejdsglæde» (радість від роботи) існує в данській, але в більшості мов не має прямого відповідника.",
+      "Велосипед у Данії не стиль життя, а інфраструктура. У Копенгагені велосипедів більше, ніж людей.",
+      "Данці святкують День Конституції (Grundlovsdag) 5 червня з пікніками, промовами та дивовижною кількістю пива.",
+      "Медицина в Данії безоплатна в момент звернення для всіх мешканців, зокрема й для вас, щойно отримаєте жовту картку."
+    ],
+    light: [
+      "Темна пора. Придбайте лампу денного світла.", "Світло повертається. Тримайтеся!",
+      "Прийшла весна. Велосипедисти радіють.", "Чудові золоті вечори.",
+      "Майже магія середини літа.", "Середина літа! Опівночі ледве темніє.",
+      "Розпал данського літа. Усі на пляжі.", "Досі чудово.",
+      "Надходять осінні барви.", "Починається затишна пора. Час для hygge.",
+      "Темніє рано. Діставайте свічки.", "Jul (Різдво). Чарівно, попри холод."
+    ],
+    seasons: { spring: "Хмарно з проясненнями · Гарна погода для велосипеда", summer: "Мінлива хмарність · Ідеальний день для пляжу", autumn: "Ймовірний дощ · Візьміть куртку", winter: "Холодно, можливий сніг · Одягайтеся тепло" }
+  },
+  pl: {
+    pron: "Wymowa",
+    phrases: [
+      ["Dziękuję za posiłek", "Mówi się to po każdym posiłku gospodarzowi. Ważna zasada savoir-vivre."],
+      ["Przepraszam", "Używane bez przerwy: gdy na kogoś wpadniesz, chcesz zwrócić uwagę albo przeprosić."],
+      ["Na zdrowie!", "Stukając się kieliszkami, zawsze patrz w oczy. Podobno odwrócenie wzroku to 7 lat kiepskiego seksu."],
+      ["Ile to kosztuje?", "Niezbędne zdanie na zakupach."],
+      ["Nie rozumiem", "Całkowicie w porządku. Duńczycy od razu przejdą na angielski."],
+      ["Czy mogę zapłacić?", "W restauracji lub w sklepie."],
+      ["Dzień dobry", "Poranne powitanie. W duńskim pełno połykanych sylab."],
+      ["Przytulnie / Uroczo!", "Największy komplement, jaki można powiedzieć o atmosferze albo spotkaniu."],
+      ["To nic / Nie ma problemu", "Duński sposób na powiedzenie „proszę bardzo” albo „nie ma za co”."],
+      ["Możesz mi pomóc?", "Gdy się zgubisz, czegoś nie rozumiesz albo po prostu mierzysz się z duńską biurokracją."],
+      ["Mam na imię…", "Jak się przedstawić."],
+      ["Gdzie jest toaleta?", "Zdanie absolutnie niezbędne do przetrwania."]
+    ],
+    facts: [
+      "Duńczycy prawie nigdy nie dzwonią bez wcześniejszej wiadomości. Niezapowiedziany telefon lekko niepokoi.",
+      "Wyjście z pracy punktualnie o 16:00 to nie lenistwo, tylko oznaka dobrego zarządzania czasem i zdrowego życia.",
+      "Duńscy rodzice często zostawiają niemowlę w wózku na zewnątrz, a sami piją kawę w środku. Dziecku nic nie jest. To celowe.",
+      "Dzielenie rachunku po równo to norma, nawet na randce. To nie nieuprzejmość, tylko równość.",
+      "Duńczycy mają „foreninger” (stowarzyszenia) od wszystkiego: kluby gołębiarzy, ogródki działkowe, amatorskie chóry. Tak rodzą się przyjaźnie.",
+      "Janteloven: niepisane prawo, według którego nikt nie jest lepszy od innych. Nie przechwalaj się. Nie popisuj się. Nie uważaj się za kogoś wyjątkowego.",
+      "Hygge to prawdziwe pojęcie, a nie tylko chwyt marketingowy. Oznacza tworzenie przytulnej, ciepłej atmosfery, w której każdy czuje się mile widziany.",
+      "Duńczycy ufają swojemu rządowi i instytucjom bardziej niż niemal każdy inny naród na świecie. To nie naiwność, to zasłużone zaufanie.",
+      "W duńskich szkołach nie ma ocen aż do 8. klasy. To celowe i oparte na dziesięcioleciach badań pedagogicznych.",
+      "Duńczycy mają jeden z najhojniejszych urlopów rodzicielskich na świecie: 52 płatne tygodnie do podziału między rodziców.",
+      "Pojęcie „arbejdsglæde” (radość z pracy) istnieje w duńskim, ale w większości języków nie ma bezpośredniego odpowiednika.",
+      "Rower w Danii to nie styl życia, tylko infrastruktura. W Kopenhadze jest więcej rowerów niż ludzi.",
+      "Duńczycy obchodzą Dzień Konstytucji (Grundlovsdag) 5 czerwca piknikami, przemówieniami i zaskakującą ilością piwa.",
+      "Duńska opieka zdrowotna jest bezpłatna w momencie korzystania dla wszystkich mieszkańców, także dla Ciebie, gdy tylko dostaniesz żółtą kartę."
+    ],
+    light: [
+      "Ciemna pora roku. Zaopatrz się w lampę do światłoterapii.", "Światło wraca. Wytrzymaj!",
+      "Wiosna nadeszła. Rowerzyści się cieszą.", "Piękne złote wieczory.",
+      "Już prawie magia nocy świętojańskiej.", "Noc świętojańska! O północy prawie nie ma ciemności.",
+      "Szczyt duńskiego lata. Wszyscy są na plaży.", "Wciąż wspaniale.",
+      "Nadchodzą jesienne barwy.", "Zaczyna się przytulny sezon. Czas na hygge.",
+      "Ciemno robi się wcześnie. Czas na świece.", "Jul (Boże Narodzenie). Magicznie, mimo chłodu."
+    ],
+    seasons: { spring: "Pochmurno z przejaśnieniami · Dobra pogoda na rower", summer: "Częściowo słonecznie · Idealny dzień na plażę", autumn: "Prawdopodobny deszcz · Weź kurtkę", winter: "Zimno, możliwy śnieg · Ubierz się ciepło" }
+  },
+  ur: {
+    pron: "تلفظ",
+    phrases: [
+      ["کھانے کا شکریہ", "ہر کھانے کے بعد میزبان سے کہا جاتا ہے۔ سماجی آداب کا ایک بنیادی اصول۔"],
+      ["معاف کیجیے / معذرت", "ہر وقت استعمال ہوتا ہے: کسی سے ٹکرا جانے پر، توجہ حاصل کرنے کے لیے یا معافی مانگنے کے لیے۔"],
+      ["چیئرز!", "گلاس ٹکراتے وقت ہمیشہ آنکھوں میں دیکھیں۔ کہا جاتا ہے کہ نظریں چرانے سے سات سال تک جنسی زندگی خراب رہتی ہے۔"],
+      ["اس کی قیمت کیا ہے؟", "خریداری کے لیے ضروری جملہ۔"],
+      ["مجھے سمجھ نہیں آیا", "بالکل ٹھیک ہے۔ ڈینش لوگ فوراً انگریزی بولنے لگیں گے۔"],
+      ["کیا میں ادائیگی کر دوں؟", "ریستوران یا دکان میں۔"],
+      ["صبح بخیر", "صبح کا سلام۔ ڈینش زبان میں بہت سی آوازیں نگل لی جاتی ہیں۔"],
+      ["پرسکون / خوشگوار!", "کسی ماحول یا محفل کی سب سے بڑی تعریف۔"],
+      ["یہ کچھ نہیں / کوئی مسئلہ نہیں", "شکریے کے جواب میں «کوئی بات نہیں» کہنے کا ڈینش انداز۔"],
+      ["کیا آپ میری مدد کر سکتے ہیں؟", "جب آپ راستہ بھول جائیں، الجھن میں ہوں یا بس ڈینش دفتری نظام سے نمٹ رہے ہوں۔"],
+      ["میرا نام … ہے", "اپنا تعارف کرانے کا طریقہ۔"],
+      ["واش روم کہاں ہے؟", "بقا کے لیے انتہائی ضروری جملہ۔"]
+    ],
+    facts: [
+      "ڈینش لوگ پہلے پیغام بھیجے بغیر شاذ و نادر ہی فون کرتے ہیں۔ اچانک آنے والی کال کچھ پریشان کن سمجھی جاتی ہے۔",
+      "ٹھیک چار بجے دفتر سے نکلنا سستی نہیں، بلکہ وقت کے اچھے انتظام اور صحت مند زندگی کی علامت ہے۔",
+      "ڈینش والدین اکثر بچوں کو پرام میں باہر چھوڑ کر اندر کافی پیتے ہیں۔ بچہ بالکل ٹھیک رہتا ہے۔ یہ جان بوجھ کر کیا جاتا ہے۔",
+      "بل برابر بانٹنا معمول ہے، حتیٰ کہ ڈیٹ پر بھی۔ یہ بدتمیزی نہیں، برابری ہے۔",
+      "ڈینش لوگوں کے پاس ہر چیز کے لیے انجمنیں (foreninger) ہیں: کبوتر بازی کے کلب، باغبانی کے پلاٹ، شوقیہ کوئر۔ دوستیاں ایسے ہی بنتی ہیں۔",
+      "یانتے کا قانون (Janteloven): وہ غیر تحریری اصول جس کے مطابق کوئی کسی سے بہتر نہیں۔ شیخی نہ بگھاریں۔ دکھاوا نہ کریں۔ خود کو خاص نہ سمجھیں۔",
+      "ہیوگا (hygge) ایک حقیقی تصور ہے، محض مارکیٹنگ کا لفظ نہیں۔ اس کا مطلب ایسا گرم اور پرسکون ماحول بنانا ہے جس میں ہر کوئی خود کو شامل محسوس کرے۔",
+      "ڈینش لوگ اپنی حکومت اور اداروں پر دنیا کی تقریباً کسی بھی قوم سے زیادہ بھروسا کرتے ہیں۔ یہ سادہ لوحی نہیں، یہ اعتماد کمایا گیا ہے۔",
+      "ڈنمارک کے اسکولوں میں آٹھویں جماعت تک نمبر نہیں دیے جاتے۔ یہ جان بوجھ کر ہے اور دہائیوں کی تعلیمی تحقیق پر مبنی ہے۔",
+      "ڈنمارک میں والدین کی چھٹی دنیا کی سب سے فراخ دلانہ چھٹیوں میں سے ایک ہے: 52 ہفتے تنخواہ کے ساتھ، جو والدین آپس میں بانٹتے ہیں۔",
+      "«کام کی خوشی» (arbejdsglæde) کا تصور ڈینش زبان میں موجود ہے، لیکن زیادہ تر زبانوں میں اس کا کوئی براہِ راست متبادل نہیں۔",
+      "ڈنمارک میں سائیکل چلانا طرزِ زندگی نہیں بلکہ بنیادی ڈھانچہ ہے۔ کوپن ہیگن میں لوگوں سے زیادہ سائیکلیں ہیں۔",
+      "ڈینش لوگ 5 جون کو یومِ آئین (Grundlovsdag) پکنک، تقریروں اور حیران کن مقدار میں بیئر کے ساتھ مناتے ہیں۔",
+      "ڈنمارک کا صحت کا نظام تمام رہائشیوں کے لیے علاج کے وقت مفت ہے، آپ کے لیے بھی، جیسے ہی آپ کو پیلا کارڈ مل جائے۔"
+    ],
+    light: [
+      "اندھیرے کا موسم۔ دن کی روشنی والا لیمپ لے لیں۔", "روشنی لوٹ رہی ہے۔ ہمت رکھیں!",
+      "بہار آ گئی۔ سائیکل سوار خوش ہیں۔", "خوبصورت سنہری شامیں۔",
+      "وسطِ گرما کا جادو قریب ہے۔", "وسطِ گرما! آدھی رات کو بھی بمشکل اندھیرا۔",
+      "ڈینش گرمیوں کا عروج۔ سب ساحل پر ہیں۔", "اب بھی شاندار۔",
+      "خزاں کے رنگ آ رہے ہیں۔", "آرام دہ موسم شروع۔ ہیوگا (hygge) کا وقت۔",
+      "اندھیرا جلدی ہو جاتا ہے۔ موم بتیاں نکال لیں۔", "کرسمس (Jul)۔ سردی کے باوجود جادوئی ماحول۔"
+    ],
+    seasons: { spring: "ابر آلود، کچھ دھوپ · سائیکل چلانے کے لیے اچھا موسم", summer: "جزوی دھوپ · ساحل کے لیے بہترین دن", autumn: "بارش کا امکان · جیکٹ ساتھ رکھیں", winter: "سردی، برف باری ممکن · گرم کپڑے پہنیں" }
+  },
+  fa: {
+    pron: "تلفظ",
+    phrases: [
+      ["ممنون بابت غذا", "بعد از هر وعدهٔ غذا به میزبان گفته می‌شود. از آداب مهم اجتماعی."],
+      ["ببخشید / معذرت می‌خواهم", "مدام استفاده می‌شود: وقتی به کسی برخورد می‌کنید، برای جلب توجه یا برای عذرخواهی."],
+      ["به سلامتی!", "موقع به هم زدن لیوان‌ها همیشه به چشم طرف نگاه کنید. می‌گویند اگر نگاهتان را بدزدید، هفت سال رابطهٔ جنسی بدی خواهید داشت."],
+      ["قیمتش چند است؟", "جمله‌ای ضروری برای خرید."],
+      ["متوجه نمی‌شوم", "کاملاً پذیرفتنی است. دانمارکی‌ها فوراً به انگلیسی صحبت می‌کنند."],
+      ["می‌توانم حساب کنم؟", "در رستوران یا فروشگاه."],
+      ["صبح بخیر", "سلام صبحگاهی. در زبان دانمارکی هجاهای زیادی بلعیده می‌شوند."],
+      ["دنج / دلنشین!", "بالاترین تعریفی که می‌توان از یک فضا یا دورهمی کرد."],
+      ["چیزی نیست / مشکلی نیست", "روش دانمارکی برای گفتن «خواهش می‌کنم» یا «قابلی نداشت»."],
+      ["می‌توانید کمکم کنید؟", "وقتی گم شده‌اید، سردرگم هستید یا فقط با بوروکراسی دانمارک سروکار دارید."],
+      ["اسم من … است", "برای معرفی خودتان."],
+      ["دستشویی کجاست؟", "جمله‌ای حیاتی برای بقا."]
+    ],
+    facts: [
+      "دانمارکی‌ها تقریباً هیچ‌وقت بدون پیام دادن قبلی زنگ نمی‌زنند. تماس بی‌خبر کمی نگران‌کننده است.",
+      "ترک محل کار دقیقاً ساعت ۴ بعدازظهر تنبلی نیست، بلکه نشانهٔ مدیریت خوب زمان و زندگی سالم است.",
+      "والدین دانمارکی معمولاً نوزاد را در کالسکه بیرون می‌گذارند و خودشان داخل قهوه می‌نوشند. حال بچه خوب است. این کار عمدی است.",
+      "تقسیم مساوی صورت‌حساب امری عادی است، حتی در قرار عاشقانه. این بی‌ادبی نیست، برابری است.",
+      "دانمارکی‌ها برای همه‌چیز انجمن (foreninger) دارند: باشگاه کبوتربازی، باغچه‌های اجاره‌ای، گروه‌های کُر آماتور. دوستی‌ها این‌طور شکل می‌گیرند.",
+      "قانون یانته (Janteloven): قانون نانوشته‌ای که می‌گوید هیچ‌کس از دیگری بهتر نیست. لاف نزنید. خودنمایی نکنید. خودتان را خاص ندانید.",
+      "هوگه (hygge) مفهومی واقعی است و فقط یک واژهٔ تبلیغاتی نیست. یعنی ساختن فضایی گرم و دنج که همه در آن احساس کنند جزئی از جمع‌اند.",
+      "دانمارکی‌ها بیش از تقریباً هر ملت دیگری در جهان به دولت و نهادهایشان اعتماد دارند. این ساده‌لوحی نیست، اعتمادی است که به دست آمده.",
+      "در نظام آموزشی دانمارک تا پایهٔ هشتم نمره‌ای داده نمی‌شود. این عمدی است و بر پایهٔ دهه‌ها پژوهش آموزشی است.",
+      "دانمارک یکی از سخاوتمندانه‌ترین مرخصی‌های والدین در جهان را دارد: ۵۲ هفته با حقوق که والدین بین خود تقسیم می‌کنند.",
+      "مفهوم «شادی در کار» (arbejdsglæde) در زبان دانمارکی وجود دارد، اما در بیشتر زبان‌ها معادل مستقیمی ندارد.",
+      "دوچرخه‌سواری در دانمارک سبک زندگی نیست، زیرساخت است. در کپنهاگ تعداد دوچرخه‌ها از مردم بیشتر است.",
+      "دانمارکی‌ها روز قانون اساسی (Grundlovsdag) را در ۵ ژوئن با پیک‌نیک، سخنرانی و مقدار شگفت‌انگیزی آبجو جشن می‌گیرند.",
+      "نظام درمانی دانمارک برای همهٔ ساکنان هنگام دریافت خدمات رایگان است، از جمله برای شما، به محض اینکه کارت زردتان را بگیرید."
+    ],
+    light: [
+      "فصل تاریکی. یک لامپ نور روز تهیه کنید.", "روشنایی برمی‌گردد. تحمل کنید!",
+      "بهار آمده. دوچرخه‌سوارها خوشحال‌اند.", "عصرهای طلایی و زیبا.",
+      "جادوی میانهٔ تابستان نزدیک است.", "میانهٔ تابستان! نیمه‌شب هم هوا به‌سختی تاریک می‌شود.",
+      "اوج تابستان دانمارک. همه کنار ساحل‌اند.", "هنوز هم عالی.",
+      "رنگ‌های پاییز از راه می‌رسند.", "فصل دنج شروع می‌شود. وقت هوگه (hygge) است.",
+      "تاریکی زود می‌رسد. شمع‌ها را روشن کنید.", "کریسمس (Jul). جادویی، با وجود سرما."
+    ],
+    seasons: { spring: "ابری همراه با کمی آفتاب · هوای خوب برای دوچرخه‌سواری", summer: "نیمه‌آفتابی · روزی عالی برای ساحل", autumn: "احتمال باران · کاپشن بردارید", winter: "سرد، احتمال برف · لباس گرم بپوشید" }
+  }
+};
+
+/* Formatting for the daily strip. English keeps its original wording exactly.
+   Right-to-left languages get Latin text and numbers isolated, so punctuation stays where it belongs. */
+const _DAILY_RTL = ['ar', 'ur', 'fa'];
+const _dIso = (lang, s) => _DAILY_RTL.includes(lang) ? '⁨' + s + '⁩' : String(s);
+const _dNum = (lang, s) => lang === 'fa' ? String(s).replace(/[0-9]/g, d => '۰۱۲۳۴۵۶۷۸۹'[d]) : String(s);
+const _DAILY_LIGHT_HM = [[7, 15], [9, 20], [12, 10], [14, 40], [16, 50], [17, 30], [17, 5], [15, 10], [12, 30], [10, 10], [8, 5], [7, 0]];
+const _DAILY_SEASON_C = { spring: 11, summer: 22, autumn: 8, winter: 2 };
+const _arUnit = (n, one, few, many) => n === 1 ? one : (n >= 3 && n <= 10 ? few : many);
+const _DAILY_HM = {
+  fr: (h, m) => m ? `${h} h ${String(m).padStart(2, '0')}` : `${h} h`,
+  es: (h, m) => m ? `${h} h ${m} min` : `${h} h`,
+  da: (h, m) => m ? `${h} t. ${m} min.` : `${h} timer`,
+  de: (h, m) => m ? `${h} Std. ${m} Min.` : `${h} Std.`,
+  uk: (h, m) => m ? `${h} год ${m} хв` : `${h} год`,
+  pl: (h, m) => m ? `${h} godz. ${m} min` : `${h} godz.`,
+  ar: (h, m) => `${h} ${_arUnit(h, 'ساعة', 'ساعات', 'ساعة')}` + (m ? ` و${m} ${_arUnit(m, 'دقيقة', 'دقائق', 'دقيقة')}` : ''),
+  ur: (h, m) => m ? `${h} گھنٹے ${m} منٹ` : `${h} گھنٹے`,
+  fa: (h, m) => _dNum('fa', m ? `${h} ساعت و ${m} دقیقه` : `${h} ساعت`)
+};
+// Decimal comma where the language writes one; Persian uses its own separator.
+const _dDec = (lang, s) => ['fr', 'es', 'da', 'de', 'uk', 'pl'].includes(lang) ? String(s).replace('.', ',')
+  : lang === 'fa' ? String(s).replace('.', '٫') : String(s);
+const _DAILY_WX = {
+  fr: (a, r) => `~${a} °C en moyenne · ${r} mm de pluie ce mois-ci`,
+  es: (a, r) => `~${a} °C de media · ${r} mm de lluvia este mes`,
+  da: (a, r) => `~${a} °C i gennemsnit · ${r} mm regn denne måned`,
+  de: (a, r) => `~${a} °C im Schnitt · ${r} mm Regen diesen Monat`,
+  uk: (a, r) => `~${a} °C у середньому · ${r} мм опадів цього місяця`,
+  pl: (a, r) => `~${a}°C średnio · ${r} mm opadów w tym miesiącu`,
+  ar: (a, r) => `متوسط ${_dIso('ar', a + '°C')} تقريبًا · ${r} ملم من الأمطار هذا الشهر`,
+  ur: (a, r) => `اوسط تقریباً ${_dIso('ur', a + '°C')} · اس مہینے ${r} ملی میٹر بارش`,
+  fa: (a, r) => `میانگین حدود ${_dIso('fa', _dNum('fa', a) + '°C')} · ${_dNum('fa', r)} میلی‌متر بارش در این ماه`
+};
+const dailyText = {
+  // Returns null for English, so the caller keeps its original strings.
+  phrase: (lang, p, i) => {
+    const D = DAILY_I18N[lang]; if (!D) return null;
+    const t = D.phrases[i] || ['', ''];
+    const q = _dIso(lang, '"' + p.danish + '"');
+    return { main: t[0] ? q + ' — ' + t[0] : q, sub: D.pron + ': ' + _dIso(lang, p.phonetic) + ' · ' + t[1] };
+  },
+  fact: (lang, i) => (DAILY_I18N[lang] && DAILY_I18N[lang].facts[i]) || null,
+  light: (lang, month) => {
+    const D = DAILY_I18N[lang]; if (!D) return null;
+    const [h, m] = _DAILY_LIGHT_HM[month - 1];
+    return { val: _DAILY_HM[lang](h, m), note: D.light[month - 1] };
+  },
+  weather: (lang, avg, rain) => _DAILY_WX[lang] ? _DAILY_WX[lang](_dDec(lang, avg), rain) : `~${avg}°C avg · ${rain}mm this month`,
+  season: (lang, key) => {
+    const D = DAILY_I18N[lang]; if (!D || !D.seasons[key]) return null;
+    return _dIso(lang, _dNum(lang, _DAILY_SEASON_C[key]) + '°C') + ' · ' + D.seasons[key];
+  }
+};
 
 /* ── COMMUNITY STORIES ─────────────────────────────── */
 const STORIES = [

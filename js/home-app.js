@@ -707,6 +707,11 @@ const i18n = {
       const val = i18n.t(key);
       if (val) el.setAttribute('title', val);
     });
+    // The timeline eyebrow is drawn by CSS from data-eyebrow.
+    document.querySelectorAll('[data-i18n-eyebrow]').forEach(el => {
+      const val = i18n.t(el.dataset.i18nEyebrow);
+      if (val) el.dataset.eyebrow = val;
+    });
   },
   setLang: (lang) => {
     window.currentLang = lang;
@@ -2242,9 +2247,12 @@ const updateDailyFeed = () => {
   const phraseSub = document.getElementById('daily-phrase-sub');
   const factVal   = document.getElementById('daily-fact-val');
 
-  if (phraseVal) phraseVal.textContent = `"${phrase.danish}" — ${phrase.meaning}`;
-  if (phraseSub) phraseSub.textContent = `Pronunciation: ${phrase.phonetic} · ${phrase.context}`;
-  if (factVal)   factVal.textContent = fact;
+  // Other languages come from DAILY_I18N; English keeps its original lines.
+  const lang = window.currentLang || 'en';
+  const pT = dailyText.phrase(lang, phrase, dayOfYear % DAILY_PHRASES.length);
+  if (phraseVal) phraseVal.textContent = pT ? pT.main : `"${phrase.danish}" — ${phrase.meaning}`;
+  if (phraseSub) phraseSub.textContent = pT ? pT.sub : `Pronunciation: ${phrase.phonetic} · ${phrase.context}`;
+  if (factVal)   factVal.textContent = dailyText.fact(lang, dayOfYear % CULTURE_FACTS.length) || fact;
 
   // Daylight (approximate for Copenhagen)
   const m = new Date().getMonth() + 1;
@@ -2255,7 +2263,8 @@ const updateDailyFeed = () => {
   };
   const lightVal = document.getElementById('daily-light-val');
   const lightSub = document.getElementById('daily-light-sub');
-  if (lightVal) lightVal.textContent = daylightHours[m];
+  const lT = dailyText.light(lang, m);
+  if (lightVal) lightVal.textContent = lT ? lT.val : daylightHours[m];
   if (lightSub) {
     const notes = {1:'Dark season. Get a daylight lamp.', 2:'Light returning. Hang in there!',
       3:'Spring is here. Cyclists rejoice.', 4:'Beautiful golden evenings.',
@@ -2263,7 +2272,7 @@ const updateDailyFeed = () => {
       7:'Peak Danish summer. Everyone\'s at the beach.', 8:'Still glorious.',
       9:'Autumn colours arriving.', 10:'Cosy season begins. Hygge time.',
       11:'Dark arrives early. Candles out.', 12:'Jul (Christmas). Magical, despite the cold.'};
-    lightSub.textContent = notes[m];
+    lightSub.textContent = lT ? lT.note : notes[m];
   }
 
   // Weather placeholder (would use real API in production)
@@ -2275,7 +2284,12 @@ const updateDailyFeed = () => {
     winter: '2°C · Cold, possibly snowy · Layer up'
   };
   const season = document.documentElement.getAttribute('data-season') || 'spring';
-  if (weatherVal && !weatherVal.dataset.live) weatherVal.textContent = seasons[season];
+  // When the live forecast failed, the monthly average is kept on the element and redrawn in the new language.
+  if (weatherVal && !weatherVal.dataset.live) {
+    weatherVal.textContent = weatherVal.dataset.avg
+      ? dailyText.weather(lang, weatherVal.dataset.avg, weatherVal.dataset.rain)
+      : (dailyText.season(lang, season) || seasons[season]);
+  }
 };
 
 /* ══════════════════════════════════════════════════════
