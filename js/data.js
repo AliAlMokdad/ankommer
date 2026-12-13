@@ -3021,7 +3021,7 @@ const VISA_TREE = {
       ur: "اچھی خبر — آپ کو ویزا کی ضرورت نہیں۔ EU/EEA شہری کی حیثیت سے آپ کو ڈینمارک میں آزادانہ طور پر رہنے اور کام کرنے کا حق ہے۔ 3 ماہ سے زیادہ قیام کی صورت میں International Citizen Service (ICS) میں رجسٹر کرائیں۔",
       fa: "خبر خوب — به ویزا نیاز ندارید. به عنوان شهروند EU/EEA حق دارید آزادانه در دانمارک زندگی و کار کنید. در صورت اقامت بیش از ۳ ماه، در International Citizen Service (ICS) ثبت‌نام کنید.",
     },
-    link: "https://www.nyidanmark.dk/en-GB/You-want-to-apply/EU-EEA-and-Nordic/EU-EEA/Registration-certificate",
+    link: "https://www.nyidanmark.dk/en-GB/You-want-to-apply/Residence-as-a-Nordic-citizen-or-EU-or-EEA-citizen",
     linkText: {
       en: "Register at ICS →", fr: "S'inscrire à l'ICS →", ar: "سجّل في ICS ←", es: "Regístrate en ICS →", da: "Registrér hos ICS →",
       de: "Beim ICS registrieren →", uk: "Зареєструватися в ICS →", pl: "Zarejestruj się w ICS →", ur: "ICS میں رجسٹر کریں ←", fa: "ثبت‌نام در ICS ←",
@@ -3250,7 +3250,7 @@ const VISA_TREE = {
           ur: "ڈینش قانون کے مطابق §7 تحفظ کی درخواستیں ڈنمارک کی سرزمین پر Udlændingestyrelsen یا پولیس اسٹیشن میں جمع کرائی جانی چاہئیں۔ متعلقہ ادارہ درخواست کا اندراج کرتا ہے اور کارروائی کے دوران رہائش کا انتظام کرتا ہے۔ Dansk Flygtningehjælp (ڈینش ریفیوجی کونسل) ایک ریاستی فنڈ یافتہ ادارہ ہے جو مفت قانونی مشاورت فراہم کرتا ہے۔ ANKOMMER صرف معلوماتی ہے اور کسی انفرادی کیس کو نہ سنبھالتا ہے، نہ مشورہ دیتا ہے، نہ متاثر کرتا ہے۔",
           fa: "قانون دانمارک ایجاب می‌کند که درخواست‌های حمایت §7 در خاک دانمارک نزد Udlændingestyrelsen یا کلانتری ارائه شوند. مقام مربوطه درخواست را ثبت می‌کند و در طول رسیدگی، اقامت موقت فراهم می‌کند. Dansk Flygtningehjælp (شورای پناهندگان دانمارک)، نهادی با تأمین مالی دولتی، مشاوره حقوقی رایگان ارائه می‌دهد. ANKOMMER صرفاً اطلاع‌رسانی است و هیچ پرونده فردی را اداره، راهنمایی یا تحت تأثیر قرار نمی‌دهد.",
         },
-        link: "https://www.drc.ngo/our-work/where-we-work/europe/denmark",
+        link: "https://drc.ngo/en/locations/denmark/",
         linkText: {
           en: "Dansk Flygtningehjælp (state-funded) →", fr: "Dansk Flygtningehjælp (financé par l'État) →", ar: "Dansk Flygtningehjælp (ممولة من الدولة) ←", es: "Dansk Flygtningehjælp (financiado por el Estado) →",
           da: "Dansk Flygtningehjælp (statsfinansieret) →", de: "Dansk Flygtningehjælp (staatlich finanziert) →", uk: "Dansk Flygtningehjælp (державне фінансування) →",

@@ -723,120 +723,120 @@ de:`<p>Dies ist <strong>das Allererste, was Sie tun müssen</strong>. Alles ande
 <p><strong>Non-EU citizens:</strong> Usually issued automatically after your residence permit is approved. Can take 2–8 weeks.</p>
 <p><strong>ICS offices (main locations):</strong></p>
 <ul>
-  <li>Copenhagen: Gyldenløvesgade 11, 1600 Copenhagen V</li>
+  <li>Copenhagen: Nyropsgade 1, 1602 Copenhagen V</li>
   <li>Aarhus: Hack Kampmanns Plads 2</li>
-  <li>Odense: Flakhaven 2</li>
-  <li>Aalborg: Godthåbsgade 8</li>
+  <li>Odense: Østre Stationsvej 15</li>
+  <li>Aalborg: Badehusvej 7</li>
 </ul>
-<a href="https://www.nyidanmark.dk/en-GB/You-want-to-apply/Residence-and-work/International-Citizen-Service" target="_blank" rel="noopener">→ Book ICS appointment online</a>`,
+<a href="https://lifeindenmark.borger.dk/settle-in-denmark/ics-international-citizen-service" target="_blank" rel="noopener">→ Book ICS appointment online</a>`,
 da:`<p>Dit CPR-nummer (Civil Personal Registration nummer) er <strong>det absolut vigtigste nummer i dit danske liv.</strong> Det kræves til alt: lægebesøg, skatteregistrering, bankkonto, bibliotekskort, fitnesskort, telefonkontrakter — alt.</p>
 <p><strong>Format:</strong> DDMMÅÅ-XXXX (din fødselsdato + 4 cifre)</p>
 <p><strong>EU-borgere:</strong> Registrer dig hos International Citizen Service (ICS). Ofte samme dag, hvis du har alle dokumenter.</p>
 <p><strong>Ikke-EU-borgere:</strong> Udstedes normalt automatisk, når din opholdstilladelse er godkendt. Kan tage 2–8 uger.</p>
 <p><strong>ICS-kontorer (primære steder):</strong></p>
 <ul>
-  <li>København: Gyldenløvesgade 11, 1600 København V</li>
+  <li>København: Nyropsgade 1, 1602 København V</li>
   <li>Aarhus: Hack Kampmanns Plads 2</li>
-  <li>Odense: Flakhaven 2</li>
-  <li>Aalborg: Godthåbsgade 8</li>
+  <li>Odense: Østre Stationsvej 15</li>
+  <li>Aalborg: Badehusvej 7</li>
 </ul>
-<a href="https://www.nyidanmark.dk/en-GB/You-want-to-apply/Residence-and-work/International-Citizen-Service" target="_blank" rel="noopener">→ Book ICS-tid online</a>`,
+<a href="https://lifeindenmark.borger.dk/settle-in-denmark/ics-international-citizen-service" target="_blank" rel="noopener">→ Book ICS-tid online</a>`,
 fr:`<p>Votre numéro CPR (numéro d'immatriculation civile personnelle) est <strong>le numéro le plus important de votre vie au Danemark.</strong> Il est requis pour absolument tout : consultations médicales, inscription fiscale, banque, carte de bibliothèque, abonnement de gym, contrats téléphoniques — tout.</p>
 <p><strong>Format :</strong> JJMMAA-XXXX (votre date de naissance + 4 chiffres)</p>
 <p><strong>Citoyens UE :</strong> Inscrivez-vous à l'International Citizen Service (ICS). Souvent le jour même si vous avez tous les documents.</p>
 <p><strong>Citoyens non-UE :</strong> Généralement délivré automatiquement après approbation de votre titre de séjour. Peut prendre 2 à 8 semaines.</p>
 <p><strong>Bureaux ICS (principaux sites) :</strong></p>
 <ul>
-  <li>Copenhague : Gyldenløvesgade 11, 1600 Copenhagen V</li>
+  <li>Copenhague : Nyropsgade 1, 1602 Copenhagen V</li>
   <li>Aarhus : Hack Kampmanns Plads 2</li>
-  <li>Odense : Flakhaven 2</li>
-  <li>Aalborg : Godthåbsgade 8</li>
+  <li>Odense : Østre Stationsvej 15</li>
+  <li>Aalborg : Badehusvej 7</li>
 </ul>
-<a href="https://www.nyidanmark.dk/en-GB/You-want-to-apply/Residence-and-work/International-Citizen-Service" target="_blank" rel="noopener">→ Prendre rendez-vous ICS en ligne</a>`,
+<a href="https://lifeindenmark.borger.dk/settle-in-denmark/ics-international-citizen-service" target="_blank" rel="noopener">→ Prendre rendez-vous ICS en ligne</a>`,
 ar:`<p>رقم CPR (رقم التسجيل المدني الشخصي) هو <strong>أهم رقم في حياتك بالدنمارك</strong> على الإطلاق. وهو مطلوب لكل شيء: زيارة الطبيب، التسجيل الضريبي، فتح حساب بنكي، بطاقة المكتبة، عضوية الصالة الرياضية، عقود الهاتف — كل شيء.</p>
 <p><strong>الصيغة:</strong> DDMMYY-XXXX (تاريخ ميلادك + 4 أرقام)</p>
 <p><strong>مواطنو الاتحاد الأوروبي:</strong> سجّل في مركز International Citizen Service (ICS). كثيراً ما يُصدر في نفس اليوم إذا توفرت جميع المستندات.</p>
 <p><strong>مواطنو الدول خارج الاتحاد الأوروبي:</strong> يُصدر عادةً تلقائياً بعد الموافقة على تصريح إقامتك. قد يستغرق من 2 إلى 8 أسابيع.</p>
 <p><strong>مكاتب ICS (المواقع الرئيسية):</strong></p>
 <ul>
-  <li>كوبنهاغن: Gyldenløvesgade 11, 1600 Copenhagen V</li>
+  <li>كوبنهاغن: Nyropsgade 1, 1602 Copenhagen V</li>
   <li>آرهوس: Hack Kampmanns Plads 2</li>
-  <li>أودنسه: Flakhaven 2</li>
-  <li>أولبورغ: Godthåbsgade 8</li>
+  <li>أودنسه: Østre Stationsvej 15</li>
+  <li>أولبورغ: Badehusvej 7</li>
 </ul>
-<a href="https://www.nyidanmark.dk/en-GB/You-want-to-apply/Residence-and-work/International-Citizen-Service" target="_blank" rel="noopener">→ احجز موعد ICS عبر الإنترنت</a>`,
+<a href="https://lifeindenmark.borger.dk/settle-in-denmark/ics-international-citizen-service" target="_blank" rel="noopener">→ احجز موعد ICS عبر الإنترنت</a>`,
 es:`<p>Tu número CPR (número de Registro Personal Civil) es <strong>el número más importante de tu vida en Dinamarca.</strong> Es obligatorio para absolutamente todo: visitas al médico, registro fiscal, cuenta bancaria, tarjeta de biblioteca, membresía de gimnasio, contratos de teléfono — todo.</p>
 <p><strong>Formato:</strong> DDMMAA-XXXX (tu fecha de nacimiento + 4 dígitos)</p>
 <p><strong>Ciudadanos de la UE:</strong> Regístrate en el International Citizen Service (ICS). A menudo el mismo día si tienes todos los documentos.</p>
 <p><strong>Ciudadanos de fuera de la UE:</strong> Generalmente se emite automáticamente tras la aprobación del permiso de residencia. Puede tardar 2–8 semanas.</p>
 <p><strong>Oficinas ICS (principales ubicaciones):</strong></p>
 <ul>
-  <li>Copenhague: Gyldenløvesgade 11, 1600 Copenhagen V</li>
+  <li>Copenhague: Nyropsgade 1, 1602 Copenhagen V</li>
   <li>Aarhus: Hack Kampmanns Plads 2</li>
-  <li>Odense: Flakhaven 2</li>
-  <li>Aalborg: Godthåbsgade 8</li>
+  <li>Odense: Østre Stationsvej 15</li>
+  <li>Aalborg: Badehusvej 7</li>
 </ul>
-<a href="https://www.nyidanmark.dk/en-GB/You-want-to-apply/Residence-and-work/International-Citizen-Service" target="_blank" rel="noopener">→ Reserva cita ICS en línea</a>`,
+<a href="https://lifeindenmark.borger.dk/settle-in-denmark/ics-international-citizen-service" target="_blank" rel="noopener">→ Reserva cita ICS en línea</a>`,
 de:`<p>Ihre CPR-Nummer (Civil Personal Registration, Zivile Personenregistrierungsnummer) ist <strong>die bei weitem wichtigste Nummer in Ihrem dänischen Leben.</strong> Sie ist für absolut alles erforderlich: Arztbesuche, Steueranmeldung, Banking, Bibliotheksausweis, Fitnessstudio-Mitgliedschaft, Telefonverträge — alles.</p>
 <p><strong>Format:</strong> TTMMJJ-XXXX (Ihr Geburtsdatum + 4 Ziffern)</p>
 <p><strong>EU-Bürger:</strong> Melden Sie sich beim International Citizen Service (ICS) an. Häufig noch am selben Tag, wenn alle Dokumente vorliegen.</p>
 <p><strong>Nicht-EU-Bürger:</strong> Wird in der Regel automatisch nach Genehmigung der Aufenthaltsgenehmigung ausgestellt. Kann 2–8 Wochen dauern.</p>
 <p><strong>ICS-Büros (Hauptstandorte):</strong></p>
 <ul>
-  <li>Kopenhagen: Gyldenløvesgade 11, 1600 Copenhagen V</li>
+  <li>Kopenhagen: Nyropsgade 1, 1602 Copenhagen V</li>
   <li>Aarhus: Hack Kampmanns Plads 2</li>
-  <li>Odense: Flakhaven 2</li>
-  <li>Aalborg: Godthåbsgade 8</li>
+  <li>Odense: Østre Stationsvej 15</li>
+  <li>Aalborg: Badehusvej 7</li>
 </ul>
-<a href="https://www.nyidanmark.dk/en-GB/You-want-to-apply/Residence-and-work/International-Citizen-Service" target="_blank" rel="noopener">→ ICS-Termin online buchen</a>`,
+<a href="https://lifeindenmark.borger.dk/settle-in-denmark/ics-international-citizen-service" target="_blank" rel="noopener">→ ICS-Termin online buchen</a>`,
           uk:`<p>Ваш номер CPR (Civil Personal Registration — цивільний персональний реєстраційний номер) — це <strong>найважливіший номер у вашому данському житті.</strong> Він потрібен абсолютно для всього: відвідування лікаря, реєстрації у податковій, банківських послуг, бібліотечного квитка, членства в спортзалі, телефонних договорів — усього.</p>
 <p><strong>Формат:</strong> ДДММРР-ХXXX (дата народження + 4 цифри)</p>
 <p><strong>Громадяни ЄС:</strong> Реєструйтесь у International Citizen Service (ICS). Часто видається того ж дня за наявності всіх документів.</p>
 <p><strong>Громадяни не-ЄС:</strong> Зазвичай видається автоматично після затвердження дозволу на проживання. Може зайняти 2–8 тижнів.</p>
 <p><strong>Відділення ICS (основні локації):</strong></p>
 <ul>
-  <li>Копенгаген: Gyldenløvesgade 11, 1600 Copenhagen V</li>
+  <li>Копенгаген: Nyropsgade 1, 1602 Copenhagen V</li>
   <li>Орхус: Hack Kampmanns Plads 2</li>
-  <li>Оденсе: Flakhaven 2</li>
-  <li>Ольборг: Godthåbsgade 8</li>
+  <li>Оденсе: Østre Stationsvej 15</li>
+  <li>Ольборг: Badehusvej 7</li>
 </ul>
-<a href="https://www.nyidanmark.dk/en-GB/You-want-to-apply/Residence-and-work/International-Citizen-Service" target="_blank" rel="noopener">→ Записатися на прийом до ICS онлайн</a>`,
+<a href="https://lifeindenmark.borger.dk/settle-in-denmark/ics-international-citizen-service" target="_blank" rel="noopener">→ Записатися на прийом до ICS онлайн</a>`,
           pl:`<p>Twój numer CPR (Civil Personal Registration — duński numer identyfikacyjny, odpowiednik polskiego PESEL-u) to <strong>najważniejszy numer w twoim duńskim życiu.</strong> Jest wymagany do absolutnie wszystkiego: wizyt lekarskich, rejestracji podatkowej, konta bankowego, karty bibliotecznej, karnetu na siłownię, umów telefonicznych — do wszystkiego.</p>
 <p><strong>Format:</strong> DDMMRR-XXXX (data urodzenia + 4 cyfry)</p>
 <p><strong>Obywatele UE:</strong> Rejestracja w International Citizen Service (ICS). Często wydawany tego samego dnia, jeśli masz wszystkie dokumenty.</p>
 <p><strong>Obywatele spoza UE:</strong> Zazwyczaj wydawany automatycznie po zatwierdzeniu zezwolenia na pobyt. Może to potrwać 2–8 tygodni.</p>
 <p><strong>Biura ICS (główne lokalizacje):</strong></p>
 <ul>
-  <li>Kopenhaga: Gyldenløvesgade 11, 1600 Copenhagen V</li>
+  <li>Kopenhaga: Nyropsgade 1, 1602 Copenhagen V</li>
   <li>Aarhus: Hack Kampmanns Plads 2</li>
-  <li>Odense: Flakhaven 2</li>
-  <li>Aalborg: Godthåbsgade 8</li>
+  <li>Odense: Østre Stationsvej 15</li>
+  <li>Aalborg: Badehusvej 7</li>
 </ul>
-<a href="https://www.nyidanmark.dk/en-GB/You-want-to-apply/Residence-and-work/International-Citizen-Service" target="_blank" rel="noopener">→ Zarezerwuj wizytę ICS online</a>`,
+<a href="https://lifeindenmark.borger.dk/settle-in-denmark/ics-international-citizen-service" target="_blank" rel="noopener">→ Zarezerwuj wizytę ICS online</a>`,
           ur:`<p>آپ کا CPR نمبر (Civil Personal Registration number) <strong>آپ کی ڈینش زندگی کا سب سے اہم نمبر ہے۔</strong> یہ ہر چیز کے لیے ضروری ہے: ڈاکٹر کے دورے، ٹیکس اندراج، بینکنگ، لائبریری کارڈ، جم ممبرشپ، فون کنٹریکٹ — سب کچھ۔</p>
 <p><strong>فارمیٹ:</strong> DDMMYY-XXXX (آپ کی تاریخ پیدائش + 4 ہندسے)</p>
 <p><strong>یورپی یونین کے شہری:</strong> International Citizen Service (ICS) میں رجسٹر کریں۔ تمام دستاویزات ہوں تو اکثر اسی دن جاری ہوتا ہے۔</p>
 <p><strong>یورپی یونین سے باہر کے شہری:</strong> عام طور پر رہائشی پرمٹ منظور ہونے کے بعد خود بخود جاری ہوتا ہے۔ 2 سے 8 ہفتے لگ سکتے ہیں۔</p>
 <p><strong>ICS دفاتر (اہم مقامات):</strong></p>
 <ul>
-  <li>کوپن ہیگن: Gyldenløvesgade 11, 1600 Copenhagen V</li>
+  <li>کوپن ہیگن: Nyropsgade 1, 1602 Copenhagen V</li>
   <li>آرہس: Hack Kampmanns Plads 2</li>
-  <li>اوڈینسے: Flakhaven 2</li>
-  <li>آل بورگ: Godthåbsgade 8</li>
+  <li>اوڈینسے: Østre Stationsvej 15</li>
+  <li>آل بورگ: Badehusvej 7</li>
 </ul>
-<a href="https://www.nyidanmark.dk/en-GB/You-want-to-apply/Residence-and-work/International-Citizen-Service" target="_blank" rel="noopener">→ آن لائن ICS اپوائنٹمنٹ بک کریں</a>`,
+<a href="https://lifeindenmark.borger.dk/settle-in-denmark/ics-international-citizen-service" target="_blank" rel="noopener">→ آن لائن ICS اپوائنٹمنٹ بک کریں</a>`,
           fa:`<p>شماره CPR شما (Civil Personal Registration — شماره ثبت شخصی مدنی) <strong>مهم‌ترین عدد در زندگی دانمارکی شماست.</strong> برای همه چیز لازم است: ویزیت پزشک، ثبت مالیاتی، بانکداری، کارت کتابخانه، عضویت در باشگاه، قرارداد تلفن — همه چیز.</p>
 <p><strong>فرمت:</strong> DDMMYY-XXXX (تاریخ تولد + ۴ رقم)</p>
 <p><strong>شهروندان اتحادیه اروپا:</strong> در International Citizen Service (ICS) ثبت‌نام کنید. اغلب همان روز اگر همه مدارک را داشته باشید.</p>
 <p><strong>شهروندان غیر اتحادیه اروپا:</strong> معمولاً بعد از تأیید مجوز اقامت به‌صورت خودکار صادر می‌شود. ممکن است ۲ تا ۸ هفته طول بکشد.</p>
 <p><strong>دفاتر ICS (مکان‌های اصلی):</strong></p>
 <ul>
-  <li>کپنهاگ: Gyldenløvesgade 11, 1600 Copenhagen V</li>
+  <li>کپنهاگ: Nyropsgade 1, 1602 Copenhagen V</li>
   <li>آرهوس: Hack Kampmanns Plads 2</li>
-  <li>اودنسه: Flakhaven 2</li>
-  <li>آلبورگ: Godthåbsgade 8</li>
+  <li>اودنسه: Østre Stationsvej 15</li>
+  <li>آلبورگ: Badehusvej 7</li>
 </ul>
-<a href="https://www.nyidanmark.dk/en-GB/You-want-to-apply/Residence-and-work/International-Citizen-Service" target="_blank" rel="noopener">→ رزرو وقت ICS آنلاین</a>` }
+<a href="https://lifeindenmark.borger.dk/settle-in-denmark/ics-international-citizen-service" target="_blank" rel="noopener">→ رزرو وقت ICS آنلاین</a>` }
       },
       {
         icon: "🔐",
@@ -878,43 +878,43 @@ de:`<p>MitID ist Dänemarks nationales System für die digitale Identität. Betr
         content: { en:`<p>e-Boks is Denmark's official digital mailbox. Every letter from SKAT, Udbetaling Danmark, your municipality, your bank, and the government goes here. Not to your physical mailbox. Not to your email. Here.</p>
 <p class="callout-warning"><strong>This is critical:</strong> People have missed tax deadlines, permit renewal notices, and benefit payment confirmations because they didn't check e-Boks. Set a weekly calendar reminder right now.</p>
 <p>Download the e-Boks app. Enable push notifications. Set email forwarding in settings so you get an email when something new arrives.</p>
-<a href="https://www.e-boks.com/dk/en/" target="_blank" rel="noopener">→ e-Boks website</a>`,
+<a href="https://private.e-boks.com/danmark/en" target="_blank" rel="noopener">→ e-Boks website</a>`,
 da:`<p>e-Boks er Danmarks officielle digitale postkasse. Hvert brev fra SKAT, Udbetaling Danmark, din kommune, din bank og staten ender her. Ikke i din fysiske postkasse. Ikke i din e-mail. Her.</p>
 <p class="callout-warning"><strong>Dette er afgørende:</strong> Folk har misset skattefrister, meddelelser om fornyelse af opholdstilladelse og bekræftelser på ydelsesbetalinger, fordi de ikke tjekkede e-Boks. Sæt en ugentlig kalender-påmindelse nu.</p>
 <p>Download e-Boks-appen. Aktiver push-notifikationer. Opsæt e-mail-videresendelse i indstillingerne, så du modtager en e-mail, når noget nyt ankommer.</p>
-<a href="https://www.e-boks.com/dk/en/" target="_blank" rel="noopener">→ e-Boks hjemmeside</a>`,
+<a href="https://private.e-boks.com/danmark/en" target="_blank" rel="noopener">→ e-Boks hjemmeside</a>`,
 fr:`<p>e-Boks est la boîte aux lettres numérique officielle du Danemark. Chaque courrier de SKAT, d'Udbetaling Danmark, de votre commune, de votre banque et du gouvernement y arrive. Pas dans votre boîte aux lettres physique. Pas dans votre e-mail. Ici.</p>
 <p class="callout-warning"><strong>C'est crucial :</strong> Des personnes ont manqué des délais fiscaux, des avis de renouvellement de permis et des confirmations de paiement de prestations faute d'avoir consulté e-Boks. Configurez dès maintenant un rappel hebdomadaire dans votre agenda.</p>
 <p>Téléchargez l'application e-Boks. Activez les notifications push. Configurez le transfert par e-mail dans les paramètres pour recevoir un e-mail à chaque nouveau courrier.</p>
-<a href="https://www.e-boks.com/dk/en/" target="_blank" rel="noopener">→ Site web e-Boks</a>`,
+<a href="https://private.e-boks.com/danmark/en" target="_blank" rel="noopener">→ Site web e-Boks</a>`,
 ar:`<p>e-Boks هو صندوق البريد الرقمي الرسمي في الدنمارك. كل رسالة من SKAT، وUdbetaling Danmark، وبلديتك، وبنكك، والحكومة تصل هنا. ليس إلى صندوق بريدك المادي. وليس إلى بريدك الإلكتروني. هنا تحديداً.</p>
 <p class="callout-warning"><strong>هذا أمر بالغ الأهمية:</strong> فقد أشخاص مواعيد ضريبية وإشعارات تجديد تصاريح وتأكيدات صرف مستحقات لأنهم لم يتحققوا من e-Boks. اضبط تذكيراً أسبوعياً في تقويمك الآن.</p>
 <p>حمّل تطبيق e-Boks. فعّل الإشعارات الفورية. اضبط إعادة توجيه البريد الإلكتروني في الإعدادات كي تتلقى إشعاراً عند وصول أي رسالة جديدة.</p>
-<a href="https://www.e-boks.com/dk/en/" target="_blank" rel="noopener">→ موقع e-Boks</a>`,
+<a href="https://private.e-boks.com/danmark/en" target="_blank" rel="noopener">→ موقع e-Boks</a>`,
 es:`<p>e-Boks es el buzón digital oficial de Dinamarca. Cada carta de SKAT, Udbetaling Danmark, tu municipio, tu banco y el gobierno llega aquí. No a tu buzón físico. No a tu correo electrónico. Aquí.</p>
 <p class="callout-warning"><strong>Esto es crucial:</strong> Personas han perdido plazos fiscales, avisos de renovación de permisos y confirmaciones de pagos de prestaciones porque no revisaron e-Boks. Pon un recordatorio semanal en tu calendario ahora mismo.</p>
 <p>Descarga la app de e-Boks. Activa las notificaciones push. Configura el reenvío por correo en los ajustes para recibir un email cuando llegue algo nuevo.</p>
-<a href="https://www.e-boks.com/dk/en/" target="_blank" rel="noopener">→ Sitio web de e-Boks</a>`,
+<a href="https://private.e-boks.com/danmark/en" target="_blank" rel="noopener">→ Sitio web de e-Boks</a>`,
 de:`<p>e-Boks ist Dänemarks offizieller digitaler Briefkasten. Jeder Brief von SKAT, Udbetaling Danmark, Ihrer Gemeinde, Ihrer Bank und der Regierung geht hierhin. Nicht in Ihren physischen Briefkasten. Nicht in Ihre E-Mail. Hierhin.</p>
 <p class="callout-warning"><strong>Das ist entscheidend:</strong> Menschen haben Steuerfristen, Hinweise zur Verlängerung von Aufenthaltsgenehmigungen und Leistungsbestätigungen verpasst, weil sie e-Boks nicht geprüft haben. Richten Sie jetzt eine wöchentliche Kalendererinnerung ein.</p>
 <p>Laden Sie die e-Boks-App herunter. Aktivieren Sie Push-Benachrichtigungen. Stellen Sie die E-Mail-Weiterleitung in den Einstellungen ein, damit Sie eine E-Mail erhalten, wenn etwas Neues ankommt.</p>
-<a href="https://www.e-boks.com/dk/en/" target="_blank" rel="noopener">→ e-Boks Webseite</a>`,
+<a href="https://private.e-boks.com/danmark/en" target="_blank" rel="noopener">→ e-Boks Webseite</a>`,
           uk:`<p>e-Boks — офіційна цифрова поштова скринька Данії. Кожен лист від SKAT, Udbetaling Danmark, вашої муніципії, банку та уряду приходить сюди. Не до вашої фізичної поштової скриньки. Не на email. Саме сюди.</p>
 <p class="callout-warning"><strong>Це критично важливо:</strong> Люди пропускали податкові дедлайни, повідомлення про продовження дозволів і підтвердження виплат — бо не перевіряли e-Boks. Поставте щотижневий нагадувач у календарі прямо зараз.</p>
 <p>Завантажте додаток e-Boks. Увімкніть push-сповіщення. Налаштуйте пересилання на email у параметрах, щоб отримувати сповіщення про нові листи.</p>
-<a href="https://www.e-boks.com/dk/en/" target="_blank" rel="noopener">→ Сайт e-Boks</a>`,
+<a href="https://private.e-boks.com/danmark/en" target="_blank" rel="noopener">→ Сайт e-Boks</a>`,
           pl:`<p>e-Boks to oficjalna cyfrowa skrzynka pocztowa Danii. Każde pismo od SKAT, Udbetaling Danmark, twojej gminy, banku i rządu trafia właśnie tutaj. Nie do fizycznej skrzynki. Nie na e-mail. Tutaj.</p>
 <p class="callout-warning"><strong>To jest kluczowe:</strong> Ludzie przegapiali terminy podatkowe, powiadomienia o odnowieniu zezwoleń i potwierdzenia wypłat zasiłków, bo nie sprawdzali e-Boks. Ustaw teraz cotygodniowe przypomnienie w kalendarzu.</p>
 <p>Pobierz aplikację e-Boks. Włącz powiadomienia push. Skonfiguruj przekierowanie na e-mail w ustawieniach, aby dostawać powiadomienie o każdej nowej przesyłce.</p>
-<a href="https://www.e-boks.com/dk/en/" target="_blank" rel="noopener">→ Strona e-Boks</a>`,
+<a href="https://private.e-boks.com/danmark/en" target="_blank" rel="noopener">→ Strona e-Boks</a>`,
           ur:`<p>e-Boks ڈنمارک کا سرکاری ڈیجیٹل میل باکس ہے۔ SKAT (ڈنمارک کا محکمہ ٹیکس)، Udbetaling Danmark، آپ کی میونسپلٹی، آپ کے بینک اور حکومت کا ہر خط یہاں آتا ہے۔ نہ آپ کے فزیکل میل باکس میں۔ نہ آپ کی ای میل پر۔ یہاں۔</p>
 <p class="callout-warning"><strong>یہ انتہائی ضروری ہے:</strong> لوگ ٹیکس کی آخری تاریخیں، پرمٹ تجدید کے نوٹسز اور فوائد کی ادائیگی کی تصدیقیں چھوڑ چکے ہیں کیونکہ انہوں نے e-Boks چیک نہیں کی۔ ابھی ہفتہ وار کیلنڈر یاد دہانی سیٹ کریں۔</p>
 <p>e-Boks ایپ ڈاؤنلوڈ کریں۔ پش نوٹیفیکیشن فعال کریں۔ سیٹنگز میں ای میل فارورڈنگ ترتیب دیں تاکہ کوئی نئی چیز آنے پر ای میل ملے۔</p>
-<a href="https://www.e-boks.com/dk/en/" target="_blank" rel="noopener">→ e-Boks ویب سائٹ</a>`,
+<a href="https://private.e-boks.com/danmark/en" target="_blank" rel="noopener">→ e-Boks ویب سائٹ</a>`,
           fa:`<p>e-Boks صندوق پستی دیجیتال رسمی دانمارک است. همه‌ی نامه‌های SKAT، Udbetaling Danmark، شهرداری شما، بانک شما و دولت به اینجا فرستاده می‌شود. نه به صندوق پستی فیزیکی شما. نه به ایمیلتان. به همین‌جا.</p>
 <p class="callout-warning"><strong>این موضوع حیاتی است:</strong> کسانی بوده‌اند که چون e-Boks را بررسی نکرده‌اند، مهلت‌های مالیاتی، اطلاعیه‌های تمدید مجوز اقامت و تأییدیه‌های پرداخت مزایا را از دست داده‌اند. همین حالا یک یادآور هفتگی در تقویم خود تنظیم کنید.</p>
 <p>اپلیکیشن e-Boks را دانلود کنید. اعلان‌های آن را روشن کنید. در تنظیمات، ارسال اطلاع‌رسانی به ایمیل را فعال کنید تا هر بار که چیز تازه‌ای می‌رسد، ایمیلی دریافت کنید.</p>
-<a href="https://www.e-boks.com/dk/en/" target="_blank" rel="noopener">→ وب‌سایت e-Boks</a>` }
+<a href="https://private.e-boks.com/danmark/en" target="_blank" rel="noopener">→ وب‌سایت e-Boks</a>` }
       },
       {
         icon: "🏦",
@@ -3051,52 +3051,52 @@ de:`<p>Die meisten dänischen Banken verlangen eine CPR-Nummer, um ein vollstän
         content: { en:`<p>Your <strong>sundhedskort</strong> (health insurance card) is the yellow plastic card that proves you're entitled to free Danish healthcare. It comes automatically in the mail, typically 2–4 weeks after your CPR number is issued.</p>
 <p>It contains your CPR number, your name, and — critically — the name and address of <strong>your assigned GP (praktiserende læge)</strong>.</p>
 <p class="callout-warning">Until you receive your sundhedskort, you are <strong>not covered</strong> by the Danish public health system. If you need a doctor before it arrives: visit an out-of-hours clinic (lægevagten), call 1813 for guidance, or see a private doctor and claim the cost back later via SKAT. Also check if your home country insurance covers the gap period.</p>
-<p>If your card is lost or damaged: order a replacement at <a href="https://sundhedskort.dk" target="_blank" rel="noopener">sundhedskort.dk</a> using your MitID. A new one arrives within a week.</p>
+<p>If your card is lost or damaged: order a replacement at <a href="https://www.borger.dk/sundhed-og-sygdom/sundhedskort--laegevalg-og-tandlaege/nyt-sundhedskort" target="_blank" rel="noopener">borger.dk</a> using your MitID. A new one arrives within a week.</p>
 <a href="https://www.sundhed.dk/borger/patientrettigheder/sygesikring-og-laegevalg/det-gule-sundhedskort/" target="_blank" rel="noopener">→ About the sundhedskort (sundhed.dk official)</a>`,
 da:`<p>Dit <strong>sundhedskort</strong> (sygesikringsbevis) er det gule plastikkort, der beviser din ret til gratis dansk sundhedspleje. Det ankommer automatisk med posten, typisk 2–4 uger efter dit CPR-nummer er udstedt.</p>
 <p>Det indeholder dit CPR-nummer, dit navn og — afgørende — navn og adresse på <strong>din praktiserende læge</strong>.</p>
 <p class="callout-warning">Indtil du modtager dit sundhedskort, er du <strong>ikke dækket</strong> af det danske offentlige sundhedssystem. Har du brug for en læge, inden det ankommer: besøg en lægevagt, ring til 1813 for vejledning, eller se en privat læge og få udgifterne refunderet senere. Tjek også om dit hjemlands forsikring dækker overgangsperioden.</p>
-<p>Er kortet tabt eller beskadiget: bestil et nyt på <a href="https://sundhedskort.dk" target="_blank" rel="noopener">sundhedskort.dk</a> med MitID. Et nyt ankommer inden for en uge.</p>
+<p>Er kortet tabt eller beskadiget: bestil et nyt på <a href="https://www.borger.dk/sundhed-og-sygdom/sundhedskort--laegevalg-og-tandlaege/nyt-sundhedskort" target="_blank" rel="noopener">borger.dk</a> med MitID. Et nyt ankommer inden for en uge.</p>
 <a href="https://www.sundhed.dk/borger/patientrettigheder/sygesikring-og-laegevalg/det-gule-sundhedskort/" target="_blank" rel="noopener">→ Om sundhedskortet (sundhed.dk officiel)</a>`,
 fr:`<p>Votre <strong>sundhedskort</strong> (carte d'assurance maladie) est la carte plastique jaune qui prouve votre droit aux soins de santé danois gratuits. Elle arrive automatiquement par courrier, généralement 2 à 4 semaines après l'émission de votre numéro CPR.</p>
 <p>Elle contient votre numéro CPR, votre nom et — élément crucial — le nom et l'adresse de <strong>votre médecin généraliste attribué (praktiserende læge)</strong>.</p>
 <p class="callout-warning">Jusqu'à la réception de votre sundhedskort, vous n'êtes <strong>pas couvert</strong> par le système de santé public danois. Si vous avez besoin d'un médecin avant son arrivée : consultez une clinique hors horaires (lægevagten), appelez le 1813 pour des conseils, ou consultez un médecin privé et réclamez les frais plus tard via SKAT. Vérifiez également si l'assurance de votre pays d'origine couvre la période de transition.</p>
-<p>Si votre carte est perdue ou endommagée : commandez un remplacement sur <a href="https://sundhedskort.dk" target="_blank" rel="noopener">sundhedskort.dk</a> avec votre MitID. La nouvelle carte arrive en moins d'une semaine.</p>
+<p>Si votre carte est perdue ou endommagée : commandez un remplacement sur <a href="https://www.borger.dk/sundhed-og-sygdom/sundhedskort--laegevalg-og-tandlaege/nyt-sundhedskort" target="_blank" rel="noopener">borger.dk</a> avec votre MitID. La nouvelle carte arrive en moins d'une semaine.</p>
 <a href="https://www.sundhed.dk/borger/patientrettigheder/sygesikring-og-laegevalg/det-gule-sundhedskort/" target="_blank" rel="noopener">→ À propos du sundhedskort (sundhed.dk officiel)</a>`,
 ar:`<p><strong>sundhedskort</strong> (بطاقة التأمين الصحي) هي البطاقة البلاستيكية الصفراء التي تُثبت حقك في الرعاية الصحية الدنماركية المجانية. تصل تلقائياً بالبريد عادةً بعد 2–4 أسابيع من إصدار رقم CPR.</p>
 <p>تحتوي على رقم CPR واسمك وبالأهم — اسم وعنوان <strong>طبيبك العام المعيّن (praktiserende læge)</strong>.</p>
 <p class="callout-warning">حتى تستلم sundhedskort، أنت <strong>غير مشمول</strong> بنظام الصحة العام الدنماركي. إذا احتجت طبيباً قبل وصولها: زر عيادة ما خارج أوقات العمل (lægevagten)، أو اتصل بـ 1813 للإرشاد، أو استشر طبيباً خاصاً وطالب بالتعويض لاحقاً عبر SKAT. تحقق أيضاً من تغطية تأمين بلدك الأصلي لفترة الانتقال.</p>
-<p>إن فُقدت البطاقة أو تلفت: اطلب استبدالها على <a href="https://sundhedskort.dk" target="_blank" rel="noopener">sundhedskort.dk</a> باستخدام MitID. تصل البطاقة الجديدة خلال أسبوع.</p>
+<p>إن فُقدت البطاقة أو تلفت: اطلب استبدالها على <a href="https://www.borger.dk/sundhed-og-sygdom/sundhedskort--laegevalg-og-tandlaege/nyt-sundhedskort" target="_blank" rel="noopener">borger.dk</a> باستخدام MitID. تصل البطاقة الجديدة خلال أسبوع.</p>
 <a href="https://www.sundhed.dk/borger/patientrettigheder/sygesikring-og-laegevalg/det-gule-sundhedskort/" target="_blank" rel="noopener">← حول sundhedskort (sundhed.dk رسمي)</a>`,
 es:`<p>Tu <strong>sundhedskort</strong> (tarjeta del seguro médico) es la tarjeta de plástico amarilla que acredita tu derecho a la sanidad pública gratuita de Dinamarca. Llega automáticamente por correo, normalmente entre 2 y 4 semanas después de que se emita tu número CPR.</p>
 <p>Contiene tu número CPR, tu nombre y, lo más importante, el nombre y la dirección de <strong>tu médico de cabecera asignado (praktiserende læge)</strong>.</p>
 <p class="callout-warning">Hasta que recibas tu sundhedskort, <strong>no estás cubierto</strong> por el sistema de salud público danés. Si necesitas un médico antes de que llegue: acude a una clínica de atención urgente (lægevagten), llama al 1813 para orientarte, o ve a un médico privado y solicita el reembolso más adelante a través de SKAT. Comprueba también si el seguro de tu país de origen cubre el período de transición.</p>
-<p>Si pierdes o dañas la tarjeta: pide un reemplazo en <a href="https://sundhedskort.dk" target="_blank" rel="noopener">sundhedskort.dk</a> con tu MitID. La nueva tarjeta llega en menos de una semana.</p>
+<p>Si pierdes o dañas la tarjeta: pide un reemplazo en <a href="https://www.borger.dk/sundhed-og-sygdom/sundhedskort--laegevalg-og-tandlaege/nyt-sundhedskort" target="_blank" rel="noopener">borger.dk</a> con tu MitID. La nueva tarjeta llega en menos de una semana.</p>
 <a href="https://www.sundhed.dk/borger/patientrettigheder/sygesikring-og-laegevalg/det-gule-sundhedskort/" target="_blank" rel="noopener">→ Sobre el sundhedskort (sundhed.dk oficial)</a>`,
 de:`<p>Ihr <strong>sundhedskort</strong> (Krankenversicherungskarte) ist die gelbe Plastikkarte, die Ihren Anspruch auf kostenlose dänische Gesundheitsversorgung belegt. Sie kommt automatisch per Post, in der Regel 2–4 Wochen nach Ausstellung Ihrer CPR-Nummer.</p>
 <p>Sie enthält Ihre CPR-Nummer, Ihren Namen und — besonders wichtig — Name und Adresse Ihres <strong>zugeteilten Hausarztes (praktiserende læge)</strong>.</p>
 <p class="callout-warning">Bis Sie Ihr sundhedskort erhalten, sind Sie <strong>nicht</strong> vom dänischen öffentlichen Gesundheitssystem abgedeckt. Falls Sie vorher einen Arzt benötigen: besuchen Sie eine Notaufnahme-Klinik (lægevagten), rufen Sie 1813 für Beratung an, oder konsultieren Sie einen Privatarzt und fordern Sie die Kosten später über SKAT zurück. Prüfen Sie außerdem, ob Ihre Krankenversicherung aus dem Heimatland die Übergangszeit abdeckt.</p>
-<p>Bei Verlust oder Beschädigung der Karte: Bestellen Sie auf <a href="https://sundhedskort.dk" target="_blank" rel="noopener">sundhedskort.dk</a> mit MitID einen Ersatz. Die neue Karte kommt innerhalb einer Woche an.</p>
+<p>Bei Verlust oder Beschädigung der Karte: Bestellen Sie auf <a href="https://www.borger.dk/sundhed-og-sygdom/sundhedskort--laegevalg-og-tandlaege/nyt-sundhedskort" target="_blank" rel="noopener">borger.dk</a> mit MitID einen Ersatz. Die neue Karte kommt innerhalb einer Woche an.</p>
 <a href="https://www.sundhed.dk/borger/patientrettigheder/sygesikring-og-laegevalg/det-gule-sundhedskort/" target="_blank" rel="noopener">→ Über das sundhedskort (sundhed.dk offiziell)</a>`,
           uk:`<p>Ваша <strong>sundhedskort</strong> (картка медичного страхування) — це жовта пластикова картка, яка підтверджує ваше право на безкоштовну данську охорону здоров'я. Вона автоматично надходить поштою, зазвичай через 2–4 тижні після видачі номера CPR.</p>
 <p>Картка містить ваш номер CPR, ім'я та — що дуже важливо — ім'я та адресу <strong>вашого закріпленого сімейного лікаря (praktiserende læge)</strong>.</p>
 <p class="callout-warning">До отримання sundhedskort ви <strong>не охоплені</strong> данською державною системою охорони здоров'я. Якщо потрібен лікар до її прибуття: зверніться до нічної клініки (lægevagten), зателефонуйте на 1813 за порадою, або відвідайте приватного лікаря і потім відшкодуйте витрати через SKAT. Також перевірте, чи покриває страхування вашої країни перехідний період.</p>
-<p>Якщо картку втрачено або пошкоджено: замовте заміну на <a href="https://sundhedskort.dk" target="_blank" rel="noopener">sundhedskort.dk</a> через MitID. Нова приходить протягом тижня.</p>
+<p>Якщо картку втрачено або пошкоджено: замовте заміну на <a href="https://www.borger.dk/sundhed-og-sygdom/sundhedskort--laegevalg-og-tandlaege/nyt-sundhedskort" target="_blank" rel="noopener">borger.dk</a> через MitID. Нова приходить протягом тижня.</p>
 <a href="https://www.sundhed.dk/borger/patientrettigheder/sygesikring-og-laegevalg/det-gule-sundhedskort/" target="_blank" rel="noopener">→ Про sundhedskort (sundhed.dk офіційний)</a>`,
                pl:`<p>Twoja <strong>sundhedskort</strong> (karta ubezpieczenia zdrowotnego) to żółta plastikowa karta, która potwierdza Twoje prawo do bezpłatnej duńskiej opieki zdrowotnej. Przychodzi automatycznie pocztą, zwykle 2–4 tygodnie po nadaniu Ci numeru CPR.</p>
 <p>Znajdziesz na niej swój numer CPR, imię i nazwisko oraz, co najważniejsze, nazwisko i adres <strong>przypisanego Ci lekarza rodzinnego (praktiserende læge)</strong>.</p>
 <p class="callout-warning">Dopóki nie otrzymasz sundhedskort, <strong>nie jesteś objęty</strong> duńskim publicznym systemem opieki zdrowotnej. Jeśli potrzebujesz lekarza, zanim karta dotrze: zgłoś się do przychodni dyżurnej działającej poza godzinami pracy (lægevagten), zadzwoń pod 1813 po wskazówki albo idź do prywatnego lekarza, a koszty odzyskaj później przez SKAT. Sprawdź też, czy ubezpieczenie z Twojego kraju pokrywa ten okres przejściowy.</p>
-<p>Jeśli zgubisz kartę lub ulegnie ona uszkodzeniu: zamów nową na <a href="https://sundhedskort.dk" target="_blank" rel="noopener">sundhedskort.dk</a> za pomocą MitID. Nowa karta dotrze w ciągu tygodnia.</p>
+<p>Jeśli zgubisz kartę lub ulegnie ona uszkodzeniu: zamów nową na <a href="https://www.borger.dk/sundhed-og-sygdom/sundhedskort--laegevalg-og-tandlaege/nyt-sundhedskort" target="_blank" rel="noopener">borger.dk</a> za pomocą MitID. Nowa karta dotrze w ciągu tygodnia.</p>
 <a href="https://www.sundhed.dk/borger/patientrettigheder/sygesikring-og-laegevalg/det-gule-sundhedskort/" target="_blank" rel="noopener">→ O sundhedskort (oficjalna strona sundhed.dk)</a>`,
 ur:`<p>آپ کی <strong>sundhedskort</strong> (ہیلتھ انشورنس کارڈ) وہ پیلا پلاسٹک کارڈ ہے جو ڈنمارک کی مفت صحت سہولیات تک آپ کے حق کو ثابت کرتا ہے۔ یہ خود بخود ڈاک سے آتا ہے، عام طور پر CPR نمبر جاری ہونے کے 2–4 ہفتے بعد۔</p>
 <p>اس میں آپ کا CPR نمبر، آپ کا نام، اور — سب سے اہم — <strong>آپ کے مقرر شدہ GP (praktiserende læge)</strong> کا نام اور پتہ درج ہوتا ہے۔</p>
 <p class="callout-warning">sundhedskort ملنے تک آپ ڈنمارک کے سرکاری صحت نظام سے <strong>مستفید نہیں ہیں</strong>۔ اگر کارڈ آنے سے پہلے ڈاکٹر کی ضرورت ہو تو: آؤٹ آف آورز کلینک (lægevagten) جائیں، رہنمائی کے لیے 1813 پر کال کریں، یا نجی ڈاکٹر سے ملیں اور بعد میں SKAT کے ذریعے خرچہ واپس لیں۔</p>
-<p>اگر کارڈ گم یا خراب ہو جائے: <a href="https://sundhedskort.dk" target="_blank" rel="noopener">sundhedskort.dk</a> پر MitID سے نئے کارڈ کی درخواست کریں۔ ایک ہفتے میں نیا کارڈ مل جائے گا۔</p>
+<p>اگر کارڈ گم یا خراب ہو جائے: <a href="https://www.borger.dk/sundhed-og-sygdom/sundhedskort--laegevalg-og-tandlaege/nyt-sundhedskort" target="_blank" rel="noopener">borger.dk</a> پر MitID سے نئے کارڈ کی درخواست کریں۔ ایک ہفتے میں نیا کارڈ مل جائے گا۔</p>
 <a href="https://www.sundhed.dk/borger/patientrettigheder/sygesikring-og-laegevalg/det-gule-sundhedskort/" target="_blank" rel="noopener">→ sundhedskort کے بارے میں (sundhed.dk سرکاری)</a>`,
           fa:`<p><strong>sundhedskort</strong> (کارت بیمه‌ی درمانی) شما کارت پلاستیکی زردرنگی است که ثابت می‌کند حق استفاده از خدمات درمانی رایگان دانمارک را دارید. این کارت به‌طور خودکار با پست می‌رسد، معمولاً ۲ تا ۴ هفته پس از صدور شماره‌ی CPR شما.</p>
 <p>روی آن شماره‌ی CPR، نام شما و، از همه مهم‌تر، نام و نشانی <strong>پزشک عمومی تعیین‌شده برای شما (praktiserende læge)</strong> درج شده است.</p>
 <p class="callout-warning">تا زمانی که sundhedskort خود را دریافت نکرده‌اید، نظام درمانی دولتی دانمارک <strong>شما را پوشش نمی‌دهد</strong>. اگر پیش از رسیدن کارت به پزشک نیاز داشتید: به درمانگاه خارج از ساعت کاری (lægevagten) مراجعه کنید، برای راهنمایی با ۱۸۱۳ تماس بگیرید، یا به پزشک خصوصی مراجعه کنید و بعداً هزینه را از طریق SKAT پس بگیرید. همچنین بررسی کنید که آیا بیمه‌ی کشور خودتان این دوره‌ی فاصله را پوشش می‌دهد یا نه.</p>
-<p>اگر کارت شما گم شد یا آسیب دید: با MitID خود از <a href="https://sundhedskort.dk" target="_blank" rel="noopener">sundhedskort.dk</a> کارت جایگزین سفارش دهید. کارت جدید ظرف یک هفته می‌رسد.</p>
+<p>اگر کارت شما گم شد یا آسیب دید: با MitID خود از <a href="https://www.borger.dk/sundhed-og-sygdom/sundhedskort--laegevalg-og-tandlaege/nyt-sundhedskort" target="_blank" rel="noopener">borger.dk</a> کارت جایگزین سفارش دهید. کارت جدید ظرف یک هفته می‌رسد.</p>
 <a href="https://www.sundhed.dk/borger/patientrettigheder/sygesikring-og-laegevalg/det-gule-sundhedskort/" target="_blank" rel="noopener">→ درباره‌ی sundhedskort (سایت رسمی sundhed.dk)</a>` }
       },
       {
@@ -3935,7 +3935,7 @@ ur:`<p>ڈنمارک کا والدین کی چھٹی کا نظام دنیا کے 
 <p><strong>Sibling discount:</strong> 50% reduction on the cheapest child's fee when you have two or more children in public care.</p>
 <p><strong>Income-based reduction:</strong> Low-income families pay less. The maximum fee is the ceiling — you may qualify for a significantly reduced rate.</p>
 <p class="callout-warning">Apply for childcare as soon as you have a CPR number — wait times in Copenhagen can be 3–9 months, particularly for vuggestue. Apply via your municipality's digital self-service portal.</p>
-<a href="https://www.borger.dk/familie-og-boern/pasning-og-skole/pasning-og-lege-institutioner" target="_blank" rel="noopener">→ Childcare information (borger.dk)</a>`,
+<a href="https://www.borger.dk/familie-og-boern/boernepasning/dagpleje-vuggestue-boernehave-og-privat-pasning" target="_blank" rel="noopener">→ Childcare information (borger.dk)</a>`,
 da:`<p>Danmarks offentligt støttede dagtilbud er i verdensklasse. Staten dækker størstedelen af udgifterne — du betaler <strong>maksimalt 25% af den faktiske pris</strong>.</p>
 <table class="info-table">
   <tr><th>Type</th><th>Alder</th><th>Takst i København (2026)</th><th>Timer</th></tr>
@@ -3947,7 +3947,7 @@ da:`<p>Danmarks offentligt støttede dagtilbud er i verdensklasse. Staten dække
 <p><strong>Søskenderabat:</strong> 50% reduktion på billigste barns takst, når du har to eller flere børn i offentlig pasning.</p>
 <p><strong>Indkomstbaseret reduktion:</strong> Familier med lav indkomst betaler mindre. Maksimumtaksten er loftet — du kan kvalificere dig til en væsentligt reduceret sats.</p>
 <p class="callout-warning">Søg om pasning, så snart du har et CPR-nummer — ventetider i København kan være 3–9 måneder, særligt for vuggestue. Ansøg via din kommunes selvbetjeningsportal.</p>
-<a href="https://www.borger.dk/familie-og-boern/pasning-og-skole/pasning-og-lege-institutioner" target="_blank" rel="noopener">→ Information om pasning (borger.dk)</a>`,
+<a href="https://www.borger.dk/familie-og-boern/boernepasning/dagpleje-vuggestue-boernehave-og-privat-pasning" target="_blank" rel="noopener">→ Information om pasning (borger.dk)</a>`,
 fr:`<p>Les services de garde d'enfants subventionnés par l'État danois sont de classe mondiale. L'État couvre la majorité des coûts — vous payez un <strong>maximum de 25% du coût réel</strong>.</p>
 <table class="info-table">
   <tr><th>Type</th><th>Âge</th><th>Tarif à Copenhague (2026)</th><th>Horaires</th></tr>
@@ -3959,7 +3959,7 @@ fr:`<p>Les services de garde d'enfants subventionnés par l'État danois sont de
 <p><strong>Réduction fratrie :</strong> 50% de réduction sur la cotisation de l'enfant le moins cher quand vous avez deux enfants ou plus en garde publique.</p>
 <p><strong>Réduction selon les revenus :</strong> Les familles à faibles revenus paient moins. Le tarif maximum est le plafond — vous pouvez être éligible à un tarif considérablement réduit.</p>
 <p class="callout-warning">Faites une demande de garde dès que vous avez un numéro CPR — les délais d'attente à Copenhague peuvent être de 3 à 9 mois, notamment pour la vuggestue. Faites la demande via le portail de services en ligne de votre municipalité.</p>
-<a href="https://www.borger.dk/familie-og-boern/pasning-og-skole/pasning-og-lege-institutioner" target="_blank" rel="noopener">→ Informations sur la garde d'enfants (borger.dk)</a>`,
+<a href="https://www.borger.dk/familie-og-boern/boernepasning/dagpleje-vuggestue-boernehave-og-privat-pasning" target="_blank" rel="noopener">→ Informations sur la garde d'enfants (borger.dk)</a>`,
 ar:`<p>رعاية الأطفال المدعومة حكومياً في الدنمارك ذات مستوى عالمي. تتحمل الدولة الجزء الأكبر من التكاليف — تدفع أنت <strong>25% كحد أقصى من التكلفة الفعلية</strong>.</p>
 <table class="info-table">
   <tr><th>النوع</th><th>العمر</th><th>الرسوم في كوبنهاغن (2026)</th><th>الساعات</th></tr>
@@ -3971,7 +3971,7 @@ ar:`<p>رعاية الأطفال المدعومة حكومياً في الدنم
 <p><strong>خصم الأشقاء:</strong> خفض 50% على رسوم الطفل الأرخص عند وجود طفلين أو أكثر في الرعاية العامة.</p>
 <p><strong>الخفض حسب الدخل:</strong> تدفع الأسر ذات الدخل المنخفض مبالغ أقل. الحد الأقصى هو السقف — قد تستوفي شروط سعر مخفّض بشكل ملحوظ.</p>
 <p class="callout-warning">تقدّم بطلب الرعاية فور حصولك على رقم CPR — قوائم الانتظار في كوبنهاغن قد تمتد 3–9 أشهر خاصةً للـ vuggestue. تقدّم عبر بوابة الخدمات الذاتية الرقمية لبلديتك.</p>
-<a href="https://www.borger.dk/familie-og-boern/pasning-og-skole/pasning-og-lege-institutioner" target="_blank" rel="noopener">← معلومات رعاية الأطفال (borger.dk)</a>`,
+<a href="https://www.borger.dk/familie-og-boern/boernepasning/dagpleje-vuggestue-boernehave-og-privat-pasning" target="_blank" rel="noopener">← معلومات رعاية الأطفال (borger.dk)</a>`,
 es:`<p>Las guarderías y centros de cuidado infantil subvencionados públicamente en Dinamarca son de nivel mundial. El Estado cubre la mayor parte de los costes — tú pagas un <strong>máximo del 25% del coste real</strong>.</p>
 <table class="info-table">
   <tr><th>Tipo</th><th>Edad</th><th>Cuota en Copenhague (2026)</th><th>Horario</th></tr>
@@ -3983,7 +3983,7 @@ es:`<p>Las guarderías y centros de cuidado infantil subvencionados públicament
 <p><strong>Descuento por hermanos:</strong> 50% de reducción en la cuota del hijo más barato cuando tienes dos o más niños en centros públicos.</p>
 <p><strong>Reducción según ingresos:</strong> Las familias con ingresos bajos pagan menos. La cuota máxima es el techo — puede que te corresponda una tarifa considerablemente reducida.</p>
 <p class="callout-warning">Solicita el cuidado infantil en cuanto tengas un número CPR — los tiempos de espera en Copenhague pueden ser de 3 a 9 meses, especialmente para la vuggestue. Solicítalo a través del portal de autoservicio digital de tu municipio.</p>
-<a href="https://www.borger.dk/familie-og-boern/pasning-og-skole/pasning-og-lege-institutioner" target="_blank" rel="noopener">→ Información sobre cuidado infantil (borger.dk)</a>`,
+<a href="https://www.borger.dk/familie-og-boern/boernepasning/dagpleje-vuggestue-boernehave-og-privat-pasning" target="_blank" rel="noopener">→ Información sobre cuidado infantil (borger.dk)</a>`,
 de:`<p>Dänemarks öffentlich subventionierte Kinderbetreuung ist weltklasse. Der Staat übernimmt den Großteil der Kosten — Sie zahlen <strong>maximal 25 % der tatsächlichen Kosten</strong>.</p>
 <table class="info-table">
   <tr><th>Typ</th><th>Alter</th><th>Beitrag in Kopenhagen (2026)</th><th>Stunden</th></tr>
@@ -3995,7 +3995,7 @@ de:`<p>Dänemarks öffentlich subventionierte Kinderbetreuung ist weltklasse. De
 <p><strong>Geschwisterrabatt:</strong> 50 % Ermäßigung auf den günstigeren Elternbeitrag, wenn Sie zwei oder mehr Kinder in öffentlicher Betreuung haben.</p>
 <p><strong>Einkommensbasierte Ermäßigung:</strong> Familien mit niedrigem Einkommen zahlen weniger. Der Höchstbetrag ist die Obergrenze — möglicherweise haben Sie Anspruch auf einen deutlich reduzierten Beitrag.</p>
 <p class="callout-warning">Beantragen Sie einen Betreuungsplatz, sobald Sie eine CPR-Nummer haben — in Kopenhagen können die Wartezeiten 3–9 Monate betragen, insbesondere für die Vuggestue. Stellen Sie den Antrag über das digitale Selbstbedienungsportal Ihrer Gemeinde.</p>
-<a href="https://www.borger.dk/familie-og-boern/pasning-og-skole/pasning-og-lege-institutioner" target="_blank" rel="noopener">→ Informationen zur Kinderbetreuung (borger.dk)</a>`,
+<a href="https://www.borger.dk/familie-og-boern/boernepasning/dagpleje-vuggestue-boernehave-og-privat-pasning" target="_blank" rel="noopener">→ Informationen zur Kinderbetreuung (borger.dk)</a>`,
           uk:`<p>Державно субсидований догляд за дітьми в Данії — найвищого світового рівня. Держава покриває більшу частину витрат — ви платите <strong>щонайбільше 25% від фактичної вартості</strong>.</p>
 <table class="info-table">
   <tr><th>Тип</th><th>Вік</th><th>Плата в Копенгагені (2026)</th><th>Години</th></tr>
@@ -4007,7 +4007,7 @@ de:`<p>Dänemarks öffentlich subventionierte Kinderbetreuung ist weltklasse. De
 <p><strong>Знижка для братів і сестер:</strong> 50% знижка на внесок за дешевшу дитину, якщо у вас двоє або більше дітей у державному закладі.</p>
 <p><strong>Зниження залежно від доходу:</strong> Сім'ї з низьким доходом платять менше. Максимальний внесок — це стеля; ви можете мати право на значно знижену ставку.</p>
 <p class="callout-warning">Подавайте заявку на місце в дитячому закладі одразу після отримання номера CPR — у Копенгагені черги можуть становити 3–9 місяців, особливо для vuggestue. Подавайте через цифровий портал самообслуговування вашої комуни.</p>
-<a href="https://www.borger.dk/familie-og-boern/pasning-og-skole/pasning-og-lege-institutioner" target="_blank" rel="noopener">→ Інформація про догляд за дітьми (borger.dk)</a>`,
+<a href="https://www.borger.dk/familie-og-boern/boernepasning/dagpleje-vuggestue-boernehave-og-privat-pasning" target="_blank" rel="noopener">→ Інформація про догляд за дітьми (borger.dk)</a>`,
                pl:`<p>Dotowana ze środków publicznych opieka nad dziećmi w Danii jest na światowym poziomie. Państwo pokrywa większość kosztów: płacisz <strong>maksymalnie 25% rzeczywistego kosztu</strong>.</p>
 <table class="info-table">
   <tr><th>Rodzaj</th><th>Wiek</th><th>Opłata w Kopenhadze (2026)</th><th>Godziny</th></tr>
@@ -4019,7 +4019,7 @@ de:`<p>Dänemarks öffentlich subventionierte Kinderbetreuung ist weltklasse. De
 <p><strong>Zniżka dla rodzeństwa:</strong> 50% zniżki na najniższą opłatę za opiekę nad dzieckiem, jeśli masz dwoje lub więcej dzieci w publicznej opiece.</p>
 <p><strong>Obniżka zależna od dochodu:</strong> rodziny o niskich dochodach płacą mniej. Opłata maksymalna jest górnym pułapem: możesz kwalifikować się do znacznie obniżonej stawki.</p>
 <p class="callout-warning">Złóż wniosek o miejsce w placówce, gdy tylko dostaniesz numer CPR: w Kopenhadze czas oczekiwania może wynosić 3–9 miesięcy, zwłaszcza w przypadku vuggestue. Wniosek złożysz przez cyfrowy portal samoobsługowy swojej gminy.</p>
-<a href="https://www.borger.dk/familie-og-boern/pasning-og-skole/pasning-og-lege-institutioner" target="_blank" rel="noopener">→ Informacje o opiece nad dziećmi (borger.dk)</a>`,
+<a href="https://www.borger.dk/familie-og-boern/boernepasning/dagpleje-vuggestue-boernehave-og-privat-pasning" target="_blank" rel="noopener">→ Informacje o opiece nad dziećmi (borger.dk)</a>`,
 ur:`<p>ڈنمارک میں سرکاری سبسڈی والی بچوں کی نگہداشت عالمی معیار کی ہے۔ ریاست زیادہ تر اخراجات برداشت کرتی ہے، آپ <strong>اصل لاگت کا زیادہ سے زیادہ 25%</strong> ادا کرتے ہیں۔</p>
 <table class="info-table">
   <tr><th>قسم</th><th>عمر</th><th>کوپن ہیگن میں فیس (2026)</th><th>اوقات</th></tr>
@@ -4031,7 +4031,7 @@ ur:`<p>ڈنمارک میں سرکاری سبسڈی والی بچوں کی نگہ
 <p><strong>بہن بھائیوں کی رعایت:</strong> جب آپ کے دو یا زیادہ بچے سرکاری نگہداشت میں ہوں تو سب سے کم فیس والے بچے کی فیس میں 50% کمی۔</p>
 <p><strong>آمدنی کی بنیاد پر کمی:</strong> کم آمدنی والے خاندان کم ادا کرتے ہیں۔ زیادہ سے زیادہ فیس صرف بالائی حد ہے، ہو سکتا ہے آپ کافی کم شرح کے اہل ہوں۔</p>
 <p class="callout-warning">CPR نمبر ملتے ہی بچوں کی نگہداشت کے لیے درخواست دیں، کوپن ہیگن میں انتظار کا وقت 3–9 ماہ ہو سکتا ہے، خاص طور پر vuggestue کے لیے۔ درخواست اپنی میونسپلٹی کے ڈیجیٹل سیلف سروس پورٹل کے ذریعے دیں۔</p>
-<a href="https://www.borger.dk/familie-og-boern/pasning-og-skole/pasning-og-lege-institutioner" target="_blank" rel="noopener">→ بچوں کی نگہداشت کی معلومات (borger.dk)</a>`,
+<a href="https://www.borger.dk/familie-og-boern/boernepasning/dagpleje-vuggestue-boernehave-og-privat-pasning" target="_blank" rel="noopener">→ بچوں کی نگہداشت کی معلومات (borger.dk)</a>`,
           fa:`<p>مراقبت از کودک با یارانه‌ی دولتی در دانمارک در سطح جهانی است. دولت بیشتر هزینه‌ها را می‌پردازد و شما <strong>حداکثر ۲۵٪ هزینه‌ی واقعی</strong> را پرداخت می‌کنید.</p>
 <table class="info-table">
   <tr><th>نوع</th><th>سن</th><th>شهریه در کپنهاگ (۲۰۲۶)</th><th>ساعات</th></tr>
@@ -4043,7 +4043,7 @@ ur:`<p>ڈنمارک میں سرکاری سبسڈی والی بچوں کی نگہ
 <p><strong>تخفیف خواهر و برادر:</strong> وقتی دو فرزند یا بیشتر در مراکز مراقبت عمومی دارید، کمترین شهریه در میان فرزندانتان ۵۰٪ کاهش می‌یابد.</p>
 <p><strong>کاهش بر اساس درآمد:</strong> خانواده‌های کم‌درآمد کمتر می‌پردازند. حداکثر شهریه سقف است؛ ممکن است واجد شرایط نرخی به‌مراتب کمتر باشید.</p>
 <p class="callout-warning">به محض اینکه شماره‌ی CPR گرفتید، برای مراقبت از کودک درخواست بدهید؛ زمان انتظار در کپنهاگ می‌تواند ۳ تا ۹ ماه باشد، به‌ویژه برای vuggestue. درخواست را از طریق درگاه خدمات دیجیتال شهرداری خود ثبت کنید.</p>
-<a href="https://www.borger.dk/familie-og-boern/pasning-og-skole/pasning-og-lege-institutioner" target="_blank" rel="noopener">→ اطلاعات مراقبت از کودک (borger.dk)</a>` }
+<a href="https://www.borger.dk/familie-og-boern/boernepasning/dagpleje-vuggestue-boernehave-og-privat-pasning" target="_blank" rel="noopener">→ اطلاعات مراقبت از کودک (borger.dk)</a>` }
       },
       {
         icon: "💰",
@@ -4310,7 +4310,7 @@ ar:`<p><strong>folkeskole</strong> هو نظام المدارس العامة ا�
 <ul>
   <li><strong>الإنجليزية</strong> تُدرَّس من الصف الأول. معظم الأطفال يتحدثون إنجليزية ممتازة بحلول الصف الخامس.</li>
   <li><strong>لا زي مدرسي.</strong> تُولي المدارس الدنماركية أهمية للرفاهية والإبداع والتفكير المستقل بدلاً من التنافس الأكاديمي.</li>
-  <li>لا يُقدَّم طعام في معظم المدارس — يجلب الأطفال غداءهم (madpakke).</li>
+  <li><strong>لا يُقدَّم طعام</strong> في معظم المدارس — يجلب الأطفال غداءهم (madpakke).</li>
   <li><strong>الدرجات</strong> تبدأ من الصف الثامن. قبل ذلك يُقيَّم التعلم بملاحظات مكتوبة لا بالدرجات.</li>
   <li><strong>حجم الفصل:</strong> متوسط 22–24 طالباً</li>
 </ul>
@@ -4775,7 +4775,7 @@ ur:`<p><strong>ٹیوشن فیس بلحاظِ شہریت:</strong></p>
 <p><strong>Duration:</strong> Up to 5 years from when you first became eligible to use the right.</p>
 <p><strong>How to start:</strong> Contact your municipality's integration department (integrationsafdelingen) or apply directly at a language school (sprogcenter) in your area.</p>
 <p><strong>Test levels that matter for residency and citizenship:</strong> Permanent residency requires <strong>Prøve i Dansk 2 (PD2 ≈ B1)</strong>. Citizenship requires <strong>Prøve i Dansk 3 (PD3 ≈ B2)</strong>. University admission to Danish-language programmes typically requires <strong>Studieprøven (≈ C1)</strong>. (PD2 is officially mapped to B1 by the Ministry of Children and Education.)</p>
-<a href="https://www.nyidanmark.dk/en-GB/You-want-to-apply/Permanent-residence-permit/Language-requirement" target="_blank" rel="noopener">→ Language requirements for residency (nyidanmark.dk)</a>`,
+<a href="https://www.nyidanmark.dk/en-GB/You-want-to-apply/Permanent-residence-permit/Permanent-residence" target="_blank" rel="noopener">→ Language requirements for residency (nyidanmark.dk)</a>`,
 da:`<p>Danmark tilbyder gratis danskundervisning til alle beboere med et CPR-nummer, der ikke er EU-studerende (som skal betale). Det er en juridisk rettighed — din arbejdsgiver eller kommune skal facilitere det.</p>
 <p><strong>Tre spor baseret på uddannelsesbaggrund:</strong></p>
 <ul>
@@ -4786,7 +4786,7 @@ da:`<p>Danmark tilbyder gratis danskundervisning til alle beboere med et CPR-num
 <p><strong>Varighed:</strong> Op til 5 år fra du første gang blev berettiget til at bruge retten.</p>
 <p><strong>Sådan starter du:</strong> Kontakt din kommunes integrationsafdeling eller ansøg direkte på et sprogcenter i dit område.</p>
 <p><strong>Testniveauer der tæller for ophold og statsborgerskab:</strong> Permanent ophold kræver <strong>Prøve i Dansk 2 (PD2 ≈ B1)</strong>. Statsborgerskab kræver <strong>Prøve i Dansk 3 (PD3 ≈ B2)</strong>. Universitetsoptagelse på dansksprogede programmer kræver typisk <strong>Studieprøven (≈ C1)</strong>.</p>
-<a href="https://www.nyidanmark.dk/en-GB/You-want-to-apply/Permanent-residence-permit/Language-requirement" target="_blank" rel="noopener">→ Sprogkrav til ophold (nyidanmark.dk)</a>`,
+<a href="https://www.nyidanmark.dk/en-GB/You-want-to-apply/Permanent-residence-permit/Permanent-residence" target="_blank" rel="noopener">→ Sprogkrav til ophold (nyidanmark.dk)</a>`,
 fr:`<p>Le Danemark propose des cours de langue danoise gratuits à tous les résidents titulaires d'un numéro CPR qui ne sont pas étudiants de l'UE (ceux-ci doivent payer). C'est un droit légal — votre employeur ou votre municipalité doit en faciliter l'accès.</p>
 <p><strong>Trois filières selon le niveau d'éducation :</strong></p>
 <ul>
@@ -4797,7 +4797,7 @@ fr:`<p>Le Danemark propose des cours de langue danoise gratuits à tous les rés
 <p><strong>Durée :</strong> Jusqu'à 5 ans à partir du moment où vous êtes devenu éligible pour exercer ce droit.</p>
 <p><strong>Comment commencer :</strong> Contactez le département d'intégration de votre municipalité (integrationsafdelingen) ou postulez directement dans une école de langues (sprogcenter) de votre région.</p>
 <p><strong>Niveaux d'examen importants pour la résidence et la citoyenneté :</strong> La résidence permanente requiert <strong>Prøve i Dansk 2 (PD2 ≈ B1)</strong>. La citoyenneté requiert <strong>Prøve i Dansk 3 (PD3 ≈ B2)</strong>. L'admission universitaire aux programmes en danois requiert généralement la <strong>Studieprøven (≈ C1)</strong>.</p>
-<a href="https://www.nyidanmark.dk/en-GB/You-want-to-apply/Permanent-residence-permit/Language-requirement" target="_blank" rel="noopener">→ Exigences linguistiques pour la résidence (nyidanmark.dk)</a>`,
+<a href="https://www.nyidanmark.dk/en-GB/You-want-to-apply/Permanent-residence-permit/Permanent-residence" target="_blank" rel="noopener">→ Exigences linguistiques pour la résidence (nyidanmark.dk)</a>`,
 ar:`<p>تُقدّم الدنمارك تعليم اللغة الدنماركية مجاناً لجميع المقيمين الحاملين رقم CPR وليسوا طلاباً من الاتحاد الأوروبي (الذين يدفعون). هذا حق قانوني — يجب على صاحب عملك أو بلديتك تيسيره.</p>
 <p><strong>ثلاثة مسارات حسب المستوى التعليمي:</strong></p>
 <ul>
@@ -4808,7 +4808,7 @@ ar:`<p>تُقدّم الدنمارك تعليم اللغة الدنماركية 
 <p><strong>المدة:</strong> حتى 5 سنوات من أول تاريخ أصبحت فيه مؤهلاً لاستخدام هذا الحق.</p>
 <p><strong>كيف تبدأ:</strong> تواصل مع قسم التكامل في بلديتك (integrationsafdelingen) أو تقدّم مباشرةً في مدرسة لغات (sprogcenter) في منطقتك.</p>
 <p><strong>مستويات الاختبار المهمة للإقامة والجنسية:</strong> الإقامة الدائمة تستلزم <strong>Prøve i Dansk 2 (PD2 ≈ B1)</strong>. الجنسية تستلزم <strong>Prøve i Dansk 3 (PD3 ≈ B2)</strong>. القبول الجامعي في البرامج الدنماركية يستلزم عادةً <strong>Studieprøven (≈ C1)</strong>.</p>
-<a href="https://www.nyidanmark.dk/en-GB/You-want-to-apply/Permanent-residence-permit/Language-requirement" target="_blank" rel="noopener">← متطلبات اللغة للإقامة (nyidanmark.dk)</a>`,
+<a href="https://www.nyidanmark.dk/en-GB/You-want-to-apply/Permanent-residence-permit/Permanent-residence" target="_blank" rel="noopener">← متطلبات اللغة للإقامة (nyidanmark.dk)</a>`,
 es:`<p>Dinamarca ofrece clases de idioma danés gratuitas a todos los residentes con un número CPR que no sean estudiantes de la UE (quienes sí pagan). Es un derecho legal — tu empleador o tu municipio debe facilitarlo.</p>
 <p><strong>Tres vías según el nivel educativo:</strong></p>
 <ul>
@@ -4819,7 +4819,7 @@ es:`<p>Dinamarca ofrece clases de idioma danés gratuitas a todos los residentes
 <p><strong>Duración:</strong> Hasta 5 años desde que te convertiste en elegible para usar este derecho.</p>
 <p><strong>Cómo empezar:</strong> Contacta con el departamento de integración de tu municipio (integrationsafdelingen) o apúntate directamente en una escuela de idiomas (sprogcenter) de tu zona.</p>
 <p><strong>Niveles de examen que importan para la residencia y la ciudadanía:</strong> La residencia permanente requiere <strong>Prøve i Dansk 2 (PD2 ≈ B1)</strong>. La ciudadanía requiere <strong>Prøve i Dansk 3 (PD3 ≈ B2)</strong>. La admisión universitaria a programas en danés suele requerir la <strong>Studieprøven (≈ C1)</strong>.</p>
-<a href="https://www.nyidanmark.dk/en-GB/You-want-to-apply/Permanent-residence-permit/Language-requirement" target="_blank" rel="noopener">→ Requisitos de idioma para la residencia (nyidanmark.dk)</a>`,
+<a href="https://www.nyidanmark.dk/en-GB/You-want-to-apply/Permanent-residence-permit/Permanent-residence" target="_blank" rel="noopener">→ Requisitos de idioma para la residencia (nyidanmark.dk)</a>`,
 de:`<p>Dänemark bietet allen Einwohnern mit einer CPR-Nummer, die keine EU-Studierenden sind (die zahlen müssen), kostenlose Dänischkurse an. Dies ist ein gesetzliches Recht — Ihr Arbeitgeber oder Ihre Gemeinde muss es ermöglichen.</p>
 <p><strong>Drei Kursschienen je nach Bildungsstand:</strong></p>
 <ul>
@@ -4830,7 +4830,7 @@ de:`<p>Dänemark bietet allen Einwohnern mit einer CPR-Nummer, die keine EU-Stud
 <p><strong>Dauer:</strong> Bis zu 5 Jahre ab dem Zeitpunkt, an dem Sie erstmals anspruchsberechtigt wurden, um dieses Recht zu nutzen.</p>
 <p><strong>So beginnen Sie:</strong> Wenden Sie sich an das Integrationsamt Ihrer Gemeinde (integrationsafdelingen) oder melden Sie sich direkt an einer Sprachschule (sprogcenter) in Ihrer Nähe an.</p>
 <p><strong>Prüfungsniveaus, die für Aufenthalt und Staatsbürgerschaft wichtig sind:</strong> Die dauerhafte Aufenthaltserlaubnis erfordert <strong>Prøve i Dansk 2 (PD2 ≈ B1)</strong>. Die Staatsbürgerschaft erfordert <strong>Prøve i Dansk 3 (PD3 ≈ B2)</strong>. Die Universitätszulassung für dänischsprachige Programme erfordert in der Regel die <strong>Studieprøven (≈ C1)</strong>.</p>
-<a href="https://www.nyidanmark.dk/en-GB/You-want-to-apply/Permanent-residence-permit/Language-requirement" target="_blank" rel="noopener">→ Sprachanforderungen für die Aufenthaltserlaubnis (nyidanmark.dk)</a>`,
+<a href="https://www.nyidanmark.dk/en-GB/You-want-to-apply/Permanent-residence-permit/Permanent-residence" target="_blank" rel="noopener">→ Sprachanforderungen für die Aufenthaltserlaubnis (nyidanmark.dk)</a>`,
           uk:`<p>Данія пропонує безкоштовні курси данської мови всім мешканцям із номером CPR, які не є студентами ЄС (ті платять). Це законне право — ваш роботодавець або комуна зобов'язані його забезпечити.</p>
 <p><strong>Три рівні залежно від освіти:</strong></p>
 <ul>
@@ -4841,7 +4841,7 @@ de:`<p>Dänemark bietet allen Einwohnern mit einer CPR-Nummer, die keine EU-Stud
 <p><strong>Тривалість:</strong> До 5 років з моменту першого отримання права скористатися ним.</p>
 <p><strong>Як розпочати:</strong> Зверніться до відділу інтеграції вашої комуни (integrationsafdelingen) або запишіться безпосередньо в мовний центр (sprogcenter) у своєму районі.</p>
 <p><strong>Рівні іспитів, важливі для проживання та громадянства:</strong> Постійне проживання вимагає <strong>Prøve i Dansk 2 (PD2 ≈ B1)</strong>. Громадянство вимагає <strong>Prøve i Dansk 3 (PD3 ≈ B2)</strong>. Вступ до університету на данськомовні програми зазвичай вимагає <strong>Studieprøven (≈ C1)</strong>.</p>
-<a href="https://www.nyidanmark.dk/en-GB/You-want-to-apply/Permanent-residence-permit/Language-requirement" target="_blank" rel="noopener">→ Мовні вимоги для проживання (nyidanmark.dk)</a>`,
+<a href="https://www.nyidanmark.dk/en-GB/You-want-to-apply/Permanent-residence-permit/Permanent-residence" target="_blank" rel="noopener">→ Мовні вимоги для проживання (nyidanmark.dk)</a>`,
                pl:`<p>Dania oferuje bezpłatne kursy języka duńskiego wszystkim mieszkańcom z numerem CPR, którzy nie są studentami z UE (ci płacą). To prawo ustawowe — pracodawca lub gmina muszą je zapewnić.</p>
 <p><strong>Trzy poziomy w zależności od wykształcenia:</strong></p>
 <ul>
@@ -4852,7 +4852,7 @@ de:`<p>Dänemark bietet allen Einwohnern mit einer CPR-Nummer, die keine EU-Stud
 <p><strong>Czas trwania:</strong> Do 5 lat od pierwszego uzyskania prawa do kursu.</p>
 <p><strong>Jak zacząć:</strong> Zgłoś się do działu integracji gminy (integrationsafdelingen) lub zapisz bezpośrednio do centrum językowego (sprogcenter) w swoim rejonie.</p>
 <p><strong>Poziomy egzaminów ważne dla pobytu i obywatelstwa:</strong> Stały pobyt wymaga <strong>PD2 (≈ B1)</strong>. Obywatelstwo wymaga <strong>PD3 (≈ B2)</strong>. Studia na programach po duńsku zazwyczaj wymagają <strong>Studieprøven (≈ C1)</strong>.</p>
-<a href="https://www.nyidanmark.dk/en-GB/You-want-to-apply/Permanent-residence-permit/Language-requirement" target="_blank" rel="noopener">→ Wymagania językowe dla pobytu (nyidanmark.dk)</a>`,
+<a href="https://www.nyidanmark.dk/en-GB/You-want-to-apply/Permanent-residence-permit/Permanent-residence" target="_blank" rel="noopener">→ Wymagania językowe dla pobytu (nyidanmark.dk)</a>`,
 ur:`<p>ڈنمارک CPR نمبر رکھنے والے تمام رہائشیوں کو ڈینش زبان کی مفت تعلیم فراہم کرتا ہے، سوائے EU طلبہ کے (جنہیں فیس ادا کرنی ہوتی ہے)۔ یہ ایک قانونی حق ہے، آپ کا آجر یا میونسپلٹی اس میں سہولت فراہم کرنے کا پابند ہے۔</p>
 <p><strong>تعلیمی پس منظر کی بنیاد پر تین ٹریک:</strong></p>
 <ul>
@@ -4863,7 +4863,7 @@ ur:`<p>ڈنمارک CPR نمبر رکھنے والے تمام رہائشیوں �
 <p><strong>مدت:</strong> جس وقت آپ پہلی بار اس حق کو استعمال کرنے کے اہل ہوئے، اس وقت سے زیادہ سے زیادہ 5 سال تک۔</p>
 <p><strong>شروع کیسے کریں:</strong> اپنی میونسپلٹی کے انٹیگریشن شعبے (integrationsafdelingen) سے رابطہ کریں یا اپنے علاقے کے کسی زبان کے اسکول (sprogcenter) میں براہ راست درخواست دیں۔</p>
 <p><strong>رہائش اور شہریت کے لیے اہم امتحانی سطحیں:</strong> مستقل رہائش کے لیے <strong>Prøve i Dansk 2 (PD2 ≈ B1)</strong> ضروری ہے۔ شہریت کے لیے <strong>Prøve i Dansk 3 (PD3 ≈ B2)</strong> ضروری ہے۔ ڈینش زبان کے پروگراموں میں یونیورسٹی داخلے کے لیے عموماً <strong>Studieprøven (≈ C1)</strong> درکار ہوتا ہے۔ (بچوں اور تعلیم کی وزارت نے سرکاری طور پر PD2 کو B1 کے برابر قرار دیا ہے۔)</p>
-<a href="https://www.nyidanmark.dk/en-GB/You-want-to-apply/Permanent-residence-permit/Language-requirement" target="_blank" rel="noopener">→ رہائش کے لیے زبان کی شرائط (nyidanmark.dk)</a>`,
+<a href="https://www.nyidanmark.dk/en-GB/You-want-to-apply/Permanent-residence-permit/Permanent-residence" target="_blank" rel="noopener">→ رہائش کے لیے زبان کی شرائط (nyidanmark.dk)</a>`,
           fa:`<p>دانمارک به همه‌ی ساکنانی که شماره‌ی CPR دارند و دانشجوی اتحادیه‌ی اروپا نیستند (دانشجویان اتحادیه‌ی اروپا باید هزینه بپردازند) آموزش رایگان زبان دانمارکی ارائه می‌دهد. این یک حق قانونی است: کارفرما یا شهرداری شما باید امکان آن را فراهم کند.</p>
 <p><strong>سه مسیر بر اساس سابقه‌ی تحصیلی:</strong></p>
 <ul>
@@ -4874,7 +4874,7 @@ ur:`<p>ڈنمارک CPR نمبر رکھنے والے تمام رہائشیوں �
 <p><strong>مدت:</strong> تا ۵ سال از زمانی که برای نخستین بار واجد شرایط استفاده از این حق شدید.</p>
 <p><strong>چگونه شروع کنید:</strong> با بخش ادغام (integrationsafdelingen) شهرداری خود تماس بگیرید یا مستقیماً به یک مدرسه‌ی زبان (sprogcenter) در منطقه‌ی خود درخواست دهید.</p>
 <p><strong>سطوح آزمون که برای اقامت و تابعیت اهمیت دارند:</strong> اقامت دائم مستلزم <strong>Prøve i Dansk 2 (PD2 ≈ B1)</strong> است. تابعیت مستلزم <strong>Prøve i Dansk 3 (PD3 ≈ B2)</strong> است. پذیرش دانشگاهی در برنامه‌های دانمارکی‌زبان معمولاً مستلزم <strong>Studieprøven (≈ C1)</strong> است. (وزارت کودکان و آموزش، PD2 را به‌طور رسمی معادل B1 تعیین کرده است.)</p>
-<a href="https://www.nyidanmark.dk/en-GB/You-want-to-apply/Permanent-residence-permit/Language-requirement" target="_blank" rel="noopener">→ الزامات زبان برای اقامت (nyidanmark.dk)</a>` }
+<a href="https://www.nyidanmark.dk/en-GB/You-want-to-apply/Permanent-residence-permit/Permanent-residence" target="_blank" rel="noopener">→ الزامات زبان برای اقامت (nyidanmark.dk)</a>` }
       },
       {
         icon: "🎒",
@@ -5219,7 +5219,7 @@ ur:`<p>ڈنمارک میں کام کی جگہیں زیادہ تر ثقافتوں
   <tr><td><strong>Parental leave</strong></td><td>52 weeks with dagpenge</td><td>Barselloven</td></tr>
 </table>
 <p>If you have a dispute with your employer: contact your union (fagforening) first. If you're not in a union, contact <strong>Arbejdstilsynet</strong> (Danish Working Environment Authority) or a legal adviser.</p>
-<a href="https://www.borger.dk/arbejde-dagpenge-og-orlov" target="_blank" rel="noopener">→ Employment rights (borger.dk)</a>`,
+<a href="https://www.borger.dk/arbejde-dagpenge-ferie" target="_blank" rel="noopener">→ Employment rights (borger.dk)</a>`,
 da:`<p>Danmark har ingen lovbestemt mindsteløn — lønninger fastsættes i stedet af <strong>overenskomster</strong> mellem fagforeninger og arbejdsgiverorganisationer. Disse dækker ca. 84% af arbejdsstyrken og er juridisk bindende.</p>
 <table class="info-table">
   <tr><th>Rettighed</th><th>Hvad du får</th><th>Kilde</th></tr>
@@ -5231,7 +5231,7 @@ da:`<p>Danmark har ingen lovbestemt mindsteløn — lønninger fastsættes i ste
   <tr><td><strong>Barselsorlov</strong></td><td>52 uger med barselsdagpenge</td><td>Barselsloven</td></tr>
 </table>
 <p>Har du en tvist med din arbejdsgiver: kontakt din fagforening først. Er du ikke i en fagforening, kontakt <strong>Arbejdstilsynet</strong> eller en juridisk rådgiver.</p>
-<a href="https://www.borger.dk/arbejde-dagpenge-og-orlov" target="_blank" rel="noopener">→ Lønmodtagerrettigheder (borger.dk)</a>`,
+<a href="https://www.borger.dk/arbejde-dagpenge-ferie" target="_blank" rel="noopener">→ Lønmodtagerrettigheder (borger.dk)</a>`,
 fr:`<p>Le Danemark n'a pas de salaire minimum légal — les salaires sont plutôt fixés par des <strong>conventions collectives (overenskomster)</strong> entre syndicats et organisations patronales. Celles-ci couvrent environ 84% de la main-d'œuvre et sont juridiquement contraignantes.</p>
 <table class="info-table">
   <tr><th>Droit</th><th>Ce que vous obtenez</th><th>Source</th></tr>
@@ -5243,7 +5243,7 @@ fr:`<p>Le Danemark n'a pas de salaire minimum légal — les salaires sont plut�
   <tr><td><strong>Congé parental</strong></td><td>52 semaines avec dagpenge</td><td>Barselsloven</td></tr>
 </table>
 <p>En cas de litige avec votre employeur : contactez d'abord votre syndicat (fagforening). Si vous n'êtes pas syndiqué, contactez <strong>Arbejdstilsynet</strong> (Autorité danoise de l'environnement de travail) ou un conseiller juridique.</p>
-<a href="https://www.borger.dk/arbejde-dagpenge-og-orlov" target="_blank" rel="noopener">→ Droits des salariés (borger.dk)</a>`,
+<a href="https://www.borger.dk/arbejde-dagpenge-ferie" target="_blank" rel="noopener">→ Droits des salariés (borger.dk)</a>`,
 ar:`<p>الدنمارك ليس لها حد أدنى قانوني للأجور — بل تُحدَّد الأجور من خلال <strong>الاتفاقيات الجماعية (overenskomster)</strong> بين النقابات ومنظمات أصحاب العمل. تغطي هذه الاتفاقيات نحو 84% من القوى العاملة وهي مُلزِمة قانونياً.</p>
 <table class="info-table">
   <tr><th>الحق</th><th>ما تحصل عليه</th><th>المصدر</th></tr>
@@ -5255,7 +5255,7 @@ ar:`<p>الدنمارك ليس لها حد أدنى قانوني للأجور �
   <tr><td><strong>إجازة الوالدية</strong></td><td>52 أسبوعاً مع dagpenge</td><td>Barselsloven</td></tr>
 </table>
 <p>إن كان لديك نزاع مع صاحب عملك: تواصل مع نقابتك (fagforening) أولاً. إن لم تنتسب لنقابة، تواصل مع <strong>Arbejdstilsynet</strong> (هيئة بيئة العمل الدنماركية) أو مستشار قانوني.</p>
-<a href="https://www.borger.dk/arbejde-dagpenge-og-orlov" target="_blank" rel="noopener">← حقوق الموظفين (borger.dk)</a>`,
+<a href="https://www.borger.dk/arbejde-dagpenge-ferie" target="_blank" rel="noopener">← حقوق الموظفين (borger.dk)</a>`,
 es:`<p>Dinamarca no tiene salario mínimo legal — los salarios se fijan mediante <strong>convenios colectivos (overenskomster)</strong> entre sindicatos y organizaciones patronales. Estos cubren aproximadamente el 84% de la fuerza laboral y son legalmente vinculantes.</p>
 <table class="info-table">
   <tr><th>Derecho</th><th>Lo que obtienes</th><th>Fuente</th></tr>
@@ -5267,7 +5267,7 @@ es:`<p>Dinamarca no tiene salario mínimo legal — los salarios se fijan median
   <tr><td><strong>Baja parental</strong></td><td>52 semanas con dagpenge</td><td>Barselsloven</td></tr>
 </table>
 <p>Si tienes una disputa con tu empleador: contacta primero a tu sindicato (fagforening). Si no estás en un sindicato, contacta a <strong>Arbejdstilsynet</strong> (Autoridad Danesa del Entorno Laboral) o a un asesor legal.</p>
-<a href="https://www.borger.dk/arbejde-dagpenge-og-orlov" target="_blank" rel="noopener">→ Derechos laborales (borger.dk)</a>`,
+<a href="https://www.borger.dk/arbejde-dagpenge-ferie" target="_blank" rel="noopener">→ Derechos laborales (borger.dk)</a>`,
 de:`<p>Dänemark hat keinen gesetzlichen Mindestlohn — Löhne werden stattdessen durch <strong>Tarifverträge (overenskomster)</strong> zwischen Gewerkschaften und Arbeitgeberverbänden festgelegt. Diese decken rund 84 % der Arbeitnehmer ab und sind rechtlich bindend.</p>
 <table class="info-table">
   <tr><th>Recht</th><th>Was Sie erhalten</th><th>Quelle</th></tr>
@@ -5279,7 +5279,7 @@ de:`<p>Dänemark hat keinen gesetzlichen Mindestlohn — Löhne werden stattdess
   <tr><td><strong>Elternurlaub</strong></td><td>52 Wochen mit Elterngeld (barselsdagpenge)</td><td>Barselsloven</td></tr>
 </table>
 <p>Bei einem Streit mit Ihrem Arbeitgeber: Wenden Sie sich zuerst an Ihre Gewerkschaft (fagforening). Wenn Sie kein Gewerkschaftsmitglied sind, kontaktieren Sie <strong>Arbejdstilsynet</strong> (Dänische Behörde für Arbeitsumwelt) oder einen Rechtsberater.</p>
-<a href="https://www.borger.dk/arbejde-dagpenge-og-orlov" target="_blank" rel="noopener">→ Arbeitnehmerrechte (borger.dk)</a>`,
+<a href="https://www.borger.dk/arbejde-dagpenge-ferie" target="_blank" rel="noopener">→ Arbeitnehmerrechte (borger.dk)</a>`,
           uk:`<p>У Данії немає законодавчо встановленої мінімальної заробітної плати — зарплати визначаються <strong>колективними договорами (overenskomster)</strong> між профспілками та організаціями роботодавців. Вони охоплюють близько 84% робочої сили і є юридично обов'язковими.</p>
 <table class="info-table">
   <tr><th>Право</th><th>Що ви отримуєте</th><th>Джерело</th></tr>
@@ -5291,7 +5291,7 @@ de:`<p>Dänemark hat keinen gesetzlichen Mindestlohn — Löhne werden stattdess
   <tr><td><strong>Декретна відпустка</strong></td><td>52 тижні з barselsdagpenge</td><td>Barselsloven</td></tr>
 </table>
 <p>При конфлікті з роботодавцем: спочатку зверніться до своєї профспілки (fagforening). Якщо ви не в профспілці, зверніться до <strong>Arbejdstilsynet</strong> (Данське управління охорони праці) або юридичного радника.</p>
-<a href="https://www.borger.dk/arbejde-dagpenge-og-orlov" target="_blank" rel="noopener">→ Права працівників (borger.dk)</a>`,
+<a href="https://www.borger.dk/arbejde-dagpenge-ferie" target="_blank" rel="noopener">→ Права працівників (borger.dk)</a>`,
                pl:`<p>W Danii nie ma ustawowej płacy minimalnej. Wynagrodzenia ustalają natomiast <strong>układy zbiorowe (overenskomster)</strong> zawierane między związkami zawodowymi a organizacjami pracodawców. Obejmują one około 84% pracowników i są prawnie wiążące.</p>
 <table class="info-table">
   <tr><th>Prawo</th><th>Co Ci przysługuje</th><th>Źródło</th></tr>
@@ -5303,7 +5303,7 @@ de:`<p>Dänemark hat keinen gesetzlichen Mindestlohn — Löhne werden stattdess
   <tr><td><strong>Urlop rodzicielski</strong></td><td>52 tygodnie ze świadczeniem dagpenge</td><td>Barselloven</td></tr>
 </table>
 <p>Jeśli masz spór z pracodawcą, najpierw skontaktuj się ze swoim związkiem zawodowym (fagforening). Jeśli nie należysz do związku, zwróć się do <strong>Arbejdstilsynet</strong> (duńskiego Urzędu ds. Środowiska Pracy) albo do doradcy prawnego.</p>
-<a href="https://www.borger.dk/arbejde-dagpenge-og-orlov" target="_blank" rel="noopener">→ Prawa pracownicze (borger.dk)</a>`,
+<a href="https://www.borger.dk/arbejde-dagpenge-ferie" target="_blank" rel="noopener">→ Prawa pracownicze (borger.dk)</a>`,
 ur:`<p>ڈنمارک میں کوئی قانونی کم از کم اجرت نہیں ہے، اس کے بجائے اجرتیں یونینز اور آجروں کی تنظیموں کے درمیان <strong>اجتماعی معاہدوں (overenskomster)</strong> کے ذریعے طے ہوتی ہیں۔ یہ معاہدے تقریباً 84% افرادی قوت کا احاطہ کرتے ہیں اور قانونی طور پر لازم ہیں۔</p>
 <table class="info-table">
   <tr><th>حق</th><th>آپ کو کیا ملتا ہے</th><th>ماخذ</th></tr>
@@ -5315,7 +5315,7 @@ ur:`<p>ڈنمارک میں کوئی قانونی کم از کم اجرت نہی�
   <tr><td><strong>والدین کی چھٹی</strong></td><td>dagpenge کے ساتھ 52 ہفتے</td><td>Barselloven</td></tr>
 </table>
 <p>اگر آپ کا اپنے آجر سے کوئی تنازعہ ہو تو پہلے اپنی یونین (fagforening) سے رابطہ کریں۔ اگر آپ کسی یونین کے رکن نہیں ہیں تو <strong>Arbejdstilsynet</strong> (ڈنمارک کی ورکنگ انوائرنمنٹ اتھارٹی) یا کسی قانونی مشیر سے رابطہ کریں۔</p>
-<a href="https://www.borger.dk/arbejde-dagpenge-og-orlov" target="_blank" rel="noopener">→ ملازمت کے حقوق (borger.dk)</a>`,
+<a href="https://www.borger.dk/arbejde-dagpenge-ferie" target="_blank" rel="noopener">→ ملازمت کے حقوق (borger.dk)</a>`,
           fa:`<p>دانمارک حداقل دستمزد قانونی ندارد. در عوض، دستمزدها با <strong>قراردادهای جمعی (overenskomster)</strong> میان اتحادیه‌ها و سازمان‌های کارفرمایی تعیین می‌شوند. این قراردادها حدود ۸۴٪ نیروی کار را پوشش می‌دهند و از نظر قانونی الزام‌آورند.</p>
 <table class="info-table">
   <tr><th>حق</th><th>آنچه دریافت می‌کنید</th><th>منبع</th></tr>
@@ -5327,7 +5327,7 @@ ur:`<p>ڈنمارک میں کوئی قانونی کم از کم اجرت نہی�
   <tr><td><strong>مرخصی والدین</strong></td><td>۵۲ هفته با dagpenge</td><td>Barselloven</td></tr>
 </table>
 <p>اگر با کارفرمای خود اختلاف دارید: ابتدا با اتحادیه‌ی خود (fagforening) تماس بگیرید. اگر عضو اتحادیه نیستید، با <strong>Arbejdstilsynet</strong> (سازمان محیط کار دانمارک) یا یک مشاور حقوقی تماس بگیرید.</p>
-<a href="https://www.borger.dk/arbejde-dagpenge-og-orlov" target="_blank" rel="noopener">→ حقوق کارکنان (borger.dk)</a>` }
+<a href="https://www.borger.dk/arbejde-dagpenge-ferie" target="_blank" rel="noopener">→ حقوق کارکنان (borger.dk)</a>` }
       },
       {
         icon: "💸",
@@ -6064,7 +6064,7 @@ ur:`<p>ڈنمارک میں ہر کاروبار ایک منفرد <strong>CVR ن�
 </ul>
 <p><strong>Deductible business expenses:</strong> Equipment, software, home office (if used primarily for business), professional development, accounting fees, business travel, and more. Keep receipts for everything.</p>
 <p>Consider using an accountant (revisor) for your first year — fees typically DKK 3,000–8,000/year but save you significantly in avoided mistakes and maximised deductions.</p>
-<a href="https://skat.dk/en-us/business/starting-a-business/" target="_blank" rel="noopener">→ Starting a business — SKAT guide (English)</a>`,
+<a href="https://skat.dk/en-us/businesses/own-business/starting-a-business" target="_blank" rel="noopener">→ Starting a business — SKAT guide (English)</a>`,
 da:`<p>Som selvstændig i Danmark er din skattesituation mere kompleks end som lønmodtager. Her er det væsentligste:</p>
 <p><strong>Vigtigste skatter for selvstændige (2026):</strong></p>
 <ul>
@@ -6075,7 +6075,7 @@ da:`<p>Som selvstændig i Danmark er din skattesituation mere kompleks end som l
 </ul>
 <p><strong>Fradragsberettigede forretningsudgifter:</strong> Udstyr, software, hjemmekontor (hvis primært til erhverv), faglig udvikling, revisionsgebyrer, forretningsrejser m.m. Gem kvitteringer på alt.</p>
 <p>Overvej at bruge en revisor i dit første år — gebyrer typisk 3.000–8.000 kr./år, men sparer dig for betydelige fejl og maksimerer fradrag.</p>
-<a href="https://skat.dk/en-us/business/starting-a-business/" target="_blank" rel="noopener">→ Start af virksomhed — SKAT guide (engelsk)</a>`,
+<a href="https://skat.dk/en-us/businesses/own-business/starting-a-business" target="_blank" rel="noopener">→ Start af virksomhed — SKAT guide (engelsk)</a>`,
 fr:`<p>En tant qu'indépendant au Danemark, votre situation fiscale est plus complexe que celle d'un salarié. Voici les points essentiels :</p>
 <p><strong>Impôts clés pour les indépendants (2026) :</strong></p>
 <ul>
@@ -6086,7 +6086,7 @@ fr:`<p>En tant qu'indépendant au Danemark, votre situation fiscale est plus com
 </ul>
 <p><strong>Dépenses professionnelles déductibles :</strong> Équipement, logiciels, bureau à domicile (si principalement pour le travail), formation professionnelle, frais comptables, voyages d'affaires, etc. Conservez tous les reçus.</p>
 <p>Envisagez de faire appel à un comptable (revisor) pour votre première année — frais généralement 3 000–8 000 DKK/an mais vous évite des erreurs coûteuses et maximise vos déductions.</p>
-<a href="https://skat.dk/en-us/business/starting-a-business/" target="_blank" rel="noopener">→ Création d'entreprise — guide SKAT (anglais)</a>`,
+<a href="https://skat.dk/en-us/businesses/own-business/starting-a-business" target="_blank" rel="noopener">→ Création d'entreprise — guide SKAT (anglais)</a>`,
 ar:`<p>بوصفك عاملاً لحسابك الخاص في الدنمارك، وضعك الضريبي أكثر تعقيداً من كونك موظفاً. إليك الأساسيات:</p>
 <p><strong>الضرائب الرئيسية للعاملين لحسابهم الخاص (2026):</strong></p>
 <ul>
@@ -6097,7 +6097,7 @@ ar:`<p>بوصفك عاملاً لحسابك الخاص في الدنمارك، �
 </ul>
 <p><strong>نفقات الأعمال القابلة للخصم:</strong> المعدات، البرمجيات، مكتب المنزل (إن كان مخصصاً أساساً للعمل)، التطوير المهني، رسوم المحاسبة، السفر التجاري وغيرها. احتفظ بالإيصالات لكل شيء.</p>
 <p>فكّر في الاستعانة بمحاسب (revisor) في سنتك الأولى — الرسوم عادةً 3,000–8,000 DKK/سنة لكنها توفّر عليك أخطاء مكلفة وتعظيم الخصومات.</p>
-<a href="https://skat.dk/en-us/business/starting-a-business/" target="_blank" rel="noopener">← بدء الأعمال — دليل SKAT (إنجليزي)</a>`,
+<a href="https://skat.dk/en-us/businesses/own-business/starting-a-business" target="_blank" rel="noopener">← بدء الأعمال — دليل SKAT (إنجليزي)</a>`,
 es:`<p>Como trabajador independiente en Dinamarca, tu situación fiscal es más compleja que siendo empleado. Aquí está lo esencial:</p>
 <p><strong>Impuestos clave para autónomos (2026):</strong></p>
 <ul>
@@ -6108,7 +6108,7 @@ es:`<p>Como trabajador independiente en Dinamarca, tu situación fiscal es más 
 </ul>
 <p><strong>Gastos empresariales deducibles:</strong> Equipos, software, oficina en casa (si se usa principalmente para el negocio), desarrollo profesional, honorarios contables, viajes de negocios y más. Guarda los recibos de todo.</p>
 <p>Considera contratar un contable (revisor) para tu primer año — los honorarios suelen ser 3.000–8.000 DKK/año, pero te ahorran significativos errores y maximizan las deducciones.</p>
-<a href="https://skat.dk/en-us/business/starting-a-business/" target="_blank" rel="noopener">→ Iniciar un negocio — guía de SKAT (inglés)</a>`,
+<a href="https://skat.dk/en-us/businesses/own-business/starting-a-business" target="_blank" rel="noopener">→ Iniciar un negocio — guía de SKAT (inglés)</a>`,
 de:`<p>Als Selbstständiger in Dänemark ist Ihre Steuersituation komplexer als als Angestellter. Hier sind die wesentlichen Punkte:</p>
 <p><strong>Wichtigste Steuern für Selbstständige (2026):</strong></p>
 <ul>
@@ -6119,7 +6119,7 @@ de:`<p>Als Selbstständiger in Dänemark ist Ihre Steuersituation komplexer als 
 </ul>
 <p><strong>Abzugsfähige Betriebsausgaben:</strong> Ausrüstung, Software, Homeoffice (sofern überwiegend betrieblich genutzt), berufliche Weiterbildung, Buchhaltungsgebühren, Geschäftsreisen und mehr. Heben Sie alle Belege auf.</p>
 <p>Erwägen Sie, im ersten Jahr einen Buchhalter (revisor) hinzuzuziehen — Kosten typischerweise 3.000–8.000 DKK/Jahr, aber es erspart Ihnen erhebliche Fehler und maximiert Ihre Abzüge.</p>
-<a href="https://skat.dk/en-us/business/starting-a-business/" target="_blank" rel="noopener">→ Unternehmen gründen — SKAT-Leitfaden (Englisch)</a>`,
+<a href="https://skat.dk/en-us/businesses/own-business/starting-a-business" target="_blank" rel="noopener">→ Unternehmen gründen — SKAT-Leitfaden (Englisch)</a>`,
           uk:`<p>Як самозайнята особа в Данії, ваша податкова ситуація складніша, ніж у найманого працівника. Ось основне:</p>
 <p><strong>Ключові податки для самозайнятих (2026):</strong></p>
 <ul>
@@ -6130,7 +6130,7 @@ de:`<p>Als Selbstständiger in Dänemark ist Ihre Steuersituation komplexer als 
 </ul>
 <p><strong>Вираховувані витрати на бізнес:</strong> Обладнання, програмне забезпечення, домашній офіс (якщо використовується переважно для роботи), підвищення кваліфікації, бухгалтерські послуги, відрядження тощо. Зберігайте квитанції на все.</p>
 <p>Розгляньте можливість найняти бухгалтера (revisor) в перший рік — зазвичай 3 000–8 000 DKK/рік, але це вбереже від серйозних помилок і максимізує вирахування.</p>
-<a href="https://skat.dk/en-us/business/starting-a-business/" target="_blank" rel="noopener">→ Відкриття бізнесу — посібник SKAT (англійська)</a>`,
+<a href="https://skat.dk/en-us/businesses/own-business/starting-a-business" target="_blank" rel="noopener">→ Відкриття бізнесу — посібник SKAT (англійська)</a>`,
                pl:`<p>Jako osoba samozatrudniona w Danii masz bardziej złożoną sytuację podatkową niż pracownik etatowy. Oto najważniejsze informacje:</p>
 <p><strong>Główne podatki dla samozatrudnionych (2026):</strong></p>
 <ul>
@@ -6141,7 +6141,7 @@ de:`<p>Als Selbstständiger in Dänemark ist Ihre Steuersituation komplexer als 
 </ul>
 <p><strong>Koszty działalności, które możesz odliczyć:</strong> Sprzęt, oprogramowanie, biuro w domu (jeśli służy głównie działalności), rozwój zawodowy, opłaty za księgowość, podróże służbowe i inne. Zachowuj wszystkie rachunki.</p>
 <p>Rozważ skorzystanie z usług księgowego (revisor) w pierwszym roku. Kosztuje to zwykle 3 000–8 000 DKK/rok, ale pozwala sporo zaoszczędzić dzięki uniknięciu błędów i pełnemu wykorzystaniu odliczeń.</p>
-<a href="https://skat.dk/en-us/business/starting-a-business/" target="_blank" rel="noopener">→ Zakładanie firmy: przewodnik SKAT (po angielsku)</a>`,
+<a href="https://skat.dk/en-us/businesses/own-business/starting-a-business" target="_blank" rel="noopener">→ Zakładanie firmy: przewodnik SKAT (po angielsku)</a>`,
 ur:`<p>ڈنمارک میں خود روزگار فرد کے طور پر آپ کی ٹیکس کی صورتحال ایک ملازم کے مقابلے میں زیادہ پیچیدہ ہوتی ہے۔ بنیادی باتیں یہ ہیں:</p>
 <p><strong>خود روزگار افراد کے لیے اہم ٹیکس (2026):</strong></p>
 <ul>
@@ -6152,7 +6152,7 @@ ur:`<p>ڈنمارک میں خود روزگار فرد کے طور پر آپ کی
 </ul>
 <p><strong>کٹوتی کے قابل کاروباری اخراجات:</strong> آلات، سافٹ ویئر، گھر کا دفتر (اگر بنیادی طور پر کاروبار کے لیے استعمال ہو)، پیشہ ورانہ ترقی، اکاؤنٹنگ فیس، کاروباری سفر، اور بہت کچھ۔ ہر چیز کی رسیدیں سنبھال کر رکھیں۔</p>
 <p>پہلے سال کے لیے کسی اکاؤنٹنٹ (revisor) کی خدمات لینے پر غور کریں۔ اس کی فیس عموماً 3,000–8,000 DKK/سال ہوتی ہے، لیکن غلطیوں سے بچاؤ اور زیادہ سے زیادہ کٹوتیوں کی بدولت یہ آپ کی خاصی بچت کرواتا ہے۔</p>
-<a href="https://skat.dk/en-us/business/starting-a-business/" target="_blank" rel="noopener">→ کاروبار شروع کرنا: SKAT کی گائیڈ (انگریزی)</a>`,
+<a href="https://skat.dk/en-us/businesses/own-business/starting-a-business" target="_blank" rel="noopener">→ کاروبار شروع کرنا: SKAT کی گائیڈ (انگریزی)</a>`,
           fa:`<p>به‌عنوان یک خویش‌فرما در دانمارک، وضعیت مالیاتی شما پیچیده‌تر از یک کارمند است. نکات اساسی:</p>
 <p><strong>مالیات‌های کلیدی برای خویش‌فرمایان (۲۰۲۶):</strong></p>
 <ul>
@@ -6163,7 +6163,7 @@ ur:`<p>ڈنمارک میں خود روزگار فرد کے طور پر آپ کی
 </ul>
 <p><strong>هزینه‌های قابل کسر کسب‌وکار:</strong> تجهیزات، نرم‌افزار، دفتر کار در خانه (اگر عمدتاً برای کسب‌وکار استفاده شود)، توسعه‌ی حرفه‌ای، هزینه‌های حسابداری، سفرهای کاری و موارد دیگر. همه‌ی رسیدها را نگه دارید.</p>
 <p>برای سال اول، استفاده از یک حسابدار (revisor) را در نظر بگیرید. هزینه‌ی آن معمولاً ۳٬۰۰۰ تا ۸٬۰۰۰ DKK در سال است، اما با جلوگیری از اشتباه‌ها و بیشینه کردن کسورات، صرفه‌جویی قابل‌توجهی برایتان به همراه دارد.</p>
-<a href="https://skat.dk/en-us/business/starting-a-business/" target="_blank" rel="noopener">→ راه‌اندازی کسب‌وکار: راهنمای SKAT (به انگلیسی)</a>` }
+<a href="https://skat.dk/en-us/businesses/own-business/starting-a-business" target="_blank" rel="noopener">→ راه‌اندازی کسب‌وکار: راهنمای SKAT (به انگلیسی)</a>` }
       },
       {
         icon: "🌐",
@@ -8990,7 +8990,7 @@ ur:`<p>ڈنمارک میں ایک ساتھ رہنا شروع کرنے کے کچ�
   <li><strong>Children:</strong> Denmark prioritises shared parental authority (fælles forældremyndighed). The default is shared custody.</li>
 </ul>
 <p><strong>Familieretshuset</strong> is the Danish Family Law Agency — they handle divorce, separation, custody, and child support. Their website has English guidance.</p>
-<a href="https://familieretshuset.dk/familieretshuset/en/" target="_blank" rel="noopener">→ Familieretshuset (English)</a>`,
+<a href="https://familieretshuset.dk/en/" target="_blank" rel="noopener">→ Familieretshuset (English)</a>`,
 da:`<p>Danmark har en af verdens enkleste og mest civiliserede skilsmisseprocesser.</p>
 <p><strong>Processen:</strong></p>
 <ul>
@@ -9000,7 +9000,7 @@ da:`<p>Danmark har en af verdens enkleste og mest civiliserede skilsmisseprocess
   <li><strong>Børn:</strong> Danmark prioriterer fælles forældremyndighed. Standard er delt forældremyndighed.</li>
 </ul>
 <p><strong>Familieretshuset</strong> er den danske myndighed for familieretlige sager — de håndterer skilsmisse, separation, forældremyndighed og børnebidrag. Deres hjemmeside har engelsksprogede vejledninger.</p>
-<a href="https://familieretshuset.dk/familieretshuset/en/" target="_blank" rel="noopener">→ Familieretshuset (engelsk)</a>`,
+<a href="https://familieretshuset.dk/en/" target="_blank" rel="noopener">→ Familieretshuset (engelsk)</a>`,
 fr:`<p>Le Danemark a l'un des processus de divorce les plus simples et les plus civilisés au monde.</p>
 <p><strong>Le processus :</strong></p>
 <ul>
@@ -9010,7 +9010,7 @@ fr:`<p>Le Danemark a l'un des processus de divorce les plus simples et les plus 
   <li><strong>Enfants :</strong> Le Danemark privilégie l'autorité parentale partagée (fælles forældremyndighed). La garde partagée est le défaut.</li>
 </ul>
 <p><strong>Familieretshuset</strong> est l'Agence danoise du droit de la famille — elle gère les divorces, séparations, gardes et pensions alimentaires. Leur site web a des guides en anglais.</p>
-<a href="https://familieretshuset.dk/familieretshuset/en/" target="_blank" rel="noopener">→ Familieretshuset (anglais)</a>`,
+<a href="https://familieretshuset.dk/en/" target="_blank" rel="noopener">→ Familieretshuset (anglais)</a>`,
 ar:`<p>الدنمارك لديها من أبسط وأكثر إجراءات الطلاق حضارةً في العالم.</p>
 <p><strong>الإجراء:</strong></p>
 <ul>
@@ -9020,7 +9020,7 @@ ar:`<p>الدنمارك لديها من أبسط وأكثر إجراءات ال�
   <li><strong>الأطفال:</strong> الدنمارك تُقدّم الوصاية المشتركة على الأطفال (fælles forældremyndighed). الحضانة المشتركة هي الخيار الافتراضي.</li>
 </ul>
 <p><strong>Familieretshuset</strong> هي وكالة قانون الأسرة الدنماركية — تتولى الطلاق والانفصال والحضانة ونفقة الأطفال. موقعها الإلكتروني يوفر إرشادات باللغة الإنجليزية.</p>
-<a href="https://familieretshuset.dk/familieretshuset/en/" target="_blank" rel="noopener">← Familieretshuset (بالإنجليزية)</a>`,
+<a href="https://familieretshuset.dk/en/" target="_blank" rel="noopener">← Familieretshuset (بالإنجليزية)</a>`,
 es:`<p>Dinamarca tiene uno de los procesos de divorcio más simples y civilizados del mundo.</p>
 <p><strong>El proceso:</strong></p>
 <ul>
@@ -9030,7 +9030,7 @@ es:`<p>Dinamarca tiene uno de los procesos de divorcio más simples y civilizado
   <li><strong>Hijos:</strong> Dinamarca prioriza la custodia parental compartida (fælles forældremyndighed). La custodia compartida es la opción predeterminada.</li>
 </ul>
 <p><strong>Familieretshuset</strong> es la Agencia Danesa de Derecho de Familia — gestiona divorcios, separaciones, custodia y pensión alimenticia. Su sitio web tiene orientación en inglés.</p>
-<a href="https://familieretshuset.dk/familieretshuset/en/" target="_blank" rel="noopener">→ Familieretshuset (inglés)</a>`,
+<a href="https://familieretshuset.dk/en/" target="_blank" rel="noopener">→ Familieretshuset (inglés)</a>`,
 de:`<p>Dänemark hat eines der einfachsten und zivilisiertesten Scheidungsverfahren der Welt.</p>
 <p><strong>Das Verfahren:</strong></p>
 <ul>
@@ -9040,7 +9040,7 @@ de:`<p>Dänemark hat eines der einfachsten und zivilisiertesten Scheidungsverfah
   <li><strong>Kinder:</strong> Dänemark priorisiert gemeinsame elterliche Sorge (Fælles forældremyndighed). Gemeinsames Sorgerecht ist die Standardoption.</li>
 </ul>
 <p><strong>Familieretshuset</strong> ist die dänische Familienrechtsbehörde — sie bearbeitet Scheidungen, Trennungen, Sorgerecht und Unterhalt. Ihre Website bietet Orientierung auf Englisch.</p>
-<a href="https://familieretshuset.dk/familieretshuset/en/" target="_blank" rel="noopener">→ Familieretshuset (Englisch)</a>`,
+<a href="https://familieretshuset.dk/en/" target="_blank" rel="noopener">→ Familieretshuset (Englisch)</a>`,
           uk:`<p>Данія має один із найпростіших і найцивілізованіших процесів розлучення у світі.</p>
 <p><strong>Процедура:</strong></p>
 <ul>
@@ -9050,7 +9050,7 @@ de:`<p>Dänemark hat eines der einfachsten und zivilisiertesten Scheidungsverfah
   <li><strong>Діти:</strong> Данія надає пріоритет спільній батьківській владі (fælles forældremyndighed). Спільна опіка є стандартним варіантом.</li>
 </ul>
 <p><strong>Familieretshuset</strong> — данське Агентство з сімейного права, яке займається розлученнями, роздільним проживанням, опікою та аліментами. На їхньому сайті є інструкції англійською мовою.</p>
-<a href="https://familieretshuset.dk/familieretshuset/en/" target="_blank" rel="noopener">→ Familieretshuset (англійська)</a>`,
+<a href="https://familieretshuset.dk/en/" target="_blank" rel="noopener">→ Familieretshuset (англійська)</a>`,
                pl:`<p>Dania ma jedną z najprostszych i najbardziej cywilizowanych procedur rozwodowych na świecie.</p>
 <p><strong>Jak to przebiega:</strong></p>
 <ul>
@@ -9060,7 +9060,7 @@ de:`<p>Dänemark hat eines der einfachsten und zivilisiertesten Scheidungsverfah
   <li><strong>Dzieci:</strong> Dania stawia na pierwszym miejscu wspólną władzę rodzicielską (fælles forældremyndighed). Domyślnie opieka nad dziećmi jest wspólna.</li>
 </ul>
 <p><strong>Familieretshuset</strong> to duńska Agencja Prawa Rodzinnego: zajmuje się rozwodami, separacjami, opieką nad dziećmi i alimentami. Na jej stronie znajdziesz informacje po angielsku.</p>
-<a href="https://familieretshuset.dk/familieretshuset/en/" target="_blank" rel="noopener">→ Familieretshuset (po angielsku)</a>`,
+<a href="https://familieretshuset.dk/en/" target="_blank" rel="noopener">→ Familieretshuset (po angielsku)</a>`,
 ur:`<p>ڈنمارک میں طلاق کا طریقہ کار دنیا کے سب سے آسان اور مہذب طریقوں میں سے ایک ہے۔</p>
 <p><strong>طریقہ کار:</strong></p>
 <ul>
@@ -9070,7 +9070,7 @@ ur:`<p>ڈنمارک میں طلاق کا طریقہ کار دنیا کے سب س
   <li><strong>بچے:</strong> ڈنمارک مشترکہ والدینی اختیار (fælles forældremyndighed) کو ترجیح دیتا ہے۔ معمول کے مطابق بچوں کی تحویل مشترکہ ہوتی ہے۔</li>
 </ul>
 <p><strong>Familieretshuset</strong> ڈنمارک کی فیملی لا ایجنسی ہے، جو طلاق، علیحدگی، بچوں کی تحویل اور بچوں کے گزارہ خرچ کے معاملات نمٹاتی ہے۔ اس کی ویب سائٹ پر انگریزی میں رہنمائی موجود ہے۔</p>
-<a href="https://familieretshuset.dk/familieretshuset/en/" target="_blank" rel="noopener">→ Familieretshuset (انگریزی)</a>`,
+<a href="https://familieretshuset.dk/en/" target="_blank" rel="noopener">→ Familieretshuset (انگریزی)</a>`,
           fa:`<p>دانمارک یکی از ساده‌ترین و متمدنانه‌ترین روندهای طلاق در جهان را دارد.</p>
 <p><strong>روند کار:</strong></p>
 <ul>
@@ -9080,7 +9080,7 @@ ur:`<p>ڈنمارک میں طلاق کا طریقہ کار دنیا کے سب س
   <li><strong>فرزندان:</strong> دانمارک اختیار مشترک والدین (fælles forældremyndighed) را در اولویت قرار می‌دهد. حالت پیش‌فرض، حضانت مشترک است.</li>
 </ul>
 <p><strong>Familieretshuset</strong> اداره‌ی حقوق خانواده‌ی دانمارک است و به امور طلاق، جدایی، حضانت و نفقه‌ی فرزند رسیدگی می‌کند. وب‌سایت آن راهنمایی به زبان انگلیسی دارد.</p>
-<a href="https://familieretshuset.dk/familieretshuset/en/" target="_blank" rel="noopener">→ Familieretshuset (انگلیسی)</a>` }
+<a href="https://familieretshuset.dk/en/" target="_blank" rel="noopener">→ Familieretshuset (انگلیسی)</a>` }
       }
     ],
     checklist: [
@@ -9592,7 +9592,7 @@ ur:`<p>ڈنمارک کے صحت کے نظام میں ذہنی صحت کی خاط
   <li><strong>Reddit r/Denmark and r/Copenhagen</strong> are surprisingly helpful communities — especially for "is this normal?" questions about Danish culture.</li>
   <li><strong>Facebook groups:</strong> "Expats in Copenhagen", "Foreigners in Aarhus" and equivalent city groups are active and welcoming.</li>
 </ul>
-<p><strong>Volunteering as a loneliness solution:</strong> Volunteering creates structured contact with consistent people over time — the precise formula for friendship formation. The Red Cross (<a href="https://www.rodekors.dk/bliv-frivillig" target="_blank" rel="noopener">rodekors.dk</a>) and FrivilligDanmark (<a href="https://www.frivilligdanmark.dk" target="_blank" rel="noopener">frivilligdanmark.dk</a>) have placement services.</p>
+<p><strong>Volunteering as a loneliness solution:</strong> Volunteering creates structured contact with consistent people over time — the precise formula for friendship formation. The Red Cross (<a href="https://www.rodekors.dk/bliv-frivillig" target="_blank" rel="noopener">rodekors.dk</a>) and FrivilligJob (<a href="https://frivilligjob.dk" target="_blank" rel="noopener">frivilligjob.dk</a>) have placement services.</p>
 <p class="callout-info"><strong>Set a 12-month expectation.</strong> Research on immigrant social integration suggests it typically takes 12–18 months to build a genuine social network in a new country. If you're at month 3 and still lonely — that's not failure, that's schedule.</p>`,
 da:`<p>Ensomhed er en af de mest udbredte psykiske udfordringer for nytilkomne til Danmark. Det er ikke en personlig svaghed — det er en strukturel konsekvens af at forlade sit eksisterende sociale netværk og træde ind i et samfund med en anden social kalender.</p>
 <p><strong>Aktive strategier der virker:</strong></p>
@@ -9603,7 +9603,7 @@ da:`<p>Ensomhed er en af de mest udbredte psykiske udfordringer for nytilkomne t
   <li><strong>Reddit r/Denmark og r/Copenhagen</strong> er overraskende hjælpsomme fællesskaber — særligt til "er dette normalt?"-spørgsmål om dansk kultur.</li>
   <li><strong>Facebook-grupper:</strong> "Expats in Copenhagen", "Foreigners in Aarhus" og tilsvarende bygrupper er aktive og imødekommende.</li>
 </ul>
-<p><strong>Frivilligt arbejde som løsning på ensomhed:</strong> Frivilligt arbejde skaber struktureret kontakt med de samme mennesker over tid — præcis formlen for venskabsdannelse. Røde Kors (<a href="https://www.rodekors.dk/bliv-frivillig" target="_blank" rel="noopener">rodekors.dk</a>) og FrivilligDanmark (<a href="https://www.frivilligdanmark.dk" target="_blank" rel="noopener">frivilligdanmark.dk</a>) har formidlingstjenester.</p>
+<p><strong>Frivilligt arbejde som løsning på ensomhed:</strong> Frivilligt arbejde skaber struktureret kontakt med de samme mennesker over tid — præcis formlen for venskabsdannelse. Røde Kors (<a href="https://www.rodekors.dk/bliv-frivillig" target="_blank" rel="noopener">rodekors.dk</a>) og FrivilligJob (<a href="https://frivilligjob.dk" target="_blank" rel="noopener">frivilligjob.dk</a>) har formidlingstjenester.</p>
 <p class="callout-info"><strong>Sæt en 12-månedershorisont.</strong> Forskning i indvandreres sociale integration viser, at det typisk tager 12–18 måneder at opbygge et genuint socialt netværk i et nyt land. Er du ved måned 3 og stadig ensom — det er ikke fiasko, det er tidsplanen.</p>`,
 fr:`<p>La solitude est l'un des défis de santé mentale les plus courants pour les nouveaux arrivants au Danemark. Ce n'est pas un échec personnel — c'est une conséquence structurelle de laisser derrière soi son réseau social existant et d'entrer dans une société avec un calendrier social différent.</p>
 <p><strong>Stratégies actives qui fonctionnent :</strong></p>
@@ -9614,7 +9614,7 @@ fr:`<p>La solitude est l'un des défis de santé mentale les plus courants pour 
   <li><strong>Reddit r/Denmark et r/Copenhagen</strong> sont des communautés étonnamment utiles — surtout pour les questions "est-ce normal ?" sur la culture danoise.</li>
   <li><strong>Groupes Facebook :</strong> "Expats in Copenhagen", "Foreigners in Aarhus" et les groupes équivalents par ville sont actifs et accueillants.</li>
 </ul>
-<p><strong>Le bénévolat comme solution à la solitude :</strong> Le bénévolat crée un contact structuré avec les mêmes personnes au fil du temps — précisément la formule pour créer des amitiés. La Croix-Rouge (<a href="https://www.rodekors.dk/bliv-frivillig" target="_blank" rel="noopener">rodekors.dk</a>) et FrivilligDanmark (<a href="https://www.frivilligdanmark.dk" target="_blank" rel="noopener">frivilligdanmark.dk</a>) ont des services de placement.</p>
+<p><strong>Le bénévolat comme solution à la solitude :</strong> Le bénévolat crée un contact structuré avec les mêmes personnes au fil du temps — précisément la formule pour créer des amitiés. La Croix-Rouge (<a href="https://www.rodekors.dk/bliv-frivillig" target="_blank" rel="noopener">rodekors.dk</a>) et FrivilligJob (<a href="https://frivilligjob.dk" target="_blank" rel="noopener">frivilligjob.dk</a>) ont des services de placement.</p>
 <p class="callout-info"><strong>Fixez-vous un horizon de 12 mois.</strong> Les recherches sur l'intégration sociale des immigrants suggèrent qu'il faut généralement 12 à 18 mois pour construire un véritable réseau social dans un nouveau pays. Si vous en êtes au mois 3 et que vous vous sentez encore seul — ce n'est pas un échec, c'est le calendrier.</p>`,
 ar:`<p>الوحدة من أكثر التحديات النفسية شيوعاً لدى الوافدين الجدد إلى الدنمارك. ليست إخفاقاً شخصياً — إنها نتيجة هيكلية لترك شبكتك الاجتماعية الحالية والدخول في مجتمع بتقويم اجتماعي مختلف.</p>
 <p><strong>استراتيجيات فعّالة:</strong></p>
@@ -9625,7 +9625,7 @@ ar:`<p>الوحدة من أكثر التحديات النفسية شيوعاً �
   <li><strong>Reddit r/Denmark وr/Copenhagen</strong> مجتمعات مفيدة بشكل مفاجئ — خاصة لأسئلة "هل هذا طبيعي؟" حول الثقافة الدنماركية.</li>
   <li><strong>مجموعات فيسبوك:</strong> "Expats in Copenhagen" و"Foreigners in Aarhus" ومجموعات مدن مكافئة نشطة ومرحِّبة.</li>
 </ul>
-<p><strong>التطوع كحل للوحدة:</strong> التطوع يخلق تواصلاً منظماً مع نفس الأشخاص بمرور الوقت — وهذه بالضبط صيغة تكوين الصداقة. لدى الصليب الأحمر (<a href="https://www.rodekors.dk/bliv-frivillig" target="_blank" rel="noopener">rodekors.dk</a>) وFrivilligDanmark (<a href="https://www.frivilligdanmark.dk" target="_blank" rel="noopener">frivilligdanmark.dk</a>) خدمات توظيف المتطوعين.</p>
+<p><strong>التطوع كحل للوحدة:</strong> التطوع يخلق تواصلاً منظماً مع نفس الأشخاص بمرور الوقت — وهذه بالضبط صيغة تكوين الصداقة. لدى الصليب الأحمر (<a href="https://www.rodekors.dk/bliv-frivillig" target="_blank" rel="noopener">rodekors.dk</a>) وFrivilligJob (<a href="https://frivilligjob.dk" target="_blank" rel="noopener">frivilligjob.dk</a>) خدمات توظيف المتطوعين.</p>
 <p class="callout-info"><strong>ضع لنفسك أفقاً من 12 شهراً.</strong> تُشير الأبحاث حول الاندماج الاجتماعي للمهاجرين إلى أنه يستغرق عادةً 12–18 شهراً لبناء شبكة اجتماعية حقيقية في بلد جديد. إن كنت في الشهر الثالث ولا تزال وحيداً — هذا ليس فشلاً، هذا ما تقتضيه الجدولة الزمنية.</p>`,
 es:`<p>La soledad es uno de los desafíos de salud mental más comunes para los recién llegados a Dinamarca. No es un fracaso personal — es una consecuencia estructural de dejar atrás tu red social existente y entrar en una sociedad con un calendario social diferente.</p>
 <p><strong>Estrategias activas que funcionan:</strong></p>
@@ -9636,7 +9636,7 @@ es:`<p>La soledad es uno de los desafíos de salud mental más comunes para los 
   <li><strong>Reddit r/Denmark y r/Copenhagen</strong> son comunidades sorprendentemente útiles — especialmente para preguntas de "¿es esto normal?" sobre la cultura danesa.</li>
   <li><strong>Grupos de Facebook:</strong> "Expats in Copenhagen", "Foreigners in Aarhus" y grupos equivalentes de ciudades son activos y acogedores.</li>
 </ul>
-<p><strong>El voluntariado como solución a la soledad:</strong> El voluntariado crea contacto estructurado con personas consistentes a lo largo del tiempo — la fórmula precisa para la formación de amistades. La Cruz Roja (<a href="https://www.rodekors.dk/bliv-frivillig" target="_blank" rel="noopener">rodekors.dk</a>) y FrivilligDanmark (<a href="https://www.frivilligdanmark.dk" target="_blank" rel="noopener">frivilligdanmark.dk</a>) tienen servicios de colocación.</p>
+<p><strong>El voluntariado como solución a la soledad:</strong> El voluntariado crea contacto estructurado con personas consistentes a lo largo del tiempo — la fórmula precisa para la formación de amistades. La Cruz Roja (<a href="https://www.rodekors.dk/bliv-frivillig" target="_blank" rel="noopener">rodekors.dk</a>) y FrivilligJob (<a href="https://frivilligjob.dk" target="_blank" rel="noopener">frivilligjob.dk</a>) tienen servicios de colocación.</p>
 <p class="callout-info"><strong>Establece una expectativa de 12 meses.</strong> La investigación sobre la integración social de inmigrantes sugiere que generalmente se necesitan 12–18 meses para construir una red social genuina en un nuevo país. Si estás en el mes 3 y todavía te sientes solo — no es un fracaso, es el calendario previsto.</p>`,
 de:`<p>Einsamkeit ist eine der häufigsten psychischen Herausforderungen für Neuankömmlinge in Dänemark. Sie ist kein persönliches Versagen — sie ist eine strukturelle Konsequenz davon, sein bestehendes soziales Netzwerk zurückzulassen und in eine Gesellschaft mit einem anderen sozialen Kalender einzutreten.</p>
 <p><strong>Aktive Strategien, die funktionieren:</strong></p>
@@ -9647,7 +9647,7 @@ de:`<p>Einsamkeit ist eine der häufigsten psychischen Herausforderungen für Ne
   <li><strong>Reddit r/Denmark und r/Copenhagen</strong> sind überraschend hilfreiche Communities — besonders für "Ist das normal?"-Fragen zur dänischen Kultur.</li>
   <li><strong>Facebook-Gruppen:</strong> "Expats in Copenhagen", "Foreigners in Aarhus" und entsprechende Stadtgruppen sind aktiv und offen.</li>
 </ul>
-<p><strong>Ehrenamt als Lösung gegen Einsamkeit:</strong> Ehrenamtliches Engagement schafft strukturierten Kontakt mit denselben Menschen über einen längeren Zeitraum — genau die Formel für Freundschaftsbildung. Das Rote Kreuz (<a href="https://www.rodekors.dk/bliv-frivillig" target="_blank" rel="noopener">rodekors.dk</a>) und FrivilligDanmark (<a href="https://www.frivilligdanmark.dk" target="_blank" rel="noopener">frivilligdanmark.dk</a>) haben Vermittlungsservices.</p>
+<p><strong>Ehrenamt als Lösung gegen Einsamkeit:</strong> Ehrenamtliches Engagement schafft strukturierten Kontakt mit denselben Menschen über einen längeren Zeitraum — genau die Formel für Freundschaftsbildung. Das Rote Kreuz (<a href="https://www.rodekors.dk/bliv-frivillig" target="_blank" rel="noopener">rodekors.dk</a>) und FrivilligJob (<a href="https://frivilligjob.dk" target="_blank" rel="noopener">frivilligjob.dk</a>) haben Vermittlungsservices.</p>
 <p class="callout-info"><strong>Setzen Sie sich einen 12-Monats-Horizont.</strong> Forschung zur sozialen Integration von Einwanderern zeigt, dass es typischerweise 12–18 Monate dauert, in einem neuen Land ein echtes soziales Netzwerk aufzubauen. Wenn Sie im dritten Monat sind und sich noch einsam fühlen — das ist kein Scheitern, das ist der Zeitplan.</p>`,
           uk:`<p>Самотність є одним із найпоширеніших психічних викликів для новоприбулих до Данії. Це не особиста слабкість — це структурний наслідок того, що ви залишили свою існуючу соціальну мережу і увійшли в суспільство з іншим соціальним календарем.</p>
 <p><strong>Активні стратегії, що працюють:</strong></p>
@@ -9658,7 +9658,7 @@ de:`<p>Einsamkeit ist eine der häufigsten psychischen Herausforderungen für Ne
   <li><strong>Reddit r/Denmark та r/Copenhagen</strong> — напрочуд корисні спільноти, особливо для питань «чи це нормально?» про датську культуру.</li>
   <li><strong>Групи Facebook:</strong> «Expats in Copenhagen», «Foreigners in Aarhus» та аналогічні міські групи активні та привітні.</li>
 </ul>
-<p><strong>Волонтерство як засіб від самотності:</strong> Волонтерство створює структуровані контакти з одними й тими самими людьми протягом часу — саме та формула, яка веде до дружби. Червоний Хрест (<a href="https://www.rodekors.dk/bliv-frivillig" target="_blank" rel="noopener">rodekors.dk</a>) і FrivilligDanmark (<a href="https://www.frivilligdanmark.dk" target="_blank" rel="noopener">frivilligdanmark.dk</a>) мають служби розміщення волонтерів.</p>
+<p><strong>Волонтерство як засіб від самотності:</strong> Волонтерство створює структуровані контакти з одними й тими самими людьми протягом часу — саме та формула, яка веде до дружби. Червоний Хрест (<a href="https://www.rodekors.dk/bliv-frivillig" target="_blank" rel="noopener">rodekors.dk</a>) і FrivilligJob (<a href="https://frivilligjob.dk" target="_blank" rel="noopener">frivilligjob.dk</a>) мають служби розміщення волонтерів.</p>
 <p class="callout-info"><strong>Встановіть собі горизонт у 12 місяців.</strong> Дослідження соціальної інтеграції іммігрантів показують, що зазвичай потрібно 12–18 місяців, щоб побудувати справжню соціальну мережу в новій країні. Якщо ви на 3-му місяці й досі самотні — це не невдача, це розклад.</p>`,
                pl:`<p>Samotność to jedno z najczęstszych wyzwań dla zdrowia psychicznego wśród nowo przybyłych do Danii. Nie jest to Twoja osobista porażka, lecz strukturalna konsekwencja tego, że zostawiasz za sobą dotychczasową sieć znajomych i wchodzisz do społeczeństwa, w którym życie towarzyskie toczy się według innego kalendarza.</p>
 <p><strong>Aktywne strategie, które działają:</strong></p>
@@ -9669,7 +9669,7 @@ de:`<p>Einsamkeit ist eine der häufigsten psychischen Herausforderungen für Ne
   <li><strong>Reddit r/Denmark i r/Copenhagen</strong> to zaskakująco pomocne społeczności, zwłaszcza przy pytaniach w rodzaju „czy to normalne?” o duńską kulturę.</li>
   <li><strong>Grupy na Facebooku:</strong> „Expats in Copenhagen”, „Foreigners in Aarhus” i podobne grupy w innych miastach są aktywne i przyjazne.</li>
 </ul>
-<p><strong>Wolontariat jako sposób na samotność:</strong> Wolontariat zapewnia regularny kontakt z tymi samymi osobami przez dłuższy czas, a to dokładnie przepis na powstawanie przyjaźni. Czerwony Krzyż (<a href="https://www.rodekors.dk/bliv-frivillig" target="_blank" rel="noopener">rodekors.dk</a>) i FrivilligDanmark (<a href="https://www.frivilligdanmark.dk" target="_blank" rel="noopener">frivilligdanmark.dk</a>) prowadzą serwisy, które pomagają znaleźć miejsce do wolontariatu.</p>
+<p><strong>Wolontariat jako sposób na samotność:</strong> Wolontariat zapewnia regularny kontakt z tymi samymi osobami przez dłuższy czas, a to dokładnie przepis na powstawanie przyjaźni. Czerwony Krzyż (<a href="https://www.rodekors.dk/bliv-frivillig" target="_blank" rel="noopener">rodekors.dk</a>) i FrivilligJob (<a href="https://frivilligjob.dk" target="_blank" rel="noopener">frivilligjob.dk</a>) prowadzą serwisy, które pomagają znaleźć miejsce do wolontariatu.</p>
 <p class="callout-info"><strong>Nastaw się na 12 miesięcy.</strong> Badania nad integracją społeczną imigrantów sugerują, że zbudowanie prawdziwej sieci znajomych w nowym kraju trwa zwykle 12–18 miesięcy. Jeśli jesteś w 3. miesiącu i wciąż czujesz się samotny, to nie porażka, tylko normalny harmonogram.</p>`,
 ur:`<p>تنہائی ڈنمارک میں نئے آنے والوں کے لیے ذہنی صحت کے سب سے عام مسائل میں سے ایک ہے۔ یہ کوئی ذاتی ناکامی نہیں، بلکہ اپنا پرانا سماجی حلقہ پیچھے چھوڑ کر ایک مختلف سماجی معمولات والے معاشرے میں داخل ہونے کا ایک ساختی نتیجہ ہے۔</p>
 <p><strong>فعال حکمت عملیاں جو کارگر ہیں:</strong></p>
@@ -9680,7 +9680,7 @@ ur:`<p>تنہائی ڈنمارک میں نئے آنے والوں کے لیے ذ�
   <li><strong>Reddit r/Denmark اور r/Copenhagen</strong> حیرت انگیز حد تک مددگار کمیونٹیز ہیں، خاص طور پر ڈینش ثقافت کے بارے میں "کیا یہ معمول کی بات ہے؟" جیسے سوالات کے لیے۔</li>
   <li><strong>Facebook گروپس:</strong> "Expats in Copenhagen"، "Foreigners in Aarhus" اور دوسرے شہروں کے اسی طرح کے گروپس فعال ہیں اور نئے لوگوں کو خوش دلی سے قبول کرتے ہیں۔</li>
 </ul>
-<p><strong>تنہائی کے حل کے طور پر رضاکارانہ کام:</strong> رضاکارانہ کام سے وقت کے ساتھ انہی لوگوں سے باقاعدہ اور منظم رابطہ رہتا ہے، اور دوستی بننے کا یہی اصل نسخہ ہے۔ Red Cross (<a href="https://www.rodekors.dk/bliv-frivillig" target="_blank" rel="noopener">rodekors.dk</a>) اور FrivilligDanmark (<a href="https://www.frivilligdanmark.dk" target="_blank" rel="noopener">frivilligdanmark.dk</a>) رضاکاروں کو موزوں جگہ دلانے کی خدمات فراہم کرتے ہیں۔</p>
+<p><strong>تنہائی کے حل کے طور پر رضاکارانہ کام:</strong> رضاکارانہ کام سے وقت کے ساتھ انہی لوگوں سے باقاعدہ اور منظم رابطہ رہتا ہے، اور دوستی بننے کا یہی اصل نسخہ ہے۔ Red Cross (<a href="https://www.rodekors.dk/bliv-frivillig" target="_blank" rel="noopener">rodekors.dk</a>) اور FrivilligJob (<a href="https://frivilligjob.dk" target="_blank" rel="noopener">frivilligjob.dk</a>) رضاکاروں کو موزوں جگہ دلانے کی خدمات فراہم کرتے ہیں۔</p>
 <p class="callout-info"><strong>12 ماہ کی توقع رکھیں۔</strong> تارکین وطن کے سماجی انضمام پر تحقیق بتاتی ہے کہ کسی نئے ملک میں حقیقی سماجی حلقہ بنانے میں عام طور پر 12–18 ماہ لگتے ہیں۔ اگر آپ کو آئے ہوئے 3 مہینے ہوئے ہیں اور آپ اب بھی تنہا ہیں تو یہ ناکامی نہیں، یہ بالکل معمول کے مطابق ہے۔</p>`,
           fa:`<p>تنهایی یکی از رایج‌ترین چالش‌های سلامت روان برای تازه‌واردان به دانمارک است. این یک شکست شخصی نیست، بلکه پیامد ساختاری پشت سر گذاشتن شبکه‌ی اجتماعی‌ای است که داشتید و ورود به جامعه‌ای با تقویم اجتماعی متفاوت.</p>
 <p><strong>راهکارهای فعالی که جواب می‌دهند:</strong></p>
@@ -9691,7 +9691,7 @@ ur:`<p>تنہائی ڈنمارک میں نئے آنے والوں کے لیے ذ�
   <li><strong>Reddit r/Denmark و r/Copenhagen</strong> جامعه‌هایی به‌طرز شگفت‌انگیزی مفیدند، به‌ویژه برای پرسش‌هایی از نوع «آیا این طبیعی است؟» درباره‌ی فرهنگ دانمارکی.</li>
   <li><strong>گروه‌های Facebook:</strong> «Expats in Copenhagen»، «Foreigners in Aarhus» و گروه‌های مشابه در شهرهای دیگر فعال و پذیرا هستند.</li>
 </ul>
-<p><strong>کار داوطلبانه به‌عنوان راه‌حلی برای تنهایی:</strong> کار داوطلبانه در طول زمان ارتباطی منظم با افرادی ثابت ایجاد می‌کند، که دقیقاً همان فرمول شکل‌گیری دوستی است. صلیب سرخ (<a href="https://www.rodekors.dk/bliv-frivillig" target="_blank" rel="noopener">rodekors.dk</a>) و FrivilligDanmark (<a href="https://www.frivilligdanmark.dk" target="_blank" rel="noopener">frivilligdanmark.dk</a>) خدمات معرفی و جایابی داوطلبان دارند.</p>
+<p><strong>کار داوطلبانه به‌عنوان راه‌حلی برای تنهایی:</strong> کار داوطلبانه در طول زمان ارتباطی منظم با افرادی ثابت ایجاد می‌کند، که دقیقاً همان فرمول شکل‌گیری دوستی است. صلیب سرخ (<a href="https://www.rodekors.dk/bliv-frivillig" target="_blank" rel="noopener">rodekors.dk</a>) و FrivilligJob (<a href="https://frivilligjob.dk" target="_blank" rel="noopener">frivilligjob.dk</a>) خدمات معرفی و جایابی داوطلبان دارند.</p>
 <p class="callout-info"><strong>برای خودتان افقی ۱۲ ماهه در نظر بگیرید.</strong> پژوهش‌ها درباره‌ی ادغام اجتماعی مهاجران نشان می‌دهد که ساختن یک شبکه‌ی اجتماعی واقعی در کشوری جدید معمولاً ۱۲ تا ۱۸ ماه طول می‌کشد. اگر ۳ ماه گذشته است و هنوز احساس تنهایی می‌کنید، این شکست نیست، بلکه همان زمان‌بندی معمول است.</p>` }
       },
       {
@@ -9823,7 +9823,7 @@ ur:`<p>ڈنمارک کی کام کی ثقافت بہبود کے تحفظ کے ل
   <li><strong>Contact your union</strong> if the discrimination is employment-related</li>
   <li><strong>Contact a legal aid office (retshjælp)</strong> for advice before taking further action</li>
 </ol>
-<a href="https://www.ligebehandlingsnaevnet.dk/english" target="_blank" rel="noopener">→ Ligebehandlingsnævnet — Equal Treatment Board (English)</a>`,
+<a href="https://www.ast.dk/naevn/ligebehandlingsnaevnet" target="_blank" rel="noopener">→ Ligebehandlingsnævnet — Equal Treatment Board</a>`,
 da:`<p>Danmark har flere overlappende love, der forbyder diskrimination. Tilsammen dækker de de fleste situationer, en nytilkommen kan møde.</p>
 <table class="info-table">
   <tr><th>Lov</th><th>Hvad den dækker</th><th>Beskyttede karakteristika</th></tr>
@@ -9839,7 +9839,7 @@ da:`<p>Danmark har flere overlappende love, der forbyder diskrimination. Tilsamm
   <li><strong>Kontakt din fagforening</strong> hvis diskriminationen er ansættelsesrelateret</li>
   <li><strong>Kontakt et retshjælpskontor</strong> for rådgivning inden yderligere skridt</li>
 </ol>
-<a href="https://www.ligebehandlingsnaevnet.dk/english" target="_blank" rel="noopener">→ Ligebehandlingsnævnet (engelsk)</a>`,
+<a href="https://www.ast.dk/naevn/ligebehandlingsnaevnet" target="_blank" rel="noopener">→ Ligebehandlingsnævnet</a>`,
 fr:`<p>Le Danemark dispose de plusieurs lois qui se recoupent et interdisent la discrimination. Ensemble, elles couvrent la plupart des situations qu'un nouvel arrivant peut rencontrer.</p>
 <table class="info-table">
   <tr><th>Loi</th><th>Ce qu'elle couvre</th><th>Caractéristiques protégées</th></tr>
@@ -9855,7 +9855,7 @@ fr:`<p>Le Danemark dispose de plusieurs lois qui se recoupent et interdisent la 
   <li><strong>Contactez votre syndicat</strong> si la discrimination est liée à l'emploi</li>
   <li><strong>Contactez un bureau d'aide juridique (retshjælp)</strong> pour obtenir des conseils avant de prendre d'autres mesures</li>
 </ol>
-<a href="https://www.ligebehandlingsnaevnet.dk/english" target="_blank" rel="noopener">→ Ligebehandlingsnævnet — Conseil de l'égalité de traitement (anglais)</a>`,
+<a href="https://www.ast.dk/naevn/ligebehandlingsnaevnet" target="_blank" rel="noopener">→ Ligebehandlingsnævnet — Conseil de l'égalité de traitement</a>`,
 ar:`<p>تمتلك الدنمارك عدة قوانين متداخلة تحظر التمييز. مجتمعةً، تغطي معظم المواقف التي قد يواجهها وافد جديد.</p>
 <table class="info-table">
   <tr><th>القانون</th><th>ما يغطيه</th><th>الخصائص المحمية</th></tr>
@@ -9871,7 +9871,7 @@ ar:`<p>تمتلك الدنمارك عدة قوانين متداخلة تحظر �
   <li><strong>تواصل مع نقابتك</strong> إن كان التمييز متعلقاً بالتوظيف</li>
   <li><strong>تواصل مع مكتب المساعدة القانونية (retshjælp)</strong> للحصول على مشورة قبل اتخاذ إجراءات إضافية</li>
 </ol>
-<a href="https://www.ligebehandlingsnaevnet.dk/english" target="_blank" rel="noopener">← Ligebehandlingsnævnet — مجلس المساواة في المعاملة (بالإنجليزية)</a>`,
+<a href="https://www.ast.dk/naevn/ligebehandlingsnaevnet" target="_blank" rel="noopener">← Ligebehandlingsnævnet — مجلس المساواة في المعاملة</a>`,
 es:`<p>Dinamarca cuenta con varias leyes superpuestas que prohíben la discriminación. En conjunto, cubren la mayoría de las situaciones que un recién llegado puede encontrar.</p>
 <table class="info-table">
   <tr><th>Ley</th><th>Qué cubre</th><th>Características protegidas</th></tr>
@@ -9887,7 +9887,7 @@ es:`<p>Dinamarca cuenta con varias leyes superpuestas que prohíben la discrimin
   <li><strong>Contacta a tu sindicato</strong> si la discriminación está relacionada con el empleo</li>
   <li><strong>Contacta una oficina de asistencia jurídica (retshjælp)</strong> para obtener asesoramiento antes de tomar medidas adicionales</li>
 </ol>
-<a href="https://www.ligebehandlingsnaevnet.dk/english" target="_blank" rel="noopener">→ Ligebehandlingsnævnet — Consejo de Igualdad de Trato (inglés)</a>`,
+<a href="https://www.ast.dk/naevn/ligebehandlingsnaevnet" target="_blank" rel="noopener">→ Ligebehandlingsnævnet — Consejo de Igualdad de Trato</a>`,
 de:`<p>Dänemark verfügt über mehrere einander ergänzende Gesetze, die Diskriminierung verbieten. Zusammen decken sie die meisten Situationen ab, auf die ein Neuankömmling treffen kann.</p>
 <table class="info-table">
   <tr><th>Gesetz</th><th>Was es abdeckt</th><th>Geschützte Merkmale</th></tr>
@@ -9903,7 +9903,7 @@ de:`<p>Dänemark verfügt über mehrere einander ergänzende Gesetze, die Diskri
   <li><strong>Kontaktieren Sie Ihre Gewerkschaft</strong>, wenn die Diskriminierung beschäftigungsbezogen ist</li>
   <li><strong>Wenden Sie sich an eine Rechtsberatungsstelle (retshjælp)</strong> für Rat, bevor Sie weitere Schritte einleiten</li>
 </ol>
-<a href="https://www.ligebehandlingsnaevnet.dk/english" target="_blank" rel="noopener">→ Ligebehandlingsnævnet — Gleichbehandlungskommission (Englisch)</a>`,
+<a href="https://www.ast.dk/naevn/ligebehandlingsnaevnet" target="_blank" rel="noopener">→ Ligebehandlingsnævnet — Gleichbehandlungskommission</a>`,
           uk:`<p>В Данії є кілька взаємодоповнювальних законів, що забороняють дискримінацію. Разом вони охоплюють більшість ситуацій, з якими може зіткнутися новоприбулий.</p>
 <table class="info-table">
   <tr><th>Закон</th><th>Що охоплює</th><th>Захищені ознаки</th></tr>
@@ -9919,7 +9919,7 @@ de:`<p>Dänemark verfügt über mehrere einander ergänzende Gesetze, die Diskri
   <li><strong>Зверніться до своєї профспілки</strong>, якщо дискримінація пов'язана із зайнятістю</li>
   <li><strong>Зверніться до юридичної консультації (retshjælp)</strong> за порадою перед подальшими діями</li>
 </ol>
-<a href="https://www.ligebehandlingsnaevnet.dk/english" target="_blank" rel="noopener">→ Ligebehandlingsnævnet — Рада з рівного поводження (англійська)</a>`,
+<a href="https://www.ast.dk/naevn/ligebehandlingsnaevnet" target="_blank" rel="noopener">→ Ligebehandlingsnævnet — Рада з рівного поводження</a>`,
                pl:`<p>W Danii obowiązuje kilka nakładających się ustaw zakazujących dyskryminacji. Razem obejmują większość sytuacji, z jakimi może się zetknąć nowo przybyły.</p>
 <table class="info-table">
   <tr><th>Ustawa</th><th>Czego dotyczy</th><th>Chronione cechy</th></tr>
@@ -9935,7 +9935,7 @@ de:`<p>Dänemark verfügt über mehrere einander ergänzende Gesetze, die Diskri
   <li><strong>Skontaktuj się ze swoim związkiem zawodowym</strong>, jeśli dyskryminacja dotyczy pracy</li>
   <li><strong>Skontaktuj się z biurem pomocy prawnej (retshjælp)</strong>, aby uzyskać poradę przed podjęciem dalszych kroków</li>
 </ol>
-<a href="https://www.ligebehandlingsnaevnet.dk/english" target="_blank" rel="noopener">→ Ligebehandlingsnævnet: Rada Równego Traktowania (po angielsku)</a>`,
+<a href="https://www.ast.dk/naevn/ligebehandlingsnaevnet" target="_blank" rel="noopener">→ Ligebehandlingsnævnet: Rada Równego Traktowania</a>`,
                ur:`<p>ڈنمارک میں امتیازی سلوک کی ممانعت کرنے والے کئی قوانین ہیں جو ایک دوسرے سے جزوی طور پر ملتے ہیں۔ مل کر یہ ان زیادہ تر حالات کا احاطہ کرتے ہیں جن کا سامنا کسی نئے آنے والے کو ہو سکتا ہے۔</p>
 <table class="info-table">
   <tr><th>قانون</th><th>یہ کن شعبوں پر لاگو ہوتا ہے</th><th>محفوظ خصوصیات</th></tr>
@@ -9951,7 +9951,7 @@ de:`<p>Dänemark verfügt über mehrere einander ergänzende Gesetze, die Diskri
   <li><strong>اپنی یونین سے رابطہ کریں</strong> اگر امتیازی سلوک روزگار سے متعلق ہو</li>
   <li><strong>کسی قانونی امداد کے دفتر (retshjælp) سے رابطہ کریں</strong> تاکہ مزید کارروائی سے پہلے مشورہ لے سکیں</li>
 </ol>
-<a href="https://www.ligebehandlingsnaevnet.dk/english" target="_blank" rel="noopener">→ Ligebehandlingsnævnet: مساوی سلوک بورڈ (انگریزی)</a>`,
+<a href="https://www.ast.dk/naevn/ligebehandlingsnaevnet" target="_blank" rel="noopener">→ Ligebehandlingsnævnet: مساوی سلوک بورڈ</a>`,
           fa:`<p>دانمارک چند قانون دارد که با هم هم‌پوشانی دارند و تبعیض را ممنوع می‌کنند. این قوانین روی هم رفته بیشتر موقعیت‌هایی را که یک تازه‌وارد ممکن است با آن روبه‌رو شود پوشش می‌دهند.</p>
 <table class="info-table">
   <tr><th>قانون</th><th>حوزه‌ی شمول</th><th>ویژگی‌های حمایت‌شده</th></tr>
@@ -9967,7 +9967,7 @@ de:`<p>Dänemark verfügt über mehrere einander ergänzende Gesetze, die Diskri
   <li><strong>با اتحادیه‌ی خود تماس بگیرید</strong>، اگر تبعیض به اشتغال مربوط است</li>
   <li><strong>با یک دفتر کمک حقوقی (retshjælp) تماس بگیرید</strong> تا پیش از هر اقدام بعدی مشاوره بگیرید</li>
 </ol>
-<a href="https://www.ligebehandlingsnaevnet.dk/english" target="_blank" rel="noopener">→ Ligebehandlingsnævnet، هیئت رفتار برابر (به انگلیسی)</a>` }
+<a href="https://www.ast.dk/naevn/ligebehandlingsnaevnet" target="_blank" rel="noopener">→ Ligebehandlingsnævnet، هیئت رفتار برابر</a>` }
       },
       {
         icon: "🏠",
@@ -9986,7 +9986,7 @@ de:`<p>Dänemark verfügt über mehrere einander ergänzende Gesetze, die Diskri
   <li>Contact <strong>Huslejenævnet</strong> (Rent Tribunal) in your municipality — free to use, legally binding decisions. This is the first step for any rent dispute.</li>
   <li>Contact <strong>Lejerbo</strong> or <strong>Lejernes Landsorganisation (LLO)</strong> — national tenant organisations that provide legal advice and representation.</li>
 </ul>
-<a href="https://www.lejernet.dk" target="_blank" rel="noopener">→ Lejernes Landsorganisation — tenant advice (Danish)</a>`,
+<a href="https://llo.dk/" target="_blank" rel="noopener">→ Lejernes Landsorganisation — tenant advice (Danish)</a>`,
 da:`<p>Danmark har nogle af Europas stærkeste lejerrettigheder. At kende dem kan spare dig for betydelige penge og besvær.</p>
 <p><strong>Vigtigste rettigheder som lejer:</strong></p>
 <ul>
@@ -10001,7 +10001,7 @@ da:`<p>Danmark har nogle af Europas stærkeste lejerrettigheder. At kende dem ka
   <li>Kontakt <strong>Huslejenævnet</strong> i din kommune — gratis at bruge, juridisk bindende afgørelser. Det er første skridt ved enhver huslejetvist.</li>
   <li>Kontakt <strong>Lejerbo</strong> eller <strong>Lejernes Landsorganisation (LLO)</strong> — nationale lejerorganisationer der yder juridisk rådgivning og repræsentation.</li>
 </ul>
-<a href="https://www.lejernet.dk" target="_blank" rel="noopener">→ Lejernes Landsorganisation — lejerrådgivning (dansk)</a>`,
+<a href="https://llo.dk/" target="_blank" rel="noopener">→ Lejernes Landsorganisation — lejerrådgivning (dansk)</a>`,
 fr:`<p>Le Danemark dispose de certaines des protections locataires les plus solides d'Europe. Les connaître peut vous faire économiser beaucoup d'argent et de stress.</p>
 <p><strong>Droits clés en tant que locataire :</strong></p>
 <ul>
@@ -10016,7 +10016,7 @@ fr:`<p>Le Danemark dispose de certaines des protections locataires les plus soli
   <li>Contactez le <strong>Huslejenævnet</strong> (Tribunal des loyers) de votre municipalité — gratuit à utiliser, décisions juridiquement contraignantes. C'est la première étape pour tout litige locatif.</li>
   <li>Contactez <strong>Lejerbo</strong> ou <strong>Lejernes Landsorganisation (LLO)</strong> — organisations nationales de locataires qui fournissent des conseils juridiques et une représentation.</li>
 </ul>
-<a href="https://www.lejernet.dk" target="_blank" rel="noopener">→ Lejernes Landsorganisation — conseils aux locataires (danois)</a>`,
+<a href="https://llo.dk/" target="_blank" rel="noopener">→ Lejernes Landsorganisation — conseils aux locataires (danois)</a>`,
 ar:`<p>تتمتع الدنمارك بعض من أقوى حمايات المستأجرين في أوروبا. فهمها يمكن أن يوفر عليك أموالاً وضغوطاً كبيرة.</p>
 <p><strong>الحقوق الرئيسية كمستأجر:</strong></p>
 <ul>
@@ -10031,7 +10031,7 @@ ar:`<p>تتمتع الدنمارك بعض من أقوى حمايات المست�
   <li>تواصل مع <strong>Huslejenævnet</strong> (هيئة الإيجار) في بلديتك — مجاني الاستخدام وقراراته مُلزِمة قانونياً. هذه الخطوة الأولى لأي نزاع إيجاري.</li>
   <li>تواصل مع <strong>Lejerbo</strong> أو <strong>Lejernes Landsorganisation (LLO)</strong> — منظمات المستأجرين الوطنية التي توفر المشورة القانونية والتمثيل.</li>
 </ul>
-<a href="https://www.lejernet.dk" target="_blank" rel="noopener">← Lejernes Landsorganisation — مشورة المستأجرين (بالدنماركية)</a>`,
+<a href="https://llo.dk/" target="_blank" rel="noopener">← Lejernes Landsorganisation — مشورة المستأجرين (بالدنماركية)</a>`,
 es:`<p>Dinamarca tiene algunas de las protecciones para inquilinos más sólidas de Europa. Conocerlas puede ahorrarte dinero y estrés significativos.</p>
 <p><strong>Derechos clave como inquilino:</strong></p>
 <ul>
@@ -10046,7 +10046,7 @@ es:`<p>Dinamarca tiene algunas de las protecciones para inquilinos más sólidas
   <li>Contacta el <strong>Huslejenævnet</strong> (Tribunal de Arrendamiento) de tu municipio — de uso gratuito con decisiones jurídicamente vinculantes. Es el primer paso para cualquier disputa de alquiler.</li>
   <li>Contacta <strong>Lejerbo</strong> o <strong>Lejernes Landsorganisation (LLO)</strong> — organizaciones nacionales de inquilinos que brindan asesoramiento legal y representación.</li>
 </ul>
-<a href="https://www.lejernet.dk" target="_blank" rel="noopener">→ Lejernes Landsorganisation — asesoramiento para inquilinos (danés)</a>`,
+<a href="https://llo.dk/" target="_blank" rel="noopener">→ Lejernes Landsorganisation — asesoramiento para inquilinos (danés)</a>`,
 de:`<p>Dänemark verfügt über einige der stärksten Mieterschutzgesetze Europas. Sie zu kennen kann Ihnen erheblich Geld und Stress ersparen.</p>
 <p><strong>Wichtige Rechte als Mieter:</strong></p>
 <ul>
@@ -10061,7 +10061,7 @@ de:`<p>Dänemark verfügt über einige der stärksten Mieterschutzgesetze Europa
   <li>Wenden Sie sich an das <strong>Huslejenævnet</strong> (Mietgericht) in Ihrer Gemeinde — kostenlos nutzbar, rechtlich bindende Entscheidungen. Das ist der erste Schritt bei jedem Mietstreit.</li>
   <li>Kontaktieren Sie <strong>Lejerbo</strong> oder <strong>Lejernes Landsorganisation (LLO)</strong> — nationale Mieterorganisationen, die rechtliche Beratung und Vertretung anbieten.</li>
 </ul>
-<a href="https://www.lejernet.dk" target="_blank" rel="noopener">→ Lejernes Landsorganisation — Mieterberatung (Dänisch)</a>`,
+<a href="https://llo.dk/" target="_blank" rel="noopener">→ Lejernes Landsorganisation — Mieterberatung (Dänisch)</a>`,
           uk:`<p>Данія має одні з найміцніших законів про захист орендарів у Європі. Знання їх може зекономити вам значні гроші та нерви.</p>
 <p><strong>Ключові права як орендаря:</strong></p>
 <ul>
@@ -10076,7 +10076,7 @@ de:`<p>Dänemark verfügt über einige der stärksten Mieterschutzgesetze Europa
   <li>Зверніться до <strong>Huslejenævnet</strong> (Орендного трибуналу) у вашій муніципальній раді — безкоштовне використання, юридично обов'язкові рішення. Це перший крок у будь-якому орендному спорі.</li>
   <li>Зверніться до <strong>Lejerbo</strong> або <strong>Lejernes Landsorganisation (LLO)</strong> — національних організацій орендарів, що надають юридичні консультації та представництво.</li>
 </ul>
-<a href="https://www.lejernet.dk" target="_blank" rel="noopener">→ Lejernes Landsorganisation — консультації орендарів (данська)</a>`,
+<a href="https://llo.dk/" target="_blank" rel="noopener">→ Lejernes Landsorganisation — консультації орендарів (данська)</a>`,
                pl:`<p>Dania ma jedne z najsilniejszych w Europie przepisów chroniących najemców. Znajomość tych przepisów może zaoszczędzić Ci sporo pieniędzy i stresu.</p>
 <p><strong>Najważniejsze prawa najemcy:</strong></p>
 <ul>
@@ -10091,7 +10091,7 @@ de:`<p>Dänemark verfügt über einige der stärksten Mieterschutzgesetze Europa
   <li>Skontaktuj się z <strong>Huslejenævnet</strong> (trybunałem czynszowym) w swojej gminie: korzystanie z niego jest bezpłatne, a jego decyzje są prawnie wiążące. To pierwszy krok w każdym sporze o czynsz.</li>
   <li>Skontaktuj się z <strong>Lejerbo</strong> lub <strong>Lejernes Landsorganisation (LLO)</strong>, ogólnokrajowymi organizacjami najemców, które udzielają porad prawnych i reprezentują najemców.</li>
 </ul>
-<a href="https://www.lejernet.dk" target="_blank" rel="noopener">→ Lejernes Landsorganisation: porady dla najemców (po duńsku)</a>`,
+<a href="https://llo.dk/" target="_blank" rel="noopener">→ Lejernes Landsorganisation: porady dla najemców (po duńsku)</a>`,
                ur:`<p>ڈنمارک میں کرایہ داروں کو یورپ کے مضبوط ترین تحفظات میں سے کچھ حاصل ہیں۔ انہیں سمجھ کر آپ کافی رقم اور پریشانی سے بچ سکتے ہیں۔</p>
 <p><strong>کرایہ دار کے طور پر اہم حقوق:</strong></p>
 <ul>
@@ -10106,7 +10106,7 @@ de:`<p>Dänemark verfügt über einige der stärksten Mieterschutzgesetze Europa
   <li>اپنی بلدیہ میں <strong>Huslejenævnet</strong> (کرایہ ٹریبیونل) سے رابطہ کریں، جس کا استعمال مفت ہے اور جس کے فیصلے قانونی طور پر لازم ہوتے ہیں۔ کرایے کے کسی بھی تنازع میں یہ پہلا قدم ہے۔</li>
   <li><strong>Lejerbo</strong> یا <strong>Lejernes Landsorganisation (LLO)</strong> سے رابطہ کریں، جو کرایہ داروں کی قومی تنظیمیں ہیں اور قانونی مشورہ اور نمائندگی فراہم کرتی ہیں۔</li>
 </ul>
-<a href="https://www.lejernet.dk" target="_blank" rel="noopener">→ Lejernes Landsorganisation: کرایہ داروں کے لیے مشورہ (ڈینش)</a>`,
+<a href="https://llo.dk/" target="_blank" rel="noopener">→ Lejernes Landsorganisation: کرایہ داروں کے لیے مشورہ (ڈینش)</a>`,
           fa:`<p>دانمارک برخی از قوی‌ترین حمایت‌های قانونی از مستأجران را در اروپا دارد. آشنایی با آن‌ها می‌تواند شما را از هزینه و استرس زیادی نجات دهد.</p>
 <p><strong>حقوق اصلی شما به‌عنوان مستأجر:</strong></p>
 <ul>
@@ -10121,7 +10121,7 @@ de:`<p>Dänemark verfügt über einige der stärksten Mieterschutzgesetze Europa
   <li>با <strong>Huslejenævnet</strong> (هیئت اجاره‌بها) در شهرداری خود تماس بگیرید: استفاده از آن رایگان است و تصمیم‌هایش از نظر قانونی الزام‌آور است. این نخستین گام در هر اختلاف مربوط به اجاره‌بها است.</li>
   <li>با <strong>Lejerbo</strong> یا <strong>Lejernes Landsorganisation (LLO)</strong> تماس بگیرید: سازمان‌های سراسری مستأجران که مشاوره‌ی حقوقی ارائه می‌دهند و نمایندگی مستأجران را بر عهده می‌گیرند.</li>
 </ul>
-<a href="https://www.lejernet.dk" target="_blank" rel="noopener">→ Lejernes Landsorganisation، مشاوره برای مستأجران (به دانمارکی)</a>` }
+<a href="https://llo.dk/" target="_blank" rel="noopener">→ Lejernes Landsorganisation، مشاوره برای مستأجران (به دانمارکی)</a>` }
       },
       {
         icon: "👮",
@@ -10582,7 +10582,7 @@ de:`<p>Rechtliche Hilfe ist in Dänemark auch bei begrenztem Einkommen auf versc
   <li>Seek legal advice immediately — legal aid offices and the Danish Bar Association (Advokatsamfundet) can review your case and explain next steps. ANKOMMER does not handle, assess, advise on, or affect any individual case.</li>
 </ol>
 <p><strong>SIRI — the Danish Agency for International Recruitment and Integration:</strong> Your main immigration authority for work and family permits. Their website has English guidance. <a href="https://siri.dk/english/" target="_blank" rel="noopener">siri.dk/en</a></p>
-<p><strong>Udlændingenævnet — the Immigration Appeals Board:</strong> Independent body for appeals on immigration decisions. <a href="https://www.udlaendingenaevnet.dk/en" target="_blank" rel="noopener">udlaendingenaevnet.dk/en</a></p>`,
+<p><strong>Udlændingenævnet — the Immigration Appeals Board:</strong> Independent body for appeals on immigration decisions. <a href="https://udln.dk/english/about/" target="_blank" rel="noopener">udln.dk/english</a></p>`,
 da:`<p>Din ret til at opholde dig i Danmark er fundamentet for alt andet. At beskytte den proaktivt er afgørende.</p>
 <p><strong>Fornyelse af opholdstilladelse — kritiske regler:</strong></p>
 <ul>
@@ -10597,7 +10597,7 @@ da:`<p>Din ret til at opholde dig i Danmark er fundamentet for alt andet. At bes
   <li>Søg juridisk rådgivning straks — Dansk Flygtningehjælp og retshjælpskontorer kan rådgive om klagemulighederne</li>
 </ol>
 <p><strong>SIRI — Styrelsen for International Rekruttering og Integration:</strong> Din primære udlændingemyndighed for arbejds- og familietilladelser. Deres hjemmeside har engelsksprogede vejledninger. <a href="https://siri.dk/english/" target="_blank" rel="noopener">siri.dk/en</a></p>
-<p><strong>Udlændingenævnet — Klagenævnet for udlændingesager:</strong> Uafhængigt organ for klager over udlændingeafgørelser. <a href="https://www.udlaendingenaevnet.dk/en" target="_blank" rel="noopener">udlaendingenaevnet.dk/en</a></p>`,
+<p><strong>Udlændingenævnet — Klagenævnet for udlændingesager:</strong> Uafhængigt organ for klager over udlændingeafgørelser. <a href="https://udln.dk/english/about/" target="_blank" rel="noopener">udln.dk/english</a></p>`,
 fr:`<p>Votre droit de rester au Danemark est le fondement de tout le reste. Le protéger de manière proactive est essentiel.</p>
 <p><strong>Renouvellements de permis — règles critiques :</strong></p>
 <ul>
@@ -10612,7 +10612,7 @@ fr:`<p>Votre droit de rester au Danemark est le fondement de tout le reste. Le p
   <li>Cherchez immédiatement un conseil juridique — le Conseil danois pour les réfugiés et les bureaux d'aide juridique peuvent conseiller sur les perspectives d'appel</li>
 </ol>
 <p><strong>SIRI — l'Agence danoise pour le recrutement et l'intégration internationaux :</strong> Votre principale autorité d'immigration pour les permis de travail et familiaux. Leur site web a des guides en anglais. <a href="https://siri.dk/english/" target="_blank" rel="noopener">siri.dk/en</a></p>
-<p><strong>Udlændingenævnet — le Conseil de recours en matière d'immigration :</strong> Organe indépendant pour les recours contre les décisions d'immigration. <a href="https://www.udlaendingenaevnet.dk/en" target="_blank" rel="noopener">udlaendingenaevnet.dk/en</a></p>`,
+<p><strong>Udlændingenævnet — le Conseil de recours en matière d'immigration :</strong> Organe indépendant pour les recours contre les décisions d'immigration. <a href="https://udln.dk/english/about/" target="_blank" rel="noopener">udln.dk/english</a></p>`,
 ar:`<p>حقك في البقاء في الدنمارك هو أساس كل شيء آخر. حمايته بشكل استباقي أمر أساسي.</p>
 <p><strong>تجديد التصاريح — قواعد حرجة:</strong></p>
 <ul>
@@ -10627,7 +10627,7 @@ ar:`<p>حقك في البقاء في الدنمارك هو أساس كل شيء 
   <li>اطلب مشورة قانونية فوراً — يمكن لـMajlsc الدنماركي للاجئين ومكاتب المساعدة القانونية تقديم مشورة حول فرص الاستئناف</li>
 </ol>
 <p><strong>SIRI — الوكالة الدنماركية للتوظيف الدولي والاندماج:</strong> سلطتك الرئيسية للهجرة لتصاريح العمل والأسرة. موقعها الإلكتروني لديه إرشادات بالإنجليزية. <a href="https://siri.dk/english/" target="_blank" rel="noopener">siri.dk/en</a></p>
-<p><strong>Udlændingenævnet — مجلس استئناف الهجرة:</strong> هيئة مستقلة لاستئنافات قرارات الهجرة. <a href="https://www.udlaendingenaevnet.dk/en" target="_blank" rel="noopener">udlaendingenaevnet.dk/en</a></p>`,
+<p><strong>Udlændingenævnet — مجلس استئناف الهجرة:</strong> هيئة مستقلة لاستئنافات قرارات الهجرة. <a href="https://udln.dk/english/about/" target="_blank" rel="noopener">udln.dk/english</a></p>`,
 es:`<p>Tu derecho a permanecer en Dinamarca es la base de todo lo demás. Protegerlo de forma proactiva es esencial.</p>
 <p><strong>Renovaciones de permisos — reglas críticas:</strong></p>
 <ul>
@@ -10642,7 +10642,7 @@ es:`<p>Tu derecho a permanecer en Dinamarca es la base de todo lo demás. Proteg
   <li>Busca asesoramiento legal de inmediato — el Consejo Danés para los Refugiados y las oficinas de asistencia jurídica pueden asesorarte sobre las perspectivas de apelación</li>
 </ol>
 <p><strong>SIRI — la Agencia Danesa para el Reclutamiento e Integración Internacional:</strong> Tu principal autoridad de inmigración para permisos de trabajo y familiares. Su sitio web tiene orientación en inglés. <a href="https://siri.dk/english/" target="_blank" rel="noopener">siri.dk/en</a></p>
-<p><strong>Udlændingenævnet — el Tribunal de Apelación de Inmigración:</strong> Organismo independiente para apelaciones sobre decisiones de inmigración. <a href="https://www.udlaendingenaevnet.dk/en" target="_blank" rel="noopener">udlaendingenaevnet.dk/en</a></p>`,
+<p><strong>Udlændingenævnet — el Tribunal de Apelación de Inmigración:</strong> Organismo independiente para apelaciones sobre decisiones de inmigración. <a href="https://udln.dk/english/about/" target="_blank" rel="noopener">udln.dk/english</a></p>`,
 de:`<p>Ihr Aufenthaltsrecht in Dänemark ist die Grundlage für alles andere. Es proaktiv zu schützen ist unerlässlich.</p>
 <p><strong>Verlängerung der Aufenthaltserlaubnis — wichtige Regeln:</strong></p>
 <ul>
@@ -10657,7 +10657,7 @@ de:`<p>Ihr Aufenthaltsrecht in Dänemark ist die Grundlage für alles andere. Es
   <li>Holen Sie sofort Rechtsberatung ein — der Dänische Flüchtlingsrat und Rechtsberatungsstellen können zu Beschwerdechancen beraten</li>
 </ol>
 <p><strong>SIRI — die Dänische Agentur für Internationale Rekrutierung und Integration:</strong> Ihre wichtigste Ausländerbehörde für Arbeits- und Familienerlaubnisse. Ihre Website bietet englischsprachige Anleitungen. <a href="https://siri.dk/english/" target="_blank" rel="noopener">siri.dk/en</a></p>
-<p><strong>Udlændingenævnet — der Einwanderungsbeschwerderat:</strong> Unabhängiges Gremium für Beschwerden gegen Einwanderungsentscheidungen. <a href="https://www.udlaendingenaevnet.dk/en" target="_blank" rel="noopener">udlaendingenaevnet.dk/en</a></p>`,
+<p><strong>Udlændingenævnet — der Einwanderungsbeschwerderat:</strong> Unabhängiges Gremium für Beschwerden gegen Einwanderungsentscheidungen. <a href="https://udln.dk/english/about/" target="_blank" rel="noopener">udln.dk/english</a></p>`,
           uk:`<p>Ваше право на перебування в Данії є основою всього іншого. Проактивний захист цього права є необхідним.</p>
 <p><strong>Поновлення дозволів — критично важливі правила:</strong></p>
 <ul>
@@ -10672,7 +10672,7 @@ de:`<p>Ihr Aufenthaltsrecht in Dänemark ist die Grundlage für alles andere. Es
   <li>Негайно зверніться за юридичною консультацією — Данська рада у справах біженців та юридичні консультаційні офіси можуть проконсультувати щодо перспектив апеляції</li>
 </ol>
 <p><strong>SIRI — Данське агентство з міжнародного рекрутингу та інтеграції:</strong> Ваш головний імміграційний орган з питань дозволів на роботу та сім'ю. На їхньому сайті є інструкції англійською. <a href="https://siri.dk/english/" target="_blank" rel="noopener">siri.dk/en</a></p>
-<p><strong>Udlændingenævnet — Апеляційна рада з питань імміграції:</strong> Незалежний орган з апеляцій щодо рішень з питань імміграції. <a href="https://www.udlaendingenaevnet.dk/en" target="_blank" rel="noopener">udlaendingenaevnet.dk/en</a></p>`,
+<p><strong>Udlændingenævnet — Апеляційна рада з питань імміграції:</strong> Незалежний орган з апеляцій щодо рішень з питань імміграції. <a href="https://udln.dk/english/about/" target="_blank" rel="noopener">udln.dk/english</a></p>`,
                pl:`<p>Twoje prawo do pobytu w Danii jest fundamentem wszystkiego innego. Kluczowe jest, aby chronić je z wyprzedzeniem.</p>
 <p><strong>Przedłużanie pozwoleń, najważniejsze zasady:</strong></p>
 <ul>
@@ -10687,7 +10687,7 @@ de:`<p>Ihr Aufenthaltsrecht in Dänemark ist die Grundlage für alles andere. Es
   <li>Natychmiast zasięgnij porady prawnej: punkty pomocy prawnej i Duńska Izba Adwokacka (Advokatsamfundet) mogą przeanalizować Twoją sprawę i wyjaśnić kolejne kroki. ANKOMMER nie prowadzi żadnych indywidualnych spraw, nie ocenia ich, nie doradza w nich ani nie ma na nie wpływu.</li>
 </ol>
 <p><strong>SIRI (Duńska Agencja ds. Rekrutacji Międzynarodowej i Integracji):</strong> Twój główny organ imigracyjny w sprawach pozwoleń na pracę i pozwoleń rodzinnych. Na stronie agencji znajdziesz informacje po angielsku. <a href="https://siri.dk/english/" target="_blank" rel="noopener">siri.dk/en</a></p>
-<p><strong>Udlændingenævnet (Komisja Odwoławcza ds. Imigracji):</strong> Niezależny organ rozpatrujący odwołania od decyzji imigracyjnych. <a href="https://www.udlaendingenaevnet.dk/en" target="_blank" rel="noopener">udlaendingenaevnet.dk/en</a></p>`,
+<p><strong>Udlændingenævnet (Komisja Odwoławcza ds. Imigracji):</strong> Niezależny organ rozpatrujący odwołania od decyzji imigracyjnych. <a href="https://udln.dk/english/about/" target="_blank" rel="noopener">udln.dk/english</a></p>`,
                ur:`<p>ڈنمارک میں رہنے کا آپ کا حق باقی ہر چیز کی بنیاد ہے۔ پیشگی اقدامات کر کے اس کا تحفظ کرنا انتہائی ضروری ہے۔</p>
 <p><strong>اجازت ناموں کی تجدید، اہم قواعد:</strong></p>
 <ul>
@@ -10702,7 +10702,7 @@ de:`<p>Ihr Aufenthaltsrecht in Dänemark ist die Grundlage für alles andere. Es
   <li>فوری طور پر قانونی مشورہ حاصل کریں: قانونی امداد کے دفاتر اور ڈینش بار ایسوسی ایشن (Advokatsamfundet) آپ کے کیس کا جائزہ لے کر اگلے اقدامات سمجھا سکتے ہیں۔ ANKOMMER کسی انفرادی کیس کو نہ نمٹاتا ہے، نہ اس کا جائزہ لیتا ہے، نہ اس پر مشورہ دیتا ہے، اور نہ ہی اس پر کوئی اثر ڈالتا ہے۔</li>
 </ol>
 <p><strong>SIRI، ڈنمارک کی ایجنسی برائے بین الاقوامی بھرتی و انضمام:</strong> کام اور خاندانی اجازت ناموں کے لیے آپ کا مرکزی امیگریشن ادارہ۔ ان کی ویب سائٹ پر انگریزی میں رہنمائی موجود ہے۔ <a href="https://siri.dk/english/" target="_blank" rel="noopener">siri.dk/en</a></p>
-<p><strong>Udlændingenævnet، امیگریشن اپیل بورڈ:</strong> امیگریشن فیصلوں کے خلاف اپیلوں کے لیے ایک آزاد ادارہ۔ <a href="https://www.udlaendingenaevnet.dk/en" target="_blank" rel="noopener">udlaendingenaevnet.dk/en</a></p>`,
+<p><strong>Udlændingenævnet، امیگریشن اپیل بورڈ:</strong> امیگریشن فیصلوں کے خلاف اپیلوں کے لیے ایک آزاد ادارہ۔ <a href="https://udln.dk/english/about/" target="_blank" rel="noopener">udln.dk/english</a></p>`,
           fa:`<p>حق اقامت شما در دانمارک پایه‌ی همه‌چیز است. حفاظت پیشگیرانه از آن ضروری است.</p>
 <p><strong>قواعد حیاتی برای تمدید مجوزها:</strong></p>
 <ul>
@@ -10717,13 +10717,13 @@ de:`<p>Ihr Aufenthaltsrecht in Dänemark ist die Grundlage für alles andere. Es
   <li>بی‌درنگ مشاوره‌ی حقوقی بگیرید: دفاتر کمک حقوقی و کانون وکلای دانمارک (Advokatsamfundet) می‌توانند پرونده‌ی شما را بررسی کنند و گام‌های بعدی را توضیح دهند. ANKOMMER به هیچ پرونده‌ی فردی رسیدگی نمی‌کند، آن را ارزیابی نمی‌کند، درباره‌ی آن مشاوره نمی‌دهد و بر آن اثری ندارد.</li>
 </ol>
 <p><strong>SIRI، آژانس دانمارکی استخدام بین‌المللی و ادغام:</strong> مرجع اصلی مهاجرت برای مجوزهای کار و خانواده. وب‌سایت آن راهنمایی‌هایی به زبان انگلیسی دارد. <a href="https://siri.dk/english/" target="_blank" rel="noopener">siri.dk/en</a></p>
-<p><strong>Udlændingenævnet، هیئت تجدیدنظر مهاجرت:</strong> نهادی مستقل برای رسیدگی به اعتراض‌ها به تصمیم‌های مهاجرتی. <a href="https://www.udlaendingenaevnet.dk/en" target="_blank" rel="noopener">udlaendingenaevnet.dk/en</a></p>` }
+<p><strong>Udlændingenævnet، هیئت تجدیدنظر مهاجرت:</strong> نهادی مستقل برای رسیدگی به اعتراض‌ها به تصمیم‌های مهاجرتی. <a href="https://udln.dk/english/about/" target="_blank" rel="noopener">udln.dk/english</a></p>` }
       }
     ],
     checklist: [
       { id:"ch15_permit_date", text:{en:"Set a calendar reminder to renew your permit 2 months before expiry", fr:"Définir un rappel calendrier pour renouveler votre permis 2 mois avant expiration", ar:"تعيين تذكير في التقويم لتجديد تصريحك قبل شهرين من انتهاء صلاحيته", es:"Establecer un recordatorio de calendario para renovar tu permiso 2 meses antes de su vencimiento", da:"Sæt en kalender-reminder til at forny dit opholdstilladelse 2 måneder inden udløb", de:"Setzen Sie eine Kalendererinnerung, um Ihre Aufenthaltserlaubnis 2 Monate vor Ablauf zu verlängern", fa:"یادآوری تقویم تنظیم کنید تا ۲ ماه پیش از انقضا، مجوزتان را تمدید کنید", pl:"Ustaw przypomnienie w kalendarzu, by przedłużyć pozwolenie 2 miesiące przed wygaśnięciem", uk:"Поставте нагадування у календарі, щоб поновити дозвіл за 2 місяці до закінчення", ur:"ختم ہونے سے 2 ماہ پہلے اپنا اجازت نامہ تجدید کرنے کے لیے کیلنڈر یاد دہانی سیٹ کریں" }, xp:40 },
       { id:"ch15_landlord", text:{en:"Know your local Huslejenævnet contact in case of rental disputes", fr:"Connaître les coordonnées de votre Huslejenævnet local en cas de litiges locatifs", ar:"معرفة جهة اتصال Huslejenævnet المحلي في حالة نزاعات الإيجار", es:"Conocer el contacto de tu Huslejenævnet local en caso de disputas de alquiler", da:"Kend din lokale huslejenævnet i tilfælde af lejetvister", de:"Kennen Sie Ihren lokalen Huslejenævnet-Kontakt für den Fall von Mietstreitigkeiten", fa:"اطلاعات تماس Huslejenævnet محلی خود را برای اختلافات اجاره‌ای بدانید", pl:"Zapisz kontakt do lokalnego Huslejenævnet na wypadek sporów najmu", uk:"Знайте контакти місцевого Huslejenævnet на випадок спорів щодо оренди", ur:"کرایہ کے تنازعات کی صورت میں اپنا مقامی Huslejenævnet رابطہ جان لیں" }, xp:15 },
-      { id:"ch15_discrimination", text:{en:"Save Ligebehandlingsnævnet contact (ligebehandlingsnaevnet.dk)", fr:"Enregistrer le contact de Ligebehandlingsnævnet", ar:"حفظ معلومات الاتصال بـ Ligebehandlingsnævnet", es:"Guardar el contacto de Ligebehandlingsnævnet", da:"Gem Ligebehandlingsnævnets kontaktoplysninger", de:"Speichern Sie den Kontakt von Ligebehandlingsnævnet (ligebehandlingsnaevnet.dk)", fa:"اطلاعات تماس Ligebehandlingsnævnet را ذخیره کنید (ligebehandlingsnaevnet.dk)", pl:"Zapisz kontakt do Ligebehandlingsnævnet (ligebehandlingsnaevnet.dk)", uk:"Збережіть контакти Ligebehandlingsnævnet (ligebehandlingsnaevnet.dk)", ur:"Ligebehandlingsnævnet کا رابطہ محفوظ کریں (ligebehandlingsnaevnet.dk)" }, xp:10 },
+      { id:"ch15_discrimination", text:{en:"Save Ligebehandlingsnævnet contact", fr:"Enregistrer le contact de Ligebehandlingsnævnet", ar:"حفظ معلومات الاتصال بـ Ligebehandlingsnævnet", es:"Guardar el contacto de Ligebehandlingsnævnet", da:"Gem Ligebehandlingsnævnets kontaktoplysninger", de:"Speichern Sie den Kontakt von Ligebehandlingsnævnet", fa:"اطلاعات تماس Ligebehandlingsnævnet را ذخیره کنید", pl:"Zapisz kontakt do Ligebehandlingsnævnet", uk:"Збережіть контакти Ligebehandlingsnævnet", ur:"Ligebehandlingsnævnet کا رابطہ محفوظ کریں" }, xp:10 },
       { id:"ch15_legal_aid", text:{en:"Find your nearest free legal aid office (retshjælp)", fr:"Trouver le bureau d'aide juridique gratuit le plus proche", ar:"إيجاد أقرب مكتب مساعدة قانونية مجانية", es:"Encontrar la oficina de asistencia jurídica gratuita más cercana", da:"Find din nærmeste gratis retshjælpskontor", de:"Finden Sie das nächstgelegene Büro für kostenlose Rechtsberatung (retshjælp)", fa:"نزدیک‌ترین دفتر کمک حقوقی رایگان (retshjælp) را پیدا کنید", pl:"Znajdź najbliższe biuro bezpłatnej pomocy prawnej (retshjælp)", uk:"Знайдіть найближчий офіс безкоштовної юридичної допомоги (retshjælp)", ur:"اپنا قریب ترین مفت قانونی امداد کا دفتر تلاش کریں (retshjælp)" }, xp:15 },
       { id:"ch15_docs", text:{en:"Organise all your legal documents: permit, contracts, payslips, tax returns", fr:"Organiser tous vos documents légaux: permis, contrats, fiches de paie, déclarations d'impôts", ar:"تنظيم جميع مستنداتك القانونية: التصريح والعقود وكشوف الرواتب والإقرارات الضريبية", es:"Organizar todos tus documentos legales: permiso, contratos, nóminas, declaraciones de impuestos", da:"Organiser alle dine juridiske dokumenter: tilladelse, kontrakter, lønsedler, årsopgørelser", de:"Organisieren Sie alle Ihre Unterlagen: Aufenthaltserlaubnis, Verträge, Gehaltsabrechnungen, Steuererklärungen", fa:"همه‌ی مدارک قانونی خود را مرتب کنید: مجوز، قراردادها، فیش‌های حقوقی، اظهارنامه‌های مالیاتی", pl:"Uporządkuj wszystkie dokumenty prawne: pozwolenie, umowy, paski wypłat, zeznania podatkowe", uk:"Організуйте всі юридичні документи: дозвіл, контракти, платіжні відомості, податкові декларації", ur:"اپنی تمام قانونی دستاویزات کو منظم کریں: اجازت نامہ، معاہدے، پے سلپس، ٹیکس ریٹرنز" }, xp:30 },
     ]

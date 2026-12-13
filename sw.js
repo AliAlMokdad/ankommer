@@ -7,27 +7,29 @@
  *   - Cross-origin APIs:     pass through, never cache (live data only)
  */
 
-const CACHE_NAME = 'ankommer-v168';
+const CACHE_NAME = 'ankommer-v169';
+// Fonts keep their own cache, so a site update does not wipe them.
+const FONT_CACHE = 'ankommer-fonts';
 
 const PRECACHE_URLS = [
   '/',
   '/index.html',
   '/guide.html',
-  '/css/home.css?v=10',
-  '/js/home-app.js?v=10',
-  '/js/home-data.js?v=5',
-  '/js/home-bjorn.js?v=5',
-  '/js/home-calculators.js?v=5',
-  '/js/home-apis.js?v=5',
+  '/css/home.css?v=11',
+  '/js/home-app.js?v=11',
+  '/js/home-data.js?v=6',
+  '/js/home-bjorn.js?v=6',
+  '/js/home-calculators.js?v=6',
+  '/js/home-apis.js?v=6',
   '/css/main.css?v=99',
-  '/js/app.js?v=102',
+  '/js/app.js?v=103',
   '/js/icons.js?v=3',
-  '/js/data.js?v=52',
-  '/js/data-chapters.js?v=40',
-  '/js/data-chapters-meta.js?v=32',
-  '/js/bjorn.js?v=69',
-  '/js/calculators.js?v=47',
-  '/js/apis.js?v=42',
+  '/js/data.js?v=53',
+  '/js/data-chapters.js?v=41',
+  '/js/data-chapters-meta.js?v=33',
+  '/js/bjorn.js?v=70',
+  '/js/calculators.js?v=48',
+  '/js/apis.js?v=43',
   '/manifest.json',
   '/icons/icon-192.png',
   '/icons/icon-512.png',
@@ -80,7 +82,7 @@ self.addEventListener('activate', event => {
   event.waitUntil(
     caches.keys().then(names =>
       Promise.all(
-        names.filter(n => n.startsWith('ankommer-') && n !== CACHE_NAME).map(n => caches.delete(n))
+        names.filter(n => n.startsWith('ankommer-') && n !== CACHE_NAME && n !== FONT_CACHE).map(n => caches.delete(n))
       )
     ).then(() => self.clients.claim())
   );
@@ -93,6 +95,13 @@ self.addEventListener('fetch', event => {
 
   if (!url.protocol.startsWith('http')) return;
   if (request.method !== 'GET') return;
+
+  // Google Fonts: keep a copy, so the pages keep their typefaces offline.
+  // Fonts are not live data, so a stored copy is safe to reuse.
+  if (url.hostname === 'fonts.googleapis.com' || url.hostname === 'fonts.gstatic.com') {
+    event.respondWith(fontFirst(request, event, url.hostname === 'fonts.googleapis.com'));
+    return;
+  }
 
   // Cross-origin (third-party APIs) — pass through, never cache.
   // Stale weather/exchange-rate/chat responses would be wrong.
@@ -164,6 +173,25 @@ async function cacheFirst(request, event) {
     statusText: 'Service Unavailable',
     headers: { 'Content-Type': 'text/plain' }
   });
+}
+
+// Google Fonts: stored copy first. The font files never change, so they are fetched once;
+// the small stylesheet that lists them is refreshed in the background when online.
+// A stylesheet loaded without CORS comes back opaque, which is still safe to store and serve.
+async function fontFirst(request, event, refresh) {
+  const cache = await caches.open(FONT_CACHE);
+  const cached = await cache.match(request);
+  if (cached && !refresh) return cached;
+  const networkPromise = fetch(request).then(async response => {
+    if (response.ok || response.type === 'opaque') {
+      try { await cache.put(request, response.clone()); }
+      catch (_) { /* Storage full: the page still gets the font. */ }
+    }
+    return response;
+  }).catch(() => null);
+  event.waitUntil(networkPromise);
+  if (cached) return cached;
+  return (await networkPromise) || Response.error();
 }
 
 // ── Allow page to ask SW to skip waiting (used by update toast) ────────────

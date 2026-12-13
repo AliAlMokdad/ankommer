@@ -771,9 +771,9 @@ const Calculators = (() => {
   };
 
   // Realistic 2025 monthly utilities for a single person in DK:
-  // electricity ~600, district heat ~700, water ~150, internet ~250 ≈ 1700.
+  // electricity ~600, district heat ~700, water ~150 ≈ 1450. Internet is in the subscriptions line.
   // Old default of 700 understated the total budget by ~1000 DKK/mo.
-  const FIXED_EXTRAS = 1700;
+  const FIXED_EXTRAS = 1450;
 
   const initCostOfLiving = () => {
     let selectedCity = 'cph';

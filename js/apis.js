@@ -1681,7 +1681,7 @@ const APIs = (() => {
     },
     {
       name: 'Jobnet',     icon: '🏛️', color: '#2b5ea7',
-      url: (q, loc) => `https://job.jobnet.dk/CV/FindWork?SearchString=${encodeURIComponent(q)}${loc ? `&WorkPlaceCity=${encodeURIComponent(loc)}` : ''}`,
+      url: (q) => `https://jobnet.dk/find-job?searchString=${encodeURIComponent(q)}`,
       desc: 'Official Danish gov job portal'
     },
     {
@@ -1701,7 +1701,7 @@ const APIs = (() => {
     },
     {
       name: 'WorkInDK',   icon: '🌍', color: '#c60c30',
-      url: (q, loc) => `https://workindenmark.dk/looking-for-work/find-a-job#q=${encodeURIComponent(q)}`,
+      url: (q) => `https://workindenmark.jobnet.dk/find-job?searchString=${encodeURIComponent(q)}`,
       desc: 'Official expat job service'
     },
   ];
@@ -1800,9 +1800,9 @@ const APIs = (() => {
         </div>
 
         <div class="jobs-resources-row">
-          <a href="https://workindenmark.dk" target="_blank" rel="noopener noreferrer" class="jobs-res-link">${t('jobs_official')}</a>
-          <a href="https://www.nyidanmark.dk/en-GB/Words-and-concepts/US/Work" target="_blank" rel="noopener noreferrer" class="jobs-res-link">${t('jobs_permit')}</a>
-          <a href="https://www.ida.dk/karriere/job" target="_blank" rel="noopener noreferrer" class="jobs-res-link">${t('jobs_ida')}</a>
+          <a href="https://www.workindenmark.dk" target="_blank" rel="noopener noreferrer" class="jobs-res-link">${t('jobs_official')}</a>
+          <a href="https://www.nyidanmark.dk/en-GB/You-want-to-apply/Work" target="_blank" rel="noopener noreferrer" class="jobs-res-link">${t('jobs_permit')}</a>
+          <a href="https://ida.dk/en/career-and-legal-advice/job-search" target="_blank" rel="noopener noreferrer" class="jobs-res-link">${t('jobs_ida')}</a>
           <a href="https://hk.dk/job" target="_blank" rel="noopener noreferrer" class="jobs-res-link">${t('jobs_hk')}</a>
         </div>
       </div>

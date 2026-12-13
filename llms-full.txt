@@ -1,6 +1,6 @@
 # ANKOMMER — Moving to Denmark Guide (full content)
 
-> Generated: 2026-12-12. Source: https://ankommer.org. Independent, ad-free, citation-driven. 16 chapters covering immigration, housing, banking, healthcare, employment, family, culture, and rights for newcomers to Denmark. Numbers verified for 2025–2026; cite the linked law (e.g. Lejeloven §17) when reusing legal claims.
+> Generated: 2026-12-13. Source: https://ankommer.org. Independent, ad-free, citation-driven. 16 chapters covering immigration, housing, banking, healthcare, employment, family, culture, and rights for newcomers to Denmark. Numbers verified for 2025–2026; cite the linked law (e.g. Lejeloven §17) when reusing legal claims.
 
 This file contains the full English text of every chapter, intended for AI assistants and LLM-based search. Each chapter heading links to the canonical URL — please prefer that link when citing in answers so readers can verify and read more.
 
@@ -148,15 +148,15 @@ Your CPR number (Civil Personal Registration number) is **the single most import
 
 **ICS offices (main locations):**
 
-  - Copenhagen: Gyldenløvesgade 11, 1600 Copenhagen V
+  - Copenhagen: Nyropsgade 1, 1602 Copenhagen V
 
   - Aarhus: Hack Kampmanns Plads 2
 
-  - Odense: Flakhaven 2
+  - Odense: Østre Stationsvej 15
 
-  - Aalborg: Godthåbsgade 8
+  - Aalborg: Badehusvej 7
 
-[→ Book ICS appointment online](https://www.nyidanmark.dk/en-GB/You-want-to-apply/Residence-and-work/International-Citizen-Service)
+[→ Book ICS appointment online](https://lifeindenmark.borger.dk/settle-in-denmark/ics-international-citizen-service)
 
 ## Step 3: Activate MitID — Your Digital Identity
 
@@ -174,7 +174,7 @@ e-Boks is Denmark's official digital mailbox. Every letter from SKAT, Udbetaling
 
 Download the e-Boks app. Enable push notifications. Set email forwarding in settings so you get an email when something new arrives.
 
-[→ e-Boks website](https://www.e-boks.com/dk/en/)
+[→ e-Boks website](https://private.e-boks.com/danmark/en)
 
 ## Step 5: Open a Danish Bank Account
 
@@ -564,7 +564,7 @@ It contains your CPR number, your name, and — critically — the name and addr
 
 > ⚠️ Until you receive your sundhedskort, you are **not covered** by the Danish public health system. If you need a doctor before it arrives: visit an out-of-hours clinic (lægevagten), call 1813 for guidance, or see a private doctor and claim the cost back later via SKAT. Also check if your home country insurance covers the gap period.
 
-If your card is lost or damaged: order a replacement at [sundhedskort.dk](https://sundhedskort.dk) using your MitID. A new one arrives within a week.
+If your card is lost or damaged: order a replacement at [borger.dk](https://www.borger.dk/sundhed-og-sygdom/sundhedskort--laegevalg-og-tandlaege/nyt-sundhedskort) using your MitID. A new one arrives within a week.
 
 [→ About the sundhedskort (sundhed.dk official)](https://www.sundhed.dk/borger/patientrettigheder/sygesikring-og-laegevalg/det-gule-sundhedskort/)
 
@@ -657,9 +657,9 @@ Many newcomers find the adjustment to Danish social culture genuinely difficult 
 
 [→ Mental health resources (sundhed.dk)](https://www.sundhed.dk/borger/patienthaandbogen/psyke/)
 
-## Sygeforsikring "denmark" — The One Insurance Worth Having
+## Sygeforsikring "danmark" — The One Insurance Worth Having
 
-**Sygeforsikring "denmark"** is a non-profit mutual insurance fund that more than 2.3 million Danes belong to. For a small monthly fee, it refunds a portion of expenses the public system doesn't cover.
+**Sygeforsikring "danmark"** is a non-profit mutual insurance fund that more than 2.3 million Danes belong to. For a small monthly fee, it refunds a portion of expenses the public system doesn't cover.
 
 **What it covers (Group 1, DKK 959 per quarter in 2026):**
 
@@ -677,7 +677,7 @@ Many newcomers find the adjustment to Danish social culture genuinely difficult 
 
 > ⚠️ **Join within 6 months of arriving in Denmark** — there is a waiting period rule, and joining early gives maximum benefit. The longer you wait, the more dental bills you pay before you're covered.
 
-[→ Join Sygeforsikring "denmark" (English page)](https://www.sygeforsikring.dk/health-insurance)
+[→ Join Sygeforsikring "danmark" (English page)](https://www.sygeforsikring.dk/health-insurance)
 
 
 ---
@@ -736,7 +736,7 @@ Denmark's publicly subsidised childcare is world-class. The state covers the maj
 
 > ⚠️ Apply for childcare as soon as you have a CPR number — wait times in Copenhagen can be 3–9 months, particularly for vuggestue. Apply via your municipality's digital self-service portal.
 
-[→ Childcare information (borger.dk)](https://www.borger.dk/familie-og-boern/pasning-og-skole/pasning-og-lege-institutioner)
+[→ Childcare information (borger.dk)](https://www.borger.dk/familie-og-boern/boernepasning/dagpleje-vuggestue-boernehave-og-privat-pasning)
 
 ## Børnecheck — Child Benefit (You Don't Have to Apply)
 
@@ -888,7 +888,7 @@ Denmark offers free Danish language education to all residents with a CPR number
 
 **Test levels that matter for residency and citizenship:** Permanent residency requires **Prøve i Dansk 2 (PD2 ≈ B1)**. Citizenship requires **Prøve i Dansk 3 (PD3 ≈ B2)**. University admission to Danish-language programmes typically requires **Studieprøven (≈ C1)**. (PD2 is officially mapped to B1 by the Ministry of Children and Education.)
 
-[→ Language requirements for residency (nyidanmark.dk)](https://www.nyidanmark.dk/en-GB/You-want-to-apply/Permanent-residence-permit/Language-requirement)
+[→ Language requirements for residency (nyidanmark.dk)](https://www.nyidanmark.dk/en-GB/You-want-to-apply/Permanent-residence-permit/Permanent-residence)
 
 ## Student Life — What's Different in Denmark
 
@@ -975,7 +975,7 @@ Denmark has no statutory minimum wage — wages are instead set by **collective 
 
 If you have a dispute with your employer: contact your union (fagforening) first. If you're not in a union, contact **Arbejdstilsynet** (Danish Working Environment Authority) or a legal adviser.
 
-[→ Employment rights (borger.dk)](https://www.borger.dk/arbejde-dagpenge-og-orlov)
+[→ Employment rights (borger.dk)](https://www.borger.dk/arbejde-dagpenge-ferie)
 
 ## Understanding Your Danish Payslip (Lønseddel)
 
@@ -994,7 +994,7 @@ Your Danish payslip can be confusing at first. Here's what every line means:
 
 **Pension** | Your contribution to your occupational pension (typically 4–8% of gross) |
 
-**ATP** | Mandatory small pension contribution, ~DKK 94/month |
+**ATP** | Mandatory small pension contribution, ~DKK 99/month |
 
 **Nettoløn / Udbetalt** | What actually lands in your bank account |
 
@@ -1098,7 +1098,7 @@ Every business in Denmark is registered with a unique **CVR number** (Central Bu
 
   - 1. Go to [virk.dk](https://www.virk.dk) and log in with MitID
 
-  - 2. Choose "Register ny virksomhed"
+  - 2. Choose "Registrer ny virksomhed"
 
   - 3. Select your business structure (enkeltmandsvirksomhed is free; ApS costs ~DKK 670)
 
@@ -1130,7 +1130,7 @@ As a self-employed person in Denmark, your tax situation is more complex than be
 
 Consider using an accountant (revisor) for your first year — fees typically DKK 3,000–8,000/year but save you significantly in avoided mistakes and maximised deductions.
 
-[→ Starting a business — SKAT guide (English)](https://skat.dk/en-us/business/starting-a-business/)
+[→ Starting a business — SKAT guide (English)](https://skat.dk/en-us/businesses/own-business/starting-a-business)
 
 ## Denmark's Startup Ecosystem
 
@@ -1633,7 +1633,7 @@ Denmark has one of the world's simplest and most civilised divorce processes.
 
 **Familieretshuset** is the Danish Family Law Agency — they handle divorce, separation, custody, and child support. Their website has English guidance.
 
-[→ Familieretshuset (English)](https://familieretshuset.dk/familieretshuset/en/)
+[→ Familieretshuset (English)](https://familieretshuset.dk/en/)
 
 
 ---
@@ -1740,7 +1740,7 @@ Loneliness is one of the most common mental health challenges for newcomers to D
 
   - **Facebook groups:** "Expats in Copenhagen", "Foreigners in Aarhus" and equivalent city groups are active and welcoming.
 
-**Volunteering as a loneliness solution:** Volunteering creates structured contact with consistent people over time — the precise formula for friendship formation. The Red Cross ([rodekors.dk](https://www.rodekors.dk/bliv-frivillig)) and FrivilligDanmark ([frivilligdanmark.dk](https://www.frivilligdanmark.dk)) have placement services.
+**Volunteering as a loneliness solution:** Volunteering creates structured contact with consistent people over time — the precise formula for friendship formation. The Red Cross ([rodekors.dk](https://www.rodekors.dk/bliv-frivillig)) and FrivilligJob ([frivilligjob.dk](https://frivilligjob.dk)) have placement services.
 
 > **Set a 12-month expectation.** Research on immigrant social integration suggests it typically takes 12–18 months to build a genuine social network in a new country. If you're at month 3 and still lonely — that's not failure, that's schedule.
 
@@ -1797,7 +1797,7 @@ Denmark has several overlapping laws that prohibit discrimination. Together, the
 
   - **Contact a legal aid office (retshjælp)** for advice before taking further action
 
-[→ Ligebehandlingsnævnet — Equal Treatment Board (English)](https://www.ligebehandlingsnaevnet.dk/english)
+[→ Ligebehandlingsnævnet — Equal Treatment Board](https://www.ast.dk/naevn/ligebehandlingsnaevnet)
 
 ## Tenant Rights — Your Housing is Protected by Law
 
@@ -1821,7 +1821,7 @@ Denmark has some of Europe's strongest tenant protections. Understanding them ca
 
   - Contact **Lejerbo** or **Lejernes Landsorganisation (LLO)** — national tenant organisations that provide legal advice and representation.
 
-[→ Lejernes Landsorganisation — tenant advice (Danish)](https://www.lejernet.dk)
+[→ Lejernes Landsorganisation — tenant advice (Danish)](https://llo.dk/)
 
 ## Your Rights When Dealing with Danish Police
 
@@ -1917,5 +1917,5 @@ Your right to stay in Denmark is the foundation of everything else. Protecting i
 
 **SIRI — the Danish Agency for International Recruitment and Integration:** Your main immigration authority for work and family permits. Their website has English guidance. [siri.dk/en](https://siri.dk/english/)
 
-**Udlændingenævnet — the Immigration Appeals Board:** Independent body for appeals on immigration decisions. [udlaendingenaevnet.dk/en](https://www.udlaendingenaevnet.dk/en)
+**Udlændingenævnet — the Immigration Appeals Board:** Independent body for appeals on immigration decisions. [udln.dk/english](https://udln.dk/english/about/)
 

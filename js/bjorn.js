@@ -81,7 +81,7 @@ const Bjorn = (() => {
     setProcessing(false);
     showThinking(false);
     conversationHistory = [];
-    localStorage.removeItem(HISTORY_KEY);
+    try { localStorage.removeItem(HISTORY_KEY); } catch (e) {}
     const msgs = document.getElementById('bjorn-messages');
     if (msgs) msgs.innerHTML = '';
     const quick = document.getElementById('bjorn-quick');
@@ -1172,7 +1172,7 @@ I'm currently in offline / fallback mode (no internet, the AI service is unreach
       // emit phishing-shaped links (e.g. fake "borger-update.dk") — out-of-list
       // URLs render as label + hostname (still readable, no clickable anchor).
       .replace(/\[([^\]]+)\]\((https?:\/\/[^\s)]+)\)/g, (m, label, url) => {
-        const ALLOW = ['borger.dk','skat.dk','virk.dk','sundhed.dk','siri.dk','nyidanmark.dk','um.dk','udlaendingenaevnet.dk','domstol.dk','advokatsamfundet.dk','drc.ngo','ois.dk','nemkonto.dk','cpr.dk','jobnet.dk','rejseplanen.dk','workindenmark.dk','positivlisten.dk','studieskolen.dk','clavis.org','kollegierneskontor.dk','boligportal.dk','lejebolig.dk','andelsbolig.dk','ankommer.org','wikipedia.org','dr.dk','dst.dk','politi.dk','atp.dk','eboks.dk','mitid.dk','bibliotek.dk'];
+        const ALLOW = ['borger.dk','skat.dk','virk.dk','sundhed.dk','siri.dk','nyidanmark.dk','um.dk','udlaendingenaevnet.dk','udln.dk','ast.dk','llo.dk','domstol.dk','advokatsamfundet.dk','drc.ngo','ois.dk','nemkonto.dk','cpr.dk','jobnet.dk','rejseplanen.dk','workindenmark.dk','positivlisten.dk','studieskolen.dk','clavis.org','kollegierneskontor.dk','boligportal.dk','lejebolig.dk','andelsbolig.dk','ankommer.org','wikipedia.org','dr.dk','dst.dk','politi.dk','atp.dk','eboks.dk','mitid.dk','bibliotek.dk'];
         // escapeHtml ran first, so any & in the URL is now &amp;. Restore it
         // before parsing and before setting href so official links with query
         // strings stay valid and clickable.

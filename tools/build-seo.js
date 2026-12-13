@@ -58,6 +58,14 @@ function plain(html) {
     .trim();
 }
 
+function teaser(s, max = 170) {
+  if (s.length <= max) return s;
+  const cut = s.slice(0, max);
+  const end = Math.max(cut.lastIndexOf('. '), cut.lastIndexOf('! '), cut.lastIndexOf('? '));
+  if (end >= 60) return cut.slice(0, end + 1);
+  return cut.slice(0, max - 1).replace(/\s+\S*$/, '').replace(/[\s,;:\u2014\u2013-]+$/, '') + '\u2026';
+}
+
 function clip(s, max) {
   if (!s) return '';
   if (s.length <= max) return s;
@@ -477,7 +485,7 @@ small { font-size: var(--fs-2); color: var(--ink-2); }
 <h1>All chapters</h1>
 <p>Every chapter of the Moving-to-Denmark guide, indexable and shareable.</p>
 <ol>
-${CHAPTERS.map((ch, i) => `  <li><a href="/chapter/${slugs[i]}.html">${esc(ch.title?.en || `Chapter ${i + 1}`)}</a> <small>— ${esc(plain(ch.intro?.en || '').slice(0, 100))}…</small></li>`).join('\n')}
+${CHAPTERS.map((ch, i) => `  <li><a href="/chapter/${slugs[i]}.html">${esc(ch.title?.en || `Chapter ${i + 1}`)}</a> <small>— ${esc(teaser(plain(ch.intro?.en || '')))}</small></li>`).join('\n')}
 </ol>
 <p><a href="/">Open the interactive guide →</a></p>
 </body></html>`;
