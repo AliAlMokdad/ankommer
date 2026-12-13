@@ -1036,7 +1036,11 @@ I'm currently in offline / fallback mode (no internet, the AI service is unreach
           catch (e) { throw new Error('Invalid stream event'); }
           if (data.error) throw new Error(String(data.error));
 
-          const delta = typeof data.response === 'string' ? data.response : '';
+          // A token made only of digits (a year, an amount) arrives in "response" as a number and without its
+          // space; the chat-format text carries it whole, so that is read first.
+          const part = data.choices?.[0]?.delta?.content;
+          const delta = typeof part === 'string' && part ? part
+            : (typeof data.response === 'string' || typeof data.response === 'number') ? String(data.response) : '';
           if (!delta) continue;
           full += delta;
 

@@ -1518,8 +1518,10 @@ const APIs = (() => {
         const renderItems = () => {
           if (seq !== stationSeq) return;
           if (!allItems.length) {
-            sugg.innerHTML = '<div class="dawa-no-results">No stations found</div>';
-            sugg.classList.remove('hidden');
+            // A station that is not in the list can still be searched by its name. The old options go too,
+            // so Enter cannot pick one of them.
+            sugg.innerHTML = '';
+            sugg.classList.add('hidden');
             input.setAttribute('aria-expanded', 'false');
             input.removeAttribute('aria-activedescendant');
             return;
@@ -1542,21 +1544,6 @@ const APIs = (() => {
             item.addEventListener('mouseenter', () => setActive(item));
           });
         };
-        if (localMatches.length) renderItems();
-
-        // Try Rejseplanen via CORS proxy
-        try {
-          const proxyUrl = `https://api.allorigins.win/raw?url=${encodeURIComponent('https://xmlopen.rejseplanen.dk/bin/rest.exe/location.name/?input=' + encodeURIComponent(q) + '&type=S&format=json')}`;
-          const res  = await request(proxyUrl, { signal: timeoutSignal(4000) });
-          const data = await res.json();
-          const stops = data?.LocationList?.StopLocation || [];
-          const arr   = Array.isArray(stops) ? stops : [stops];
-          arr.slice(0, 5).forEach(s => {
-            if (!allItems.find(a => a.id === s.id)) {
-              allItems.push({ name: s.name, id: s.id });
-            }
-          });
-        } catch { /* fallback to local only */ }
         if (seq !== stationSeq) return;
 
         renderItems();
@@ -1623,8 +1610,8 @@ const APIs = (() => {
     const dateStr = `${String(when.getDate()).padStart(2,'0')}.${String(when.getMonth()+1).padStart(2,'0')}.${when.getFullYear()}`;
     const timeStr = `${String(when.getHours()).padStart(2,'0')}:${String(when.getMinutes()).padStart(2,'0')}`;
 
-    // Deep link into Rejseplanen web app (English version)
-    const rejseUrl = `https://www.rejseplanen.dk/webapp/index.html?language=en_EN#!P|TP!from|${encodeURIComponent(fromName)}!to|${encodeURIComponent(toName)}!date|${dateStr}!time|${timeStr}!isForm|1`;
+    // Link into Rejseplanen's planner with both stops and the time filled in (its current link format)
+    const rejseUrl = `https://www.rejseplanen.dk/webapp/index.html?language=en_EN&S=${encodeURIComponent(fromName)}&Z=${encodeURIComponent(toName)}&date=${dateStr}&time=${timeStr}&timeSel=depart`;
 
     if (!resultEl) return;
     resultEl.innerHTML = `
