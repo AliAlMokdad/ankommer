@@ -62,7 +62,7 @@ const UI_T = {
   prio_su:     { en:'Apply for SU grant', fr:'Demander la bourse SU', ar:'التقدم لمنحة SU', es:'Solicitar beca SU', da:'Ansøg om SU', ur:'SU گرانٹ کے لیے درخواست دیں', de:"SU beantragen", uk:"Подати на SU", pl:"Złóż wniosek o SU", fa:'درخواست بورسیه SU' },
   prio_cvr:    { en:'Register CVR number', fr:'Numéro CVR', ar:'رقم CVR', es:'Número CVR', da:'CVR-nummer', ur:'CVR نمبر رجسٹر کریں', de:"CVR-Nummer", uk:"Номер CVR", pl:"Numer CVR", fa:'ثبت شماره CVR' },
   prio_child:  { en:'Apply for childcare (waitlist!)', fr:'Crèche (liste d\'attente!)', ar:'الحضانة (قائمة انتظار!)', es:'Guardería (¡lista espera!)', da:'Daginstitution (venteliste!)', ur:'بچوں کی دیکھ بھال کے لیے درخواست دیں (ویٹ لسٹ!)', de:"Kita (Warteliste!)", uk:"Дитсадок (черга!)", pl:"Żłobek (lista!)", fa:'درخواست مراقبت از کودک (لیست انتظار!)' },
-  prio_health: { en:'Join Sygeforsikring "denmark"', fr:'Sygeforsikring "denmark"', ar:'Sygeforsikring "denmark"', es:'Sygeforsikring "denmark"', da:'Sygeforsikring "denmark"', ur:'Sygeforsikring "denmark" میں شامل ہوں', de:"Sygeforsikring \"denmark\"", uk:"Sygeforsikring \"denmark\"", pl:"Sygeforsikring \"denmark\"", fa:'عضویت Sygeforsikring "denmark"' },
+  prio_health: { en:'Join Sygeforsikring "danmark"', fr:'Sygeforsikring "danmark"', ar:'Sygeforsikring "danmark"', es:'Sygeforsikring "danmark"', da:'Sygeforsikring "danmark"', ur:'Sygeforsikring "danmark" میں شامل ہوں', de:"Sygeforsikring \"danmark\"", uk:"Sygeforsikring \"danmark\"", pl:"Sygeforsikring \"danmark\"", fa:'عضویت Sygeforsikring "danmark"' },
   prio_housing:{ en:'Find your housing', fr:'Trouver votre logement', ar:'ابحث عن مسكنك', es:'Encontrar tu vivienda', da:'Find din bolig', ur:'اپنی رہائش تلاش کریں', de:"Wohnung finden", uk:"Знайти житло", pl:"Znajdź mieszkanie", fa:'یافتن مسکن' },
   // Roadmap reason labels
   reason_work:   { en:'work', fr:'le travail', ar:'العمل', es:'trabajo', da:'arbejde', ur:'کام', de:"die Arbeit", uk:"роботу", pl:"pracy", fa:'کار' },
@@ -2089,7 +2089,7 @@ const _loadFullChapters = () => {
   if (_chaptersLoadPromise) return _chaptersLoadPromise;
   _chaptersLoadPromise = new Promise((resolve) => {
     const s = document.createElement('script');
-    s.src = 'js/data-chapters.js?v=39';
+    s.src = 'js/data-chapters.js?v=40';
     let settled = false;
     const done = (ok) => {
       if (settled) return;
@@ -2131,7 +2131,7 @@ const _loadChapter = (index) => {
     const early = window.__chapterText?.index === index ? window.__chapterText.ready : null;
     const own = early || new Promise((resolve) => {
       const s = document.createElement('script');
-      s.src = `js/chapters/${index}.js?v=39`;
+      s.src = `js/chapters/${index}.js?v=40`;
       s.onload = () => resolve(true);
       s.onerror = () => resolve(false);
       document.head.appendChild(s);
@@ -2342,7 +2342,7 @@ const ChapterRating = (() => {
       const lang = window.currentLang || 'en';
       el.innerHTML = `<div class="rating-thanks">
         ${value === 1 ? '👍' : '👎'}
-        ${{ en:'Thanks for the feedback!', fr:'Merci pour votre retour !', ar:'شكراً على ملاحظاتك!', es:'¡Gracias por tu opinión!', da:'Tak for din feedback!' }[lang] || 'Thanks!'}
+        ${{ en:'Thanks for the feedback!', fr:'Merci pour votre retour !', ar:'شكراً على ملاحظاتك!', es:'¡Gracias por tu opinión!', da:'Tak for din feedback!', de:'Danke für Ihr Feedback!', uk:'Дякуємо за відгук!', pl:'Dziękujemy za opinię!', ur:'رائے دینے کا شکریہ!', fa:'از بازخورد شما سپاسگزاریم!' }[lang] || 'Thanks!'}
       </div>`;
     }
   };
@@ -2351,9 +2351,9 @@ const ChapterRating = (() => {
     const ratings = getRatings();
     const existing = ratings[chapterIndex];
     if (existing !== undefined) {
-      return `<div class="rating-thanks">${existing === 1 ? '👍' : '👎'} ${{ en:'Feedback recorded', fr:'Commentaire enregistré', ar:'تم تسجيل الملاحظة', es:'Opinión registrada', da:'Feedback registreret' }[lang] || 'Feedback recorded'}</div>`;
+      return `<div class="rating-thanks">${existing === 1 ? '👍' : '👎'} ${{ en:'Feedback recorded', fr:'Commentaire enregistré', ar:'تم تسجيل الملاحظة', es:'Opinión registrada', da:'Feedback registreret', de:'Feedback gespeichert', uk:'Відгук збережено', pl:'Opinia zapisana', ur:'آپ کی رائے محفوظ ہو گئی', fa:'بازخورد ثبت شد' }[lang] || 'Feedback recorded'}</div>`;
     }
-    const label = { en:'Was this chapter helpful?', fr:'Ce chapitre était-il utile ?', ar:'هل كان هذا الفصل مفيداً؟', es:'¿Fue útil este capítulo?', da:'Var dette kapitel nyttigt?' }[lang] || 'Was this chapter helpful?';
+    const label = { en:'Was this chapter helpful?', fr:'Ce chapitre était-il utile ?', ar:'هل كان هذا الفصل مفيداً؟', es:'¿Fue útil este capítulo?', da:'Var dette kapitel nyttigt?', de:'War dieses Kapitel hilfreich?', uk:'Чи був цей розділ корисним?', pl:'Czy ten rozdział był pomocny?', ur:'کیا یہ باب مددگار تھا؟', fa:'آیا این فصل مفید بود؟' }[lang] || 'Was this chapter helpful?';
     const yesT = {en:'Yes',fr:'Oui',ar:'نعم',es:'Sí',da:'Ja',de:'Ja',uk:'Так',pl:'Tak',ur:'ہاں',fa:'بله'}[lang] || 'Yes';
     const noT  = {en:'No',fr:'Non',ar:'لا',es:'No',da:'Nej',de:'Nein',uk:'Ні',pl:'Nie',ur:'نہیں',fa:'خیر'}[lang] || 'No';
     return `<div class="rating-prompt">
@@ -4173,7 +4173,7 @@ const Timeline = (() => {
         { id:'tl_nemkonto',   icon:'💳', text:{ en:'Register your NemKonto at nemkonto.dk', fr:'Enregistrez votre NemKonto sur nemkonto.dk', ar:'سجّل NemKonto على nemkonto.dk', es:'Registra tu NemKonto en nemkonto.dk', da:'Registrér din NemKonto på nemkonto.dk', de:'NemKonto auf nemkonto.dk registrieren', uk:'Зареєструйте NemKonto на nemkonto.dk', pl:'Zarejestruj NemKonto na nemkonto.dk', ur:'nemkonto.dk پر NemKonto رجسٹر کریں', fa:'NemKonto خود را در nemkonto.dk ثبت کنید' }, source:'nemkonto.dk', urgent:true, chapter:4 },
         { id:'tl_mobilepay',  icon:'📱', text:{ en:'Download and activate MobilePay', fr:'Téléchargez et activez MobilePay', ar:'نزّل وفعّل MobilePay', es:'Descarga y activa MobilePay', da:'Download og aktivér MobilePay', de:'MobilePay herunterladen und aktivieren', uk:'Завантажте та активуйте MobilePay', pl:'Pobierz i aktywuj MobilePay', ur:'MobilePay ڈاؤنلوڈ اور فعال کریں', fa:'MobilePay را دانلود و فعال کنید' }, source:'mobilepay.dk', urgent:false, chapter:4 },
         { id:'tl_gp',         icon:'👨‍⚕️', text:{ en:'Register with a GP (doctor) at sundhed.dk', fr:'Inscrivez-vous chez un médecin généraliste sur sundhed.dk', ar:'سجّل لدى طبيب عام على sundhed.dk', es:'Regístrate con un médico de cabecera en sundhed.dk', da:'Tilmeld dig hos en praktiserende læge på sundhed.dk', de:'Beim Hausarzt auf sundhed.dk registrieren', uk:'Зареєструйтесь у сімейного лікаря на sundhed.dk', pl:'Zarejestruj się u lekarza rodzinnego na sundhed.dk', ur:'sundhed.dk پر GP کے ساتھ رجسٹر کریں', fa:'در sundhed.dk با پزشک عمومی ثبت‌نام کنید' }, source:'sundhed.dk', urgent:true, chapter:5 },
-        { id:'tl_sygesik',    icon:'🦷', text:{ en:'Join Sygeforsikring "denmark" for dental coverage', fr:'Adhérez à Sygeforsikring "denmark" pour la couverture dentaire', ar:'انضم إلى Sygeforsikring "denmark" للتغطية الصحية للأسنان', es:'Únete a Sygeforsikring "denmark" para cobertura dental', da:'Tilmeld dig Sygeforsikring "denmark" for tandlægedækning', de:'Sygeforsikring "denmark" für Zahnversicherung beitreten', uk:'Вступіть до Sygeforsikring "denmark" для стоматологічного покриття', pl:'Dołącz do Sygeforsikring "denmark" na ubezpieczenie stomatologiczne', ur:'دانتوں کی کوریج کے لیے Sygeforsikring "denmark" میں شامل ہوں', fa:'برای پوشش دندانپزشکی به Sygeforsikring "denmark" بپیوندید' }, source:'sygeforsikring.dk', urgent:false, chapter:5 },
+        { id:'tl_sygesik',    icon:'🦷', text:{ en:'Join Sygeforsikring "danmark" for dental coverage', fr:'Adhérez à Sygeforsikring "danmark" pour la couverture dentaire', ar:'انضم إلى Sygeforsikring "danmark" للتغطية الصحية للأسنان', es:'Únete a Sygeforsikring "danmark" para cobertura dental', da:'Tilmeld dig Sygeforsikring "danmark" for tandlægedækning', de:'Sygeforsikring "danmark" für Zahnversicherung beitreten', uk:'Вступіть до Sygeforsikring "danmark" для стоматологічного покриття', pl:'Dołącz do Sygeforsikring "danmark" na ubezpieczenie stomatologiczne', ur:'دانتوں کی کوریج کے لیے Sygeforsikring "danmark" میں شامل ہوں', fa:'برای پوشش دندانپزشکی به Sygeforsikring "danmark" بپیوندید' }, source:'sygeforsikring.dk', urgent:false, chapter:5 },
         { id:'tl_akasse',     icon:'🛡️', text:{ en:'Join an a-kasse (unemployment insurance) — 12 month wait starts now', fr:'Adhérez à une a-kasse (assurance chômage) — le délai de 12 mois commence', ar:'انضم إلى a-kasse (تأمين ضد البطالة) — فترة الانتظار 12 شهراً تبدأ الآن', es:'Únete a una a-kasse (seguro de desempleo) — la espera de 12 meses empieza ya', da:'Meld dig ind i en a-kasse (dagpengeforsikring) — 12-måneders ventetid starter nu', de:'A-kasse beitreten (Arbeitslosenversicherung) — 12 Monate Wartezeit beginnt', uk:'Вступіть до a-kasse (страхування від безробіття) — 12 місяців очікування починається', pl:'Dołącz do a-kasse (ubezpieczenie od bezrobocia) — 12 miesięcy oczekiwania zaczyna się', ur:'a-kasse میں شامل ہوں — 12 ماہ کی انتظاری مدت ابھی شروع', fa:'به a-kasse بپیوندید — دوره انتظار ۱۲ ماهه از الان شروع می‌شود' }, source:'ase.dk', urgent:true, chapter:8 },
         { id:'tl_childcare',  icon:'🍼', text:{ en:'Apply for vuggestue/børnehave if you have young children', fr:'Faites une demande de crèche/jardin d\'enfants si vous avez de jeunes enfants', ar:'تقدّم بطلب للحضانة/روضة الأطفال إذا كان لديك أطفال صغار', es:'Solicita vuggestue/børnehave si tienes hijos pequeños', da:'Søg om vuggestue/børnehave hvis du har små børn', de:'Vuggestue/Børnehave beantragen bei kleinen Kindern', uk:'Подайте заявку на vuggestue/børnehave при наявності маленьких дітей', pl:'Złóż wniosek o vuggestue/børnehave jeśli masz małe dzieci', ur:'اگر چھوٹے بچے ہیں تو vuggestue/børnehave کے لیے درخواست دیں', fa:'اگر فرزند کوچک دارید برای vuggestue/børnehave درخواست دهید' }, source:'borger.dk', urgent:false, chapter:6 },
         { id:'tl_rejsekort',  icon:'🚌', text:{ en:'Buy a Rejsekort for public transport', fr:'Achetez un Rejsekort pour les transports en commun', ar:'اشترِ Rejsekort لوسائل النقل العامة', es:'Compra un Rejsekort para el transporte público', da:'Køb et Rejsekort til offentlig transport', de:'Rejsekort für den öffentlichen Nahverkehr kaufen', uk:'Придбайте Rejsekort для громадського транспорту', pl:'Kup Rejsekort na transport publiczny', ur:'عوامی نقل و حمل کے لیے Rejsekort خریدیں', fa:'Rejsekort برای حمل‌ونقل عمومی بخرید' }, source:'rejsekort.dk', urgent:false, chapter:10 },

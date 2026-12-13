@@ -13,7 +13,7 @@
       // The chapter's own text is asked for now, ahead of everything else on the page.
       try {
         var n = +location.hash.slice(9), s = document.createElement('script');
-        s.src = 'js/chapters/' + n + '.js?v=39'; s.fetchPriority = 'high';
+        s.src = 'js/chapters/' + n + '.js?v=40'; s.fetchPriority = 'high';
         // The page the reader came from stays on screen until this chapter can be drawn in one go: the browser
         // holds its first picture for this file and for the last script below. After a second the guide shows
         // itself anyway, with its loading line. A script the page reads only after that second is let go as
@@ -206,12 +206,12 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 
   <link rel="preload" href="css/main.css?v=99" as="style" fetchpriority="high" />
-  <link rel="preload" href="js/data.js?v=51" as="script" fetchpriority="high" />
-  <link rel="preload" href="js/app.js?v=101" as="script" fetchpriority="high" />
+  <link rel="preload" href="js/data.js?v=52" as="script" fetchpriority="high" />
+  <link rel="preload" href="js/app.js?v=102" as="script" fetchpriority="high" />
   <!-- The page cannot start before these are in. A deferred script is fetched at low priority on its own, so
        each is also named here and fetched with the first files. -->
   <link rel="preload" href="js/icons.js?v=3" as="script" />
-  <link rel="preload" href="js/data-chapters-meta.js?v=31" as="script" />
+  <link rel="preload" href="js/data-chapters-meta.js?v=32" as="script" />
   <link rel="preload" href="js/bjorn.js?v=69" as="script" />
   <link rel="preload" href="js/calculators.js?v=47" as="script" />
   <link rel="preload" href="js/apis.js?v=42" as="script" />
@@ -219,12 +219,12 @@
        of the page, so the last one can hold the first picture until it has run (see the first script above).
        Bump the query string with sw.js CACHE_NAME on every release. -->
   <script defer src="js/icons.js?v=3"></script>
-  <script defer src="js/data.js?v=51" fetchpriority="high"></script>
-  <script defer src="js/data-chapters-meta.js?v=31"></script>
+  <script defer src="js/data.js?v=52" fetchpriority="high"></script>
+  <script defer src="js/data-chapters-meta.js?v=32"></script>
   <script defer src="js/bjorn.js?v=69"></script>
   <script defer src="js/calculators.js?v=47"></script>
   <script defer src="js/apis.js?v=42"></script>
-  <script defer src="js/app.js?v=101" fetchpriority="high" blocking="render"></script>
+  <script defer src="js/app.js?v=102" fetchpriority="high" blocking="render"></script>
   <script>if (window.ankShow) window.ankShow();</script>
 
   <script>
@@ -1356,7 +1356,7 @@
         <p class="footer-made" data-i18n="footer_made">Made with ❤️ for everyone who ever arrived somewhere new.</p>
         <p class="footer-legal" data-i18n="footer_legal">ANKOMMER is an independent guide that organizes public information, built for people who have already moved to Denmark — or are about to, through legal channels. Always verify important information with official Danish authorities.</p>
         <p class="footer-who"><span data-i18n="footer_who">Who is behind this?</span> <a href="https://alialmokdad.com/" target="_blank" rel="noopener noreferrer">Ali Al Mokdad</a></p>
-        <p class="footer-copyright">© 2026 ANKOMMER™. All rights reserved.</p>
+        <p class="footer-copyright"><bdi>© 2026 ANKOMMER™</bdi>. <span data-i18n="footer_rights">All rights reserved.</span></p>
         <!-- Inline privacy notice — no third-party tracking, no ad cookies,
              everything stored locally in your browser. Audit caught the
              absence of a privacy link required by EU GDPR-style guidance

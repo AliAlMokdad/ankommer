@@ -5,7 +5,7 @@ window.CHAPTERS = [
     color: "#2E6DA4",
     title: { en:"Before You Land", fr:"Avant d'Atterrir", ar:"قبل وصولك", es:"Antes de Llegar", da:"Før du Lander", de:"Vor der Landung", uk:"До Посадки", pl:"Przed Lądowaniem", ur:"پہنچنے سے پہلے", fa:"قبل از ورود" },
     subtitle: { en:"The Countdown", fr:"Le Compte à Rebours", ar:"العد التنازلي", es:"La Cuenta Regresiva", da:"Nedtællingen", de:"Der Countdown", uk:"Зворотний Відлік", pl:"Odliczanie", ur:"الٹی گنتی", fa:"شمارش معکوس" },
-    intro: { en:"Everything you should do before your flight touches down. Starting right now gets you weeks ahead.", fr:"Tout ce que vous devriez faire avant que votre avion atterrisse.", ar:"كل ما يجب عليك فعله قبل أن تصل طائرتك. البداية الآن تضعك أسابيع أمام الآخرين.", es:"Todo lo que deberías hacer antes de que aterrice tu avión.", da:"Alt hvad du bør gøre, inden dit fly lander. At starte nu sætter dig uger foran.", de:"Alles, was Sie tun sollten, bevor Ihr Flugzeug landet. Jetzt zu beginnen bringt Sie Wochen voraus.", uk:"Усе, що варто зробити ще до того, як ваш літак приземлиться. Почніть зараз — і будете на тижні попереду.", pl:"Wszystko, co warto zrobić, zanim twój samolot wyląduje. Zacznij teraz — a będziesz o tygodnie do przodu.", ur:"وہ سب کچھ جو آپ کو ڈنمارک پہنچنے سے پہلے کرنا چاہیے۔ ابھی شروع کریں اور ہفتوں کی برتری حاصل کریں۔" },
+    intro: { en:"Everything you should do before your flight touches down. Starting right now gets you weeks ahead.", fr:"Tout ce que vous devriez faire avant que votre avion atterrisse.", ar:"كل ما يجب عليك فعله قبل أن تصل طائرتك. البداية الآن تضعك أسابيع أمام الآخرين.", es:"Todo lo que deberías hacer antes de que aterrice tu avión.", da:"Alt hvad du bør gøre, inden dit fly lander. At starte nu sætter dig uger foran.", de:"Alles, was Sie tun sollten, bevor Ihr Flugzeug landet. Jetzt zu beginnen bringt Sie Wochen voraus.", uk:"Усе, що варто зробити ще до того, як ваш літак приземлиться. Почніть зараз — і будете на тижні попереду.", pl:"Wszystko, co warto zrobić, zanim twój samolot wyląduje. Zacznij teraz — a będziesz o tygodnie do przodu.", ur:"وہ سب کچھ جو آپ کو ڈنمارک پہنچنے سے پہلے کرنا چاہیے۔ ابھی شروع کریں اور ہفتوں کی برتری حاصل کریں۔", fa:"هر کاری که باید پیش از فرود هواپیمایتان انجام دهید. اگر همین حالا شروع کنید، هفته‌ها جلوتر خواهید بود." },
     readTime: "12 min",
     sections: [
       {
@@ -61,15 +61,15 @@ es:`<p><strong>Ciudadanos de la UE/EEE/países nórdicos:</strong> No necesitas 
 </ul>
 <p class="callout-warning">Solicita lo antes posible. Los tiempos de tramitación para no comunitarios van de 1 a 4 meses. No reserves un boleto de ida hasta que el permiso esté aprobado.</p>
 <a href="https://www.nyidanmark.dk/en-GB" target="_blank" rel="noopener">→ Solicita en newtodenmark.dk (oficial)</a>`,
-de:`<p><strong>EU/EWR/nordische Staatsangehoerige:</strong> Sie benoetigen kein Visum und keine Arbeitserlaubnis. Sie haben das Recht, frei in Daenemark zu leben und zu arbeiten. <strong>Es gelten zwei separate Anmeldungen:</strong> (1) Ihre <strong>Meldeadresse (folkeregister)</strong> muss <strong>innerhalb von 5 Tagen nach dem Einzug</strong> registriert werden (CPR-Gesetz §12 — bei Versaeumnis droht ein Bussgeld). (2) Ihr <strong>EU-Aufenthaltsdokument</strong> von SIRI ist erforderlich, wenn Sie beabsichtigen, laenger als 3 Monate zu bleiben.</p>
-<p><strong>Nicht-EU-Staatsangehoerige</strong> benoetigen eines der folgenden Dokumente:</p>
+de:`<p><strong>EU/EWR/nordische Staatsangehörige:</strong> Sie benötigen kein Visum und keine Arbeitserlaubnis. Sie haben das Recht, frei in Dänemark zu leben und zu arbeiten. <strong>Es gelten zwei separate Anmeldungen:</strong> (1) Ihre <strong>Meldeadresse (folkeregister)</strong> muss <strong>innerhalb von 5 Tagen nach dem Einzug</strong> registriert werden (CPR-Gesetz §12 — bei Versäumnis droht ein Bußgeld). (2) Ihr <strong>EU-Aufenthaltsdokument</strong> von SIRI ist erforderlich, wenn Sie beabsichtigen, länger als 3 Monate zu bleiben.</p>
+<p><strong>Nicht-EU-Staatsangehörige</strong> benötigen eines der folgenden Dokumente:</p>
 <ul>
-  <li><strong>Arbeitserlaubnis</strong> — erfordert ein Stellenangebot von einem daenischen Arbeitgeber. Haeufigste Typen: Positivliste (fuer gefragte Berufe), Gehaltsgrenzregelung (bei Gehalt &gt; 552.000 DKK/Jahr in 2026), Fast-track-Regelung (fuer zertifizierte Unternehmen).</li>
-  <li><strong>Studentenvisum</strong> — bei Einschreibung an einer daenischen Universitaet oder Bildungseinrichtung. Beantragen Sie es auf newtodenmark.dk mindestens 2 Monate im Voraus.</li>
-  <li><strong>Familienzusammenfuehrung</strong> — um zu einem daenischen Staatsangehoerigen oder dauerhaften Einwohner zu ziehen. Die Anforderungen umfassen Einkommens- und Wohnraumkriterien fuer den daenischen Sponsor.</li>
-  <li><strong>Startup Denmark Visum</strong> — fuer Unternehmer mit einem genehmigten Geschaeftsplan.</li>
+  <li><strong>Arbeitserlaubnis</strong> — erfordert ein Stellenangebot von einem dänischen Arbeitgeber. Häufigste Typen: Positivliste (für gefragte Berufe), Gehaltsgrenzregelung (bei Gehalt &gt; 552.000 DKK/Jahr in 2026), Fast-track-Regelung (für zertifizierte Unternehmen).</li>
+  <li><strong>Studentenvisum</strong> — bei Einschreibung an einer dänischen Universität oder Bildungseinrichtung. Beantragen Sie es auf newtodenmark.dk mindestens 2 Monate im Voraus.</li>
+  <li><strong>Familienzusammenführung</strong> — um zu einem dänischen Staatsangehörigen oder dauerhaften Einwohner zu ziehen. Die Anforderungen umfassen Einkommens- und Wohnraumkriterien für den dänischen Sponsor.</li>
+  <li><strong>Startup Denmark Visum</strong> — für Unternehmer mit einem genehmigten Geschäftsplan.</li>
 </ul>
-<p class="callout-warning">Stellen Sie den Antrag so frueh wie moeglich. Die Bearbeitungszeiten fuer Nicht-EU-Buerger liegen zwischen 1 und 4 Monaten. Buchen Sie kein Einzelticket, bevor die Genehmigung erteilt wurde.</p>
+<p class="callout-warning">Stellen Sie den Antrag so früh wie möglich. Die Bearbeitungszeiten für Nicht-EU-Bürger liegen zwischen 1 und 4 Monaten. Buchen Sie kein Einzelticket, bevor die Genehmigung erteilt wurde.</p>
 <a href="https://www.nyidanmark.dk/en-GB" target="_blank" rel="noopener">→ Antrag stellen auf newtodenmark.dk (offiziell)</a>`,
           uk:`<p><strong>Громадяни ЄС/ЄЕП/Скандинавських країн:</strong> Вам не потрібна віза чи дозвіл на роботу. Ви маєте право вільно жити та працювати в Данії. <strong>Необхідні два окремі реєстрації:</strong> (1) Вашу <strong>адресу у фольке­регістрі (folkeregister)</strong> потрібно зареєструвати <strong>протягом 5 днів після переїзду</strong> (Закон CPR §12 — порушення карається штрафом). (2) Ваш <strong>документ про проживання в ЄС</strong> від SIRI є обов'язковим, якщо ви плануєте залишитися більш ніж на 3 місяці.</p>
 <p><strong>Громадянам не-ЄС</strong> потрібен один із таких документів:</p>
@@ -169,17 +169,17 @@ es:`<p>Trae estos originales físicos Y copias certificadas de cada uno:</p>
 <p><strong>Apostilla</strong> = un sello oficial que hace que los documentos extranjeros sean reconocidos legalmente a nivel internacional. Obténla de la autoridad designada en tu país antes de salir.</p>`,
 de:`<p>Bringen Sie diese physischen Originale UND beglaubigte Kopien von jedem mit:</p>
 <ul>
-  <li>✅ Gueltiger Reisepass (+ 2 Fotokopien der Hauptseite)</li>
+  <li>✅ Gültiger Reisepass (+ 2 Fotokopien der Hauptseite)</li>
   <li>✅ Geburtsurkunde (apostilliert, falls Nicht-EU)</li>
   <li>✅ Heiratsurkunde, falls zutreffend (apostilliert)</li>
   <li>✅ Geburtsurkunden der Kinder</li>
-  <li>✅ Bildungsabschluesse / Zeugnisse</li>
-  <li>✅ Arbeitsvertrag oder Immatrikulationsbescheinigung der Universitaet</li>
+  <li>✅ Bildungsabschlüsse / Zeugnisse</li>
+  <li>✅ Arbeitsvertrag oder Immatrikulationsbescheinigung der Universität</li>
   <li>✅ 2 Passfotos</li>
   <li>✅ Nachweis der Unterkunft (unterzeichneter Mietvertrag oder Schreiben des Gastgebers)</li>
-  <li>✅ Krankenversicherungsnachweis (fuer die Zeit vor Erhalt Ihrer gelben Gesundheitskarte)</li>
+  <li>✅ Krankenversicherungsnachweis (für die Zeit vor Erhalt Ihrer gelben Gesundheitskarte)</li>
 </ul>
-<p><strong>Apostille</strong> = ein offizieller Stempel, der auslaendische Dokumente international rechtlich anerkannt macht. Holen Sie ihn vor Ihrer Abreise bei der zustaendigen Behoerde Ihres Heimatlandes ein.</p>`,
+<p><strong>Apostille</strong> = ein offizieller Stempel, der ausländische Dokumente international rechtlich anerkannt macht. Holen Sie ihn vor Ihrer Abreise bei der zuständigen Behörde Ihres Heimatlandes ein.</p>`,
           uk:`<p>Візьміть із собою ці фізичні оригінали ТА завірені копії кожного документа:</p>
 <ul>
   <li>✅ Дійсний паспорт (+ 2 ксерокопії головної сторінки)</li>
@@ -326,22 +326,22 @@ es:`<p>El mercado de alquiler danés es muy competitivo — especialmente en Cop
   <li>🚩 Sin fotos, o fotos robadas de sitios inmobiliarios</li>
 </ul>
 <p class="callout-warning">El depósito en Dinamarca está limitado por ley a 3 meses de alquiler. Quien pida más está infringiendo la ley.</p>`,
-de:`<p>Der daenische Mietmarkt ist sehr wettbewerbsintensiv — besonders in Kopenhagen. Wenn Sie Ihre Suche vor der Ankunft beginnen, verschaffen Sie sich einen entscheidenden Vorteil.</p>
+de:`<p>Der dänische Mietmarkt ist sehr wettbewerbsintensiv — besonders in Kopenhagen. Wenn Sie Ihre Suche vor der Ankunft beginnen, verschaffen Sie sich einen entscheidenden Vorteil.</p>
 <p><strong>Beste Plattformen:</strong></p>
 <ul>
-  <li><a href="https://www.boligportal.dk" target="_blank" rel="noopener">BoligPortal.dk</a> — groesste private Mietplattform</li>
+  <li><a href="https://www.boligportal.dk" target="_blank" rel="noopener">BoligPortal.dk</a> — größte private Mietplattform</li>
   <li><a href="https://www.lejebolig.dk" target="_blank" rel="noopener">Lejebolig.dk</a> — gute Auswahl, englischfreundlich</li>
   <li>Facebook-Gruppen: "Housing in Copenhagen for Expats", "Aarhus Housing International"</li>
   <li><a href="https://www.dba.dk" target="_blank" rel="noopener">DBA.dk</a> — Gebrauchtwaren + private Vermietungen</li>
 </ul>
 <p><strong>Warnzeichen in Inseraten:</strong></p>
 <ul>
-  <li>🚩 Vermieter ist im Ausland und kann sich nicht persoenlich treffen</li>
-  <li>🚩 Preis deutlich unter Marktniveau (Kopenhagener Durchschnitt fuer 1 Zimmer: 8.500–12.000 DKK)</li>
+  <li>🚩 Vermieter ist im Ausland und kann sich nicht persönlich treffen</li>
+  <li>🚩 Preis deutlich unter Marktniveau (Kopenhagener Durchschnitt für 1 Zimmer: 8.500–12.000 DKK)</li>
   <li>🚩 Verlangt Zahlung vor Unterzeichnung des Mietvertrags</li>
   <li>🚩 Keine Fotos, oder Fotos von Immobilienwebseiten gestohlen</li>
 </ul>
-<p class="callout-warning">Die Kaution in Daenemark ist gesetzlich auf 3 Monatsmieten begrenzt. Wer mehr verlangt, verst oesst gegen das Gesetz.</p>`,
+<p class="callout-warning">Die Kaution in Dänemark ist gesetzlich auf 3 Monatsmieten begrenzt. Wer mehr verlangt, verstößt gegen das Gesetz.</p>`,
           uk:`<p>Ринок оренди житла в Данії дуже конкурентний — особливо в Копенгагені. Якщо ви починаєте пошук ще до приїзду, це дає вам вирішальну перевагу.</p>
 <p><strong>Найкращі платформи:</strong></p>
 <ul>
@@ -458,14 +458,14 @@ es:`<p>Puedes abrir cuentas internacionales antes de llegar que te ayuden mientr
   <li><strong>Lunar</strong> — banco digital danés que a veces se puede abrir sin número CPR (verifica la elegibilidad actual)</li>
 </ul>
 <p>Trae suficiente dinero en efectivo o fondos accesibles para cubrir al menos <strong>2 meses de gastos</strong> mientras te estableces. Presupuesta un mínimo de 30.000 DKK como colchón.</p>`,
-de:`<p>Sie koennen internationale Konten eroffnen, bevor Sie ankommen, die Sie ueberbr ucken, bis Sie ein daenisches Bankkonto erhalten (das eine CPR-Nummer erfordert).</p>
+de:`<p>Sie können internationale Konten eröffnen, bevor Sie ankommen, mit denen Sie die Zeit überbrücken, bis Sie ein dänisches Bankkonto erhalten (das eine CPR-Nummer erfordert).</p>
 <p><strong>Empfohlene Konten vor der Ankunft:</strong></p>
 <ul>
-  <li><strong>Wise (frueherer Name: TransferWise)</strong> — am besten fuer internationale Ueberweisungen, Mehrwaehrungskarte, sofort einsatzbereit</li>
-  <li><strong>Revolut</strong> — ausgezeichnet fuer Ausgaben im Ausland, kostenlose Stufe verfuegbar</li>
-  <li><strong>Lunar</strong> — daenische Digitalbank, die manchmal ohne CPR-Nummer eroeffnet werden kann (aktuelle Berechtigung pruefen)</li>
+  <li><strong>Wise (früherer Name: TransferWise)</strong> — am besten für internationale Überweisungen, Mehrwährungskarte, sofort einsatzbereit</li>
+  <li><strong>Revolut</strong> — ausgezeichnet für Ausgaben im Ausland, kostenlose Stufe verfügbar</li>
+  <li><strong>Lunar</strong> — dänische Digitalbank, die manchmal ohne CPR-Nummer eröffnet werden kann (aktuelle Berechtigung prüfen)</li>
 </ul>
-<p>Bringen Sie genuegend Bargeld oder verfuegbare Mittel fuer mindestens <strong>2 Monate Lebenshaltungskosten</strong> mit, waehrend Sie sich einrichten. Planen Sie mindestens 30.000 DKK als Puffer ein.</p>`,
+<p>Bringen Sie genügend Bargeld oder verfügbare Mittel für mindestens <strong>2 Monate Lebenshaltungskosten</strong> mit, während Sie sich einrichten. Planen Sie mindestens 30.000 DKK als Puffer ein.</p>`,
           uk:`<p>Ви можете відкрити міжнародні рахунки ще до приїзду, щоб вони вас виручали до відкриття данського банківського рахунку (для якого потрібен номер CPR).</p>
 <p><strong>Рекомендовані рахунки до приїзду:</strong></p>
 <ul>
@@ -546,15 +546,15 @@ es:`<p>La pronunciación del danés es genuinamente una de las más difíciles p
   <li>🎙️ <strong>Podcast: "Slow Danish"</strong> — habla real a velocidad reducida</li>
 </ul>
 <p>Aprende estas 10 palabras primero: <em>tak (gracias), undskyld (perdón/disculpa), hej (hola), hejhej (adiós), ja/nej (sí/no), tak for mad (gracias por la comida), skål (salud), hvad (qué), og (y), er (es/son)</em></p>`,
-de:`<p>Die daenische Aussprache ist wirklich eine der schwersten fuer Auslaender — je fruehzeitiger Sie beginnen, desto besser. Die ehrliche Wahrheit: Alle in Daenemark sprechen ausgezeichnetes Englisch. Aber Daenisch zu lernen oeffnet soziale Tueren, die fuer Englischsprachige geschlossen bleiben.</p>
+de:`<p>Die dänische Aussprache ist wirklich eine der schwersten für Ausländer — je frühzeitiger Sie beginnen, desto besser. Die ehrliche Wahrheit: Alle in Dänemark sprechen ausgezeichnetes Englisch. Aber Dänisch zu lernen öffnet soziale Türen, die für Englischsprachige geschlossen bleiben.</p>
 <p><strong>Beste Ressourcen vor der Ankunft:</strong></p>
 <ul>
-  <li>🎧 <strong>Glossika</strong> — am besten fuer die Aussprache, Spaced Repetition</li>
-  <li>📱 <strong>Babbel</strong> — strukturierte Lektionen, besser als Duolingo fuer Daenisch</li>
+  <li>🎧 <strong>Glossika</strong> — am besten für die Aussprache, Spaced Repetition</li>
+  <li>📱 <strong>Babbel</strong> — strukturierte Lektionen, besser als Duolingo für Dänisch</li>
   <li>🎬 <strong>YouTube: "Learn Danish with DanishClass101"</strong></li>
   <li>🎙️ <strong>Podcast: "Slow Danish"</strong> — echte Sprache in verlangsamtem Tempo</li>
 </ul>
-<p>Lernen Sie zuerst diese 10 Woerter: <em>tak (danke), undskyld (Entschuldigung/Verzeihung), hej (hallo), hejhej (auf Wiedersehen), ja/nej (ja/nein), tak for mad (danke fuer das Essen), skaal (Prost), hvad (was), og (und), er (ist/sind)</em></p>`,
+<p>Lernen Sie zuerst diese 10 Wörter: <em>tak (danke), undskyld (Entschuldigung/Verzeihung), hej (hallo), hejhej (auf Wiedersehen), ja/nej (ja/nein), tak for mad (danke für das Essen), skål (Prost), hvad (was), og (und), er (ist/sind)</em></p>`,
           uk:`<p>Вимова данської мови — справді одна з найскладніших для іноземців. Чим раніше ви почнете, тим краще. Чесна правда: у Данії всі чудово розмовляють англійською. Але знання данської відкриває соціальні двері, які залишаються зачиненими для англомовних.</p>
 <p><strong>Найкращі ресурси до приїзду:</strong></p>
 <ul>
@@ -616,9 +616,9 @@ de:`<p>Die daenische Aussprache ist wirklich eine der schwersten fuer Auslaender
     color: "#C60C30",
     title: {en:"First 72 Hours", fr:"Les 72 Premières Heures", ar:"أول 72 ساعة", es:"Las Primeras 72 Horas", da:"De Første 72 Timer", uk:"Перші 72 Години", pl:"Pierwsze 72 Godziny", ur:"پہلے 72 گھنٹے", fa:"۷۲ ساعت اول", de:"Die ersten 72 Stunden" },
     subtitle: {en:"The Critical Window", fr:"La Fenêtre Critique", ar:"النافذة الحرجة", es:"La Ventana Crítica", da:"Det Kritiske Vindue", uk:"Критичне Вікно", pl:"Krytyczne Okno", ur:"انتہائی اہم دورانیہ", fa:"دوره حیاتی", de:"Das entscheidende Zeitfenster" },
-    intro: { en:"These are the most important tasks for your first days in Denmark. Do them in order.", fr:"Ce sont les tâches les plus importantes de vos premiers jours au Danemark. Faites-les dans l'ordre.", ar:"هذه أهم مهام أيامك الأولى في الدنمارك. افعلها بالترتيب.", es:"Estas son las tareas más importantes de tus primeros días en Dinamarca. Hazlas en orden.", da:"Dette er de vigtigste opgaver i dine første dage i Danmark. Gør dem i rækkefølge.", uk:"Це найважливіші завдання ваших перших днів у Данії. Виконуйте їх по порядку.", pl:"To najważniejsze zadania w pierwszych dniach w Danii. Wykonuj je po kolei.", ur:"یہ ڈنمارک میں آپ کے پہلے دنوں کے سب سے اہم کام ہیں۔ انہیں ترتیب سے کریں۔" },
+    intro: { en:"These are the most important tasks for your first days in Denmark. Do them in order.", fr:"Ce sont les tâches les plus importantes de vos premiers jours au Danemark. Faites-les dans l'ordre.", ar:"هذه أهم مهام أيامك الأولى في الدنمارك. افعلها بالترتيب.", es:"Estas son las tareas más importantes de tus primeros días en Dinamarca. Hazlas en orden.", da:"Dette er de vigtigste opgaver i dine første dage i Danmark. Gør dem i rækkefølge.", uk:"Це найважливіші завдання ваших перших днів у Данії. Виконуйте їх по порядку.", pl:"To najważniejsze zadania w pierwszych dniach w Danii. Wykonuj je po kolei.", ur:"یہ ڈنمارک میں آپ کے پہلے دنوں کے سب سے اہم کام ہیں۔ انہیں ترتیب سے کریں۔", de:"Das sind die wichtigsten Aufgaben für Ihre ersten Tage in Dänemark. Erledigen Sie sie der Reihe nach.", fa:"این‌ها مهم‌ترین کارهای روزهای اول شما در دانمارک هستند. آن‌ها را به ترتیب انجام دهید." },
     readTime: "20 min",
-    bjornTip: { en:"I've been guiding newcomers for 1,200 years and this chapter is the one I care about most. Tick every single box. Your future self will thank you.", fr:"Je guide les nouveaux arrivants depuis 1 200 ans et c'est le chapitre qui m'importe le plus.", ar:"لقد كنت أرشد الوافدين الجدد منذ 1200 عام وهذا الفصل هو الأهم. حدّد كل مربع.", es:"He guiado recién llegados durante 1.200 años y este es el capítulo que más me importa.", da:"Jeg har guidet nyankomne i 1.200 år og dette kapitel er det vigtigste for mig." },
+    bjornTip: { en:"I've been guiding newcomers for 1,200 years and this chapter is the one I care about most. Tick every single box. Your future self will thank you.", fr:"Je guide les nouveaux arrivants depuis 1 200 ans et c'est le chapitre qui m'importe le plus.", ar:"لقد كنت أرشد الوافدين الجدد منذ 1200 عام، وهذا الفصل هو الأقرب إلى قلبي. حدّد كل مربع دون استثناء، وستشكر نفسك لاحقًا.", es:"He guiado a recién llegados durante 1.200 años y este es el capítulo que más me importa. Marca cada casilla, sin excepción. Tu yo del futuro te lo agradecerá.", da:"Jeg har guidet nyankomne i 1.200 år, og det her kapitel er det, jeg går mest op i. Sæt flueben ved hvert eneste punkt. Dit fremtidige jeg vil takke dig.", de:"Ich begleite Neuankömmlinge seit 1.200 Jahren, und dieses Kapitel liegt mir am meisten am Herzen. Haken Sie jedes einzelne Kästchen ab. Ihr zukünftiges Ich wird es Ihnen danken.", uk:"Я супроводжую новоприбулих уже 1200 років, і цей розділ для мене найважливіший. Позначте кожен пункт. Згодом ви самі собі подякуєте.", pl:"Prowadzę nowo przybyłych od 1200 lat i na tym rozdziale zależy mi najbardziej. Zaznacz każdy punkt. Twoje przyszłe ja ci podziękuje.", ur:"میں 1,200 سال سے نئے آنے والوں کی رہنمائی کر رہا ہوں، اور یہ باب مجھے سب سے زیادہ عزیز ہے۔ ہر خانے پر نشان لگائیں۔ بعد میں آپ خود اس کے لیے شکر گزار ہوں گے۔", fa:"من ۱۲۰۰ سال است که تازه‌واردان را راهنمایی می‌کنم و این فصل برایم از همه مهم‌تر است. تک‌تک موارد را تیک بزنید. بعداً از خودتان ممنون خواهید بود." },
     sections: [
       {
         icon: "📍",
@@ -668,15 +668,15 @@ es:`<p>Esto es <strong>lo primero que debes hacer</strong>. Todo lo demás — t
   <li><span class="step-num">3</span> Si te quedas temporalmente con un amigo: debe escribir y firmar una carta confirmando que vives allí. Plantilla disponible en borger.dk.</li>
 </ol>
 <p class="callout-warning">NO omitas este paso pensando que lo harás "después". Sin dirección registrada no puedes obtener tu número CPR.</p>`,
-de:`<p>Dies ist <strong>das Allererste, was Sie tun muessen</strong>. Alles andere — Ihre CPR-Nummer, Ihre MitID, Ihr Arzt, Ihr Bankkonto, Ihre Steuerkarte — haengt alles davon ab, dass Sie eine registrierte Adresse haben.</p>
-<p class="callout-warning">⏰ <strong>Gesetzliche Frist: innerhalb von 5 Tagen nach dem Einzug</strong> (CPR-Gesetz §12). Spaetregistrierung ist ein bussgeldpflichtiger Verstoss. Buchen Sie Ihren Borgerservice-Termin, sobald Sie die Schluessel haben.</p>
+de:`<p>Dies ist <strong>das Allererste, was Sie tun müssen</strong>. Alles andere — Ihre CPR-Nummer, Ihre MitID, Ihr Arzt, Ihr Bankkonto, Ihre Steuerkarte — hängt alles davon ab, dass Sie eine registrierte Adresse haben.</p>
+<p class="callout-warning">⏰ <strong>Gesetzliche Frist: innerhalb von 5 Tagen nach dem Einzug</strong> (CPR-Gesetz §12). Spätregistrierung ist ein bußgeldpflichtiger Verstoß. Buchen Sie Ihren Borgerservice-Termin, sobald Sie die Schlüssel haben.</p>
 <p><strong>Vorgehensweise:</strong></p>
 <ol class="step-list">
-  <li><span class="step-num">1</span> Gehen Sie zu <a href="https://www.borger.dk" target="_blank" rel="noopener">borger.dk</a> und suchen Sie nach "Flytning til Danmark" ODER besuchen Sie Ihr lokales Borgerservice (Buergerservice) perso enlich.</li>
-  <li><span class="step-num">2</span> Sie benoetigen: Ihren Reisepass + Nachweis Ihrer Unterkunft (unterzeichneter Mietvertrag, Untermietvertrag oder ein Schreiben des Gastgebers).</li>
-  <li><span class="step-num">3</span> Wenn Sie voruebe rgehend bei einem Freund wohnen: dieser muss einen Brief schreiben und unterzeichnen, der bestaetigt, dass Sie dort wohnen. Vorlage auf borger.dk verfuegbar.</li>
+  <li><span class="step-num">1</span> Gehen Sie zu <a href="https://www.borger.dk" target="_blank" rel="noopener">borger.dk</a> und suchen Sie nach "Flytning til Danmark" ODER besuchen Sie Ihr lokales Borgerservice (Bürgerservice) persönlich.</li>
+  <li><span class="step-num">2</span> Sie benötigen: Ihren Reisepass + Nachweis Ihrer Unterkunft (unterzeichneter Mietvertrag, Untermietvertrag oder ein Schreiben des Gastgebers).</li>
+  <li><span class="step-num">3</span> Wenn Sie vorübergehend bei einem Freund wohnen: dieser muss einen Brief schreiben und unterzeichnen, der bestätigt, dass Sie dort wohnen. Vorlage auf borger.dk verfügbar.</li>
 </ol>
-<p class="callout-warning">Ueberspringen Sie NICHT diesen Schritt in der Annahme, dass Sie ihn "spaeter" erledigen. Ohne registrierte Adresse koennen Sie keine CPR-Nummer erhalten.</p>`,
+<p class="callout-warning">Überspringen Sie NICHT diesen Schritt in der Annahme, dass Sie ihn "später" erledigen. Ohne registrierte Adresse können Sie keine CPR-Nummer erhalten.</p>`,
           uk:`<p>Це <strong>перше, що потрібно зробити</strong>. Все інше — номер CPR, MitID, лікар, банківський рахунок, податкова картка — усе залежить від наявності зареєстрованої адреси.</p>
 <p class="callout-warning">⏰ <strong>Законодавчий строк: протягом 5 днів після переїзду</strong> (Закон CPR §12). Запізніла реєстрація карається штрафом. Запишіться до Borgerservice одразу, як отримаєте ключі.</p>
 <p><strong>Як це зробити:</strong></p>
@@ -777,16 +777,16 @@ es:`<p>Tu número CPR (número de Registro Personal Civil) es <strong>el número
   <li>Aalborg: Godthåbsgade 8</li>
 </ul>
 <a href="https://www.nyidanmark.dk/en-GB/You-want-to-apply/Residence-and-work/International-Citizen-Service" target="_blank" rel="noopener">→ Reserva cita ICS en línea</a>`,
-de:`<p>Ihre CPR-Nummer (Civil Personal Registration, Zivile Personenregistrierungsnummer) ist <strong>die bei weitem wichtigste Nummer in Ihrem daenischen Leben.</strong> Sie ist fuer absolut alles erforderlich: Arztbesuche, Steueranmeldung, Banking, Bibliotheksausweis, Fitnessstudio-Mitgliedschaft, Telefonvertraege — alles.</p>
+de:`<p>Ihre CPR-Nummer (Civil Personal Registration, Zivile Personenregistrierungsnummer) ist <strong>die bei weitem wichtigste Nummer in Ihrem dänischen Leben.</strong> Sie ist für absolut alles erforderlich: Arztbesuche, Steueranmeldung, Banking, Bibliotheksausweis, Fitnessstudio-Mitgliedschaft, Telefonverträge — alles.</p>
 <p><strong>Format:</strong> TTMMJJ-XXXX (Ihr Geburtsdatum + 4 Ziffern)</p>
-<p><strong>EU-Buerger:</strong> Melden Sie sich beim International Citizen Service (ICS) an. Haeufig noch am selben Tag, wenn alle Dokumente vorliegen.</p>
-<p><strong>Nicht-EU-Buerger:</strong> Wird in der Regel automatisch nach Genehmigung der Aufenthaltsgenehmigung ausgestellt. Kann 2–8 Wochen dauern.</p>
-<p><strong>ICS-Bueros (Hauptstandorte):</strong></p>
+<p><strong>EU-Bürger:</strong> Melden Sie sich beim International Citizen Service (ICS) an. Häufig noch am selben Tag, wenn alle Dokumente vorliegen.</p>
+<p><strong>Nicht-EU-Bürger:</strong> Wird in der Regel automatisch nach Genehmigung der Aufenthaltsgenehmigung ausgestellt. Kann 2–8 Wochen dauern.</p>
+<p><strong>ICS-Büros (Hauptstandorte):</strong></p>
 <ul>
-  <li>Kopenhagen: Gyldenloevsgade 11, 1600 Copenhagen V</li>
+  <li>Kopenhagen: Gyldenløvesgade 11, 1600 Copenhagen V</li>
   <li>Aarhus: Hack Kampmanns Plads 2</li>
   <li>Odense: Flakhaven 2</li>
-  <li>Aalborg: Godthobsgade 8</li>
+  <li>Aalborg: Godthåbsgade 8</li>
 </ul>
 <a href="https://www.nyidanmark.dk/en-GB/You-want-to-apply/Residence-and-work/International-Citizen-Service" target="_blank" rel="noopener">→ ICS-Termin online buchen</a>`,
           uk:`<p>Ваш номер CPR (Civil Personal Registration — цивільний персональний реєстраційний номер) — це <strong>найважливіший номер у вашому данському житті.</strong> Він потрібен абсолютно для всього: відвідування лікаря, реєстрації у податковій, банківських послуг, бібліотечного квитка, членства в спортзалі, телефонних договорів — усього.</p>
@@ -856,9 +856,9 @@ ar:`<p>MitID هو النظام الوطني الدنماركي للهوية ال
 es:`<p>MitID es el sistema nacional de identidad digital de Dinamarca. Piénsalo como la llave maestra de toda tu vida digital en Dinamarca. Sin él no puedes acceder a: borger.dk, SKAT (impuestos), e-Boks (tu correo oficial), tu banco en línea, Sundhed.dk, y docenas de servicios más.</p>
 <p><strong>Obtén MitID en:</strong> <a href="https://www.mitid.dk" target="_blank" rel="noopener">mitid.dk</a> o en persona en tu banco o en Borgerservice.</p>
 <p>La app de MitID se instala en tu smartphone y genera códigos de 6 dígitos para iniciar sesión. Cuida tu teléfono — ESA es tu identidad.</p>`,
-de:`<p>MitID ist Daenemarks nationales System fuer die digitale Identitaet. Betrachten Sie es als den Hauptschluessel fuer Ihr gesamtes digitales Leben in Daenemark. Ohne MitID koennen Sie nicht auf Folgendes zugreifen: borger.dk, SKAT (Steuern), e-Boks (Ihre offizielle Post), Ihr Online-Banking, Sundhed.dk und Dutzende weiterer Dienste.</p>
-<p><strong>MitID erhalten Sie auf:</strong> <a href="https://www.mitid.dk" target="_blank" rel="noopener">mitid.dk</a> oder persoenlich in Ihrer Bank oder beim Borgerservice.</p>
-<p>Die MitID-App wird auf Ihrem Smartphone installiert und erzeugt 6-stellige Codes zum Einloggen. Schuetzen Sie Ihr Telefon — ES ist Ihre Identitaet.</p>`,
+de:`<p>MitID ist Dänemarks nationales System für die digitale Identität. Betrachten Sie es als den Hauptschlüssel für Ihr gesamtes digitales Leben in Dänemark. Ohne MitID können Sie nicht auf Folgendes zugreifen: borger.dk, SKAT (Steuern), e-Boks (Ihre offizielle Post), Ihr Online-Banking, Sundhed.dk und Dutzende weiterer Dienste.</p>
+<p><strong>MitID erhalten Sie auf:</strong> <a href="https://www.mitid.dk" target="_blank" rel="noopener">mitid.dk</a> oder persönlich in Ihrer Bank oder beim Borgerservice.</p>
+<p>Die MitID-App wird auf Ihrem Smartphone installiert und erzeugt 6-stellige Codes zum Einloggen. Schützen Sie Ihr Telefon — ES ist Ihre Identität.</p>`,
           uk:`<p>MitID — це національна система цифрової ідентичності Данії. Уявіть її як головний ключ до всього вашого цифрового життя в країні. Без неї ви не зможете отримати доступ до: borger.dk, SKAT (податкова), e-Boks (офіційна пошта), онлайн-банку, Sundhed.dk та десятків інших сервісів.</p>
 <p><strong>Отримати MitID можна на:</strong> <a href="https://www.mitid.dk" target="_blank" rel="noopener">mitid.dk</a> або особисто в банку чи відділенні Borgerservice.</p>
 <p>Додаток MitID встановлюється на ваш смартфон і генерує 6-значні коди для входу. Бережіть телефон — це І Є ваша цифрова особистість.</p>`,
@@ -868,7 +868,9 @@ de:`<p>MitID ist Daenemarks nationales System fuer die digitale Identitaet. Betr
           ur:`<p>MitID (ڈنمارک کا ڈیجیٹل شناختی نظام) ڈنمارک کا قومی ڈیجیٹل شناختی نظام ہے۔ اسے ڈنمارک میں اپنی پوری ڈیجیٹل زندگی کی ماسٹر چابی سمجھیں۔ اس کے بغیر آپ یہ استعمال نہیں کر سکتے: borger.dk، SKAT (ڈنمارک کا محکمہ ٹیکس)، e-Boks (سرکاری ڈاک)، آن لائن بینکنگ، Sundhed.dk، اور درجنوں دیگر خدمات۔</p>
 <p><strong>MitID حاصل کریں:</strong> <a href="https://www.mitid.dk" target="_blank" rel="noopener">mitid.dk</a> پر یا ذاتی طور پر اپنے بینک یا Borgerservice میں۔</p>
 <p>MitID ایپ آپ کے اسمارٹ فون پر انسٹال ہوتی ہے اور لاگ ان کے لیے 6 ہندسوں کے کوڈ بناتی ہے۔ اپنا فون محفوظ رکھیں — یہی آپ کی شناخت ہے۔</p>`,
-          fa:`<p>MitID (سیستم هویت دیجیتال دانمارک) سیستم هویت دیجیتال ملی دانمارک است. آن را به‌عنوان کلید اصلی تمام زندگی دیجیتال خود در دانمارک بدانید. بدون آن نمی‌توانید از اینها استفاده کنید: borger.dk، SKAT (اداره مالیات دانمارک)، e-Boks (نامه رسمی دولتی)، بانکداری آنلاین، Sundhed.dk، و ده‌ها سرویس دیگر.</p>` }
+          fa:`<p>MitID سامانه‌ی ملی هویت دیجیتال دانمارک است. آن را شاه‌کلید تمام زندگی دیجیتال خود در دانمارک بدانید. بدون آن نمی‌توانید به این خدمات دسترسی داشته باشید: borger.dk، SKAT (مالیات)، e-Boks (نامه‌های رسمی شما)، بانکداری آنلاین بانک خودتان، Sundhed.dk و ده‌ها خدمت دیگر.</p>
+<p><strong>MitID را از این راه‌ها بگیرید:</strong> <a href="https://www.mitid.dk" target="_blank" rel="noopener">mitid.dk</a> یا به‌صورت حضوری در بانک خود یا در Borgerservice.</p>
+<p>اپلیکیشن MitID روی گوشی هوشمند شما نصب می‌شود و برای ورود به حساب‌ها، کدهای ۶ رقمی می‌سازد. گوشی خود را امن نگه دارید: این گوشی در واقع هویت شماست.</p>` }
       },
       {
         icon: "📬",
@@ -893,8 +895,8 @@ es:`<p>e-Boks es el buzón digital oficial de Dinamarca. Cada carta de SKAT, Udb
 <p class="callout-warning"><strong>Esto es crucial:</strong> Personas han perdido plazos fiscales, avisos de renovación de permisos y confirmaciones de pagos de prestaciones porque no revisaron e-Boks. Pon un recordatorio semanal en tu calendario ahora mismo.</p>
 <p>Descarga la app de e-Boks. Activa las notificaciones push. Configura el reenvío por correo en los ajustes para recibir un email cuando llegue algo nuevo.</p>
 <a href="https://www.e-boks.com/dk/en/" target="_blank" rel="noopener">→ Sitio web de e-Boks</a>`,
-de:`<p>e-Boks ist Daenemarks offizieller digitaler Briefkasten. Jeder Brief von SKAT, Udbetaling Danmark, Ihrer Gemeinde, Ihrer Bank und der Regierung geht hierhin. Nicht in Ihren physischen Briefkasten. Nicht in Ihre E-Mail. Hierhin.</p>
-<p class="callout-warning"><strong>Das ist entscheidend:</strong> Menschen haben Steuerfristen, Hinweise zur Verlaengerung von Aufenthaltsgenehmigungen und Leistungsbestaeti gungen verpasst, weil sie e-Boks nicht geprueft haben. Richten Sie jetzt eine woechentliche Kalendererinnerung ein.</p>
+de:`<p>e-Boks ist Dänemarks offizieller digitaler Briefkasten. Jeder Brief von SKAT, Udbetaling Danmark, Ihrer Gemeinde, Ihrer Bank und der Regierung geht hierhin. Nicht in Ihren physischen Briefkasten. Nicht in Ihre E-Mail. Hierhin.</p>
+<p class="callout-warning"><strong>Das ist entscheidend:</strong> Menschen haben Steuerfristen, Hinweise zur Verlängerung von Aufenthaltsgenehmigungen und Leistungsbestätigungen verpasst, weil sie e-Boks nicht geprüft haben. Richten Sie jetzt eine wöchentliche Kalendererinnerung ein.</p>
 <p>Laden Sie die e-Boks-App herunter. Aktivieren Sie Push-Benachrichtigungen. Stellen Sie die E-Mail-Weiterleitung in den Einstellungen ein, damit Sie eine E-Mail erhalten, wenn etwas Neues ankommt.</p>
 <a href="https://www.e-boks.com/dk/en/" target="_blank" rel="noopener">→ e-Boks Webseite</a>`,
           uk:`<p>e-Boks — офіційна цифрова поштова скринька Данії. Кожен лист від SKAT, Udbetaling Danmark, вашої муніципії, банку та уряду приходить сюди. Не до вашої фізичної поштової скриньки. Не на email. Саме сюди.</p>
@@ -909,7 +911,10 @@ de:`<p>e-Boks ist Daenemarks offizieller digitaler Briefkasten. Jeder Brief von 
 <p class="callout-warning"><strong>یہ انتہائی ضروری ہے:</strong> لوگ ٹیکس کی آخری تاریخیں، پرمٹ تجدید کے نوٹسز اور فوائد کی ادائیگی کی تصدیقیں چھوڑ چکے ہیں کیونکہ انہوں نے e-Boks چیک نہیں کی۔ ابھی ہفتہ وار کیلنڈر یاد دہانی سیٹ کریں۔</p>
 <p>e-Boks ایپ ڈاؤنلوڈ کریں۔ پش نوٹیفیکیشن فعال کریں۔ سیٹنگز میں ای میل فارورڈنگ ترتیب دیں تاکہ کوئی نئی چیز آنے پر ای میل ملے۔</p>
 <a href="https://www.e-boks.com/dk/en/" target="_blank" rel="noopener">→ e-Boks ویب سائٹ</a>`,
-          fa:`<p>e-Boks صندوق پستی دیجیتال رسمی دانمارک است. همه نامه‌ها از SKAT (اداره مالیات دانمارک)، Udbetaling Danmark، شهرداری شما، بانک شما و هر نهاد دولتی اینجا می‌آید. نه در صندوق پستی فیزیکی شما. نه در ایمیلتان. اینجا.</p>` }
+          fa:`<p>e-Boks صندوق پستی دیجیتال رسمی دانمارک است. همه‌ی نامه‌های SKAT، Udbetaling Danmark، شهرداری شما، بانک شما و دولت به اینجا فرستاده می‌شود. نه به صندوق پستی فیزیکی شما. نه به ایمیلتان. به همین‌جا.</p>
+<p class="callout-warning"><strong>این موضوع حیاتی است:</strong> کسانی بوده‌اند که چون e-Boks را بررسی نکرده‌اند، مهلت‌های مالیاتی، اطلاعیه‌های تمدید مجوز اقامت و تأییدیه‌های پرداخت مزایا را از دست داده‌اند. همین حالا یک یادآور هفتگی در تقویم خود تنظیم کنید.</p>
+<p>اپلیکیشن e-Boks را دانلود کنید. اعلان‌های آن را روشن کنید. در تنظیمات، ارسال اطلاع‌رسانی به ایمیل را فعال کنید تا هر بار که چیز تازه‌ای می‌رسد، ایمیلی دریافت کنید.</p>
+<a href="https://www.e-boks.com/dk/en/" target="_blank" rel="noopener">→ وب‌سایت e-Boks</a>` }
       },
       {
         icon: "🏦",
@@ -959,15 +964,15 @@ es:`<p>Necesitas una cuenta bancaria danesa para tu NemKonto (la cuenta a la que
   <tr><td><strong>Jyske Bank</strong></td><td>Parcial</td><td>Sí</td><td>Regional, servicio personal</td></tr>
 </table>
 <p>Tras abrir la cuenta, designa tu <strong>NemKonto</strong> en <a href="https://www.nemkonto.dk" target="_blank" rel="noopener">nemkonto.dk</a>. Es obligatorio.</p>`,
-de:`<p>Sie benoetigen ein daenisches Bankkonto fuer Ihre NemKonto (das Konto, auf das die Regierung Ihnen Geld ueberweist — Steuererstattungen, Leistungen usw.). Die meisten Banken verlangen eine CPR-Nummer.</p>
+de:`<p>Sie benötigen ein dänisches Bankkonto für Ihr NemKonto (das Konto, auf das die Regierung Ihnen Geld überweist — Steuererstattungen, Leistungen usw.). Die meisten Banken verlangen eine CPR-Nummer.</p>
 <table class="info-table">
-  <tr><th>Bank</th><th>Englisch?</th><th>CPR erforderlich?</th><th>Am besten fuer</th></tr>
-  <tr><td><strong>Lunar</strong></td><td>✅ 100%</td><td>Manchmal nein</td><td>Neuankoemmlinge, digital-first</td></tr>
-  <tr><td><strong>Nordea</strong></td><td>✅ Gut</td><td>Ja</td><td>Internationale Ueberweisungen</td></tr>
+  <tr><th>Bank</th><th>Englisch?</th><th>CPR erforderlich?</th><th>Am besten für</th></tr>
+  <tr><td><strong>Lunar</strong></td><td>✅ 100%</td><td>Manchmal nein</td><td>Neuankömmlinge, digital-first</td></tr>
+  <tr><td><strong>Nordea</strong></td><td>✅ Gut</td><td>Ja</td><td>Internationale Überweisungen</td></tr>
   <tr><td><strong>Danske Bank</strong></td><td>✅ Gut</td><td>Ja</td><td>Vollservice</td></tr>
-  <tr><td><strong>Jyske Bank</strong></td><td>Teilweise</td><td>Ja</td><td>Regional, persoenlicher Service</td></tr>
+  <tr><td><strong>Jyske Bank</strong></td><td>Teilweise</td><td>Ja</td><td>Regional, persönlicher Service</td></tr>
 </table>
-<p>Nach der Kontoeroe ffnung designieren Sie es als Ihre <strong>NemKonto</strong> (woertlich: "Einfach-Konto") auf <a href="https://www.nemkonto.dk" target="_blank" rel="noopener">nemkonto.dk</a>. Dies ist Pflicht.</p>`,
+<p>Nach der Kontoeröffnung designieren Sie es als Ihr <strong>NemKonto</strong> (wörtlich: "Einfach-Konto") auf <a href="https://www.nemkonto.dk" target="_blank" rel="noopener">nemkonto.dk</a>. Dies ist Pflicht.</p>`,
           uk:`<p>Вам потрібен данський банківський рахунок для NemKonto (буквально "зручний рахунок" — саме на нього держава переказує вам гроші: відшкодування податків, виплати тощо). Більшість банків вимагають номер CPR.</p>
 <table class="info-table">
   <tr><th>Банк</th><th>Англійська?</th><th>Потрібен CPR?</th><th>Найкращий для</th></tr>
@@ -986,16 +991,24 @@ de:`<p>Sie benoetigen ein daenisches Bankkonto fuer Ihre NemKonto (das Konto, au
   <tr><td><strong>Jyske Bank</strong></td><td>Częściowo</td><td>Tak</td><td>Regionalny, osobista obsługa</td></tr>
 </table>
 <p>Po otwarciu konta oznacz je jako swoje <strong>NemKonto</strong> na <a href="https://www.nemkonto.dk" target="_blank" rel="noopener">nemkonto.dk</a>. To obowiązkowe.</p>`,
-          ur:`<p>آپ کو NemKonto کے لیے ڈینش بینک اکاؤنٹ کی ضرورت ہے (وہ اکاؤنٹ جہاں حکومت آپ کو پیسے بھیجتی ہے — ٹیکس ریفنڈ، مراعات وغیرہ)۔ زیادہ تر بینکوں کو CPR نمبر درکار ہے۔</p>
+          ur:`<p>آپ کو اپنے NemKonto کے لیے ڈنمارک کا بینک اکاؤنٹ درکار ہے (یہ وہ اکاؤنٹ ہے جس میں حکومت آپ کو رقم بھیجتی ہے، جیسے ٹیکس ریفنڈ، سرکاری مراعات وغیرہ)۔ زیادہ تر بینک CPR نمبر مانگتے ہیں۔</p>
 <table class="info-table">
-  <tr><th>بینک</th><th>انگریزی؟</th><th>CPR ضروری؟</th><th>بہترین برائے</th></tr>
-  <tr><td><strong>Lunar</strong></td><td>✅ 100%</td><td>بعض اوقات نہیں</td><td>نئے آنے والے، مکمل ڈیجیٹل</td></tr>
-  <tr><td><strong>Nordea</strong></td><td>✅ اچھا</td><td>ہاں</td><td>بین الاقوامی ترسیلات</td></tr>
-  <tr><td><strong>Danske Bank</strong></td><td>✅ اچھا</td><td>ہاں</td><td>مکمل خدمات</td></tr>
-  <tr><td><strong>Jyske Bank</strong></td><td>جزوی</td><td>ہاں</td><td>علاقائی، ذاتی خدمت</td></tr>
+  <tr><th>بینک</th><th>انگریزی؟</th><th>CPR ضروری؟</th><th>کس کے لیے بہترین</th></tr>
+  <tr><td><strong>Lunar</strong></td><td>✅ 100%</td><td>بعض اوقات نہیں</td><td>نئے آنے والے، ڈیجیٹل بینکاری کو ترجیح دینے والے</td></tr>
+  <tr><td><strong>Nordea</strong></td><td>✅ اچھی</td><td>ہاں</td><td>بین الاقوامی ترسیلاتِ زر</td></tr>
+  <tr><td><strong>Danske Bank</strong></td><td>✅ اچھی</td><td>ہاں</td><td>مکمل بینکاری خدمات</td></tr>
+  <tr><td><strong>Jyske Bank</strong></td><td>جزوی</td><td>ہاں</td><td>علاقائی، ذاتی نوعیت کی خدمت</td></tr>
 </table>
-<p>اکاؤنٹ کھلنے کے بعد اسے <a href="https://www.nemkonto.dk" target="_blank" rel="noopener">nemkonto.dk</a> پر اپنا <strong>NemKonto</strong> نامزد کریں۔ یہ لازمی ہے۔</p>`,
-          fa:`<p>برای NemKonto (حساب بانکی اصلی برای پرداخت‌های دولتی — حسابی که دولت پول را به آن واریز می‌کند، از جمله استرداد مالیات و مزایا) به حساب بانکی دانمارکی نیاز دارید. اکثر بانک‌ها به شماره CPR نیاز دارند.</p>` }
+<p>اکاؤنٹ کھلنے کے بعد اسے اپنا <strong>NemKonto</strong> مقرر کریں، جو <a href="https://www.nemkonto.dk" target="_blank" rel="noopener">nemkonto.dk</a> پر کیا جاتا ہے۔ یہ لازمی ہے۔</p>`,
+          fa:`<p>برای NemKonto خود (حسابی که دولت پول را به آن واریز می‌کند، مانند بازپرداخت مالیات، مزایا و موارد دیگر) به یک حساب بانکی دانمارکی نیاز دارید. بیشتر بانک‌ها شماره‌ی CPR می‌خواهند.</p>
+<table class="info-table">
+  <tr><th>بانک</th><th>خدمات به انگلیسی؟</th><th>نیاز به CPR؟</th><th>مناسب برای</th></tr>
+  <tr><td><strong>Lunar</strong></td><td>✅ ۱۰۰٪</td><td>گاهی نه</td><td>تازه‌واردان، بانکداری دیجیتال‌محور</td></tr>
+  <tr><td><strong>Nordea</strong></td><td>✅ خوب</td><td>بله</td><td>انتقال پول بین‌المللی</td></tr>
+  <tr><td><strong>Danske Bank</strong></td><td>✅ خوب</td><td>بله</td><td>خدمات کامل</td></tr>
+  <tr><td><strong>Jyske Bank</strong></td><td>تا حدی</td><td>بله</td><td>منطقه‌ای، خدمات شخصی</td></tr>
+</table>
+<p>پس از افتتاح حساب، آن را به‌عنوان <strong>NemKonto</strong> خود در <a href="https://www.nemkonto.dk" target="_blank" rel="noopener">nemkonto.dk</a> تعیین کنید. این کار اجباری است.</p>` }
       },
       {
         icon: "📱",
@@ -1051,14 +1064,14 @@ es:`<div class="app-grid">
   <div class="app-card"><div class="app-card-icon">🛒</div><div class="app-card-name">Too Good To Go</div><div class="app-card-desc">Ahorra dinero en comida no vendida. Los daneses adoran esta app.</div><div class="app-card-lang">🇬🇧 English</div></div>
 </div>`,
 de:`<div class="app-grid">
-  <div class="app-card"><div class="app-card-icon">💸</div><div class="app-card-name">MobilePay</div><div class="app-card-desc">Daenemarks Bezahl-App. Sie BENOETIGEN diese zum Aufteilen von Rechnungen, Bezahlen an Staenden usw.</div><div class="app-card-lang">🇬🇧 Englisch</div></div>
-  <div class="app-card"><div class="app-card-icon">📬</div><div class="app-card-name">e-Boks</div><div class="app-card-desc">Ihr offizieller daenischer Briefkasten. Woechentlich pruefen.</div><div class="app-card-lang">🇬🇧 Englisch</div></div>
-  <div class="app-card"><div class="app-card-icon">🚌</div><div class="app-card-name">Rejsekort</div><div class="app-card-desc">App fuer die oeffentliche Verkehrskarte (Rejsekort). Gilt in ganz Daenemark.</div><div class="app-card-lang">🇬🇧 Englisch</div></div>
-  <div class="app-card"><div class="app-card-icon">🚂</div><div class="app-card-name">DSB</div><div class="app-card-desc">Daenische Staatsbahn. Zugtickets buchen, Fahrplaene einsehen.</div><div class="app-card-lang">🇬🇧 Englisch</div></div>
-  <div class="app-card"><div class="app-card-icon">🏥</div><div class="app-card-name">Min Laege</div><div class="app-card-desc">GP-Termine buchen, Rezepte erneuern.</div><div class="app-card-lang">Begrenztes EN</div></div>
-  <div class="app-card"><div class="app-card-icon">💊</div><div class="app-card-name">Sundhed.dk</div><div class="app-card-desc">Ihre Gesundheitsakte, Krankenhausueberweisungen, GP finden.</div><div class="app-card-lang">🇬🇧 Englisch</div></div>
-  <div class="app-card"><div class="app-card-icon">💰</div><div class="app-card-name">Skat</div><div class="app-card-desc">Daenische Steuerbeh oerde. Steuerkarte einsehen, Abzuege pruefen.</div><div class="app-card-lang">🇬🇧 Englisch</div></div>
-  <div class="app-card"><div class="app-card-icon">🛒</div><div class="app-card-name">Too Good To Go</div><div class="app-card-desc">Geld sparen mit unverkauften Lebensmitteln. Daenen lieben diese App.</div><div class="app-card-lang">🇬🇧 Englisch</div></div>
+  <div class="app-card"><div class="app-card-icon">💸</div><div class="app-card-name">MobilePay</div><div class="app-card-desc">Dänemarks Bezahl-App. Sie BENÖTIGEN diese zum Aufteilen von Rechnungen, Bezahlen an Ständen usw.</div><div class="app-card-lang">🇬🇧 Englisch</div></div>
+  <div class="app-card"><div class="app-card-icon">📬</div><div class="app-card-name">e-Boks</div><div class="app-card-desc">Ihr offizieller dänischer Briefkasten. Wöchentlich prüfen.</div><div class="app-card-lang">🇬🇧 Englisch</div></div>
+  <div class="app-card"><div class="app-card-icon">🚌</div><div class="app-card-name">Rejsekort</div><div class="app-card-desc">App für die öffentliche Verkehrskarte (Rejsekort). Gilt in ganz Dänemark.</div><div class="app-card-lang">🇬🇧 Englisch</div></div>
+  <div class="app-card"><div class="app-card-icon">🚂</div><div class="app-card-name">DSB</div><div class="app-card-desc">Dänische Staatsbahn. Zugtickets buchen, Fahrpläne einsehen.</div><div class="app-card-lang">🇬🇧 Englisch</div></div>
+  <div class="app-card"><div class="app-card-icon">🏥</div><div class="app-card-name">Min Læge</div><div class="app-card-desc">GP-Termine buchen, Rezepte erneuern.</div><div class="app-card-lang">Begrenztes EN</div></div>
+  <div class="app-card"><div class="app-card-icon">💊</div><div class="app-card-name">Sundhed.dk</div><div class="app-card-desc">Ihre Gesundheitsakte, Krankenhausüberweisungen, GP finden.</div><div class="app-card-lang">🇬🇧 Englisch</div></div>
+  <div class="app-card"><div class="app-card-icon">💰</div><div class="app-card-name">Skat</div><div class="app-card-desc">Dänische Steuerbehörde. Steuerkarte einsehen, Abzüge prüfen.</div><div class="app-card-lang">🇬🇧 Englisch</div></div>
+  <div class="app-card"><div class="app-card-icon">🛒</div><div class="app-card-name">Too Good To Go</div><div class="app-card-desc">Geld sparen mit unverkauften Lebensmitteln. Dänen lieben diese App.</div><div class="app-card-lang">🇬🇧 Englisch</div></div>
 </div>`,
           uk:`<div class="app-grid">
   <div class="app-card"><div class="app-card-icon">💸</div><div class="app-card-name">MobilePay</div><div class="app-card-desc">Данський платіжний додаток. Він ПОТРІБЕН вам для розрахунків, оплати на ринках тощо.</div><div class="app-card-lang">🇬🇧 Англійська</div></div>
@@ -1116,94 +1129,94 @@ de:`<div class="app-grid">
 <p class="callout-warning"><strong>Key difference:</strong> 1813 covers the Capital Region (Region Hovedstaden) only — Copenhagen, Frederiksberg, North Zealand, Bornholm. Outside this region, call your local <em>Lægevagten</em> (regional out-of-hours doctor service) — find your number via sundhed.dk. Calling 112 for non-emergencies may delay care for people with genuine emergencies.</p>`,
 da:`<table class="info-table">
   <tr><th>Nummer</th><th>Til</th><th>Bemærkning</th></tr>
-  <tr><td><strong>112</strong></td><td>Politi, Brandvæsen, Ambulance</td><td>KUN livstruende nødsituationer</td></tr>
-  <tr><td><strong>1813</strong></td><td>Lægehjælp (ikke-akut)</td><td>Akut men ikke livstruende. Døgnet rundt. Region Hovedstaden.</td></tr>
-  <tr><td><strong>114</strong></td><td>Politi (ikke-akut)</td><td>Forbrydelser, tabte genstande, anmeldelser</td></tr>
-  <tr><td><strong>70 11 31 31</strong></td><td>Tandlæge-nødsituation</td><td>Tandpine uden for åbningstid</td></tr>
-  <tr><td><strong>80 19 13 99</strong></td><td>Giftlinjen</td><td>Gratis, døgnet rundt</td></tr>
+  <tr><td><strong>112</strong></td><td>Politi, brandvæsen, ambulance</td><td>KUN livstruende nødsituationer</td></tr>
+  <tr><td><strong>1813</strong></td><td>Lægehjælp (ikke-akut)</td><td>Akut, men ikke livstruende. 24/7. Region Hovedstaden.</td></tr>
+  <tr><td><strong>114</strong></td><td>Politi (ikke-akut)</td><td>Ved forbrydelser, tabte genstande, anmeldelser</td></tr>
+  <tr><td><strong>70 11 31 31</strong></td><td>Akut tandlægehjælp</td><td>Tandpine uden for åbningstid</td></tr>
+  <tr><td><strong>80 19 13 99</strong></td><td>Giftlinjen</td><td>Gratis, 24/7</td></tr>
   <tr><td><strong>70 20 12 60</strong></td><td>Kriselinje (Livslinien)</td><td>Støtte ved psykisk krise</td></tr>
 </table>
-<p class="callout-warning"><strong>Vigtigt at vide:</strong> I Danmark er 1813 nummeret, du ringer til for lægelig rådgivning og ikke-akut behandling. At ringe til 112 for ikke-akutte situationer kan forsinke hjælpen til personer i reel nød.</p>`,
+<p class="callout-warning"><strong>Vigtig forskel:</strong> 1813 dækker kun hovedstadsregionen (Region Hovedstaden): København, Frederiksberg, Nordsjælland, Bornholm. Uden for denne region ringer du til <em>Lægevagten</em> i din egen region (regionens lægevagt uden for almindelig åbningstid). Du finder dit nummer via sundhed.dk. At ringe til 112 i situationer, der ikke er akutte, kan forsinke hjælpen til personer i reel nød.</p>`,
 fr:`<table class="info-table">
   <tr><th>Numéro</th><th>Pour</th><th>Remarque</th></tr>
   <tr><td><strong>112</strong></td><td>Police, pompiers, ambulance</td><td>Urgences vitales UNIQUEMENT</td></tr>
-  <tr><td><strong>1813</strong></td><td>Aide médicale (non urgente)</td><td>Urgent mais non vital. 24h/24. Région de Copenhague.</td></tr>
-  <tr><td><strong>114</strong></td><td>Police (non urgences)</td><td>Crimes, objets perdus, signalements</td></tr>
-  <tr><td><strong>70 11 31 31</strong></td><td>Urgences dentaires</td><td>Douleurs dentaires hors horaires</td></tr>
-  <tr><td><strong>80 19 13 99</strong></td><td>Centre antipoison</td><td>Gratuit, 24h/24</td></tr>
-  <tr><td><strong>70 20 12 60</strong></td><td>Ligne de crise (Livslinien)</td><td>Soutien en crise psychologique</td></tr>
+  <tr><td><strong>1813</strong></td><td>Aide médicale (non urgente)</td><td>Urgent mais non vital. 24h/24, 7j/7. Région de Copenhague.</td></tr>
+  <tr><td><strong>114</strong></td><td>Police (hors urgence)</td><td>Pour les délits, les objets perdus, les signalements</td></tr>
+  <tr><td><strong>70 11 31 31</strong></td><td>Urgences dentaires</td><td>Douleurs dentaires en dehors des heures d'ouverture</td></tr>
+  <tr><td><strong>80 19 13 99</strong></td><td>Centre antipoison</td><td>Gratuit, 24h/24, 7j/7</td></tr>
+  <tr><td><strong>70 20 12 60</strong></td><td>Ligne de crise (Livslinien)</td><td>Soutien en cas de crise de santé mentale</td></tr>
 </table>
-<p class="callout-warning"><strong>Différence clé :</strong> Au Danemark, le 1813 est le numéro à appeler pour des conseils médicaux et des soins urgents non vitaux. Appeler le 112 pour des non-urgences peut retarder les secours pour les personnes en situation d'urgence réelle.</p>`,
+<p class="callout-warning"><strong>Différence clé :</strong> Le 1813 couvre uniquement la Région capitale (Region Hovedstaden) : Copenhague, Frederiksberg, le nord du Seeland, Bornholm. En dehors de cette région, appelez votre <em>Lægevagten</em> local (service régional de médecins de garde en dehors des heures d'ouverture), dont vous trouverez le numéro sur sundhed.dk. Appeler le 112 pour une situation non urgente peut retarder les secours aux personnes en situation d'urgence réelle.</p>`,
 ar:`<table class="info-table">
   <tr><th>الرقم</th><th>للاستخدام في</th><th>ملاحظة</th></tr>
   <tr><td><strong>112</strong></td><td>الشرطة، الإطفاء، الإسعاف</td><td>للحالات التي تُهدد الحياة فقط</td></tr>
-  <tr><td><strong>1813</strong></td><td>المساعدة الطبية (غير الطارئة)</td><td>حالات عاجلة لكن لا تُهدد الحياة. على مدار الساعة. منطقة كوبنهاغن.</td></tr>
+  <tr><td><strong>1813</strong></td><td>المساعدة الطبية (غير الطارئة)</td><td>حالات عاجلة لكن لا تُهدد الحياة. 24/7. منطقة كوبنهاغن.</td></tr>
   <tr><td><strong>114</strong></td><td>الشرطة (غير الطارئة)</td><td>للجرائم والمفقودات والبلاغات</td></tr>
   <tr><td><strong>70 11 31 31</strong></td><td>طوارئ الأسنان</td><td>آلام الأسنان خارج أوقات العمل</td></tr>
-  <tr><td><strong>80 19 13 99</strong></td><td>مركز معلومات السموم</td><td>مجاني، على مدار الساعة</td></tr>
+  <tr><td><strong>80 19 13 99</strong></td><td>مركز معلومات السموم</td><td>مجاني، 24/7</td></tr>
   <tr><td><strong>70 20 12 60</strong></td><td>خط الأزمات (Livslinien)</td><td>دعم أزمات الصحة النفسية</td></tr>
 </table>
-<p class="callout-warning"><strong>فرق مهم:</strong> في الدنمارك، 1813 هو الرقم المخصص للاستشارة الطبية والرعاية العاجلة غير الطارئة. الاتصال بـ 112 لأمور غير طارئة قد يُؤخّر النجدة عن أشخاص يواجهون طوارئ حقيقية.</p>`,
+<p class="callout-warning"><strong>فرق مهم:</strong> يغطي الرقم 1813 منطقة العاصمة (Region Hovedstaden) فقط: كوبنهاغن وFrederiksberg وشمال زيلاند وBornholm. خارج هذه المنطقة، اتصل بـ<em>Lægevagten</em> في منطقتك (خدمة الطبيب الإقليمية خارج أوقات العمل)، وابحث عن رقمها عبر sundhed.dk. الاتصال بـ 112 لأمور غير طارئة قد يُؤخّر الرعاية عن أشخاص يواجهون حالات طوارئ حقيقية.</p>`,
 es:`<table class="info-table">
   <tr><th>Número</th><th>Para</th><th>Nota</th></tr>
-  <tr><td><strong>112</strong></td><td>Policía, Bomberos, Ambulancia</td><td>Emergencias que amenazan la vida ÚNICAMENTE</td></tr>
-  <tr><td><strong>1813</strong></td><td>Ayuda médica (no urgente)</td><td>Urgente pero no mortal. 24/7. Región de Copenhague.</td></tr>
-  <tr><td><strong>114</strong></td><td>Policía no urgente</td><td>Para delitos, objetos perdidos, denuncias</td></tr>
+  <tr><td><strong>112</strong></td><td>Policía, bomberos, ambulancia</td><td>SOLO emergencias con riesgo vital</td></tr>
+  <tr><td><strong>1813</strong></td><td>Ayuda médica (no urgente)</td><td>Urgente pero sin riesgo vital. 24/7. Región de Copenhague.</td></tr>
+  <tr><td><strong>114</strong></td><td>Policía (no urgente)</td><td>Para delitos, objetos perdidos, denuncias</td></tr>
   <tr><td><strong>70 11 31 31</strong></td><td>Urgencias dentales</td><td>Dolor dental fuera de horario</td></tr>
-  <tr><td><strong>80 19 13 99</strong></td><td>Control de intoxicaciones</td><td>Gratuito, 24/7</td></tr>
+  <tr><td><strong>80 19 13 99</strong></td><td>Información toxicológica</td><td>Gratuito, 24/7</td></tr>
   <tr><td><strong>70 20 12 60</strong></td><td>Línea de crisis (Livslinien)</td><td>Apoyo en crisis de salud mental</td></tr>
 </table>
-<p class="callout-warning"><strong>Diferencia clave:</strong> En Dinamarca, el 1813 es el número para solicitar orientación médica y atención urgente no crítica. Llamar al 112 para no emergencias puede retrasar la atención a personas con emergencias reales.</p>`,
+<p class="callout-warning"><strong>Diferencia clave:</strong> El 1813 cubre solo la Región Capital (Region Hovedstaden): Copenhague, Frederiksberg, el norte de Selandia y Bornholm. Fuera de esta región, llama a tu <em>Lægevagten</em> local (servicio regional de médicos de guardia fuera de horario). Busca tu número en sundhed.dk. Llamar al 112 por algo que no es una emergencia puede retrasar la atención a personas con emergencias reales.</p>`,
 de:`<table class="info-table">
-  <tr><th>Nummer</th><th>Fuer</th><th>Hinweis</th></tr>
-  <tr><td><strong>112</strong></td><td>Polizei, Feuerwehr, Krankenwagen</td><td>NUR lebensbedrohliche Notfaelle</td></tr>
-  <tr><td><strong>1813</strong></td><td>Medizinische Hilfe (nicht dringend)</td><td>Dringend, aber nicht lebensbedrohlich. 24/7. Region Kopenhagen.</td></tr>
-  <tr><td><strong>114</strong></td><td>Polizei (keine Notfaelle)</td><td>Fuer Verbrechen, verlorene Gegenstaende, Anzeigen</td></tr>
-  <tr><td><strong>70 11 31 31</strong></td><td>Zahnnotfall</td><td>Zahnschmerzen ausserhalb der Sprechzeiten</td></tr>
+  <tr><th>Nummer</th><th>Wofür</th><th>Hinweis</th></tr>
+  <tr><td><strong>112</strong></td><td>Polizei, Feuerwehr, Krankenwagen</td><td>NUR lebensbedrohliche Notfälle</td></tr>
+  <tr><td><strong>1813</strong></td><td>Medizinische Hilfe (kein Notfall)</td><td>Dringend, aber nicht lebensbedrohlich. 24/7. Region Kopenhagen.</td></tr>
+  <tr><td><strong>114</strong></td><td>Polizei (kein Notfall)</td><td>Für Straftaten, verlorene Gegenstände, Anzeigen</td></tr>
+  <tr><td><strong>70 11 31 31</strong></td><td>Zahnnotfall</td><td>Zahnschmerzen außerhalb der Sprechzeiten</td></tr>
   <tr><td><strong>80 19 13 99</strong></td><td>Giftnotruf</td><td>Kostenlos, 24/7</td></tr>
-  <tr><td><strong>70 20 12 60</strong></td><td>Krisentelefon (Livslinien)</td><td>Unterstuetzung bei psychischen Krisen</td></tr>
+  <tr><td><strong>70 20 12 60</strong></td><td>Krisentelefon (Livslinien)</td><td>Unterstützung bei psychischen Krisen</td></tr>
 </table>
-<p class="callout-warning"><strong>Wichtiger Unterschied:</strong> In Daenemark ist die 1813 die Nummer fuer medizinischen Rat und nicht lebensbedrohliche dringende Versorgung. Die 112 fuer Nicht-Notfaelle anzurufen kann die Versorgung von Personen mit echten Notfaellen verzoegern.</p>`,
+<p class="callout-warning"><strong>Wichtiger Unterschied:</strong> Die 1813 gilt nur für die Hauptstadtregion (Region Hovedstaden): Kopenhagen, Frederiksberg, Nordseeland, Bornholm. Außerhalb dieser Region rufen Sie bei Ihrem örtlichen <em>Lægevagten</em> (regionaler ärztlicher Bereitschaftsdienst außerhalb der Sprechzeiten) an. Ihre Nummer finden Sie über sundhed.dk. Wer die 112 bei Nicht-Notfällen anruft, kann die Versorgung von Menschen mit echten Notfällen verzögern.</p>`,
           uk:`<table class="info-table">
   <tr><th>Номер</th><th>Для чого</th><th>Примітка</th></tr>
   <tr><td><strong>112</strong></td><td>Поліція, пожежна, швидка</td><td>ТІЛЬКИ для небезпечних для життя ситуацій</td></tr>
-  <tr><td><strong>1813</strong></td><td>Медична допомога (не надзвичайна)</td><td>Терміново, але не загроза для життя. Цілодобово. Регіон Копенгагена.</td></tr>
-  <tr><td><strong>114</strong></td><td>Поліція (не надзвичайні випадки)</td><td>Для повідомлень про злочини, загублені речі</td></tr>
-  <tr><td><strong>70 11 31 31</strong></td><td>Стоматологічна допомога</td><td>Зубний біль поза робочими годинами</td></tr>
-  <tr><td><strong>80 19 13 99</strong></td><td>Токсикологічний центр</td><td>Безкоштовно, цілодобово</td></tr>
-  <tr><td><strong>70 20 12 60</strong></td><td>Лінія психологічної кризи (Livslinien)</td><td>Підтримка в кризових ситуаціях</td></tr>
+  <tr><td><strong>1813</strong></td><td>Медична допомога (неекстрена)</td><td>Терміново, але без загрози для життя. 24/7. Регіон Копенгагена.</td></tr>
+  <tr><td><strong>114</strong></td><td>Поліція (неекстрені випадки)</td><td>Злочини, загублені речі, заяви</td></tr>
+  <tr><td><strong>70 11 31 31</strong></td><td>Невідкладна стоматологічна допомога</td><td>Зубний біль поза робочими годинами</td></tr>
+  <tr><td><strong>80 19 13 99</strong></td><td>Токсикологічний центр</td><td>Безкоштовно, 24/7</td></tr>
+  <tr><td><strong>70 20 12 60</strong></td><td>Кризова лінія (Livslinien)</td><td>Підтримка в разі психологічної кризи</td></tr>
 </table>
-<p class="callout-warning"><strong>Ключова різниця:</strong> У Данії 1813 — номер для медичних консультацій та термінової допомоги без загрози для життя. Дзвонити на 112 без реальної загрози може затримати допомогу людям зі справжніми надзвичайними ситуаціями.</p>`,
+<p class="callout-warning"><strong>Ключова різниця:</strong> 1813 діє лише у Столичному регіоні (Region Hovedstaden): Копенгаген, Фредеріксберг, Північна Зеландія, Борнгольм. За межами цього регіону телефонуйте до місцевої служби <em>Lægevagten</em> (регіональна служба чергових лікарів у неробочий час). Свій номер ви знайдете на sundhed.dk. Дзвінок на 112 без реальної загрози може затримати допомогу людям зі справжніми надзвичайними ситуаціями.</p>`,
           pl:`<table class="info-table">
-  <tr><th>Numer</th><th>Przeznaczenie</th><th>Uwaga</th></tr>
-  <tr><td><strong>112</strong></td><td>Policja, Straż Pożarna, Pogotowie</td><td>WYŁĄCZNIE sytuacje zagrożenia życia</td></tr>
-  <tr><td><strong>1813</strong></td><td>Pomoc medyczna (nienaglące przypadki)</td><td>Pilne, ale nie zagrożenie życia. Całą dobę. Region Kopenhagi.</td></tr>
-  <tr><td><strong>114</strong></td><td>Policja (nienaglące sprawy)</td><td>Przestępstwa, zgubione przedmioty, zgłoszenia</td></tr>
+  <tr><th>Numer</th><th>Do czego</th><th>Uwagi</th></tr>
+  <tr><td><strong>112</strong></td><td>Policja, straż pożarna, pogotowie ratunkowe</td><td>WYŁĄCZNIE w sytuacjach zagrożenia życia</td></tr>
+  <tr><td><strong>1813</strong></td><td>Pomoc medyczna (gdy nie ma zagrożenia życia)</td><td>Sprawy pilne, ale niezagrażające życiu. 24/7. Region Kopenhagi.</td></tr>
+  <tr><td><strong>114</strong></td><td>Policja w sprawach niepilnych</td><td>Przestępstwa, zgubione rzeczy, zgłoszenia</td></tr>
   <tr><td><strong>70 11 31 31</strong></td><td>Pogotowie stomatologiczne</td><td>Ból zęba poza godzinami przyjęć</td></tr>
-  <tr><td><strong>80 19 13 99</strong></td><td>Centrum Informacji Toksykologicznych</td><td>Bezpłatne, całą dobę</td></tr>
-  <tr><td><strong>70 20 12 60</strong></td><td>Linia Kryzysowa (Livslinien)</td><td>Wsparcie w kryzysach psychicznych</td></tr>
+  <tr><td><strong>80 19 13 99</strong></td><td>Centrum Informacji Toksykologicznych</td><td>Bezpłatnie, 24/7</td></tr>
+  <tr><td><strong>70 20 12 60</strong></td><td>Linia kryzysowa (Livslinien)</td><td>Wsparcie w kryzysie psychicznym</td></tr>
 </table>
-<p class="callout-warning"><strong>Ważna różnica:</strong> W Danii numer 1813 służy do konsultacji medycznych i pilnej pomocy niebędącej zagrożeniem życia. Dzwonienie pod 112 w sprawach nienaglących może opóźnić pomoc osobom w prawdziwych sytuacjach zagrożenia.</p>`,
+<p class="callout-warning"><strong>Ważna różnica:</strong> Numer 1813 obsługuje wyłącznie Region Stołeczny (Region Hovedstaden): Kopenhagę, Frederiksberg, Zelandię Północną i Bornholm. Poza tym regionem dzwoń do lokalnej służby <em>Lægevagten</em> (regionalnego dyżuru lekarskiego poza godzinami pracy przychodni); swój numer znajdziesz na sundhed.dk. Dzwonienie pod 112 w sprawach, które nie są nagłe, może opóźnić pomoc dla osób w prawdziwym zagrożeniu.</p>`,
           ur:`<table class="info-table">
-  <tr><th>نمبر</th><th>کے لیے</th><th>نوٹ</th></tr>
-  <tr><td><strong>112</strong></td><td>پولیس، فائر بریگیڈ، ایمبولینس</td><td>صرف جان لیوا ہنگامی حالات</td></tr>
-  <tr><td><strong>1813</strong></td><td>طبی مدد (غیر ہنگامی)</td><td>فوری لیکن جان لیوا نہیں۔ 24/7۔ کوپن ہیگن علاقہ۔</td></tr>
-  <tr><td><strong>114</strong></td><td>پولیس غیر ہنگامی</td><td>جرائم، گمشدہ اشیاء، رپورٹس</td></tr>
-  <tr><td><strong>70 11 31 31</strong></td><td>دانتوں کی ہنگامی صورت</td><td>اوقات کار کے باہر دانت کا درد</td></tr>
+  <tr><th>نمبر</th><th>کس کے لیے</th><th>نوٹ</th></tr>
+  <tr><td><strong>112</strong></td><td>پولیس، فائر بریگیڈ، ایمبولینس</td><td>صرف جان لیوا ہنگامی حالات کے لیے</td></tr>
+  <tr><td><strong>1813</strong></td><td>طبی مدد (غیر ہنگامی)</td><td>فوری لیکن جان لیوا نہیں۔ 24/7۔ کوپن ہیگن ریجن۔</td></tr>
+  <tr><td><strong>114</strong></td><td>پولیس (غیر ہنگامی)</td><td>جرائم، گمشدہ اشیاء اور رپورٹس کے لیے</td></tr>
+  <tr><td><strong>70 11 31 31</strong></td><td>دانتوں کی ہنگامی صورت</td><td>دفتری اوقات کے بعد دانت کا درد</td></tr>
   <tr><td><strong>80 19 13 99</strong></td><td>زہر کنٹرول</td><td>مفت، 24/7</td></tr>
-  <tr><td><strong>70 20 12 60</strong></td><td>بحران لائن (Livslinien)</td><td>ذہنی صحت بحران مدد</td></tr>
+  <tr><td><strong>70 20 12 60</strong></td><td>بحران لائن (Livslinien)</td><td>ذہنی صحت کے بحران میں مدد</td></tr>
 </table>
-<p class="callout-warning"><strong>اہم فرق:</strong> ڈنمارک میں 1813 طبی مشورے اور غیر ہنگامی فوری دیکھ بھال کے لیے نمبر ہے۔ غیر ہنگامی حالات میں 112 کال کرنا حقیقی ہنگامی صورتحال میں مبتلا لوگوں کی مدد میں تاخیر کر سکتا ہے۔</p>`,
+<p class="callout-warning"><strong>اہم فرق:</strong> 1813 صرف کیپیٹل ریجن (Region Hovedstaden) کا احاطہ کرتا ہے، یعنی کوپن ہیگن، فریڈرکسبرگ، شمالی زیلینڈ اور بورن ہولم۔ اس ریجن سے باہر اپنی مقامی <em>Lægevagten</em> (دفتری اوقات کے بعد علاقائی ڈاکٹر سروس) کو کال کریں، اس کا نمبر sundhed.dk پر تلاش کریں۔ غیر ہنگامی صورت میں 112 پر کال کرنے سے حقیقی ہنگامی حالات میں مبتلا لوگوں کی دیکھ بھال میں تاخیر ہو سکتی ہے۔</p>`,
           fa:`<table class="info-table">
-  <tr><th>نمبر</th><th>کے لیے</th><th>نوٹ</th></tr>
-  <tr><td><strong>112</strong></td><td>پولیس، فائر بریگیڈ، ایمبولینس</td><td>صرف جان لیوا ہنگامی حالات</td></tr>
-  <tr><td><strong>1813</strong></td><td>طبی مدد (غیر ہنگامی)</td><td>فوری لیکن جان لیوا نہیں۔ 24/7۔ کوپن ہیگن علاقہ۔</td></tr>
-  <tr><td><strong>114</strong></td><td>پولیس غیر ہنگامی</td><td>جرائم، گمشدہ اشیاء، رپورٹس</td></tr>
-  <tr><td><strong>70 11 31 31</strong></td><td>دانتوں کی ہنگامی صورت</td><td>اوقات کار کے باہر دانت کا درد</td></tr>
-  <tr><td><strong>80 19 13 99</strong></td><td>زہر کنٹرول</td><td>مفت، 24/7</td></tr>
-  <tr><td><strong>70 20 12 60</strong></td><td>بحران لائن (Livslinien)</td><td>ذہنی صحت بحران مدد</td></tr>
+  <tr><th>شماره</th><th>برای</th><th>توضیح</th></tr>
+  <tr><td><strong>۱۱۲</strong></td><td>پلیس، آتش‌نشانی، آمبولانس</td><td>فقط برای موارد اضطراری تهدیدکننده‌ی جان</td></tr>
+  <tr><td><strong>۱۸۱۳</strong></td><td>کمک پزشکی (غیراضطراری)</td><td>فوری، اما بدون خطر جانی. ۲۴ ساعت شبانه‌روز، ۷ روز هفته. منطقه‌ی کپنهاگ.</td></tr>
+  <tr><td><strong>۱۱۴</strong></td><td>پلیس (غیراضطراری)</td><td>برای جرائم، اشیای گمشده و گزارش‌ها</td></tr>
+  <tr><td><strong>۷۰ ۱۱ ۳۱ ۳۱</strong></td><td>اورژانس دندانپزشکی</td><td>دندان‌درد در خارج از ساعات کاری</td></tr>
+  <tr><td><strong>۸۰ ۱۹ ۱۳ ۹۹</strong></td><td>مرکز کنترل مسمومیت</td><td>رایگان، ۲۴ ساعت شبانه‌روز، ۷ روز هفته</td></tr>
+  <tr><td><strong>۷۰ ۲۰ ۱۲ ۶۰</strong></td><td>خط بحران (Livslinien)</td><td>حمایت در بحران‌های سلامت روان</td></tr>
 </table>
-<p class="callout-warning"><strong>اہم فرق:</strong> ڈنمارک میں 1813 طبی مشورے اور غیر ہنگامی فوری دیکھ بھال کے لیے نمبر ہے۔ غیر ہنگامی حالات میں 112 کال کرنا حقیقی ہنگامی صورتحال میں مبتلا لوگوں کی مدد میں تاخیر کر سکتا ہے۔</p>` }
+<p class="callout-warning"><strong>تفاوت مهم:</strong> شماره‌ی ۱۸۱۳ فقط منطقه‌ی پایتخت (Region Hovedstaden) را پوشش می‌دهد: کپنهاگ، Frederiksberg، شمال زیلند و Bornholm. خارج از این منطقه، با <em>Lægevagten</em> محل زندگی خود (خدمات منطقه‌ای پزشک در خارج از ساعات کاری) تماس بگیرید و شماره‌ی آن را از طریق sundhed.dk پیدا کنید. تماس با ۱۱۲ برای موارد غیراضطراری ممکن است رسیدگی به افرادی را که واقعاً در وضعیت اضطراری هستند به تأخیر بیندازد.</p>` }
       }
     ],
     checklist: [
@@ -1224,7 +1237,7 @@ de:`<table class="info-table">
     color: "#E8A020",
     title: {en:"Papers & Legal Identity", fr:"Papiers et Identité Légale", ar:"الأوراق والهوية القانونية", es:"Papeles e Identidad Legal", da:"Papirer og Juridisk Identitet", uk:"Документи та Юридична Ідентичність", pl:"Dokumenty i Tożsamość Prawna", ur:"کاغذات اور قانونی شناخت", fa:"مدارک و هویت قانونی", de:"Papiere & rechtliche Identität" },
     subtitle: {en:"Making It Official", fr:"Officialiser sa Situation", ar:"جعل الأمور رسمية", es:"Hacerlo Oficial", da:"Gør det officielt", uk:"Зробити Все Офіційно", pl:"Wszystko po Kolei", ur:"سب کچھ باقاعدہ بنانا", fa:"رسمی کردن همه چیز", de:"Offiziell werden" },
-    intro: { en:"Denmark's bureaucracy is thorough. Understanding the system turns weeks of confusion into days of clarity.", fr:"La bureaucratie danoise est minutieuse. Comprendre le système transforme des semaines de confusion en jours de clarté.", ar:"البيروقراطية الدنماركية شاملة. فهم النظام يحول أسابيع من الارتباك إلى أيام من الوضوح.", es:"La burocracia danesa es minuciosa. Entender el sistema convierte semanas de confusión en días de claridad.", da:"Danmarks bureaukrati er grundigt. At forstå systemet forvandler uger af forvirring til dage med klarhed.", uk:"Данська бюрократія ретельна. Розуміння системи перетворює тижні плутанини на дні чіткості.", pl:"Duńska biurokracja jest skrupulatna. Zrozumienie systemu zamienia tygodnie chaosu w dni pewności.", ur:"ڈنمارک کی بیوروکریسی جامع ہے۔ نظام کو سمجھنا الجھن کے ہفتوں کو وضاحت کے دنوں میں بدل دیتا ہے۔", fa:"بوروکراسی دانمارک جامع است. درک سیستم، هفته‌های سردرگمی را به روزهای روشنی تبدیل می‌کند." },
+    intro: { en:"Denmark's bureaucracy is thorough. Understanding the system turns weeks of confusion into days of clarity.", fr:"La bureaucratie danoise est minutieuse. Comprendre le système transforme des semaines de confusion en jours de clarté.", ar:"البيروقراطية الدنماركية شاملة. فهم النظام يحول أسابيع من الارتباك إلى أيام من الوضوح.", es:"La burocracia danesa es minuciosa. Entender el sistema convierte semanas de confusión en días de claridad.", da:"Danmarks bureaukrati er grundigt. At forstå systemet forvandler uger af forvirring til dage med klarhed.", uk:"Данська бюрократія ретельна. Розуміння системи перетворює тижні плутанини на дні чіткості.", pl:"Duńska biurokracja jest skrupulatna. Zrozumienie systemu zamienia tygodnie chaosu w dni pewności.", ur:"ڈنمارک کی بیوروکریسی جامع ہے۔ نظام کو سمجھنا الجھن کے ہفتوں کو وضاحت کے دنوں میں بدل دیتا ہے۔", fa:"بوروکراسی دانمارک جامع است. درک سیستم، هفته‌های سردرگمی را به روزهای روشنی تبدیل می‌کند.", de:"Die dänische Bürokratie ist gründlich. Wer das System versteht, macht aus Wochen der Verwirrung Tage der Klarheit." },
     readTime: "18 min",
     sections: [
       {
@@ -1279,15 +1292,15 @@ es:`<p>Tu permiso de residencia determina tus derechos en Dinamarca. Un resumen 
   <tr><td><strong>Reagrupación familiar</strong></td><td>Reunirse con un familiar</td><td>Completo (generalmente)</td><td>2 años inicialmente</td></tr>
   <tr><td><strong>Protección internacional (§7)</strong></td><td>Personas con protección conforme a Udlændingeloven §7</td><td>Variable</td><td>Variable</td></tr>
 </table>`,
-de:`<p>Ihre Aufenthaltserlaubnis bestimmt Ihre Rechte in Daenemark. Hier eine klare Uebersicht:</p>
+de:`<p>Ihre Aufenthaltserlaubnis bestimmt Ihre Rechte in Dänemark. Hier eine klare Übersicht:</p>
 <table class="info-table">
-  <tr><th>Erlaubnistyp</th><th>Fuer</th><th>Arbeitsrecht</th><th>Dauer</th></tr>
-  <tr><td><strong>EU-Registrierung</strong></td><td>EU/EWR-Staatsangehoerige</td><td>Unbegrenzt</td><td>5 Jahre (dann dauerhaft)</td></tr>
-  <tr><td><strong>Positivliste</strong></td><td>Gefragte Berufe</td><td>Vollstaendig</td><td>Bis zu 4 Jahre</td></tr>
-  <tr><td><strong>Gehaltsgrenzregelung</strong></td><td>Gehalt &gt; 552.000 DKK/Jahr (2026)</td><td>Vollstaendig</td><td>Bis zu 4 Jahre</td></tr>
+  <tr><th>Erlaubnistyp</th><th>Für</th><th>Arbeitsrecht</th><th>Dauer</th></tr>
+  <tr><td><strong>EU-Registrierung</strong></td><td>EU/EWR-Staatsangehörige</td><td>Unbegrenzt</td><td>5 Jahre (dann dauerhaft)</td></tr>
+  <tr><td><strong>Positivliste</strong></td><td>Gefragte Berufe</td><td>Vollständig</td><td>Bis zu 4 Jahre</td></tr>
+  <tr><td><strong>Gehaltsgrenzregelung</strong></td><td>Gehalt &gt; 552.000 DKK/Jahr (2026)</td><td>Vollständig</td><td>Bis zu 4 Jahre</td></tr>
   <tr><td><strong>Studentenerlaubnis</strong></td><td>Eingeschriebene Studenten</td><td>90 Std./Monat</td><td>Studiendauer</td></tr>
-  <tr><td><strong>Familienzusammenfuehrung</strong></td><td>Familienmitglied beitreten</td><td>Vollstaendig (in der Regel)</td><td>Anfaenglich 2 Jahre</td></tr>
-  <tr><td><strong>Fluechtlingsstatus</strong></td><td>Asylbewerber</td><td>Variiert</td><td>Variiert</td></tr>
+  <tr><td><strong>Familienzusammenführung</strong></td><td>Familienmitglied beitreten</td><td>Vollständig (in der Regel)</td><td>Anfänglich 2 Jahre</td></tr>
+  <tr><td><strong>Flüchtlingsstatus</strong></td><td>Asylbewerber</td><td>Variiert</td><td>Variiert</td></tr>
 </table>`,
           uk:`<p>Ваш дозвіл на проживання визначає ваші права в Данії. Ось чіткий огляд:</p>
 <table class="info-table">
@@ -1319,7 +1332,16 @@ de:`<p>Ihre Aufenthaltserlaubnis bestimmt Ihre Rechte in Daenemark. Hier eine kl
   <tr><td><strong>خاندانی ملاپ</strong></td><td>خاندانی رکن سے ملنے کے لیے</td><td>مکمل (عام طور پر)</td><td>ابتداء میں 2 سال</td></tr>
   <tr><td><strong>مہاجر حیثیت</strong></td><td>پناہ کے متقاضی</td><td>مختلف</td><td>مختلف</td></tr>
 </table>`,
-          fa:`<p>نوع مجوز اقامت شما حقوق شما را در دانمارک تعیین می‌کند. در اینجا یک مرور واضح آمده است:</p>` }
+          fa:`<p>اجازه‌ی اقامت شما تعیین می‌کند که در دانمارک چه حقوقی دارید. در ادامه مروری روشن آمده است:</p>
+<table class="info-table">
+  <tr><th>نوع اجازه</th><th>برای چه کسانی</th><th>حق کار</th><th>مدت</th></tr>
+  <tr><td><strong>ثبت‌نام اتحادیه‌ی اروپا</strong></td><td>شهروندان اتحادیه‌ی اروپا/EEA</td><td>نامحدود</td><td>۵ سال (سپس دائم)</td></tr>
+  <tr><td><strong>فهرست مثبت (Positive List)</strong></td><td>مشاغل پرتقاضا</td><td>کامل</td><td>تا ۴ سال</td></tr>
+  <tr><td><strong>طرح حداقل حقوق (Pay Limit Scheme)</strong></td><td>حقوق بیش از ۵۵۲٬۰۰۰ DKK در سال (۲۰۲۶)</td><td>کامل</td><td>تا ۴ سال</td></tr>
+  <tr><td><strong>اجازه‌ی اقامت تحصیلی</strong></td><td>دانشجویان ثبت‌نام‌شده</td><td>۹۰ ساعت در ماه</td><td>طول دوره‌ی تحصیل</td></tr>
+  <tr><td><strong>پیوست خانواده</strong></td><td>پیوستن به یکی از اعضای خانواده</td><td>کامل (معمولاً)</td><td>در ابتدا ۲ سال</td></tr>
+  <tr><td><strong>حمایت بین‌المللی (§7)</strong></td><td>افرادی که بر اساس Udlændingeloven §7 تحت حمایت قرار گرفته‌اند</td><td>متغیر</td><td>متغیر</td></tr>
+</table>` }
       },
       {
         icon:"⏱️", title:{en:"Path to Permanent Residency", da:"Vejen til permanent ophold", ar:"الطريق إلى الإقامة الدائمة", de:"Der Weg zur unbefristeten Aufenthaltserlaubnis", es:"Camino a la residencia permanente", fa:"مسیر اقامت دائم", fr:"Le chemin vers la résidence permanente", pl:"Droga do stałego pobytu", uk:"Шлях до постійного проживання", ur:"مستقل رہائش کا راستہ" },
@@ -1363,13 +1385,13 @@ es:`<p>La regla general: <strong>8 años de residencia legal continua</strong> e
 </ul>
 <p>El sistema de puntos te evalúa en: nivel de danés, historial laboral, ingresos, participación comunitaria, rendimiento escolar de los hijos y puntuación del examen de ciudadanía.</p>
 <a href="https://www.nyidanmark.dk/en-GB/You-want-to-apply/Permanent-residence-permit" target="_blank" rel="noopener">→ Información oficial sobre residencia permanente</a>`,
-de:`<p>Die allgemeine Regelung: <strong>8 Jahre ununterbrochenen legalen Aufenthalts</strong> in Daenemark. Es gibt jedoch Schnellverfahren:</p>
+de:`<p>Die allgemeine Regelung: <strong>8 Jahre ununterbrochenen legalen Aufenthalts</strong> in Dänemark. Es gibt jedoch Schnellverfahren:</p>
 <ul>
   <li><strong>4 Jahre</strong>, wenn Sie eine spezielle Bewertung des aktiven Beitrags bestehen (punktebasiert)</li>
-  <li><strong>5 Jahre</strong> fuer EU-Buerger mit ununterbrochener Aufenthaltszeit</li>
-  <li>Sie muessen ausserdem: mindestens <strong>3,5 der letzten 4 Jahre</strong> in Vollzeit beschaeftigt gewesen sein, den <strong>Prove i Dansk 2 (PD2 ≈ B1)</strong> bestehen, ein einwandfreies Fuehrungszeugnis haben und selbstversorgend sein (keine oeffentliche Unterstuetzung in den letzten 4 Jahren).</li>
+  <li><strong>5 Jahre</strong> für EU-Bürger mit ununterbrochener Aufenthaltszeit</li>
+  <li>Sie müssen außerdem: mindestens <strong>3,5 der letzten 4 Jahre</strong> in Vollzeit beschäftigt gewesen sein, den <strong>Prøve i Dansk 2 (PD2 ≈ B1)</strong> bestehen, ein einwandfreies Führungszeugnis haben und selbstversorgend sein (keine öffentliche Unterstützung in den letzten 4 Jahren).</li>
 </ul>
-<p>Das Punktesystem bewertet Sie in: Daenischkenntnissen, Beschaeftigungshistorie, Einkommen, gesellschaftlichem Engagement, Schulleistungen der Kinder und Ergebnis der Staatsbuergerschaftspruefung.</p>
+<p>Das Punktesystem bewertet Sie in: Dänischkenntnissen, Beschäftigungshistorie, Einkommen, gesellschaftlichem Engagement, Schulleistungen der Kinder und Ergebnis der Staatsbürgerschaftsprüfung.</p>
 <a href="https://www.nyidanmark.dk/en-GB/You-want-to-apply/Permanent-residence-permit" target="_blank" rel="noopener">→ Offizielle Informationen zur dauerhaften Aufenthaltsgenehmigung</a>`,
           uk:`<p>Загальне правило: <strong>8 років безперервного легального проживання</strong> в Данії. Проте існують прискорені варіанти:</p>
 <ul>
@@ -1395,7 +1417,14 @@ de:`<p>Die allgemeine Regelung: <strong>8 Jahre ununterbrochenen legalen Aufenth
 </ul>
 <p>پوائنٹس سسٹم آپ کو ان بنیادوں پر جانچتا ہے: ڈینش زبان کی سطح، ملازمت کی تاریخ، آمدنی، کمیونٹی میں شرکت، بچوں کی تعلیمی کارکردگی، اور شہریت امتحان کے نتائج۔</p>
 <a href="https://www.nyidanmark.dk/en-GB/You-want-to-apply/Permanent-residence-permit" target="_blank" rel="noopener">→ مستقل رہائش کی سرکاری معلومات</a>`,
-          fa:`<p>قانون کلی: <strong>۸ سال اقامت قانونی مستمر</strong> در دانمارک. اما مسیرهای سریع‌تر هم وجود دارد:</p>` }
+          fa:`<p>قاعده‌ی کلی: <strong>۸ سال اقامت قانونی پیوسته</strong> در دانمارک. با این حال، مسیرهای سریع‌تری هم وجود دارد:</p>
+<ul>
+  <li><strong>۴ سال</strong> اگر در ارزیابی ویژه‌ی مشارکت فعال (مبتنی بر امتیاز) قبول شوید</li>
+  <li><strong>۵ سال</strong> برای شهروندان اتحادیه‌ی اروپا با اقامت پیوسته</li>
+  <li>همچنین باید: دست‌کم در <strong>۳٫۵ سال از ۴ سال گذشته</strong> شغل تمام‌وقت داشته باشید (یا ۴ سال از ۴٫۵ سال گذشته برای مسیر سریع ۴ ساله، طبق Udlændingeloven §11)، در آزمون <strong>Prøve i Dansk 2 (PD2 ≈ B1)</strong> قبول شوید، هیچ سابقه‌ی کیفری نداشته باشید و از نظر مالی خودکفا باشید (در ۴ سال گذشته هیچ کمک دولتی دریافت نکرده باشید).</li>
+</ul>
+<p>نظام امتیازدهی شما را بر این اساس می‌سنجد: سطح زبان دانمارکی، سابقه‌ی اشتغال، درآمد، مشارکت اجتماعی، عملکرد تحصیلی فرزندان و نمره‌ی آزمون شهروندی.</p>
+<a href="https://www.nyidanmark.dk/en-GB/You-want-to-apply/Permanent-residence-permit" target="_blank" rel="noopener">→ اطلاعات رسمی درباره‌ی اقامت دائم</a>` }
       },
       {
         icon:"🏛️", title:{en:"Path to Danish Citizenship", da:"Vejen til dansk statsborgerskab", ar:"الطريق إلى الجنسية الدنماركية", de:"Der Weg zur dänischen Staatsbürgerschaft", es:"Camino a la ciudadanía danesa", fa:"مسیر تابعیت دانمارک", fr:"Le chemin vers la citoyenneté danoise", pl:"Droga do duńskiego obywatelstwa", uk:"Шлях до данського громадянства", ur:"ڈینش شہریت کا راستہ" },
@@ -1454,17 +1483,17 @@ es:`<p>Uno de los caminos más exigentes de Europa, pero vale la pena:</p>
   <li>Sin deudas pendientes con las autoridades públicas</li>
 </ul>
 <p>Dinamarca permite la <strong>doble nacionalidad</strong> desde 2015. No tienes que renunciar a tu nacionalidad original.</p>`,
-de:`<p>Einer der anspruchsvollsten Wege in Europa, aber die Muehe wert:</p>
+de:`<p>Einer der anspruchsvollsten Wege in Europa, aber die Mühe wert:</p>
 <ul>
-  <li>Mindestens <strong>9 Jahre</strong> in Daenemark gelebt haben (oder weniger mit Beschleunigern)</li>
-  <li>Den <strong>indfodsretspro ven</strong> (Staatsbuergerschaftstest) bestehen — daenische Geschichte, Kultur und Gesellschaft</li>
-  <li>Den <strong>Prove i Dansk 3 (PD3, ≈ B2-Niveau)</strong> bestehen — den Sprachtest fuer den Staatsbuergerschaftsweg</li>
-  <li><strong>Selbstversorgend</strong> sein — keine oeffentlichen Leistungen in den letzten 4 Jahren</li>
+  <li>Mindestens <strong>9 Jahre</strong> in Dänemark gelebt haben (oder weniger mit Beschleunigern)</li>
+  <li>Den <strong>Indfødsretsprøven</strong> (Staatsbürgerschaftstest) bestehen — dänische Geschichte, Kultur und Gesellschaft</li>
+  <li>Den <strong>Prøve i Dansk 3 (PD3, ≈ B2-Niveau)</strong> bestehen — den Sprachtest für den Staatsbürgerschaftsweg</li>
+  <li><strong>Selbstversorgend</strong> sein — keine öffentlichen Leistungen in den letzten 4 Jahren</li>
   <li>In 4,5 der letzten 5 Jahre selbstversorgend gewesen sein</li>
   <li>Keine strafrechtlichen Verurteilungen</li>
-  <li>Keine ausstehenden Schulden gegenueber Behoerden</li>
+  <li>Keine ausstehenden Schulden gegenüber Behörden</li>
 </ul>
-<p>Daenemark erlaubt seit 2015 die <strong>doppelte Staatsbueergerschaft</strong>. Sie muessen Ihre urspruengliche Staatsangehoerig keit nicht aufgeben.</p>`,
+<p>Dänemark erlaubt seit 2015 die <strong>doppelte Staatsbürgerschaft</strong>. Sie müssen Ihre ursprüngliche Staatsangehörigkeit nicht aufgeben.</p>`,
           uk:`<p>Один із найвимогливіших шляхів у Європі, але того вартий:</p>
 <ul>
   <li>Потрібно прожити в Данії <strong>9 років</strong> (або менше за прискореними маршрутами)</li>
@@ -1498,7 +1527,17 @@ de:`<p>Einer der anspruchsvollsten Wege in Europa, aber die Muehe wert:</p>
   <li>سرکاری اداروں کے ساتھ کوئی واجبات باقی نہ ہوں</li>
 </ul>
 <p>ڈنمارک 2015 سے <strong>دوہری شہریت</strong> کی اجازت دیتا ہے۔ آپ کو اپنی اصل شہریت ترک نہیں کرنی ہوگی۔</p>`,
-          fa:`<p>یکی از مسیرهای پرتقاضاتر اروپا، اما ارزشمند:</p>` }
+          fa:`<p>یکی از دشوارترین مسیرهای تابعیت در اروپا، اما ارزشش را دارد:</p>
+<ul>
+  <li>باید <strong>۹ سال</strong> در دانمارک زندگی کرده باشید (یا کمتر، با شرایط تسریع‌کننده)</li>
+  <li>در <strong>Indfødsretsprøven</strong> (آزمون شهروندی) قبول شوید: تاریخ، فرهنگ و جامعه‌ی دانمارک</li>
+  <li>در <strong>Prøve i Dansk 3 (PD3، ≈ سطح B2)</strong> قبول شوید، یعنی آزمون زبانی که برای مسیر تابعیت لازم است</li>
+  <li><strong>از نظر مالی خودکفا</strong> باشید و در ۴ سال گذشته هیچ مزایای کمک دولتی دریافت نکرده باشید</li>
+  <li>در ۴٫۵ سال از ۵ سال گذشته از نظر مالی خودکفا بوده باشید</li>
+  <li>هیچ محکومیت کیفری نداشته باشید</li>
+  <li>هیچ بدهی پرداخت‌نشده‌ای به نهادهای دولتی نداشته باشید</li>
+</ul>
+<p>دانمارک از سال ۲۰۱۵ <strong>تابعیت دوگانه</strong> را مجاز می‌داند. لازم نیست تابعیت اصلی خود را کنار بگذارید.</p>` }
       },
       {
         icon:"💶", title:{en:"Danish Tax — How It Actually Works", da:"Dansk skat — sådan fungerer det", ar:"الضرائب الدنماركية — كيف تعمل فعلياً", de:"Dänische Steuern — wie sie wirklich funktionieren", es:"Los impuestos en Dinamarca — cómo funcionan en realidad", fa:"مالیات دانمارک — واقعاً چگونه کار می‌کند", fr:"Les impôts danois — comment ça marche vraiment", pl:"Podatki w Danii — jak to naprawdę działa", uk:"Данські податки — як це насправді працює", ur:"ڈینش ٹیکس — یہ اصل میں کیسے کام کرتا ہے" },
@@ -1552,16 +1591,16 @@ es:`<p>Sí, los impuestos daneses son altos. Aquí está el panorama real de lo 
 </ul>
 <p>¿Qué obtienes a cambio? Sanidad gratuita. Universidad gratuita. 52 semanas de permiso parental. 5 semanas de vacaciones. Escuela gratuita. Prestaciones por desempleo si pierdes el trabajo. El cálculo es muy distinto de lo que espera la mayoría.</p>
 <a href="https://skat.dk/en-us" target="_blank" rel="noopener">→ SKAT — Agencia Tributaria danesa</a>`,
-de:`<p>Ja, die daenischen Steuern sind hoch. Hier ist das ehrliche Bild dessen, was Sie tatsaechlich zahlen:</p>
+de:`<p>Ja, die dänischen Steuern sind hoch. Hier ist das ehrliche Bild dessen, was Sie tatsächlich zahlen:</p>
 <ul>
-  <li><strong>AM-bidrag (Arbeitsmarktbeitrag):</strong> 8% direkt von Ihrem Bruttogehalt. Keine Abzuege dagegen.</li>
-  <li><strong>Gemeindesteuer (kommuneskat):</strong> Variiert je nach Gemeinde, Durchschnitt ~25%. Sie zahlen dies auf Einkommen ueber Ihrem persoenlichen Freibetrag.</li>
-  <li><strong>Staatssteuer (bundskat):</strong> 12,01% (2026) auf Einkommen ueber dem persoenlichen Freibetrag (54.100 DKK/Jahr).</li>
-  <li><strong>Mittlere und obere Einkommensteuer (mellemskat, topskat):</strong> Ab 2026 fallen 7,5% auf persoenliches Einkommen ueber 641.200 DKK/Jahr an, weitere 7,5% ueber 777.900 DKK/Jahr und 5% ueber 2.592.700 DKK/Jahr (toptopskat), jeweils nach Abzug des AM-bidrag. Die Steuerobergrenze (skatteloft) begrenzt die Summe aus Gemeinde-, Staats- und mittlerer Einkommensteuer auf 44,57%.</li>
-  <li><strong>Persoenlicher Freibetrag (personfradrag):</strong> 54.100 DKK/Jahr (2026) — wird als Steuergutschrift angerechnet, wodurch dieser Einkommensanteil effektiv steuerfrei ist.</li>
+  <li><strong>AM-bidrag (Arbeitsmarktbeitrag):</strong> 8% direkt von Ihrem Bruttogehalt. Keine Abzüge dagegen.</li>
+  <li><strong>Gemeindesteuer (kommuneskat):</strong> Variiert je nach Gemeinde, Durchschnitt ~25%. Sie zahlen dies auf Einkommen über Ihrem persönlichen Freibetrag.</li>
+  <li><strong>Staatssteuer (bundskat):</strong> 12,01% (2026) auf Einkommen über dem persönlichen Freibetrag (54.100 DKK/Jahr).</li>
+  <li><strong>Mittlere und obere Einkommensteuer (mellemskat, topskat):</strong> Ab 2026 fallen 7,5% auf persönliches Einkommen über 641.200 DKK/Jahr an, weitere 7,5% über 777.900 DKK/Jahr und 5% über 2.592.700 DKK/Jahr (toptopskat), jeweils nach Abzug des AM-bidrag. Die Steuerobergrenze (skatteloft) begrenzt die Summe aus Gemeinde-, Staats- und mittlerer Einkommensteuer auf 44,57%.</li>
+  <li><strong>Persönlicher Freibetrag (personfradrag):</strong> 54.100 DKK/Jahr (2026) — wird als Steuergutschrift angerechnet, wodurch dieser Einkommensanteil effektiv steuerfrei ist.</li>
 </ul>
-<p>Was bekommen Sie dafuer? Kostenlose Gesundheitsversorgung. Kostenlose Universitaet. 52 Wochen Elternzeit. 5 Wochen Urlaub. Kostenlose Schule. Arbeitslosengeld bei Jobverlust. Die Rechnung sieht ganz anders aus, als die meisten Menschen erwarten.</p>
-<a href="https://skat.dk/en-us" target="_blank" rel="noopener">→ SKAT — Daenische Steuerbehoerde</a>`,
+<p>Was bekommen Sie dafür? Kostenlose Gesundheitsversorgung. Kostenlose Universität. 52 Wochen Elternzeit. 5 Wochen Urlaub. Kostenlose Schule. Arbeitslosengeld bei Jobverlust. Die Rechnung sieht ganz anders aus, als die meisten Menschen erwarten.</p>
+<a href="https://skat.dk/en-us" target="_blank" rel="noopener">→ SKAT — Dänische Steuerbehörde</a>`,
           uk:`<p>Так, данські податки високі. Ось чесна картина того, що ви насправді платите:</p>
 <ul>
   <li><strong>AM-bidrag (внесок на ринок праці):</strong> 8% зверху від вашої валової зарплати. Вирахувань немає.</li>
@@ -1592,7 +1631,16 @@ de:`<p>Ja, die daenischen Steuern sind hoch. Hier ist das ehrliche Bild dessen, 
 </ul>
 <p>اس کے بدلے آپ کو کیا ملتا ہے؟ مفت صحت کی دیکھ بھال۔ مفت یونیورسٹی۔ 52 ہفتوں کی والدین کی چھٹی۔ 5 ہفتوں کی تعطیل۔ مفت اسکول۔ ملازمت جانے پر بیروزگاری مراعات۔ حساب کتاب اس سے بالکل مختلف ہے جو اکثر لوگ سوچتے ہیں۔</p>
 <a href="https://skat.dk/en-us" target="_blank" rel="noopener">→ SKAT (ڈنمارک کا محکمہ ٹیکس)</a>`,
-          fa:`<p>بله، مالیات دانمارک بالا است. اینجا تصویری صادقانه از آنچه واقعاً می‌پردازید آمده است:</p>` }
+          fa:`<p>بله، مالیات در دانمارک بالاست. این تصویر صادقانه‌ای است از آنچه واقعاً می‌پردازید:</p>
+<ul>
+  <li><strong>AM-bidrag (سهم بازار کار):</strong> ۸٪ که پیش از هر چیز از حقوق ناخالص شما کسر می‌شود. هیچ کسر یا معافیتی در برابر آن اعمال نمی‌شود.</li>
+  <li><strong>مالیات شهرداری (kommuneskat):</strong> بسته به شهرداری متفاوت است و میانگین آن حدود ۲۵٪ است. این مالیات را بر درآمدی می‌پردازید که از معافیت شخصی‌تان بیشتر باشد.</li>
+  <li><strong>مالیات دولتی (bundskat):</strong> ۱۲٫۰۱٪ (۲۰۲۶) بر درآمدی که از معافیت شخصی (۵۴٬۱۰۰ DKK در سال) بیشتر باشد.</li>
+  <li><strong>مالیات میانی و بالا (mellemskat، topskat):</strong> از سال ۲۰۲۶ نرخ ۷٫۵٪ بر درآمد شخصی بالاتر از ۶۴۱٬۲۰۰ DKK در سال، ۷٫۵٪ دیگر بر درآمد بالاتر از ۷۷۷٬۹۰۰ DKK در سال و ۵٪ بر درآمد بالاتر از ۲٬۵۹۲٬۷۰۰ DKK در سال (toptopskat) اعمال می‌شود؛ همه‌ی این مبالغ پس از کسر AM-bidrag محاسبه می‌شوند. سقف مالیاتی (skatteloft) مجموع مالیات شهرداری، دولتی و میانی را حداکثر در ۴۴٫۵۷٪ نگه می‌دارد.</li>
+  <li><strong>معافیت شخصی (personfradrag):</strong> ۵۴٬۱۰۰ DKK در سال (۲۰۲۶)، که به‌صورت اعتبار مالیاتی اعمال می‌شود و در عمل این بخش از درآمد را از مالیات معاف می‌کند.</li>
+</ul>
+<p>در ازای آن چه به دست می‌آورید؟ خدمات درمانی رایگان. تحصیل دانشگاهی رایگان. ۵۲ هفته مرخصی والدین. ۵ هفته تعطیلات. مدرسه‌ی رایگان. مزایای بیکاری اگر شغلتان را از دست بدهید. این حساب‌وکتاب با آنچه بیشتر مردم انتظار دارند بسیار متفاوت است.</p>
+<a href="https://skat.dk/en-us" target="_blank" rel="noopener">→ SKAT، اداره‌ی مالیات دانمارک</a>` }
       },
       {
         icon:"🚗", title:{en:"Driving Licence Conversion", da:"Konvertering af kørekort", ar:"تحويل رخصة القيادة", de:"Umtausch des Führerscheins", es:"Convalidación del permiso de conducir", fa:"تبدیل گواهینامه‌ی رانندگی", fr:"Conversion du permis de conduire", pl:"Wymiana prawa jazdy", uk:"Обмін водійських прав", ur:"ڈرائیونگ لائسنس کی تبدیلی" },
@@ -1631,12 +1679,12 @@ es:`<p>Si tienes un permiso de conducir de la UE/EEE, puedes usarlo indefinidame
   <li>Si tu país tiene un acuerdo: paga una tasa (~350 DKK) y canjea en tu Borgerservice local</li>
   <li>Sin acuerdo: debes completar clases de conducir danesas y superar los exámenes teórico y práctico. Presupuesta 10.000–20.000 DKK y 6–12 meses.</li>
 </ul>`,
-de:`<p>Wenn Sie einen EU/EWR-Fuehrerschein haben, koennen Sie ihn unbegrenzt in Daenemark verwenden. Keine Umschreibung erforderlich.</p>
-<p>Fuer Fuehrerscheine aus Nicht-EU-Laendern:</p>
+de:`<p>Wenn Sie einen EU/EWR-Führerschein haben, können Sie ihn unbegrenzt in Dänemark verwenden. Keine Umschreibung erforderlich.</p>
+<p>Für Führerscheine aus Nicht-EU-Ländern:</p>
 <ul>
-  <li>Einige Laender haben Austauschabkommen mit Daenemark (USA, Kanada, Australien, Japan, Suedkorea und andere) — pruefen Sie auf <a href="https://www.sikkertrafik.dk" target="_blank" rel="noopener">sikkertrafik.dk</a></li>
-  <li>Wenn Ihr Land ein Abkommen hat: zahlen Sie eine Gebuehr (~350 DKK) und tauschen Sie bei Ihrem lokalen Borgerservice um</li>
-  <li>Ohne Abkommen: Sie muessen daenische Fahrstunden absolvieren und sowohl die Theorie- als auch die Prakt ikumspr ufung bestehen. Planen Sie 10.000–20.000 DKK und 6–12 Monate ein.</li>
+  <li>Einige Länder haben Austauschabkommen mit Dänemark (USA, Kanada, Australien, Japan, Südkorea und andere) — prüfen Sie auf <a href="https://www.sikkertrafik.dk" target="_blank" rel="noopener">sikkertrafik.dk</a></li>
+  <li>Wenn Ihr Land ein Abkommen hat: zahlen Sie eine Gebühr (~350 DKK) und tauschen Sie bei Ihrem lokalen Borgerservice um</li>
+  <li>Ohne Abkommen: Sie müssen dänische Fahrstunden absolvieren und sowohl die theoretische als auch die praktische Prüfung bestehen. Planen Sie 10.000–20.000 DKK und 6–12 Monate ein.</li>
 </ul>`,
           uk:`<p>Якщо у вас є водійське посвідчення ЄС/ЄЕП, ви можете користуватися ним в Данії безстроково. Конвертація не потрібна.</p>
 <p>Для посвідчень не-ЄС:</p>
@@ -1659,7 +1707,13 @@ de:`<p>Wenn Sie einen EU/EWR-Fuehrerschein haben, koennen Sie ihn unbegrenzt in 
   <li>اگر آپ کے ملک کا معاہدہ ہے: فیس (~350 DKK) ادا کریں اور اپنے مقامی Borgerservice میں تبادلہ کریں</li>
   <li>معاہدے کے بغیر: آپ کو ڈینش ڈرائیونگ کے اسباق لینے اور نظریاتی اور عملی امتحان پاس کرنا ہوگا۔ 10,000–20,000 DKK اور 6–12 ماہ کا منصوبہ بنائیں۔</li>
 </ul>`,
-          fa:`<p>اگر گواهینامه رانندگی اتحادیه اروپا/EEA دارید، می‌توانید آن را در دانمارک به‌صورت نامحدود استفاده کنید. تبدیل لازم نیست.</p>` }
+          fa:`<p>اگر گواهینامه‌ی رانندگی اتحادیه‌ی اروپا/EEA دارید، می‌توانید بدون محدودیت زمانی از آن در دانمارک استفاده کنید. نیازی به تبدیل نیست.</p>
+<p>برای گواهینامه‌های کشورهای خارج از اتحادیه‌ی اروپا:</p>
+<ul>
+  <li>برخی کشورها با دانمارک توافق‌نامه‌ی تعویض گواهینامه دارند (ایالات متحده، کانادا، استرالیا، ژاپن، کره‌ی جنوبی و کشورهای دیگر)؛ این را در <a href="https://www.sikkertrafik.dk" target="_blank" rel="noopener">sikkertrafik.dk</a> بررسی کنید</li>
+  <li>اگر کشور شما توافق‌نامه دارد: هزینه‌ای (حدود ۳۵۰ DKK) بپردازید و گواهینامه را در Borgerservice محل زندگی خود تعویض کنید</li>
+  <li>اگر توافقی وجود ندارد: باید کلاس‌های آموزش رانندگی در دانمارک را بگذرانید و در هر دو آزمون تئوری و عملی قبول شوید. ۱۰٬۰۰۰ تا ۲۰٬۰۰۰ DKK هزینه و ۶ تا ۱۲ ماه زمان در نظر بگیرید.</li>
+</ul>` }
       }
     ],
     checklist: [
@@ -1675,7 +1729,7 @@ de:`<p>Wenn Sie einen EU/EWR-Fuehrerschein haben, koennen Sie ihn unbegrenzt in 
     color: "#6A9E6A",
     title: {en:"Housing", fr:"Logement", ar:"السكن", es:"Vivienda", da:"Bolig", uk:"Житло", pl:"Mieszkanie", ur:"رہائش", fa:"مسکن", de:"Wohnen" },
     subtitle: {en:"Where You'll Breathe", fr:"Là Où Vous Respirerez", ar:"حيث ستتنفس", es:"Donde Respirarás", da:"Hvor du trækker vejret", uk:"Ваш Домашній Простір", pl:"Twoja Przestrzeń Domowa", ur:"آپ کا گھر", fa:"خانه شما", de:"Wo Sie aufatmen werden" },
-    intro: { en:"The Danish housing market is competitive, especially in Copenhagen. With the right strategy, you'll find your home.", fr:"Le marché immobilier danois est compétitif, en particulier à Copenhague. Avec la bonne stratégie, vous trouverez votre maison.", ar:"سوق الإسكان الدنماركي تنافسي، خاصة في كوبنهاغن. مع الاستراتيجية الصحيحة ستجد منزلك.", es:"El mercado inmobiliario danés es competitivo, especialmente en Copenhague. Con la estrategia correcta, encontrarás tu hogar.", da:"Det danske boligmarked er konkurrencepræget, særligt i København. Med den rette strategi finder du dit hjem.", uk:"Ринок нерухомості Данії конкурентний, особливо в Копенгагені. З правильною стратегією ви знайдете свій дім.", pl:"Duński rynek nieruchomości jest konkurencyjny, szczególnie w Kopenhadze. Z właściwą strategią znajdziesz swój dom.", ur:"ڈنمارک کی رہائشی مارکیٹ مسابقتی ہے، خاص طور پر کوپن ہیگن میں۔ صحیح حکمت عملی کے ساتھ آپ اپنا گھر پائیں گے۔" },
+    intro: { en:"The Danish housing market is competitive, especially in Copenhagen. With the right strategy, you'll find your home.", fr:"Le marché immobilier danois est compétitif, en particulier à Copenhague. Avec la bonne stratégie, vous trouverez votre maison.", ar:"سوق الإسكان الدنماركي تنافسي، خاصة في كوبنهاغن. مع الاستراتيجية الصحيحة ستجد منزلك.", es:"El mercado inmobiliario danés es competitivo, especialmente en Copenhague. Con la estrategia correcta, encontrarás tu hogar.", da:"Det danske boligmarked er konkurrencepræget, særligt i København. Med den rette strategi finder du dit hjem.", uk:"Ринок нерухомості Данії конкурентний, особливо в Копенгагені. З правильною стратегією ви знайдете свій дім.", pl:"Duński rynek nieruchomości jest konkurencyjny, szczególnie w Kopenhadze. Z właściwą strategią znajdziesz swój dom.", ur:"ڈنمارک کی رہائشی مارکیٹ مسابقتی ہے، خاص طور پر کوپن ہیگن میں۔ صحیح حکمت عملی کے ساتھ آپ اپنا گھر پائیں گے۔", de:"Der dänische Wohnungsmarkt ist hart umkämpft, besonders in Kopenhagen. Mit der richtigen Strategie finden Sie Ihr Zuhause.", fa:"بازار مسکن دانمارک رقابتی است، به‌ویژه در کپنهاگ. با راهبرد درست، خانه‌تان را پیدا می‌کنید." },
     readTime: "15 min",
     sections: [
       {
@@ -1726,18 +1780,18 @@ es:`<p class="callout-warning" style="background:rgba(198,12,48,0.08);border-lef
   <li><strong>Máximo legal por adelantado:</strong> 3 meses de depósito (depositum) + 3 meses de alquiler prepagado = 6 meses. Cualquier cantidad mayor es ilegal según Lejeloven §17.</li>
 </ul>
 <p><strong>Si algo no te cuadra, es porque no cuadra.</strong> Sigue adelante — siempre hay otro anuncio. Denuncia estafas en <a href="https://politi.dk" target="_blank" rel="noopener">politi.dk</a> y avisa a otros recién llegados en los grupos de expatriados.</p>`,
-de:`<p class="callout-warning" style="background:rgba(198,12,48,0.08);border-left:4px solid var(--brand-red);padding:14px 16px;border-radius:8px;margin-bottom:14px;"><strong>⚠️ Wohnungsbetrug ist die groesste finanzielle Bedrohung fuer Neuankoemmlinge in Daenemark.</strong> Gefaelschte Inserate auf Facebook Marketplace, falsche Vermieter, die behaupten im Ausland zu sein, und Forderungen nach einer Kaution "um die Wohnung zu reservieren" vor der Besichtigung haben Neuankoemmlingen je zwischen <strong>10.000 und 50.000 DKK</strong> gekostet.</p>
+de:`<p class="callout-warning" style="background:rgba(198,12,48,0.08);border-left:4px solid var(--brand-red);padding:14px 16px;border-radius:8px;margin-bottom:14px;"><strong>⚠️ Wohnungsbetrug ist die größte finanzielle Bedrohung für Neuankömmlinge in Dänemark.</strong> Gefälschte Inserate auf Facebook Marketplace, falsche Vermieter, die behaupten im Ausland zu sein, und Forderungen nach einer Kaution "um die Wohnung zu reservieren" vor der Besichtigung haben Neuankömmlingen je zwischen <strong>10.000 und 50.000 DKK</strong> gekostet.</p>
 
 <p><strong>Unverletzliche Regeln:</strong></p>
 <ul>
-  <li><strong>Ueberweisen Sie niemals Geld, bevor</strong> (a) Sie einen Mietvertrag (Typeformular A) unterzeichnet haben und (b) die Wohnung mit dem tatsaechlichen Vermieter persoenlich besichtigt haben. Keine Ausnahmen.</li>
-  <li><strong>Verifizieren Sie, dass der Vermieter das Objekt besitzt</strong> ueber <a href="https://www.ois.dk" target="_blank" rel="noopener">ois.dk</a> (daenisches oeffentliches Grundbuch — kostenlos) oder <a href="https://www.tinglysning.dk" target="_blank" rel="noopener">tinglysning.dk</a> (Urkundenregister).</li>
-  <li><strong>Der im Vertrag CPR-registrierte Eigentuemer</strong> muss mit dem uebereinstimmen, was ois.dk zeigt. Wenn der "Vermieter" "im Ausland ist und sich nicht treffen kann" — das ist Betrug.</li>
-  <li><strong>Zahlen Sie nur per Bankueberweisung auf ein daenisches Konto im Namen des Vermieters</strong> — niemals Western Union, MoneyGram, Kryptowaeehrung, Geschenkkarten oder "Einzahlung auf das Konto eines Freundes".</li>
-  <li><strong>Fuehren Sie eine umgekehrte Bildersuche</strong> der Insertionsfotos durch (Google Bilder / TinEye). Betrueger verwenden Fotos erneut.</li>
-  <li><strong>Gesetzliches Maximum im Voraus:</strong> 3 Monate Kaution (depositum) + 3 Monate vorausbezahlte Miete (forudbetalt leje) = 6 Monate. Alles darueber hinaus ist gemaess Lejeloven §17 illegal.</li>
+  <li><strong>Überweisen Sie niemals Geld, bevor</strong> (a) Sie einen Mietvertrag (Typeformular A) unterzeichnet haben und (b) die Wohnung mit dem tatsächlichen Vermieter persönlich besichtigt haben. Keine Ausnahmen.</li>
+  <li><strong>Verifizieren Sie, dass der Vermieter das Objekt besitzt</strong> über <a href="https://www.ois.dk" target="_blank" rel="noopener">ois.dk</a> (dänisches öffentliches Grundbuch — kostenlos) oder <a href="https://www.tinglysning.dk" target="_blank" rel="noopener">tinglysning.dk</a> (Urkundenregister).</li>
+  <li><strong>Der im Vertrag CPR-registrierte Eigentümer</strong> muss mit dem übereinstimmen, was ois.dk zeigt. Wenn der "Vermieter" "im Ausland ist und sich nicht treffen kann" — das ist Betrug.</li>
+  <li><strong>Zahlen Sie nur per Banküberweisung auf ein dänisches Konto im Namen des Vermieters</strong> — niemals Western Union, MoneyGram, Kryptowährung, Geschenkkarten oder "Einzahlung auf das Konto eines Freundes".</li>
+  <li><strong>Führen Sie eine umgekehrte Bildersuche</strong> der Insertionsfotos durch (Google Bilder / TinEye). Betrüger verwenden Fotos erneut.</li>
+  <li><strong>Gesetzliches Maximum im Voraus:</strong> 3 Monate Kaution (depositum) + 3 Monate vorausbezahlte Miete (forudbetalt leje) = 6 Monate. Alles darüber hinaus ist gemäß Lejeloven §17 illegal.</li>
 </ul>
-<p><strong>Wenn etwas seltsam wirkt, ist es das auch.</strong> Gehen Sie weiter — es gibt immer ein anderes Inserat. Melden Sie Betrug auf <a href="https://politi.dk" target="_blank" rel="noopener">politi.dk</a> und warnen Sie andere Neuankoemmlinge in Expat-Gruppen.</p>`,
+<p><strong>Wenn etwas seltsam wirkt, ist es das auch.</strong> Gehen Sie weiter — es gibt immer ein anderes Inserat. Melden Sie Betrug auf <a href="https://politi.dk" target="_blank" rel="noopener">politi.dk</a> und warnen Sie andere Neuankömmlinge in Expat-Gruppen.</p>`,
           uk:`<p class="callout-warning" style="background:rgba(198,12,48,0.08);border-left:4px solid var(--brand-red);padding:14px 16px;border-radius:8px;margin-bottom:14px;"><strong>⚠️ Шахрайство з житлом — найбільша фінансова загроза для новоприбулих у Данії.</strong> Фіктивні оголошення на Facebook Marketplace, фальшиві орендодавці, які стверджують, що перебувають за кордоном, та вимоги застави "для бронювання квартири" до перегляду коштували людям від <strong>10 000 до 50 000 DKK</strong>.</p>
 
 <p><strong>Абсолютні правила — ніколи не порушуйте:</strong></p>
@@ -1786,7 +1840,18 @@ da:`<p class="callout-warning" style="background:rgba(198,12,48,0.08);border-lef
   <li><strong>Maksimalt lovligt upfront</strong>: 3 måneders depositum + 3 måneders forudbetalt leje = 6 måneder. Alt mere er ulovligt i henhold til Lejeloven §17.</li>
 </ul>
 <p><strong>Hvis noget føles forkert, er det det.</strong> Gå videre — der er altid et andet opslag. Anmeld svindel på <a href="https://politi.dk" target="_blank" rel="noopener">politi.dk</a> og advar andre nyankomne i expat-grupper.</p>`,
-          fa:`<p class="callout-warning" style="background:rgba(198,12,48,0.08);border-left:4px solid var(--brand-red);padding:14px 16px;border-radius:8px;margin-bottom:14px;"><strong>⚠️ کلاهبرداری مسکن بزرگ‌ترین خطر مالی برای تازه‌واردان به دانمارک است.</strong> آگهی‌های جعلی در Facebook Marketplace، موجران دروغین که ادعا می‌کنند در خارج هستند، و درخواست ودیعه برای "رزرو آپارتمان" قبل از بازدید، تازه‌واردان را تا <strong>۱۰٬۰۰۰ تا ۵۰٬۰۰۰ DKK</strong> متضرر کرده است.</p>` }
+          fa:`<p class="callout-warning" style="background:rgba(198,12,48,0.08);border-left:4px solid var(--brand-red);padding:14px 16px;border-radius:8px;margin-bottom:14px;"><strong>⚠️ کلاهبرداری در اجاره‌ی مسکن، تهدید مالی شماره‌ی ۱ برای تازه‌واردان در دانمارک است.</strong> آگهی‌های جعلی در Facebook Marketplace، صاحبخانه‌های دروغینی که ادعا می‌کنند در خارج از کشورند، و درخواست ودیعه «برای نگه‌داشتن آپارتمان» پیش از بازدید، تازه‌واردان را هر کدام <strong>۱۰٬۰۰۰ تا ۵۰٬۰۰۰ DKK</strong> متضرر کرده است.</p>
+
+<p><strong>قواعد قطعی (هرگز آن‌ها را زیر پا نگذارید):</strong></p>
+<ul>
+  <li><strong>هرگز پولی واریز نکنید، مگر پس از آنکه</strong> (الف) قرارداد اجاره (Typeformular A) را امضا کرده باشید و (ب) آپارتمان را به‌صورت حضوری و در حضور خودِ صاحبخانه‌ی واقعی دیده باشید. هیچ استثنایی وجود ندارد.</li>
+  <li><strong>بررسی کنید که صاحبخانه مالک ملک باشد</strong>، از طریق <a href="https://www.ois.dk" target="_blank" rel="noopener">ois.dk</a> (ثبت عمومی املاک دانمارک، رایگان) یا <a href="https://www.tinglysning.dk" target="_blank" rel="noopener">tinglysning.dk</a> (دفتر ثبت اسناد مالکیت).</li>
+  <li><strong>مالکی که با شماره‌ی CPR ثبت شده است</strong> و در قرارداد اجاره آمده، باید با آنچه ois.dk نشان می‌دهد یکی باشد. اگر «صاحبخانه» «در خارج از کشور است و نمی‌تواند حضوری ملاقات کند»، این کلاهبرداری است.</li>
+  <li><strong>فقط از طریق انتقال بانکی به یک حساب دانمارکی به نام خودِ صاحبخانه پرداخت کنید</strong>، هرگز از طریق Western Union، MoneyGram، رمزارز، کارت هدیه یا «واریز به حساب یک دوست».</li>
+  <li><strong>عکس‌های آگهی را با جست‌وجوی معکوس تصویر بررسی کنید</strong> (Google Images / TinEye). کلاهبرداران از عکس‌ها بارها استفاده می‌کنند.</li>
+  <li><strong>حداکثر پیش‌پرداخت قانونی</strong>: ۳ ماه ودیعه (depositum) + ۳ ماه اجاره‌ی پیش‌پرداخت (forudbetalt leje) = ۶ ماه. هر مبلغی بیش از این، طبق Lejeloven §17 غیرقانونی است. بسیاری از قراردادهای اجاره‌ی سالم مبلغ کمتری می‌خواهند.</li>
+</ul>
+<p><strong>اگر چیزی مشکوک به نظر می‌رسد، حتماً مشکلی در کار است.</strong> کنار بکشید، همیشه آگهی دیگری پیدا می‌شود. کلاهبرداری‌ها را به <a href="https://politi.dk" target="_blank" rel="noopener">politi.dk</a> گزارش دهید و به تازه‌واردان دیگر در گروه‌های مهاجران هشدار دهید.</p>` }
       },
       {
         icon:"🏘️", title:{en:"Types of Housing in Denmark", da:"Boligtyper i Danmark", ar:"أنواع السكن في الدنمارك", de:"Wohnformen in Dänemark", es:"Tipos de vivienda en Dinamarca", fa:"انواع مسکن در دانمارک", fr:"Les types de logement au Danemark", pl:"Rodzaje mieszkań w Danii", uk:"Типи житла в Данії", ur:"ڈنمارک میں رہائش کی اقسام" },
@@ -1835,15 +1900,15 @@ es:`<p>Dinamarca tiene cuatro tipos principales de tenencia:</p>
   <tr><td><strong>Ejerbolig</strong></td><td>Propiedad en compra</td><td>✅ Si tienes ahorros y crédito</td></tr>
 </table>
 <p><strong>Para la mayoría de los recién llegados:</strong> el alquiler privado es el punto de partida. Una vez establecido, vale la pena apuntarse pronto a la lista de espera de andelsbolig — puede ahorrarte mucho dinero a largo plazo.</p>`,
-de:`<p>Daenemark hat vier Haupttypen von Wohnverhaeltnissen:</p>
+de:`<p>Dänemark hat vier Haupttypen von Wohnverhältnissen:</p>
 <table class="info-table">
-  <tr><th>Typ</th><th>Was ist es</th><th>Fuer Neuankoemmlinge</th></tr>
-  <tr><td><strong>Privat mieten (lejebolig)</strong></td><td>Standard-Mietwohnung/-haus von privatem Vermieter</td><td>✅ Am zugaenglichsten</td></tr>
-  <tr><td><strong>Sozialwohnung (almen bolig)</strong></td><td>Gefoerderter Wohnraum, einkommensabhaengige Miete</td><td>⚠️ 5–15 Jahre Warteliste in KBH</td></tr>
-  <tr><td><strong>Andelsbolig</strong></td><td>Wohnungsbaugenossenschaft — Sie kaufen einen "Anteil" am Gebaeude</td><td>⚠️ Lange Warteliste, erfordert Kapital</td></tr>
-  <tr><td><strong>Ejerbolig</strong></td><td>Eigentumswohnung (Kauf)</td><td>✅ Wenn Sie Ersparnisse und Kreditwuerdigkeit haben</td></tr>
+  <tr><th>Typ</th><th>Was ist es</th><th>Für Neuankömmlinge</th></tr>
+  <tr><td><strong>Privat mieten (lejebolig)</strong></td><td>Standard-Mietwohnung/-haus von privatem Vermieter</td><td>✅ Am zugänglichsten</td></tr>
+  <tr><td><strong>Sozialwohnung (almen bolig)</strong></td><td>Geförderter Wohnraum, einkommensabhängige Miete</td><td>⚠️ 5–15 Jahre Warteliste in KBH</td></tr>
+  <tr><td><strong>Andelsbolig</strong></td><td>Wohnungsbaugenossenschaft — Sie kaufen einen "Anteil" am Gebäude</td><td>⚠️ Lange Warteliste, erfordert Kapital</td></tr>
+  <tr><td><strong>Ejerbolig</strong></td><td>Eigentumswohnung (Kauf)</td><td>✅ Wenn Sie Ersparnisse und Kreditwürdigkeit haben</td></tr>
 </table>
-<p><strong>Fuer die meisten Neuankoemmlinge:</strong> Privatmiete ist der Ausgangspunkt. Sobald Sie sich eingerichtet haben, lohnt es sich, sich fruehzeitig auf die Andelsbolig-Warteliste einzutragen — langfristig kann das erheblich Geld sparen.</p>`,
+<p><strong>Für die meisten Neuankömmlinge:</strong> Privatmiete ist der Ausgangspunkt. Sobald Sie sich eingerichtet haben, lohnt es sich, sich frühzeitig auf die Andelsbolig-Warteliste einzutragen — langfristig kann das erheblich Geld sparen.</p>`,
           uk:`<p>У Данії чотири основних типи житла:</p>
 <table class="info-table">
   <tr><th>Тип</th><th>Що це</th><th>Для новоприбулих</th></tr>
@@ -1871,7 +1936,15 @@ de:`<p>Daenemark hat vier Haupttypen von Wohnverhaeltnissen:</p>
   <tr><td><strong>Ejerbolig</strong></td><td>ذاتی ملکیت (خریداری)</td><td>✅ اگر بچت اور کریڈٹ ہو</td></tr>
 </table>
 <p><strong>زیادہ تر نئے آنے والوں کے لیے:</strong> نجی کرایہ ابتدائی نقطہ ہے۔ ایک بار آباد ہونے کے بعد، جلدی andelsbolig انتظاری فہرست میں شامل ہونا سود مند ہے — طویل مدت میں بہت بچت ہو سکتی ہے۔</p>`,
-          fa:`<p>چهار نوع اصلی مسکن در دانمارک وجود دارد:</p>` }
+          fa:`<p>در دانمارک چهار نوع اصلی مسکن از نظر شیوه‌ی تصرف وجود دارد:</p>
+<table class="info-table">
+  <tr><th>نوع</th><th>چیست</th><th>برای تازه‌واردان</th></tr>
+  <tr><td><strong>اجاره‌ی خصوصی (lejebolig)</strong></td><td>آپارتمان یا خانه‌ی اجاره‌ای معمولی از یک موجر خصوصی</td><td>✅ در دسترس‌ترین گزینه</td></tr>
+  <tr><td><strong>مسکن اجتماعی (almen bolig)</strong></td><td>مسکن یارانه‌ای با اجاره‌بهای وابسته به درآمد</td><td>⚠️ فهرست انتظار ۵ تا ۱۵ ساله در کپنهاگ</td></tr>
+  <tr><td><strong>Andelsbolig</strong></td><td>تعاونی مسکن: یک «سهم» از ساختمان را می‌خرید</td><td>⚠️ فهرست انتظار طولانی، نیازمند سرمایه</td></tr>
+  <tr><td><strong>Ejerbolig</strong></td><td>ملک شخصی (خرید)</td><td>✅ اگر پس‌انداز و اعتبار بانکی دارید</td></tr>
+</table>
+<p><strong>برای بیشتر تازه‌واردان:</strong> اجاره‌ی خصوصی نقطه‌ی شروع شماست. وقتی جا افتادید، ارزش دارد هرچه زودتر در فهرست انتظار andelsbolig ثبت‌نام کنید؛ این کار در بلندمدت می‌تواند صرفه‌جویی قابل‌توجهی برایتان داشته باشد.</p>` }
       },
       {
         icon:"✍️", title:{en:"Writing a Winning Danish Rental Application", da:"Skriv en vindende lejeansøgning", ar:"كتابة طلب إيجار دنماركي ناجح", de:"Eine überzeugende dänische Mietbewerbung schreiben", es:"Cómo escribir una solicitud de alquiler ganadora en Dinamarca", fa:"نگارش یک درخواست اجاره‌ی موفق به سبک دانمارکی", fr:"Rédiger une candidature de location danoise gagnante", pl:"Jak napisać skuteczne podanie o wynajem w Danii", uk:"Як написати виграшну заявку на оренду в Данії", ur:"ایک کامیاب ڈینش کرایہ داری درخواست لکھنا" },
@@ -1915,13 +1988,13 @@ es:`<p>Los propietarios daneses reciben decenas de solicitudes por anuncio. Esto
   <li><span class="step-num">4</span><strong>Envía rápido.</strong> Los buenos anuncios en Copenhague reciben más de 50 solicitudes en 24 horas. Solicita a las pocas horas de publicarse.</li>
   <li><span class="step-num">5</span><strong>Haz seguimiento.</strong> Un mensaje cortés 48 horas después de solicitar es apropiado y esperado.</li>
 </ol>`,
-de:`<p>Daenische Vermieter erhalten Dutzende von Bewerbungen pro Inserat. So sticht Ihre heraus:</p>
+de:`<p>Dänische Vermieter erhalten Dutzende von Bewerbungen pro Inserat. So sticht Ihre heraus:</p>
 <ol class="step-list">
-  <li><span class="step-num">1</span><strong>Schreiben Sie auf Daenisch oder bieten Sie eine daenische Version an.</strong> Selbst einfaches Daenisch zeigt Engagement.</li>
-  <li><span class="step-num">2</span><strong>Nennen Sie:</strong> wer Sie sind, was Sie beruflich machen, warum diese Wohnung, Einkommensnachweis, Referenzen von frueheren Vermietern.</li>
-  <li><span class="step-num">3</span><strong>Seien Sie persoenlich.</strong> Daenen reagieren auf echte, herzliche Bewerbungen — nicht auf formelle Briefe.</li>
+  <li><span class="step-num">1</span><strong>Schreiben Sie auf Dänisch oder bieten Sie eine dänische Version an.</strong> Selbst einfaches Dänisch zeigt Engagement.</li>
+  <li><span class="step-num">2</span><strong>Nennen Sie:</strong> wer Sie sind, was Sie beruflich machen, warum diese Wohnung, Einkommensnachweis, Referenzen von früheren Vermietern.</li>
+  <li><span class="step-num">3</span><strong>Seien Sie persönlich.</strong> Dänen reagieren auf echte, herzliche Bewerbungen — nicht auf formelle Briefe.</li>
   <li><span class="step-num">4</span><strong>Senden Sie schnell.</strong> Gute Inserate in Kopenhagen erhalten innerhalb von 24 Stunden 50+ Bewerbungen. Bewerben Sie sich innerhalb weniger Stunden nach dem Erscheinen des Inserats.</li>
-  <li><span class="step-num">5</span><strong>Followen Sie auf.</strong> Eine hoefliche Nachricht 48 Stunden nach der Bewerbung ist angemessen und erwartet.</li>
+  <li><span class="step-num">5</span><strong>Fragen Sie nach.</strong> Eine höfliche Nachricht 48 Stunden nach der Bewerbung ist angemessen und erwartet.</li>
 </ol>`,
           uk:`<p>Данські орендодавці отримують десятки заявок на кожне оголошення. Ось що виділить вашу:</p>
 <ol class="step-list">
@@ -1947,7 +2020,14 @@ de:`<p>Daenische Vermieter erhalten Dutzende von Bewerbungen pro Inserat. So sti
   <li><span class="step-num">4</span><strong>جلدی بھیجیں۔</strong> کوپن ہیگن میں اچھے اشتہاروں کو 24 گھنٹوں میں 50+ درخواستیں ملتی ہیں۔ اشتہار آتے ہی چند گھنٹوں کے اندر درخواست دیں۔</li>
   <li><span class="step-num">5</span><strong>فالو اپ کریں۔</strong> درخواست کے 48 گھنٹے بعد ایک مہذب پیغام مناسب اور متوقع ہے۔</li>
 </ol>`,
-          fa:`<p>موجران دانمارکی برای هر آگهی ده‌ها درخواست دریافت می‌کنند. اینجاست که درخواست شما متمایز می‌شود:</p>` }
+          fa:`<p>موجران دانمارکی برای هر آگهی ده‌ها درخواست دریافت می‌کنند. این کارها درخواست شما را متمایز می‌کند:</p>
+<ol class="step-list">
+  <li><span class="step-num">1</span><strong>به دانمارکی بنویسید یا نسخه‌ای دانمارکی هم ارائه کنید.</strong> حتی دانمارکی ساده هم نشان‌دهنده‌ی تعهد شماست.</li>
+  <li><span class="step-num">2</span><strong>این موارد را بگنجانید:</strong> اینکه چه کسی هستید، چه کاری می‌کنید، چرا این آپارتمان را می‌خواهید، مدرک درآمد و معرفی‌نامه از موجران قبلی.</li>
+  <li><span class="step-num">3</span><strong>شخصی و صمیمی بنویسید.</strong> دانمارکی‌ها به درخواست‌های صادقانه و گرم واکنش نشان می‌دهند، نه به نامه‌های رسمی.</li>
+  <li><span class="step-num">4</span><strong>سریع بفرستید.</strong> آگهی‌های خوب در کپنهاگ ظرف ۲۴ ساعت بیش از ۵۰ درخواست دریافت می‌کنند. ظرف چند ساعت پس از انتشار آگهی درخواست بدهید.</li>
+  <li><span class="step-num">5</span><strong>پیگیری کنید.</strong> فرستادن یک پیام مؤدبانه ۴۸ ساعت پس از ارسال درخواست، مناسب است و انتظار آن می‌رود.</li>
+</ol>` }
       },
       {
         icon:"⚖️", title:{en:"Your Legal Rights as a Tenant", da:"Dine juridiske rettigheder som lejer", ar:"حقوقك القانونية كمستأجر", de:"Ihre Rechte als Mieter", es:"Tus derechos legales como inquilino", fa:"حقوق قانونی شما به‌عنوان مستأجر", fr:"Vos droits légaux en tant que locataire", pl:"Twoje prawa jako najemcy", uk:"Ваші юридичні права як орендаря", ur:"بطور کرایہ دار آپ کے قانونی حقوق" },
@@ -2001,16 +2081,16 @@ es:`<p>Las protecciones al inquilino en Dinamarca son sólidas. Conoce estas reg
 </ul>
 <p>Si tienes una disputa con tu propietario, contacta con el <strong>Huslejenævnet</strong> (Tribunal de Alquileres) de tu municipio — gratuito y eficaz.</p>
 <a href="https://huslejenaevn.dk" target="_blank" rel="noopener">→ Encuentra tu Huslejenævn local</a>`,
-de:`<p>Der Mieterschutz in Daenemark ist stark. Kennen Sie diese Regeln:</p>
+de:`<p>Der Mieterschutz in Dänemark ist stark. Kennen Sie diese Regeln:</p>
 <ul>
-  <li><strong>Kautionsobergrenze:</strong> Hoechstens 3 Monatsmieten. Vorausbezahlte Miete: hoechstens 3 Monate. Gesamt im Voraus: maximal 6 Monate.</li>
-  <li><strong>Mieterhoehungen:</strong> Reguliert. Der Vermieter kann die Miete nicht willkuerlich erhoehen. Muss dem Nettopre isindex folgen oder genehmigt werden.</li>
-  <li><strong>Kuendigungsfrist:</strong> Fuer unmoeblierten Wohnraum (der typische Mietvertrag) muss der Vermieter Ihnen mindestens <strong>1 Jahr Kuendigungsfrist</strong> gemaess Lejeloven §175 geben. Mieter haben in den meisten Faellen eine 3-monatige Kuendigungspflicht. Pruefen Sie immer Ihren eigenen Mietvertrag, da Ihr Vertrag andere Bedingungen festlegen kann.</li>
-  <li><strong>Kautionsrueckgabe:</strong> Der nicht verbrauchte Teil muss zurueckgegeben werden, aber der Vermieter hat typischerweise bis zu ~6 Wochen (und in Streitfaellen bis zu 2 Monate) fuer den Auszugsbericht (flytteopgorelse) und Reparaturkosten. Streitigkeiten gehen an den Huslejenaevnet.</li>
-  <li><strong>Heizung/Nebenkosten:</strong> Muss im Mietvertrag angegeben werden. Kann nicht ohne Vorankuendigung geaendert werden.</li>
+  <li><strong>Kautionsobergrenze:</strong> Höchstens 3 Monatsmieten. Vorausbezahlte Miete: höchstens 3 Monate. Gesamt im Voraus: maximal 6 Monate.</li>
+  <li><strong>Mieterhöhungen:</strong> Reguliert. Der Vermieter kann die Miete nicht willkürlich erhöhen. Muss dem Nettopreisindex folgen oder genehmigt werden.</li>
+  <li><strong>Kündigungsfrist:</strong> Für unmöblierten Wohnraum (der typische Mietvertrag) muss der Vermieter Ihnen mindestens <strong>1 Jahr Kündigungsfrist</strong> gemäß Lejeloven §175 geben. Mieter haben in den meisten Fällen eine 3-monatige Kündigungspflicht. Prüfen Sie immer Ihren eigenen Mietvertrag, da Ihr Vertrag andere Bedingungen festlegen kann.</li>
+  <li><strong>Kautionsrückgabe:</strong> Der nicht verbrauchte Teil muss zurückgegeben werden, aber der Vermieter hat typischerweise bis zu ~6 Wochen (und in Streitfällen bis zu 2 Monate) für den Auszugsbericht (flytteopgørelse) und Reparaturkosten. Streitigkeiten gehen an das Huslejenævnet.</li>
+  <li><strong>Heizung/Nebenkosten:</strong> Muss im Mietvertrag angegeben werden. Kann nicht ohne Vorankündigung geändert werden.</li>
 </ul>
-<p>Bei einem Streit mit Ihrem Vermieter wenden Sie sich an das <strong>Huslejenaevnet</strong> (Mietgericht) Ihrer Gemeinde — kostenlos und effektiv.</p>
-<a href="https://huslejenaevn.dk" target="_blank" rel="noopener">→ Finden Sie Ihr lokales Huslejenaevn</a>`,
+<p>Bei einem Streit mit Ihrem Vermieter wenden Sie sich an das <strong>Huslejenævnet</strong> (Mietgericht) Ihrer Gemeinde — kostenlos und effektiv.</p>
+<a href="https://huslejenaevn.dk" target="_blank" rel="noopener">→ Finden Sie Ihr lokales Huslejenævn</a>`,
           uk:`<p>Захист орендарів у Данії надійний. Знайте свої права:</p>
 <ul>
   <li><strong>Обмеження застави:</strong> Максимум 3 місяці оренди. Наперед оплачена оренда: максимум 3 місяці. Загалом наперед: максимум 6 місяців.</li>
@@ -2041,7 +2121,16 @@ de:`<p>Der Mieterschutz in Daenemark ist stark. Kennen Sie diese Regeln:</p>
 </ul>
 <p>مکان مالک سے تنازعہ ہو تو اپنی میونسپلٹی میں <strong>Huslejenævnet</strong> (کرایہ ٹریبونل) سے رابطہ کریں — مفت اور موثر۔</p>
 <a href="https://huslejenaevn.dk" target="_blank" rel="noopener">→ اپنا مقامی Huslejenævn تلاش کریں</a>`,
-          fa:`<p>در دانمارک حمایت از مستأجران قوی است. این حقوق را بشناسید:</p>` }
+          fa:`<p>حمایت‌های قانونی از مستأجران در دانمارک قوی است. این موارد را بدانید:</p>
+<ul>
+  <li><strong>سقف ودیعه:</strong> حداکثر معادل ۳ ماه اجاره. اجاره‌ی پیش‌پرداخت: حداکثر ۳ ماه. مجموع پرداخت اولیه: حداکثر ۶ ماه.</li>
+  <li><strong>افزایش اجاره:</strong> تحت ضوابط قانونی است. موجر نمی‌تواند خودسرانه اجاره را افزایش دهد. افزایش باید از شاخص خالص قیمت‌ها پیروی کند یا به تأیید برسد.</li>
+  <li><strong>مهلت اخطار:</strong> برای مسکن بدون مبلمان (قرارداد اجاره‌ی معمول)، موجر طبق Lejeloven §175 باید دست‌کم <strong>۱ سال زودتر</strong> به شما اخطار بدهد. مستأجران در بیشتر موارد موظف‌اند ۳ ماه زودتر اخطار بدهند. همیشه قرارداد اجاره‌ی خود را بررسی کنید، چون ممکن است شرایط دیگری در آن تعیین شده باشد.</li>
+  <li><strong>بازگرداندن ودیعه:</strong> بخش استفاده‌نشده باید بی‌درنگ بازگردانده شود، اما موجر معمولاً تا حدود ۶ هفته (و در موارد مورد اختلاف تا ۲ ماه) فرصت دارد گزارش تخلیه (flytteopgørelse) و هزینه‌های تعمیر را تسویه کند. «ظرف ۲ هفته» یک باور نادرست است؛ اختلاف‌ها به Huslejenævnet ارجاع می‌شوند.</li>
+  <li><strong>گرمایش و هزینه‌های خدماتی:</strong> باید در قرارداد اجاره مشخص شده باشد. بدون اطلاع قبلی قابل تغییر نیست.</li>
+</ul>
+<p>اگر با موجر خود اختلاف دارید، با <strong>Huslejenævnet</strong> (هیئت رسیدگی به اجاره‌بها) در شهرداری خود تماس بگیرید؛ رایگان و مؤثر است.</p>
+<a href="https://huslejenaevn.dk" target="_blank" rel="noopener">→ Huslejenævn محل زندگی خود را پیدا کنید</a>` }
       },
       {
         icon:"🗺️", title:{en:"Copenhagen Neighbourhoods — Honest Guide", da:"Københavns kvarterer — ærlig guide", ar:"أحياء كوبنهاغن — دليل صريح", de:"Kopenhagens Stadtteile — ein ehrlicher Guide", es:"Los barrios de Copenhague — una guía honesta", fa:"محله‌های کپنهاگ — راهنمای صادقانه", fr:"Les quartiers de Copenhague — un guide honnête", pl:"Dzielnice Kopenhagi — szczery przewodnik", uk:"Райони Копенгагена — чесний путівник", ur:"کوپن ہیگن کے محلے — ایک ایماندار رہنما" },
@@ -2091,11 +2180,11 @@ es:`<table class="info-table">
   <tr><td><strong>Valby</strong></td><td>Local, tranquilo, asequible, familiar</td><td>~7.500 DKK</td><td>Familias, residentes a largo plazo</td></tr>
 </table>`,
 de:`<table class="info-table">
-  <tr><th>Stadtteil</th><th>Flair</th><th>Durchschn. Miete 1-Zi.</th><th>Ideal fuer</th></tr>
-  <tr><td><strong>Noerrebro</strong></td><td>Jung, bunt, lebendig, linksorientiert</td><td>~8.500 DKK</td><td>Junge Berufstaet ige, Internationale</td></tr>
+  <tr><th>Stadtteil</th><th>Flair</th><th>Durchschn. Miete 1-Zi.</th><th>Ideal für</th></tr>
+  <tr><td><strong>Nørrebro</strong></td><td>Jung, bunt, lebendig, linksorientiert</td><td>~8.500 DKK</td><td>Junge Berufstätige, Internationale</td></tr>
   <tr><td><strong>Vesterbro</strong></td><td>Trendig, Foodszene, im Wandel</td><td>~9.500 DKK</td><td>Foodliebhaber, Kreative</td></tr>
-  <tr><td><strong>Oesterbro</strong></td><td>Ruhig, familienorientiert, wohlhabend</td><td>~10.500 DKK</td><td>Familien, etablierte Berufstaet ige</td></tr>
-  <tr><td><strong>Frederiksberg</strong></td><td>Elegant, still, teuer</td><td>~11.000 DKK</td><td>Familien, Berufstaet ige</td></tr>
+  <tr><td><strong>Østerbro</strong></td><td>Ruhig, familienorientiert, wohlhabend</td><td>~10.500 DKK</td><td>Familien, etablierte Berufstätige</td></tr>
+  <tr><td><strong>Frederiksberg</strong></td><td>Elegant, still, teuer</td><td>~11.000 DKK</td><td>Familien, Berufstätige</td></tr>
   <tr><td><strong>Amager / Islands Brygge</strong></td><td>Aufstrebend, Wasserlage, gemischt</td><td>~8.000 DKK</td><td>Budgetbewusste, junge Leute</td></tr>
   <tr><td><strong>Valby</strong></td><td>Lokales Flair, ruhig, erschwinglich, familienfreundlich</td><td>~7.500 DKK</td><td>Familien, Langzeiteinwohner</td></tr>
 </table>`,
@@ -2127,13 +2216,13 @@ de:`<table class="info-table">
   <tr><td><strong>Valby</strong></td><td>مقامی ماحول، پرسکون، سستا، خاندانی</td><td>~7,500 DKK</td><td>خاندان، طویل مدتی رہائشی</td></tr>
 </table>`,
           fa:`<table class="info-table">
-  <tr><th>علاقہ</th><th>ماحول</th><th>اوسط 1 بیڈروم کرایہ</th><th>بہترین برائے</th></tr>
-  <tr><td><strong>Nørrebro</strong></td><td>نوجوان، متنوع، جاندار، تخلیقی منظرنامہ</td><td>~8,500 DKK</td><td>نوجوان پیشہ ور، بین الاقوامی</td></tr>
-  <tr><td><strong>Vesterbro</strong></td><td>ہپسٹر، فوڈ سین، جنٹریفائینگ</td><td>~9,500 DKK</td><td>کھانے کے شوقین، تخلیقی</td></tr>
-  <tr><td><strong>Østerbro</strong></td><td>پرسکون، خاندانی، خوشحال</td><td>~10,500 DKK</td><td>خاندان، قائم شدہ پیشہ ور</td></tr>
-  <tr><td><strong>Frederiksberg</strong></td><td>خوبصورت، پرسکون، مہنگا</td><td>~11,000 DKK</td><td>خاندان، پیشہ ور</td></tr>
-  <tr><td><strong>Amager / Islands Brygge</strong></td><td>ابھرتا، واٹرفرنٹ، ملا جلا</td><td>~8,000 DKK</td><td>بجٹ کے ساتھ، نوجوان</td></tr>
-  <tr><td><strong>Valby</strong></td><td>مقامی ماحول، پرسکون، سستا، خاندانی</td><td>~7,500 DKK</td><td>خاندان، طویل مدتی رہائشی</td></tr>
+  <tr><th>محله</th><th>حال‌وهوا</th><th>میانگین اجاره‌ی آپارتمان ۱ خوابه</th><th>مناسب برای</th></tr>
+  <tr><td><strong>Nørrebro</strong></td><td>جوان، متنوع، پرجنب‌وجوش، با فضای خلاق</td><td>حدود ۸٬۵۰۰ DKK</td><td>متخصصان جوان، افراد بین‌المللی</td></tr>
+  <tr><td><strong>Vesterbro</strong></td><td>باب روز، پاتوق غذا و رستوران، در حال تحول</td><td>حدود ۹٬۵۰۰ DKK</td><td>علاقه‌مندان به غذا، افراد خلاق</td></tr>
+  <tr><td><strong>Østerbro</strong></td><td>آرام، خانواده‌محور، مرفه</td><td>حدود ۱۰٬۵۰۰ DKK</td><td>خانواده‌ها، متخصصان باسابقه</td></tr>
+  <tr><td><strong>Frederiksberg</strong></td><td>شیک، آرام، گران</td><td>حدود ۱۱٬۰۰۰ DKK</td><td>خانواده‌ها، متخصصان</td></tr>
+  <tr><td><strong>Amager / Islands Brygge</strong></td><td>رو به رشد، کنار آب، ترکیبی</td><td>حدود ۸٬۰۰۰ DKK</td><td>افراد صرفه‌جو، جوانان</td></tr>
+  <tr><td><strong>Valby</strong></td><td>محلی، آرام، مقرون‌به‌صرفه، خانوادگی</td><td>حدود ۷٬۵۰۰ DKK</td><td>خانواده‌ها، ساکنان بلندمدت</td></tr>
 </table>` }
       }
     ],
@@ -2149,7 +2238,7 @@ de:`<table class="info-table">
     id: 4, icon: "💰", color: "#B87333",
     title: { en:"Money & Banking", fr:"Argent et Banque", ar:"المال والبنوك", es:"Dinero y Banca", da:"Penge og Bank", de:"Geld und Banken", uk:"Гроші та Банківська Справа", pl:"Pieniądze i Bankowość", ur:"پیسہ اور بینکنگ", fa:"پول و بانکداری" },
     subtitle: { en:"The Danish Wallet", fr:"Le Portefeuille Danois", ar:"المحفظة الدنماركية", es:"La Cartera Danesa", da:"Den Danske Tegnebog", de:"Die dänische Geldbörse", uk:"Данський Гаманець", pl:"Duński Portfel", ur:"ڈینش مالی نظام", fa:"کیف پول دانمارکی" },
-    intro: { en:"Understand how Danish money flows — from salary to pension to MobilePay — and make every krone work for you.", fr:"Comprendre comment l'argent circule au Danemark.", ar:"افهم كيف يتدفق المال الدنماركي.", es:"Entiende cómo fluye el dinero danés.", da:"Forstå hvordan dansk økonomi fungerer.", de:"Verstehen Sie, wie das dänische Geld fließt — vom Gehalt über die Rente bis zu MobilePay — und lassen Sie jede Krone für sich arbeiten.", uk:"Зрозумійте, як рухаються данські гроші — від зарплати до пенсії та MobilePay — і змусьте кожну крону працювати на вас.", pl:"Zrozum, jak przepływają duńskie pieniądze — od pensji przez emeryturę po MobilePay — i spraw, by każda korona pracowała dla Ciebie.", ur:"سمجھیں ڈینش پیسے کا بہاؤ — تنخواہ سے پنشن تک اور MobilePay تک — اور ہر کرونر کو اپنے لیے کام پر لگائیں۔" },
+    intro: { en:"Understand how Danish money flows — from salary to pension to MobilePay — and make every krone work for you.", fr:"Comprendre comment l'argent circule au Danemark.", ar:"افهم كيف يتدفق المال الدنماركي.", es:"Entiende cómo fluye el dinero danés.", da:"Forstå hvordan dansk økonomi fungerer.", de:"Verstehen Sie, wie das dänische Geld fließt — vom Gehalt über die Rente bis zu MobilePay — und lassen Sie jede Krone für sich arbeiten.", uk:"Зрозумійте, як рухаються данські гроші — від зарплати до пенсії та MobilePay — і змусьте кожну крону працювати на вас.", pl:"Zrozum, jak przepływają duńskie pieniądze — od pensji przez emeryturę po MobilePay — i spraw, by każda korona pracowała dla Ciebie.", ur:"سمجھیں ڈینش پیسے کا بہاؤ — تنخواہ سے پنشن تک اور MobilePay تک — اور ہر کرونر کو اپنے لیے کام پر لگائیں۔", fa:"بفهمید پول در دانمارک چگونه جریان دارد، از حقوق و بازنشستگی تا MobilePay، و از هر کرون بیشترین بهره را ببرید." },
     readTime: "14 min",
     lastUpdated: "2026-12",
     sections: [
@@ -2206,15 +2295,15 @@ es:`<p><strong>NemKonto</strong> (literalmente "cuenta fácil") no es una cuenta
 </ol>
 <p>También puedes designar tu NemKonto directamente a través de la app o el sitio web de tu banco. Nordea, Danske Bank y Lunar lo permiten desde la app.</p>
 <a href="https://www.nemkonto.dk" target="_blank" rel="noopener">→ Registra o actualiza tu NemKonto (oficial)</a>`,
-de:`<p><strong>NemKonto</strong> (woertlich "Einfach-Konto") ist kein separates Bankkonto — es ist die Bezeichnung, die Sie einem bestehenden Konto geben, damit die daenische Regierung weiss, wohin sie Ihnen Geld senden soll. Steuererstattungen, Kindergeld, Rentenzahlungen, Arbeitslosengeld — alles geht auf Ihre NemKonto.</p>
-<p class="callout-warning"><strong>Dies ist Pflicht.</strong> Jede Person mit einer CPR-Nummer muss eine NemKonto haben. Ohne sie kann die Regierung Ihnen buchstaeblich nichts zahlen, und Steuererstattungen koennen sich monatelang verzoegern.</p>
-<p><strong>So registrieren Sie Ihre NemKonto:</strong></p>
+de:`<p><strong>NemKonto</strong> (wörtlich "Einfach-Konto") ist kein separates Bankkonto — es ist die Bezeichnung, die Sie einem bestehenden Konto geben, damit die dänische Regierung weiß, wohin sie Ihnen Geld senden soll. Steuererstattungen, Kindergeld, Rentenzahlungen, Arbeitslosengeld — alles geht auf Ihr NemKonto.</p>
+<p class="callout-warning"><strong>Dies ist Pflicht.</strong> Jede Person mit einer CPR-Nummer muss ein NemKonto haben. Ohne NemKonto kann die Regierung Ihnen buchstäblich nichts zahlen, und Steuererstattungen können sich monatelang verzögern.</p>
+<p><strong>So registrieren Sie Ihr NemKonto:</strong></p>
 <ol class="step-list">
-  <li><span class="step-num">1</span>Eroeffnen Sie Ihr daenisches Bankkonto (erfordert bei den meisten Banken eine CPR-Nummer)</li>
+  <li><span class="step-num">1</span>Eröffnen Sie Ihr dänisches Bankkonto (erfordert bei den meisten Banken eine CPR-Nummer)</li>
   <li><span class="step-num">2</span>Gehen Sie zu <a href="https://www.nemkonto.dk" target="_blank" rel="noopener">nemkonto.dk</a> und melden Sie sich mit MitID an</li>
-  <li><span class="step-num">3</span>Waehlen Sie Ihr Konto aus der Liste und bestaetigen Sie</li>
+  <li><span class="step-num">3</span>Wählen Sie Ihr Konto aus der Liste und bestätigen Sie</li>
 </ol>
-<p>Sie koennen Ihre NemKonto auch direkt ueber die App oder Website Ihrer Bank festlegen. Nordea, Danske Bank und Lunar ermoeglichen dies alle in der App.</p>
+<p>Sie können Ihr NemKonto auch direkt über die App oder Website Ihrer Bank festlegen. Nordea, Danske Bank und Lunar ermöglichen dies alle in der App.</p>
 <a href="https://www.nemkonto.dk" target="_blank" rel="noopener">→ NemKonto registrieren oder aktualisieren (offiziell)</a>`,
           uk:`<p><strong>NemKonto</strong> (буквально "зручний рахунок") — це не окремий банківський рахунок, а позначка, яку ви даєте існуючому рахунку, щоб данський уряд знав, куди переказувати вам кошти. Відшкодування податків, дитячі виплати, пенсія, допомога по безробіттю — все надходить на NemKonto.</p>
 <p class="callout-warning"><strong>Це обов'язково.</strong> Кожна особа з номером CPR повинна мати NemKonto. Без нього уряд буквально не може платити вам нічого, а відшкодування податків можуть затримуватися на місяці.</p>
@@ -2246,7 +2335,16 @@ de:`<p><strong>NemKonto</strong> (woertlich "Einfach-Konto") ist kein separates 
 </ol>
 <p>آپ اپنے بینک کی ایپ یا ویب سائٹ کے ذریعے بھی NemKonto نامزد کر سکتے ہیں۔ Nordea، Danske Bank اور Lunar سب ایپ میں یہ اجازت دیتے ہیں۔</p>
 <a href="https://www.nemkonto.dk" target="_blank" rel="noopener">→ NemKonto رجسٹر یا اپ ڈیٹ کریں (سرکاری)</a>`,
-          fa:`<p><strong>NemKonto</strong> (حساب بانکی اصلی برای پرداخت‌های دولتی) یک حساب بانکی جداگانه نیست — این نامی است که به حساب موجود می‌دهید تا دولت دانمارک بداند پول را کجا ارسال کند. استرداد مالیاتی، کمک هزینه کودک، پرداخت‌های بازنشستگی، مزایای بیکاری — همه به NemKonto شما می‌روند.</p>` }
+          fa:`<p><strong>NemKonto</strong> (به معنای لفظی «حساب آسان») یک حساب بانکی جداگانه نیست، بلکه عنوانی است که به یکی از حساب‌های موجود خود می‌دهید تا دولت دانمارک بداند پول شما را به کجا بفرستد. بازپرداخت مالیات، کمک‌هزینه‌ی فرزند، مستمری بازنشستگی، مزایای بیکاری: همه به NemKonto شما واریز می‌شوند.</p>
+<p class="callout-warning"><strong>این کار اجباری است.</strong> هر کسی که شماره‌ی CPR دارد باید NemKonto داشته باشد. بدون آن، دولت به معنای واقعی کلمه نمی‌تواند هیچ پولی به شما بپردازد و بازپرداخت مالیات ممکن است ماه‌ها به تأخیر بیفتد.</p>
+<p><strong>چگونه NemKonto خود را ثبت کنید:</strong></p>
+<ol class="step-list">
+  <li><span class="step-num">1</span>حساب بانکی دانمارکی خود را باز کنید (در بیشتر بانک‌ها به شماره‌ی CPR نیاز است)</li>
+  <li><span class="step-num">2</span>به <a href="https://www.nemkonto.dk" target="_blank" rel="noopener">nemkonto.dk</a> بروید و با MitID وارد شوید</li>
+  <li><span class="step-num">3</span>حساب خود را از فهرست انتخاب و تأیید کنید</li>
+</ol>
+<p>همچنین می‌توانید NemKonto خود را مستقیماً از طریق اپلیکیشن یا وب‌سایت بانک خود تعیین کنید. Nordea، Danske Bank و Lunar همگی این امکان را درون اپلیکیشن خود فراهم می‌کنند.</p>
+<a href="https://www.nemkonto.dk" target="_blank" rel="noopener">→ ثبت یا به‌روزرسانی NemKonto (سایت رسمی)</a>` }
       },
       {
         icon: "📊",
@@ -2327,20 +2425,20 @@ es:`<p>Tu <strong>skattekort</strong> (tarjeta fiscal) le indica a tu empleador 
 </ul>
 <p class="callout-warning">Actualiza tu forskudsopgørelse si cambian tus circunstancias — nuevo trabajo, aumento de sueldo, inicio de empresa, ingresos por alquiler. Equivocarse significa una gran factura o una devolución a fin de año. SKAT no te penaliza por ajustar proactivamente.</p>
 <a href="https://skat.dk/en-us/individuals/tax-card" target="_blank" rel="noopener">→ Tarjeta fiscal en skat.dk (oficial, inglés)</a>`,
-de:`<p>Ihr <strong>skattekort</strong> (Steuerkarte) teilt Ihrem Arbeitgeber genau mit, wie viel Steuer von Ihrem Gehalt einzubehalten ist. Ohne sie ist Ihr Arbeitgeber gesetzlich verpflichtet, <strong>55%</strong> einzubehalten — der maximale Notfall-Steuersatz. Das ist keine Strafe; es ist der Systemstandard, wenn keine Karte vorhanden ist. Aber Sie verlieren den groessten Teil Ihres ersten Gehalts, wenn Sie das nicht geregelt haben.</p>
+de:`<p>Ihr <strong>skattekort</strong> (Steuerkarte) teilt Ihrem Arbeitgeber genau mit, wie viel Steuer von Ihrem Gehalt einzubehalten ist. Ohne sie ist Ihr Arbeitgeber gesetzlich verpflichtet, <strong>55%</strong> einzubehalten — der maximale Notfall-Steuersatz. Das ist keine Strafe; es ist der Systemstandard, wenn keine Karte vorhanden ist. Aber Sie verlieren den größten Teil Ihres ersten Gehalts, wenn Sie das nicht geregelt haben.</p>
 <p><strong>Holen Sie sich Ihre skattekort sofort nach Erhalt Ihrer CPR-Nummer:</strong></p>
 <ol class="step-list">
   <li><span class="step-num">1</span>Gehen Sie zu <a href="https://skat.dk/en-us" target="_blank" rel="noopener">skat.dk</a> und melden Sie sich mit MitID an</li>
-  <li><span class="step-num">2</span>Klicken Sie auf "Tax card and withholding tax" (Skattekort og traekprocent)</li>
-  <li><span class="step-num">3</span>Pruefen Sie Ihre vorlaeufige Einkommensscha etzung (forskudsopgorelse) — SKATs Schaetzung dessen, was Sie verdienen und schulden werden</li>
-  <li><span class="step-num">4</span>Ihr Arbeitgeber erhaelt Ihre Steuerkarte automatisch — Sie muessen sie nicht manuell senden</li>
+  <li><span class="step-num">2</span>Klicken Sie auf "Tax card and withholding tax" (Skattekort og trækprocent)</li>
+  <li><span class="step-num">3</span>Prüfen Sie Ihre vorläufige Einkommensschätzung (forskudsopgørelse) — SKATs Schätzung dessen, was Sie verdienen und schulden werden</li>
+  <li><span class="step-num">4</span>Ihr Arbeitgeber erhält Ihre Steuerkarte automatisch — Sie müssen sie nicht manuell senden</li>
 </ol>
 <p><strong>Zwei Arten von Steuerkarten:</strong></p>
 <ul>
   <li><strong>Frikort</strong> — wenn Ihr Gesamtjahreseinkommen unter 54.100 DKK liegt (personfradrag 2026). Sie zahlen bis zu diesem Betrag null Steuer.</li>
-  <li><strong>Bikort</strong> — fuer eine Nebenstelle. Ihr Hauptarbeitgeber verwendet Ihre Hauptkarte; der Nebenarbeitgeber verwendet den bikort (Pauschalsatz 40% ohne Freibetrag).</li>
+  <li><strong>Bikort</strong> — für eine Nebenstelle. Ihr Hauptarbeitgeber verwendet Ihre Hauptkarte; der Nebenarbeitgeber verwendet den bikort (Pauschalsatz 40% ohne Freibetrag).</li>
 </ul>
-<p class="callout-warning">Aktualisieren Sie Ihre forskudsopgorelse, wenn sich Ihre Umstaende aendern — neuer Job, Gehaltserhoe hung, Unternehmensgruendung, Mieteinnahmen. Fehler bedeuten entweder eine grosse Rechnung oder eine Erstattung am Jahresende. SKAT bestraft Sie nicht fuer proaktive Anpassungen.</p>
+<p class="callout-warning">Aktualisieren Sie Ihre forskudsopgørelse, wenn sich Ihre Umstände ändern — neuer Job, Gehaltserhöhung, Unternehmensgründung, Mieteinnahmen. Fehler bedeuten entweder eine große Rechnung oder eine Erstattung am Jahresende. SKAT bestraft Sie nicht für proaktive Anpassungen.</p>
 <a href="https://skat.dk/en-us/individuals/tax-card" target="_blank" rel="noopener">→ Steuerkarte auf skat.dk (offiziell, Englisch)</a>`,
           uk:`<p>Ваша <strong>skattekort</strong> (податкова картка) повідомляє роботодавцю, скільки саме податку утримати з вашої зарплати. Без неї роботодавець зобов'язаний за законом утримувати <strong>55%</strong> — максимальна аварійна ставка. Це не штраф — це стандарт системи при відсутності картки. Але ви втратите більшу частину першої зарплати, якщо не впорядкуєте це.</p>
 <p><strong>Отримайте skattekort одразу після отримання номера CPR:</strong></p>
@@ -2387,7 +2485,21 @@ de:`<p>Ihr <strong>skattekort</strong> (Steuerkarte) teilt Ihrem Arbeitgeber gen
 </ul>
 <p class="callout-warning">حالات بدلنے پر forskudsopgørelse اپ ڈیٹ کریں — نئی نوکری، تنخواہ میں اضافہ، کمپنی شروع کرنا، کرایہ کی آمدنی۔ غلطی سال کے آخر میں بڑا بل یا ریفنڈ لا سکتی ہے۔ SKAT فعال طور پر تصحیح کرنے پر جرمانہ نہیں کرتا۔</p>
 <a href="https://skat.dk/en-us/individuals/tax-card" target="_blank" rel="noopener">→ skat.dk پر ٹیکس کارڈ (سرکاری، انگریزی)</a>`,
-          fa:`<p><strong>skattekort</strong> (کارت مالیاتی) به کارفرما می‌گوید چه مقدار از حقوق شما کسر شود. بدون آن، کارفرما طبق قانون ملزم به کسر <strong>۵۵٪</strong> است — بالاترین نرخ اضطراری. این جریمه نیست، بلکه پیش‌فرض سیستم در غیاب کارت است. اما اگر ترتیب آن را ندهید، بیشتر اولین حقوق از دست می‌رود.</p>` }
+          fa:`<p><strong>skattekort</strong> (کارت مالیاتی) شما به کارفرمایتان می‌گوید دقیقاً چه مقدار مالیات از حقوق شما کسر کند. بدون آن، کارفرمای شما طبق قانون موظف است <strong>۵۵٪ (trækprocent på 55٪)</strong> کسر کند، یعنی بالاترین نرخ اضطراری. این جریمه نیست، بلکه حالت پیش‌فرض نظام دانمارک در نبود کارت است. اما اگر این کار را انجام نداده باشید، بیشتر اولین حقوق خود را از دست می‌دهید.</p>
+<p><strong>بلافاصله پس از دریافت شماره‌ی CPR، skattekort خود را بگیرید:</strong></p>
+<ol class="step-list">
+  <li><span class="step-num">1</span>به <a href="https://skat.dk/en-us" target="_blank" rel="noopener">skat.dk</a> بروید و با MitID وارد شوید</li>
+  <li><span class="step-num">2</span>روی «کارت مالیاتی و نرخ کسر مالیات» (Skattekort og trækprocent) کلیک کنید</li>
+  <li><span class="step-num">3</span>برآورد اولیه‌ی درآمد خود (forskudsopgørelse) را بررسی کنید: این برآورد SKAT از درآمدی است که به دست خواهید آورد و مالیاتی که بدهکار خواهید شد</li>
+  <li><span class="step-num">4</span>کارفرمای شما کارت مالیاتی‌تان را به‌طور خودکار دریافت می‌کند و لازم نیست خودتان آن را بفرستید</li>
+</ol>
+<p><strong>دو نوع کارت مالیاتی:</strong></p>
+<ul>
+  <li><strong>Frikort</strong>: اگر کل درآمد سالانه‌ی شما کمتر از ۵۴٬۱۰۰ DKK (personfradrag سال ۲۰۲۶) باشد. تا این مبلغ هیچ مالیاتی نمی‌پردازید.</li>
+  <li><strong>Bikort</strong>: برای شغل دوم. کارفرمای اصلی شما از کارت اصلی‌تان استفاده می‌کند و کارفرمای دوم از bikort (نرخ ثابت ۴۰٪ بدون هیچ معافیتی).</li>
+</ul>
+<p class="callout-warning">اگر شرایط شما تغییر کرد، برآورد اولیه‌ی درآمد خود (forskudsopgørelse) را به‌روز کنید: شغل جدید، افزایش حقوق، راه‌اندازی شرکت یا کسب درآمد از اجاره. اگر این برآورد نادرست باشد، در پایان سال یا صورت‌حساب سنگینی دریافت می‌کنید یا مبلغی به شما بازپرداخت می‌شود. SKAT شما را به خاطر اصلاح به‌موقع و پیش‌دستانه‌ی آن جریمه نمی‌کند.</p>
+<a href="https://skat.dk/en-us/individuals/tax-card" target="_blank" rel="noopener">→ کارت مالیاتی در skat.dk (سایت رسمی، به انگلیسی)</a>` }
       },
       {
         icon: "📋",
@@ -2477,23 +2589,23 @@ es:`<p>Cada año en <strong>marzo</strong>, SKAT publica tu <strong>årsopgørel
 </ul>
 <p>También puedes presentar deducciones que faltaron manualmente en skat.dk con hasta 3 años de retroactividad. Muchos recién llegados pierden deducciones en su primer año y pueden reclamarlas después.</p>
 <a href="https://skat.dk/en-us/individuals/tax-assessment-notice/tax-assessment-notice-aarsopgoerelse" target="_blank" rel="noopener">→ Guía de årsopgørelse (SKAT oficial)</a>`,
-de:`<p>Jedes Jahr im <strong>Maerz</strong> veroef fentlicht SKAT Ihre <strong>aarsopgoerelse</strong> (Jahressteuerbescheid) — die endgueltige Steuerklaerung fuer das vergangene Jahr. Sie vergleicht, was Sie tatsaechlich verdient und gezahlt haben, mit Ihrer Schaetzung, und berechnet, ob Sie Geld schulden oder eine Erstattung erhalten.</p>
-<p><strong>Die gute Nachricht:</strong> Die meisten Menschen erhalten eine Erstattung. Daenen erhalten durchschnittlich etwa 5.000–8.000 DKK pro Jahr zurueck.</p>
-<p><strong>Haeufige Gruende fuer eine Erstattung:</strong></p>
+de:`<p>Jedes Jahr im <strong>März</strong> veröffentlicht SKAT Ihre <strong>årsopgørelse</strong> (Jahressteuerbescheid) — die endgültige Steuererklärung für das vergangene Jahr. Sie vergleicht, was Sie tatsächlich verdient und gezahlt haben, mit Ihrer Schätzung, und berechnet, ob Sie Geld schulden oder eine Erstattung erhalten.</p>
+<p><strong>Die gute Nachricht:</strong> Die meisten Menschen erhalten eine Erstattung. Dänen erhalten durchschnittlich etwa 5.000–8.000 DKK pro Jahr zurück.</p>
+<p><strong>Häufige Gründe für eine Erstattung:</strong></p>
 <ul>
-  <li>Fahrtkostenabzug (befordringsfradrag) — wenn Ihr Arbeitsweg ueber 24 km in eine Richtung betraegt, koennen Sie die ueberschuessigen Kilometer abziehen</li>
+  <li>Fahrtkostenabzug (befordringsfradrag) — wenn Ihr Arbeitsweg über 24 km in eine Richtung beträgt, können Sie die überschüssigen Kilometer abziehen</li>
   <li>Zinsen auf Darlehen (rentefradrag)</li>
-  <li>Gewerkschaftsbeitraege (fagforeningskontingent)</li>
-  <li>A-kasse-Beitraege (Arbeitslosenversicherung)</li>
-  <li>Spendenabzuege (bis zu 20.000 DKK/Jahr, 2026)</li>
+  <li>Gewerkschaftsbeiträge (fagforeningskontingent)</li>
+  <li>A-kasse-Beiträge (Arbeitslosenversicherung)</li>
+  <li>Spendenabzüge (bis zu 20.000 DKK/Jahr, 2026)</li>
 </ul>
-<p><strong>So lesen Sie Ihre aarsopgoerelse:</strong></p>
+<p><strong>So lesen Sie Ihre årsopgørelse:</strong></p>
 <ul>
-  <li>Gruene Zahl = Erstattung (wird im April automatisch auf NemKonto ueberwiesen)</li>
+  <li>Grüne Zahl = Erstattung (wird im April automatisch auf NemKonto überwiesen)</li>
   <li>Rote Zahl = Sie schulden SKAT Geld (wird von NemKonto abgezogen, oder Sie zahlen manuell)</li>
 </ul>
-<p>Sie koennen fehlende Abzuege auch manuell auf skat.dk bis zu 3 Jahre rueckwirkend einreichen. Viele Neuankoemmlinge versaeumen Abzuege in ihrem ersten Jahr und koennen diese nachfordern.</p>
-<a href="https://skat.dk/en-us/individuals/tax-assessment-notice/tax-assessment-notice-aarsopgoerelse" target="_blank" rel="noopener">→ Anleitung zur aarsopgoerelse (SKAT offiziell)</a>`,
+<p>Sie können fehlende Abzüge auch manuell auf skat.dk bis zu 3 Jahre rückwirkend einreichen. Viele Neuankömmlinge versäumen Abzüge in ihrem ersten Jahr und können diese nachfordern.</p>
+<a href="https://skat.dk/en-us/individuals/tax-assessment-notice/tax-assessment-notice-aarsopgoerelse" target="_blank" rel="noopener">→ Anleitung zur årsopgørelse (SKAT offiziell)</a>`,
           uk:`<p>Щороку у <strong>березні</strong> SKAT публікує вашу <strong>årsopgørelse</strong> — остаточну податкову відомість за попередній рік. Вона порівнює те, що ви фактично заробили і заплатили, з вашою оцінкою, і розраховує, чи ви щось заборгували, чи вам повернуть гроші.</p>
 <p><strong>Гарна новина:</strong> більшість людей отримує відшкодування. Датчани отримують у середньому близько 5 000–8 000 DKK на рік.</p>
 <p><strong>Типові причини відшкодування:</strong></p>
@@ -2511,22 +2623,23 @@ de:`<p>Jedes Jahr im <strong>Maerz</strong> veroef fentlicht SKAT Ihre <strong>a
 </ul>
 <p>Ви також можете вручну внести пропущені вирахування на skat.dk за останні 3 роки. Багато новоприбулих пропускають вирахування в перший рік і можуть повернути їх потім.</p>
 <a href="https://skat.dk/en-us/individuals/tax-assessment-notice/tax-assessment-notice-aarsopgoerelse" target="_blank" rel="noopener">→ Посібник з årsopgørelse (SKAT офіційний)</a>`,
-               pl:`<p>Co roku w marcu SKAT wysyła Ci <strong>årsopgørelse</strong> — roczne zeznanie podatkowe. Pokazuje łączny dochód, zapłacony podatek i czy masz nadpłatę, czy niedopłatę.</p>
-<p><strong>Co zrobić:</strong></p>
+               pl:`<p>Co roku w <strong>marcu</strong> SKAT publikuje Twoje <strong>årsopgørelse</strong>, czyli ostateczne rozliczenie podatkowe za poprzedni rok. Porównuje ono, ile faktycznie zarobiłeś i zapłaciłeś, z Twoimi wcześniejszymi szacunkami i wylicza, czy musisz dopłacić, czy dostaniesz zwrot.</p>
+<p><strong>Dobra wiadomość:</strong> większość osób dostaje zwrot. Duńczycy otrzymują średnio około 5 000–8 000 DKK zwrotu rocznie.</p>
+<p><strong>Najczęstsze powody zwrotu:</strong></p>
 <ul>
-  <li>Zaloguj się na <a href="https://skat.dk" target="_blank" rel="noopener">skat.dk</a> przez MitID i sprawdź zeznanie</li>
-  <li><strong>Nadpłata</strong>: zwrot trafia automatycznie na NemKonto w ciągu kilku tygodni</li>
-  <li><strong>Niedopłata</strong>: płać jednorazowo lub rozkładaj na raty w kolejnym roku</li>
+  <li>Ulga na dojazdy (befordringsfradrag): jeśli Twoja droga do pracy przekracza 24 km w jedną stronę, możesz odliczyć nadwyżkowe kilometry</li>
+  <li>Odsetki od kredytów (rentefradrag)</li>
+  <li>Składki związkowe (fagforeningskontingent)</li>
+  <li>Składki na ubezpieczenie od bezrobocia / a-kasse</li>
+  <li>Darowizny na cele charytatywne (do 20 000 DKK/rok, 2026)</li>
 </ul>
-<p><strong>Typowe odliczenia:</strong></p>
+<p><strong>Jak czytać årsopgørelse:</strong></p>
 <ul>
-  <li>Koszty dojazdu (befordringsfradrag) — powyżej 24 km dziennie</li>
-  <li>Składki na związek zawodowy i A-kasę</li>
-  <li>Darowizny na zatwierdzone organizacje (do 20 000 DKK/rok)</li>
-  <li>Odsetki od kredytu (rentefradrag)</li>
+  <li>Zielona liczba = zwrot (wpłacany automatycznie na NemKonto w kwietniu)</li>
+  <li>Czerwona liczba = jesteś winien pieniądze SKAT (kwota zostanie pobrana z NemKonto albo możesz zapłacić ją samodzielnie)</li>
 </ul>
-<p>Możesz ręcznie dodać pominięte odliczenia za ostatnie 3 lata na skat.dk.</p>
-<a href="https://skat.dk/en-us/individuals/tax-assessment-notice/tax-assessment-notice-aarsopgoerelse" target="_blank" rel="noopener">→ Przewodnik po årsopgørelse (SKAT oficjalne)</a>`,
+<p>Pominięte odliczenia możesz też zgłosić ręcznie na skat.dk, do 3 lat wstecz. Wielu nowo przybyłych pomija odliczenia w pierwszym roku i może je później odzyskać.</p>
+<a href="https://skat.dk/en-us/individuals/tax-assessment-notice/tax-assessment-notice-aarsopgoerelse" target="_blank" rel="noopener">→ Przewodnik po årsopgørelsen (oficjalna strona SKAT)</a>`,
           ur:`<p>ہر سال <strong>مارچ</strong> میں، SKAT (ڈنمارک کا محکمہ ٹیکس) آپ کی <strong>årsopgørelse</strong> (سالانہ ٹیکس بیان) شائع کرتا ہے۔ یہ آپ نے جو اصل میں کمایا اور ادا کیا اس کا آپ کے اندازے سے موازنہ کرتا ہے، اور حساب لگاتا ہے کہ آپ پیسے واجب الادا ہیں یا ریفنڈ ملے گا۔</p>
 <p><strong>اچھی خبر:</strong> زیادہ تر لوگوں کو ریفنڈ ملتا ہے۔ ڈینش لوگوں کو اوسطاً سالانہ تقریباً DKK 5,000–8,000 ریفنڈ ملتا ہے۔</p>
 <p><strong>ریفنڈ کی عام وجوہات:</strong></p>
@@ -2544,7 +2657,23 @@ de:`<p>Jedes Jahr im <strong>Maerz</strong> veroef fentlicht SKAT Ihre <strong>a
 </ul>
 <p>آپ skat.dk پر 3 سال پیچھے تک چھوٹی ہوئی کٹوتیاں بھی دستی داخل کر سکتے ہیں۔ پہلے سال میں بہت سے نئے آنے والے کٹوتیاں چھوڑ دیتے ہیں اور واپس لے سکتے ہیں۔</p>
 <a href="https://skat.dk/en-us/individuals/tax-assessment-notice/tax-assessment-notice-aarsopgoerelse" target="_blank" rel="noopener">→ årsopgørelse کا رہنما (SKAT سرکاری)</a>`,
-          fa:`<p>هر سال در <strong>مارس</strong>، SKAT (اداره مالیات دانمارک) <strong>årsopgørelse</strong> (اظهارنامه مالیاتی سالانه) شما را منتشر می‌کند. این میزان واقعی درآمد و مالیات پرداختی را با تخمین مقایسه می‌کند و محاسبه می‌کند که آیا بدهکارید یا مستحق استرداد هستید.</p>` }
+          fa:`<p>هر سال در <strong>مارس</strong>، SKAT <strong>årsopgørelse</strong> شما را منتشر می‌کند، یعنی صورت‌حساب نهایی مالیات سال گذشته. این سند درآمد واقعی و مالیات واقعاً پرداخت‌شده‌ی شما را با برآوردتان مقایسه می‌کند و محاسبه می‌کند که آیا بدهکارید یا مبلغی به شما بازپرداخت می‌شود.</p>
+<p><strong>خبر خوب:</strong> بیشتر مردم بازپرداخت دریافت می‌کنند. دانمارکی‌ها به‌طور میانگین سالانه حدود ۵٬۰۰۰ تا ۸٬۰۰۰ DKK بازپرداخت می‌گیرند.</p>
+<p><strong>دلایل رایج بازپرداخت:</strong></p>
+<ul>
+  <li>کسر هزینه‌ی رفت‌وآمد (befordringsfradrag): اگر مسیر رفت‌وآمد شما به محل کار در هر طرف بیش از ۲۴ کیلومتر باشد، می‌توانید کیلومترهای اضافه را کسر کنید</li>
+  <li>بهره‌ی وام‌ها (rentefradrag)</li>
+  <li>حق عضویت اتحادیه‌ی صنفی (fagforeningskontingent)</li>
+  <li>حق بیمه‌ی بیکاری / پرداخت‌های a-kasse</li>
+  <li>کمک‌های خیریه (تا ۲۰٬۰۰۰ DKK در سال، ۲۰۲۶)</li>
+</ul>
+<p><strong>چگونه årsopgørelse خود را بخوانید:</strong></p>
+<ul>
+  <li>عدد سبز = بازپرداخت (در آوریل به‌طور خودکار به NemKonto شما واریز می‌شود)</li>
+  <li>عدد قرمز = به SKAT بدهکارید (از NemKonto کسر می‌شود، یا می‌توانید خودتان آن را پرداخت کنید)</li>
+</ul>
+<p>همچنین می‌توانید کسورات جاافتاده را تا ۳ سال به عقب، خودتان در skat.dk ثبت کنید. بسیاری از تازه‌واردان در سال اول برخی کسورات را از قلم می‌اندازند و می‌توانند آن‌ها را بعداً مطالبه کنند.</p>
+<a href="https://skat.dk/en-us/individuals/tax-assessment-notice/tax-assessment-notice-aarsopgoerelse" target="_blank" rel="noopener">→ راهنمای årsopgørelsen (سایت رسمی SKAT)</a>` }
       },
       {
         icon: "📱",
@@ -2654,34 +2783,51 @@ de:`<p><strong>MobilePay</strong> wird von rund 4,4 Millionen Dänen genutzt —
 </ul>
 <p><strong>Також можна використовувати MobilePay для:</strong> поділу орендної плати з сусідами по квартирі, оплати няні, покупок на Facebook Marketplace, паркування (MobilePay Parking) та пожертвувань благодійним організаціям.</p>
 <a href="https://mobilepay.dk/hjaelp/mobilepay-bruger" target="_blank" rel="noopener">→ Допомога MobilePay (доступна англійська)</a>`,
-               pl:`<p><strong>MobilePay</strong> to duński standard płatności mobilnych — używany przez niemal każdego. Płać w kawiarniach, dziel rachunki ze znajomymi, opłacaj czynsz i parkowanie.</p>
+               pl:`<p>Z <strong>MobilePay</strong> korzysta około 4,4 miliona Duńczyków, czyli prawie 75% całej populacji. Bez tej aplikacji nie podzielisz rachunku w restauracji, nie zapłacisz na straganie na targu, w wielu miastach nie opłacisz parkowania i nie wyślesz pieniędzy duńskim znajomym. Nie jest to coś opcjonalnego.</p>
 <p><strong>Jak zacząć:</strong></p>
 <ol class="step-list">
   <li><span class="step-num">1</span>Pobierz MobilePay z App Store lub Google Play</li>
-  <li><span class="step-num">2</span>Zarejestruj się duńskim numerem telefonu i kontem bankowym</li>
-  <li><span class="step-num">3</span>Zweryfikuj tożsamość przez MitID</li>
+  <li><span class="step-num">2</span>Połącz aplikację ze swoim duńskim numerem telefonu i duńskim kontem bankowym</li>
+  <li><span class="step-num">3</span>Zweryfikuj się przez MitID</li>
 </ol>
-<p><strong>Opłaty (2026):</strong></p>
+<p><strong>Koszty (2026):</strong></p>
 <ul>
-  <li>Przesyłanie pieniędzy: bezpłatnie do 4 000 DKK tej samej osobie w ciągu 24 godzin; 1% od nadwyżki</li>
-  <li>Płatności u przedsiębiorców: zależnie od sklepu</li>
+  <li>Odbieranie pieniędzy: bezpłatnie</li>
+  <li>Wysyłanie pieniędzy: bezpłatnie do 4 000 DKK dla tej samej osoby w ciągu 24 godzin; 1% od kwoty powyżej tego limitu</li>
+  <li>Płatności dla firm: zależnie od sprzedawcy</li>
 </ul>
+<p><strong>MobilePay przyda Ci się też do:</strong> dzielenia czynszu ze współlokatorami, płacenia opiekunce do dziecka, zakupów na Facebook Marketplace, parkowania samochodu (MobilePay Parking) i przekazywania darowizn na cele charytatywne.</p>
 <a href="https://mobilepay.dk/hjaelp/mobilepay-bruger" target="_blank" rel="noopener">→ Pomoc MobilePay (dostępna po angielsku)</a>`,
-          ur:`<p><strong>MobilePay</strong> تقریباً 4.4 ملین ڈینش لوگ استعمال کرتے ہیں — یعنی پوری آبادی کا تقریباً 75%۔ اس کے بغیر آپ ریستورانوں میں بل تقسیم نہیں کر سکتے، بازار اسٹالز پر نہیں دے سکتے، بہت سے شہروں میں پارکنگ نہیں کر سکتے، یا ڈینش دوستوں کو پیسے نہیں بھیج سکتے۔ یہ اختیاری نہیں ہے۔</p>
-<p><strong>کیسے حاصل کریں:</strong></p>
+          ur:`<p><strong>MobilePay</strong> ڈنمارک کے تقریباً 4.4 ملین لوگ استعمال کرتے ہیں، یعنی پوری آبادی کا تقریباً 75%۔ اگر یہ آپ کے پاس نہیں ہے تو آپ ریستورانوں میں بل آپس میں تقسیم نہیں کر سکتے، بازار کے اسٹالز پر ادائیگی نہیں کر سکتے، بہت سے شہروں میں پارکنگ کی ادائیگی نہیں کر سکتے، اور نہ ہی ڈینش دوستوں کو پیسے بھیج سکتے ہیں۔ یہ اختیاری نہیں ہے۔</p>
+<p><strong>اسے کیسے حاصل کریں:</strong></p>
 <ol class="step-list">
-  <li><span class="step-num">1</span>App Store یا Google Play سے MobilePay ڈاؤنلوڈ کریں</li>
-  <li><span class="step-num">2</span>اپنا ڈینش فون نمبر اور ڈینش بینک اکاؤنٹ لنک کریں</li>
-  <li><span class="step-num">3</span>MitID سے تصدیق کریں</li>
+  <li><span class="step-num">1</span>App Store یا Google Play سے MobilePay ڈاؤن لوڈ کریں</li>
+  <li><span class="step-num">2</span>اپنا ڈینش فون نمبر اور ڈینش بینک اکاؤنٹ اس سے منسلک کریں</li>
+  <li><span class="step-num">3</span>MitID کے ذریعے تصدیق کریں</li>
 </ol>
-<p><strong>فیسیں (2026):</strong></p>
+<p><strong>اخراجات (2026):</strong></p>
 <ul>
-  <li>پیسے وصول کرنا: مفت</li>
-  <li>پیسے بھیجنا: 24 گھنٹوں کے اندر ایک ہی شخص کو 4,000 DKK تک مفت؛ اس حد سے زائد رقم پر 1% فیس</li>
-  <li>تاجروں کو ادائیگی: تاجر کے لحاظ سے مختلف</li>
+  <li>رقم وصول کرنا: مفت</li>
+  <li>رقم بھیجنا: ایک ہی شخص کو 24 گھنٹوں کے اندر 4,000 DKK تک مفت؛ اس سے زائد رقم پر 1%</li>
+  <li>کاروباری ادائیگیاں: دکاندار یا کاروبار کے لحاظ سے مختلف</li>
 </ul>
-<a href="https://mobilepay.dk/hjaelp/mobilepay-bruger" target="_blank" rel="noopener">→ MobilePay مدد (انگریزی دستیاب)</a>`,
-          fa:`<p><strong>MobilePay</strong> را تقریباً ۴٫۴ میلیون نفر دانمارکی — حدود ۷۵٪ جمعیت — استفاده می‌کنند. بدون آن نمی‌توانید در رستوران‌ها قبض تقسیم کنید، در غرفه‌های بازار بپردازید، در بسیاری از شهرها پارک کنید یا به دوستان دانمارکی پول بفرستید. این اختیاری نیست.</p>` }
+<p><strong>آپ MobilePay کو ان کاموں کے لیے بھی استعمال کر سکتے ہیں:</strong> ساتھ رہنے والوں کے ساتھ کرایہ تقسیم کرنا، اپنے بے بی سٹر کو ادائیگی کرنا، Facebook Marketplace سے خریداری کرنا، گاڑی کی پارکنگ (MobilePay Parking)، اور خیراتی اداروں کو عطیہ دینا۔</p>
+<a href="https://mobilepay.dk/hjaelp/mobilepay-bruger" target="_blank" rel="noopener">→ MobilePay مدد (انگریزی میں دستیاب)</a>`,
+          fa:`<p>تقریباً ۴٫۴ میلیون دانمارکی از <strong>MobilePay</strong> استفاده می‌کنند، یعنی نزدیک به ۷۵٪ کل جمعیت. اگر آن را نداشته باشید، نمی‌توانید در رستوران‌ها صورت‌حساب را با دیگران تقسیم کنید، در غرفه‌های بازار پرداخت کنید، در بسیاری از شهرها هزینه‌ی پارکینگ را بپردازید یا برای دوستان دانمارکی خود پول بفرستید. داشتن آن اختیاری نیست.</p>
+<p><strong>چگونه آن را راه‌اندازی کنید:</strong></p>
+<ol class="step-list">
+  <li><span class="step-num">1</span>MobilePay را از App Store یا Google Play دانلود کنید</li>
+  <li><span class="step-num">2</span>شماره‌ی تلفن دانمارکی و حساب بانکی دانمارکی خود را به آن متصل کنید</li>
+  <li><span class="step-num">3</span>با MitID هویت خود را تأیید کنید</li>
+</ol>
+<p><strong>هزینه‌ها (۲۰۲۶):</strong></p>
+<ul>
+  <li>دریافت پول: رایگان</li>
+  <li>ارسال پول: تا ۴٬۰۰۰ DKK به یک نفر در مدت ۲۴ ساعت رایگان است، و برای مبلغ بیشتر از آن ۱٪ کارمزد گرفته می‌شود</li>
+  <li>پرداخت به کسب‌وکارها: بسته به فروشنده متفاوت است</li>
+</ul>
+<p><strong>همچنین می‌توانید از MobilePay برای این کارها استفاده کنید:</strong> تقسیم اجاره با هم‌خانه‌ها، پرداخت به پرستار کودک، خرید از Facebook Marketplace، پارک خودرو (MobilePay Parking) و کمک به مؤسسات خیریه.</p>
+<a href="https://mobilepay.dk/hjaelp/mobilepay-bruger" target="_blank" rel="noopener">→ راهنمای MobilePay (به انگلیسی هم موجود است)</a>` }
       },
       {
         icon: "🏛️",
@@ -2749,22 +2895,33 @@ de:`<p>Das dänische Rentensystem basiert auf drei verschiedenen Säulen. Das Ve
 </table>
 <p class="callout-warning"><strong>Важливо для новоприбулих:</strong> Ваша трудова пенсія належить вам. Якщо ви залишите Данію, ви можете забрати її або залишити інвестованою. Але якщо ви працюєте без участі у пенсійному плані (наприклад, як самозайнята особа), ви маєте подбати про це самостійно. Пенсійні внески також є податково вирахуваними.</p>
 <p>Усі свої пенсійні заощадження можна переглянути в одному місці на <a href="https://www.pensionsinfo.dk" target="_blank" rel="noopener">pensionsinfo.dk</a>.</p>`,
-               pl:`<p>Duński system emerytalny składa się z trzech filarów:</p>
-<ul>
-  <li><strong>Folkepension</strong> — państwowa emerytura podstawowa dla wszystkich zamieszkałych w Danii. Wysokość zależy od liczby lat zamieszkania (pełna emerytura po 40 latach). Wiek emerytalny: 67 lat (z podwyżką).</li>
-  <li><strong>Arbejdsmarkedspension</strong> — pracownicza emerytura zakładowa. Ustalana w umowie zbiorowej lub przez pracodawcę. Zazwyczaj 12–17% wynagrodzenia brutto (składka pracodawcy + pracownika). Zaczyna się automatycznie przy wielu zatrudnieniach.</li>
-  <li><strong>Privat pension</strong> — prywatna emerytura dobrowolna. Odliczalna podatkowo do określonego limitu.</li>
-</ul>
-<p><strong>Jako nowo przybyły:</strong> sprawdź, czy Twoja umowa o pracę zawiera emeryturę zakładową. Jeśli tak, jest ona automatycznie odprowadzana. Sprawdź swoje składki na <a href="https://www.pensionsinfo.dk" target="_blank" rel="noopener">pensionsinfo.dk</a>.</p>`,
-          ur:`<p>ڈنمارک کا پنشن نظام تین الگ الگ ستونوں پر بنا ہے:</p>
-<ul>
-  <li><strong>Folkepension</strong> — ریاستی پنشن، 67 سال کی عمر سے (2030 میں 68 ہو جائے گی)</li>
-  <li><strong>ATP</strong> — لازمی اضافی پنشن، خود بخود کاٹی جاتی ہے</li>
-  <li><strong>Arbejdsmarkedspension</strong> — آجر کی پیشہ ورانہ پنشن — سب سے اہم</li>
-</ul>
-<p class="callout-warning"><strong>نئے آنے والوں کے لیے اہم:</strong> آپ کی پیشہ ورانہ پنشن آپ کی ہے۔ اگر آپ ڈنمارک چھوڑتے ہیں تو ساتھ لے جا سکتے ہیں یا سرمایہ کاری میں چھوڑ سکتے ہیں۔ لیکن اگر بغیر پنشن اسکیم کے کام کرتے ہیں (مثلاً خود مختار)، تو خود انتظام کریں۔ پنشن کنٹریبیوشن بھی ٹیکس کٹوتی کے قابل ہیں۔</p>
-<p>اپنی تمام پنشن بچتیں ایک جگہ دیکھیں <a href="https://www.pensionsinfo.dk" target="_blank" rel="noopener">pensionsinfo.dk</a> پر۔</p>`,
-          fa:`<p>سیستم بازنشستگی دانمارک بر سه رکن جداگانه بنا شده است:</p>` }
+               pl:`<p>Duński system emerytalny opiera się na trzech odrębnych filarach. Zrozumienie wszystkich trzech ma duży wpływ na Twoją emeryturę.</p>
+<table class="info-table">
+  <tr><th>Filar</th><th>Czym jest</th><th>Kto płaci</th><th>Kwota (2026)</th></tr>
+  <tr><td><strong>Folkepension</strong></td><td>Emerytura państwowa od 67. roku życia (wiek wzrośnie do 68 lat w 2030 r.)</td><td>Państwo (finansowana z podatków)</td><td>~16 273 DKK/miesiąc (osoba samotna, pełna kwota)</td></tr>
+  <tr><td><strong>ATP</strong></td><td>Obowiązkowa emerytura uzupełniająca, potrącana automatycznie</td><td>Pracownik + pracodawca</td><td>~99 DKK/miesiąc składki pracownika</td></tr>
+  <tr><td><strong>Arbejdsmarkedspension</strong></td><td>Emerytura zakładowa od pracodawcy, ta najważniejsza</td><td>Pracodawca (zwykle 2/3) + pracownik (1/3)</td><td>Zwykle łącznie 12–17% wynagrodzenia brutto</td></tr>
+</table>
+<p class="callout-warning"><strong>Ważne dla nowo przybyłych:</strong> Twoja emerytura zakładowa należy do Ciebie. Jeśli wyjedziesz z Danii, możesz zabrać ją ze sobą albo zostawić zainwestowaną. Jeśli jednak pracujesz tu, nie należąc do żadnego programu emerytalnego (np. jako osoba samozatrudniona), musisz sam zadbać o własną emeryturę. Składki emerytalne można też odliczyć od podatku.</p>
+<p>Wszystkie swoje oszczędności emerytalne zobaczysz w jednym miejscu na <a href="https://www.pensionsinfo.dk" target="_blank" rel="noopener">pensionsinfo.dk</a>.</p>`,
+          ur:`<p>ڈنمارک کا پنشن نظام تین الگ الگ نظاموں پر مبنی ہے۔ ان تینوں کو سمجھنا آپ کی ریٹائرمنٹ پر نمایاں اثر رکھتا ہے۔</p>
+<table class="info-table">
+  <tr><th>ستون</th><th>یہ کیا ہے</th><th>کون ادا کرتا ہے</th><th>رقم (2026)</th></tr>
+  <tr><td><strong>Folkepension</strong></td><td>ریاستی پنشن، 67 سال کی عمر سے (2030 میں بڑھ کر 68 سال)</td><td>ریاست (ٹیکسوں سے)</td><td>~16,273 DKK/ماہ (اکیلے فرد کے لیے، مکمل پنشن)</td></tr>
+  <tr><td><strong>ATP</strong></td><td>لازمی اضافی پنشن، خود بخود کاٹی جاتی ہے</td><td>ملازم + آجر</td><td>ملازم کا حصہ ~99 DKK/ماہ</td></tr>
+  <tr><td><strong>Arbejdsmarkedspension</strong></td><td>آجر کی پیشہ ورانہ پنشن، سب سے بڑی پنشن</td><td>آجر (عموماً 2/3) + ملازم (1/3)</td><td>عموماً کل ملا کر مجموعی تنخواہ کا 12–17%</td></tr>
+</table>
+<p class="callout-warning"><strong>نئے آنے والوں کے لیے اہم:</strong> آپ کی پیشہ ورانہ پنشن آپ کی ملکیت ہے۔ اگر آپ ڈنمارک چھوڑتے ہیں تو آپ اسے اپنے ساتھ لے جا سکتے ہیں یا سرمایہ کاری میں لگا رہنے دے سکتے ہیں۔ لیکن اگر آپ یہاں کسی پنشن اسکیم میں شامل ہوئے بغیر کام کرتے ہیں (مثلاً خود روزگار کے طور پر)، تو آپ کو اپنی پنشن کا انتظام خود کرنا ہوگا۔ پنشن کی ادائیگیاں ٹیکس میں قابل کٹوتی بھی ہیں۔</p>
+<p>آپ اپنی تمام پنشن بچت ایک ہی جگہ <a href="https://www.pensionsinfo.dk" target="_blank" rel="noopener">pensionsinfo.dk</a> پر دیکھ سکتے ہیں۔</p>`,
+          fa:`<p>نظام بازنشستگی دانمارک بر سه سیستم جداگانه بنا شده است. شناخت هر سه، تأثیر چشمگیری بر دوران بازنشستگی شما دارد.</p>
+<table class="info-table">
+  <tr><th>ستون</th><th>چیست</th><th>چه کسی می‌پردازد</th><th>مبلغ (۲۰۲۶)</th></tr>
+  <tr><td><strong>Folkepension</strong></td><td>مستمری دولتی، از ۶۷ سالگی (که در سال ۲۰۳۰ به ۶۸ سال می‌رسد)</td><td>دولت (تأمین‌شده از محل مالیات‌ها)</td><td>حدود ۱۶٬۲۷۳ DKK در ماه (فرد مجرد، مستمری کامل)</td></tr>
+  <tr><td><strong>ATP</strong></td><td>مستمری تکمیلی اجباری که به‌طور خودکار کسر می‌شود</td><td>کارمند + کارفرما</td><td>حدود ۹۹ DKK در ماه سهم کارمند</td></tr>
+  <tr><td><strong>Arbejdsmarkedspension</strong></td><td>مستمری شغلی کارفرما، که بزرگ‌ترین بخش است</td><td>کارفرما (معمولاً ۲/۳) + کارمند (۱/۳)</td><td>معمولاً در مجموع ۱۲ تا ۱۷٪ حقوق ناخالص</td></tr>
+</table>
+<p class="callout-warning"><strong>نکته‌ی مهم برای تازه‌واردان:</strong> مستمری شغلی شما متعلق به خودتان است. اگر دانمارک را ترک کنید، می‌توانید آن را با خود ببرید یا همچنان سرمایه‌گذاری‌شده باقی بگذارید. اما اگر بدون عضویت در یک طرح بازنشستگی در اینجا کار کنید (برای مثال به‌عنوان خویش‌فرما)، باید خودتان ترتیب آن را بدهید. حق بیمه‌های بازنشستگی همچنین از مالیات قابل کسر است.</p>
+<p>می‌توانید همه‌ی پس‌اندازهای بازنشستگی خود را یک‌جا در <a href="https://www.pensionsinfo.dk" target="_blank" rel="noopener">pensionsinfo.dk</a> ببینید.</p>` }
       },
       {
         icon: "🏦",
@@ -2828,7 +2985,7 @@ de:`<p>Die meisten dänischen Banken verlangen eine CPR-Nummer, um ein vollstän
   <tr><td><strong>Arbejdernes Landsbank</strong></td><td>Eingeschränktes Englisch</td><td>~40 DKK</td><td>Arbeitnehmer, Gewerkschaftsmitglieder</td></tr>
   <tr><td><strong>Wise (international)</strong></td><td>Volles Englisch</td><td>Kostenlos + niedrige Gebühren</td><td>Internationale Überweisungen, solange das dänische Konto noch aussteht</td></tr>
 </table>
-<p>Eröffnen Sie Ihr Konto und gehen Sie anschließend sofort auf <a href="https://www.nemkonto.dk" target="_blank" rel="noopener">nemkonto.dk</a>, um es als Ihre NemKonto zu registrieren.</p>`,
+<p>Eröffnen Sie Ihr Konto und gehen Sie anschließend sofort auf <a href="https://www.nemkonto.dk" target="_blank" rel="noopener">nemkonto.dk</a>, um es als Ihr NemKonto zu registrieren.</p>`,
           uk:`<p>Більшість данських банків вимагають номер CPR для відкриття повноцінного рахунку. Ось чесне порівняння:</p>
 <table class="info-table">
   <tr><th>Банк</th><th>Підтримка англійської</th><th>Щомісячна плата</th><th>Найкращий для</th></tr>
@@ -2839,15 +2996,16 @@ de:`<p>Die meisten dänischen Banken verlangen eine CPR-Nummer, um ein vollstän
   <tr><td><strong>Wise (міжнародний)</strong></td><td>Повна англійська</td><td>Безкоштовно + низькі збори</td><td>Міжнародних переказів в очікуванні данського рахунку</td></tr>
 </table>
 <p>Відкрийте рахунок і одразу зайдіть на <a href="https://www.nemkonto.dk" target="_blank" rel="noopener">nemkonto.dk</a> та зареєструйте його як свій NemKonto.</p>`,
-               pl:`<p>Aby otworzyć duńskie konto bankowe, zazwyczaj potrzebujesz: numeru CPR, paszportu/dowodu tożsamości i duńskiego adresu. Opcje dla nowo przybyłych:</p>
+               pl:`<p>Większość duńskich banków wymaga numeru CPR do otwarcia pełnego konta. Oto rzetelne porównanie:</p>
 <table class="info-table">
-  <tr><th>Bank</th><th>Konto online</th><th>Angielski</th><th>Opłaty</th><th>Dla nowo przybyłych</th></tr>
-  <tr><td><strong>Lunar</strong></td><td>✅ Tak</td><td>✅ Tak</td><td>Bezpłatne do 69 DKK/mies.</td><td>✅ Otwarcie online</td></tr>
-  <tr><td><strong>Revolut DK</strong></td><td>✅ Tak</td><td>✅ Tak</td><td>Bezpłatne/premium</td><td>✅ Szybki start</td></tr>
-  <tr><td><strong>Danske Bank</strong></td><td>✅ Tak</td><td>Częściowo</td><td>~0–50 DKK/mies.</td><td>⚠️ Może wymagać wizyty</td></tr>
-  <tr><td><strong>Nordea</strong></td><td>✅ Tak</td><td>Częściowo</td><td>~0–50 DKK/mies.</td><td>⚠️ Może wymagać wizyty</td></tr>
+  <tr><th>Bank</th><th>Obsługa po angielsku</th><th>Opłata miesięczna</th><th>Najlepszy dla</th></tr>
+  <tr><td><strong>Lunar</strong></td><td>Aplikacja w 100% po angielsku</td><td>Bezpłatnie (wersja podstawowa) / 49 DKK (Plus)</td><td>Nowo przybyłych, osób stawiających na bankowość cyfrową; czasem na początku nie trzeba numeru CPR</td></tr>
+  <tr><td><strong>Nordea</strong></td><td>Dobra obsługa po angielsku</td><td>~0–49 DKK</td><td>Przelewów międzynarodowych, doświadczonych specjalistów</td></tr>
+  <tr><td><strong>Danske Bank</strong></td><td>Dobra obsługa po angielsku</td><td>~0–79 DKK</td><td>Osób, które chcą pełnego zakresu usług; bank powszechnie akceptowany</td></tr>
+  <tr><td><strong>Arbejdernes Landsbank</strong></td><td>Ograniczona obsługa po angielsku</td><td>~40 DKK</td><td>Pracowników, członków związków zawodowych</td></tr>
+  <tr><td><strong>Wise (międzynarodowy)</strong></td><td>Pełna obsługa po angielsku</td><td>Bezpłatnie + niskie opłaty</td><td>Przelewów międzynarodowych w oczekiwaniu na duńskie konto</td></tr>
 </table>
-<p><strong>Wskazówka:</strong> Otwórz Lunar lub Revolut online natychmiast po otrzymaniu CPR, a następnie otwórz tradycyjne konto bankowe. Zarejestruj tradycyjne konto na <a href="https://www.nemkonto.dk" target="_blank" rel="noopener">nemkonto.dk</a> jako NemKonto.</p>`,
+<p>Otwórz konto, a potem od razu wejdź na <a href="https://www.nemkonto.dk" target="_blank" rel="noopener">nemkonto.dk</a> i zarejestruj je jako swoje NemKonto.</p>`,
           ur:`<p>ڈنمارک کے بیشتر بینکوں کو مکمل اکاؤنٹ کھولنے کے لیے CPR نمبر درکار ہے۔ یہاں ایمانداری سے موازنہ ہے:</p>
 <table class="info-table">
   <tr><th>بینک</th><th>انگریزی سپورٹ</th><th>ماہانہ فیس</th><th>بہترین برائے</th></tr>
@@ -2858,7 +3016,16 @@ de:`<p>Die meisten dänischen Banken verlangen eine CPR-Nummer, um ein vollstän
   <tr><td><strong>Wise (بین الاقوامی)</strong></td><td>مکمل انگریزی</td><td>مفت + کم فیسیں</td><td>ڈینش اکاؤنٹ انتظار کے دوران بین الاقوامی ترسیلات</td></tr>
 </table>
 <p>اکاؤنٹ کھولیں اور فوراً <a href="https://www.nemkonto.dk" target="_blank" rel="noopener">nemkonto.dk</a> پر جا کر اسے NemKonto کے طور پر رجسٹر کریں۔</p>`,
-          fa:`<p>اکثر بانک‌های دانمارکی برای افتتاح حساب کامل به شماره CPR نیاز دارند. اینجا مقایسه‌ای صادقانه آمده است:</p>` }
+          fa:`<p>بیشتر بانک‌های دانمارکی برای افتتاح حساب کامل به شماره‌ی CPR نیاز دارند. این مقایسه‌ای صادقانه است:</p>
+<table class="info-table">
+  <tr><th>بانک</th><th>پشتیبانی به انگلیسی</th><th>کارمزد ماهانه</th><th>مناسب برای</th></tr>
+  <tr><td><strong>Lunar</strong></td><td>اپلیکیشن ۱۰۰٪ انگلیسی</td><td>رایگان (پایه) / ۴۹ DKK (Plus)</td><td>تازه‌واردان، کسانی که خدمات دیجیتال را ترجیح می‌دهند؛ گاهی در ابتدا به CPR نیازی نیست</td></tr>
+  <tr><td><strong>Nordea</strong></td><td>انگلیسی خوب</td><td>حدود ۰ تا ۴۹ DKK</td><td>انتقال‌های بین‌المللی، متخصصان جاافتاده</td></tr>
+  <tr><td><strong>Danske Bank</strong></td><td>انگلیسی خوب</td><td>حدود ۰ تا ۷۹ DKK</td><td>خدمات کامل، پذیرش گسترده</td></tr>
+  <tr><td><strong>Arbejdernes Landsbank</strong></td><td>انگلیسی محدود</td><td>حدود ۴۰ DKK</td><td>کارگران، اعضای اتحادیه‌های کارگری</td></tr>
+  <tr><td><strong>Wise (بین‌المللی)</strong></td><td>کاملاً انگلیسی</td><td>رایگان + کارمزدهای پایین</td><td>انتقال‌های بین‌المللی تا زمانی که منتظر حساب دانمارکی هستید</td></tr>
+</table>
+<p>حساب خود را باز کنید، سپس بلافاصله به <a href="https://www.nemkonto.dk" target="_blank" rel="noopener">nemkonto.dk</a> بروید و آن را به‌عنوان NemKonto خود ثبت کنید.</p>` }
       }
     ],
     checklist: [
@@ -2874,7 +3041,7 @@ de:`<p>Die meisten dänischen Banken verlangen eine CPR-Nummer, um ein vollstän
     id: 5, icon: "🏥", color: "#2E6DA4",
     title: { en:"Healthcare", fr:"Santé", ar:"الرعاية الصحية", es:"Salud", da:"Sundhed", de:"Gesundheitsversorgung", uk:"Охорона Здоров'я", pl:"Opieka Zdrowotna", ur:"صحت کی دیکھ بھال", fa:"مراقبت بهداشتی" },
     subtitle: { en:"Your Body in Denmark", fr:"Votre Corps au Danemark", ar:"جسدك في الدنمارك", es:"Tu Cuerpo en Dinamarca", da:"Din krop i Danmark", de:"Ihr Körper in Dänemark", uk:"Ваше Здоров'я в Данії", pl:"Twoje Zdrowie w Danii", ur:"ڈنمارک میں آپ کی صحت", fa:"سلامت شما در دانمارک" },
-    intro: { en:"Denmark has one of the best healthcare systems in the world. It's free. Here's how to use it.", fr:"Le Danemark possède l'un des meilleurs systèmes de santé au monde. Il est gratuit.", ar:"الدنمارك لديها أحد أفضل أنظمة الرعاية الصحية في العالم. إنها مجانية.", es:"Dinamarca tiene uno de los mejores sistemas de salud del mundo. Es gratuito.", da:"Danmark har et af verdens bedste sundhedssystemer. Det er gratis.", de:"Dänemark verfügt über eines der besten Gesundheitssysteme der Welt. Es ist kostenlos. So nutzen Sie es.", uk:"У Данії одна з найкращих систем охорони здоров'я у світі. Вона безкоштовна. Ось як нею користуватися.", pl:"Dania ma jeden z najlepszych systemów opieki zdrowotnej na świecie. Jest bezpłatny. Oto jak z niego korzystać.", ur:"ڈنمارک میں دنیا کے بہترین صحت کے نظاموں میں سے ایک ہے۔ یہ مفت ہے۔ اسے استعمال کرنے کا طریقہ یہ ہے۔" },
+    intro: { en:"Denmark has one of the best healthcare systems in the world. It's free. Here's how to use it.", fr:"Le Danemark possède l'un des meilleurs systèmes de santé au monde. Il est gratuit.", ar:"الدنمارك لديها أحد أفضل أنظمة الرعاية الصحية في العالم. إنها مجانية.", es:"Dinamarca tiene uno de los mejores sistemas de salud del mundo. Es gratuito.", da:"Danmark har et af verdens bedste sundhedssystemer. Det er gratis.", de:"Dänemark verfügt über eines der besten Gesundheitssysteme der Welt. Es ist kostenlos. So nutzen Sie es.", uk:"У Данії одна з найкращих систем охорони здоров'я у світі. Вона безкоштовна. Ось як нею користуватися.", pl:"Dania ma jeden z najlepszych systemów opieki zdrowotnej na świecie. Jest bezpłatny. Oto jak z niego korzystać.", ur:"ڈنمارک میں دنیا کے بہترین صحت کے نظاموں میں سے ایک ہے۔ یہ مفت ہے۔ اسے استعمال کرنے کا طریقہ یہ ہے۔", fa:"دانمارک یکی از بهترین نظام‌های درمانی جهان را دارد و رایگان است. اینجا می‌بینید چگونه از آن استفاده کنید." },
     readTime: "12 min",
     lastUpdated: "2026-12",
     sections: [
@@ -2916,17 +3083,21 @@ de:`<p>Ihr <strong>sundhedskort</strong> (Krankenversicherungskarte) ist die gel
 <p class="callout-warning">До отримання sundhedskort ви <strong>не охоплені</strong> данською державною системою охорони здоров'я. Якщо потрібен лікар до її прибуття: зверніться до нічної клініки (lægevagten), зателефонуйте на 1813 за порадою, або відвідайте приватного лікаря і потім відшкодуйте витрати через SKAT. Також перевірте, чи покриває страхування вашої країни перехідний період.</p>
 <p>Якщо картку втрачено або пошкоджено: замовте заміну на <a href="https://sundhedskort.dk" target="_blank" rel="noopener">sundhedskort.dk</a> через MitID. Нова приходить протягом тижня.</p>
 <a href="https://www.sundhed.dk/borger/patientrettigheder/sygesikring-og-laegevalg/det-gule-sundhedskort/" target="_blank" rel="noopener">→ Про sundhedskort (sundhed.dk офіційний)</a>`,
-               pl:`<p>Twoja <strong>sundhedskort</strong> (żółta karta zdrowia) to klucz do duńskiego systemu opieki zdrowotnej. Wydawana przez gminę po rejestracji adresu.</p>
-<p><strong>Co zawiera:</strong> Twoje dane, numer CPR, imię i adres lekarza pierwszego kontaktu.</p>
-<p><strong>Jak ją uzyskać:</strong> Zarejestruj adres w gminie — karta zostanie wysłana pocztą automatycznie. Możesz też pobrać cyfrową wersję przez sundhed.dk (MitID).</p>
-<p class="callout-warning">Bez sundhedskort płacisz pełne koszty za rutynowe wizyty. Zarejestruj się tak szybko, jak to możliwe.</p>
-<a href="https://www.sundhed.dk" target="_blank" rel="noopener">→ O sundhedskort (sundhed.dk oficjalne)</a>`,
+               pl:`<p>Twoja <strong>sundhedskort</strong> (karta ubezpieczenia zdrowotnego) to żółta plastikowa karta, która potwierdza Twoje prawo do bezpłatnej duńskiej opieki zdrowotnej. Przychodzi automatycznie pocztą, zwykle 2–4 tygodnie po nadaniu Ci numeru CPR.</p>
+<p>Znajdziesz na niej swój numer CPR, imię i nazwisko oraz, co najważniejsze, nazwisko i adres <strong>przypisanego Ci lekarza rodzinnego (praktiserende læge)</strong>.</p>
+<p class="callout-warning">Dopóki nie otrzymasz sundhedskort, <strong>nie jesteś objęty</strong> duńskim publicznym systemem opieki zdrowotnej. Jeśli potrzebujesz lekarza, zanim karta dotrze: zgłoś się do przychodni dyżurnej działającej poza godzinami pracy (lægevagten), zadzwoń pod 1813 po wskazówki albo idź do prywatnego lekarza, a koszty odzyskaj później przez SKAT. Sprawdź też, czy ubezpieczenie z Twojego kraju pokrywa ten okres przejściowy.</p>
+<p>Jeśli zgubisz kartę lub ulegnie ona uszkodzeniu: zamów nową na <a href="https://sundhedskort.dk" target="_blank" rel="noopener">sundhedskort.dk</a> za pomocą MitID. Nowa karta dotrze w ciągu tygodnia.</p>
+<a href="https://www.sundhed.dk/borger/patientrettigheder/sygesikring-og-laegevalg/det-gule-sundhedskort/" target="_blank" rel="noopener">→ O sundhedskort (oficjalna strona sundhed.dk)</a>`,
 ur:`<p>آپ کی <strong>sundhedskort</strong> (ہیلتھ انشورنس کارڈ) وہ پیلا پلاسٹک کارڈ ہے جو ڈنمارک کی مفت صحت سہولیات تک آپ کے حق کو ثابت کرتا ہے۔ یہ خود بخود ڈاک سے آتا ہے، عام طور پر CPR نمبر جاری ہونے کے 2–4 ہفتے بعد۔</p>
 <p>اس میں آپ کا CPR نمبر، آپ کا نام، اور — سب سے اہم — <strong>آپ کے مقرر شدہ GP (praktiserende læge)</strong> کا نام اور پتہ درج ہوتا ہے۔</p>
 <p class="callout-warning">sundhedskort ملنے تک آپ ڈنمارک کے سرکاری صحت نظام سے <strong>مستفید نہیں ہیں</strong>۔ اگر کارڈ آنے سے پہلے ڈاکٹر کی ضرورت ہو تو: آؤٹ آف آورز کلینک (lægevagten) جائیں، رہنمائی کے لیے 1813 پر کال کریں، یا نجی ڈاکٹر سے ملیں اور بعد میں SKAT کے ذریعے خرچہ واپس لیں۔</p>
 <p>اگر کارڈ گم یا خراب ہو جائے: <a href="https://sundhedskort.dk" target="_blank" rel="noopener">sundhedskort.dk</a> پر MitID سے نئے کارڈ کی درخواست کریں۔ ایک ہفتے میں نیا کارڈ مل جائے گا۔</p>
 <a href="https://www.sundhed.dk/borger/patientrettigheder/sygesikring-og-laegevalg/det-gule-sundhedskort/" target="_blank" rel="noopener">→ sundhedskort کے بارے میں (sundhed.dk سرکاری)</a>`,
-          fa:`<p><strong>sundhedskort</strong> (کارت بیمه درمانی) شما کارت پلاستیکی زرد رنگی است که حق شما برای مراقبت‌های بهداشتی رایگان دانمارک را اثبات می‌کند. به‌طور خودکار با پست می‌آید، معمولاً ۲ تا ۴ هفته پس از صدور شماره CPR.</p>` }
+          fa:`<p><strong>sundhedskort</strong> (کارت بیمه‌ی درمانی) شما کارت پلاستیکی زردرنگی است که ثابت می‌کند حق استفاده از خدمات درمانی رایگان دانمارک را دارید. این کارت به‌طور خودکار با پست می‌رسد، معمولاً ۲ تا ۴ هفته پس از صدور شماره‌ی CPR شما.</p>
+<p>روی آن شماره‌ی CPR، نام شما و، از همه مهم‌تر، نام و نشانی <strong>پزشک عمومی تعیین‌شده برای شما (praktiserende læge)</strong> درج شده است.</p>
+<p class="callout-warning">تا زمانی که sundhedskort خود را دریافت نکرده‌اید، نظام درمانی دولتی دانمارک <strong>شما را پوشش نمی‌دهد</strong>. اگر پیش از رسیدن کارت به پزشک نیاز داشتید: به درمانگاه خارج از ساعت کاری (lægevagten) مراجعه کنید، برای راهنمایی با ۱۸۱۳ تماس بگیرید، یا به پزشک خصوصی مراجعه کنید و بعداً هزینه را از طریق SKAT پس بگیرید. همچنین بررسی کنید که آیا بیمه‌ی کشور خودتان این دوره‌ی فاصله را پوشش می‌دهد یا نه.</p>
+<p>اگر کارت شما گم شد یا آسیب دید: با MitID خود از <a href="https://sundhedskort.dk" target="_blank" rel="noopener">sundhedskort.dk</a> کارت جایگزین سفارش دهید. کارت جدید ظرف یک هفته می‌رسد.</p>
+<a href="https://www.sundhed.dk/borger/patientrettigheder/sygesikring-og-laegevalg/det-gule-sundhedskort/" target="_blank" rel="noopener">→ درباره‌ی sundhedskort (سایت رسمی sundhed.dk)</a>` }
       },
       {
         icon: "👨‍⚕️",
@@ -3008,26 +3179,39 @@ de:`<p>Ihr Hausarzt (praktiserende læge) ist der <strong>Türhüter des gesamte
 <p><strong>Що покриває ваш лікар (усе безкоштовно з sundhedskort):</strong> консультації, направлення до спеціалістів, рецепти, аналізи крові, дрібні хірургічні процедури, направлення до психолога, щеплення та профілактичне лікування.</p>
 <p><strong>Запис на прийом:</strong> через додаток <strong>Min Læge</strong>, телефоном або онлайн на сайті практики. Багато лікарів спочатку пропонують телефонні чи відеоконсультації. Очікування для планового прийому: зазвичай того ж дня або до 3 днів.</p>
 <p>Якщо у вашому районі немає вільного сімейного лікаря, зверніться до Borgerservice вашої комуни — вони допоможуть із призначенням.</p>`,
-               pl:`<p>Twój <strong>praktiserende læge</strong> (lekarz pierwszego kontaktu, GP) to Twój punkt wejścia do całego systemu opieki zdrowotnej. Nie możesz udać się bezpośrednio do specjalisty bez skierowania od lekarza — z wyjątkiem nagłych przypadków, okulistów i dentystów.</p>
-<p><strong>Jak wybrać lekarza:</strong></p>
+               pl:`<p>Twój lekarz rodzinny (GP, lekarz pierwszego kontaktu) jest <strong>bramą do całego duńskiego systemu opieki zdrowotnej</strong>. Nie idziesz od razu do specjalisty: zawsze najpierw trafiasz do swojego lekarza rodzinnego. Nie jest to biurokracja, tylko dobrze przemyślany system, dzięki któremu dostajesz właściwą opiekę bez marnowania czasu.</p>
+<p><strong>Jak zarejestrować się u lekarza rodzinnego:</strong></p>
 <ol class="step-list">
-  <li><span class="step-num">1</span>Wejdź na <a href="https://www.sundhed.dk" target="_blank" rel="noopener">sundhed.dk</a> i wyszukaj lekarzy w swojej okolicy</li>
-  <li><span class="step-num">2</span>Sprawdź, czy przyjmuje nowych pacjentów (niektóre listy są zamknięte)</li>
-  <li><span class="step-num">3</span>Zadzwoń lub zapisz się przez internet</li>
-  <li><span class="step-num">4</span>Lekarz prześle Ci potwierdzenie pocztą</li>
+  <li><span class="step-num">1</span>Wejdź na <a href="https://www.sundhed.dk" target="_blank" rel="noopener">sundhed.dk</a> i kliknij "Znajdź lekarza"</li>
+  <li><span class="step-num">2</span>Szukaj według kodu pocztowego: musisz zarejestrować się u lekarza w swoim regionie</li>
+  <li><span class="step-num">3</span>Sprawdź, czy przychodnia przyjmuje nowych pacjentów ("optaget" = brak miejsc, "ledig" = są wolne miejsca)</li>
+  <li><span class="step-num">4</span>Skontaktuj się z przychodnią, aby się zarejestrować, przez internet lub telefonicznie</li>
 </ol>
-<p>Możesz zmienić lekarza raz na 3 miesiące. Jeśli nie możesz znaleźć lekarza przyjmującego nowych pacjentów, skontaktuj się z Borgerservice swojej gminy — pomogą Ci z przypisaniem.</p>`,
-ur:`<p>آپ کا GP (praktiserende læge) <strong>پورے ڈنمارکی صحت نظام کا داخلی دروازہ</strong> ہے۔ آپ سیدھے کسی ماہر کے پاس نہیں جا سکتے — ہمیشہ پہلے GP کے پاس جانا پڑتا ہے۔</p>
-<p><strong>GP کے ساتھ رجسٹریشن کا طریقہ:</strong></p>
+<p><strong>Co obejmuje opieka lekarza rodzinnego (wszystko bezpłatnie z sundhedskort):</strong> konsultacje, skierowania do specjalistów, recepty, badania krwi, proste drobne zabiegi chirurgiczne, skierowania w sprawach zdrowia psychicznego, szczepienia i profilaktykę.</p>
+<p><strong>Umawianie wizyt:</strong> przez <strong>aplikację Min Læge</strong>, telefonicznie lub przez internet na stronie przychodni. Wielu lekarzy rodzinnych proponuje najpierw konsultację telefoniczną lub wideo. Czas oczekiwania na rutynową wizytę: zwykle od tego samego dnia do 3 dni.</p>
+<p>Jeśli nie możesz znaleźć w swojej okolicy lekarza z wolnymi miejscami, zadzwoń do Borgerservice w swojej gminie: pomogą Ci zostać przypisanym do lekarza.</p>`,
+ur:`<p>آپ کا GP (جنرل پریکٹیشنر) <strong>پورے ڈنمارکی صحت نظام کا دروازہ</strong> ہے۔ آپ سیدھے کسی ماہر ڈاکٹر کے پاس نہیں جاتے، ہمیشہ پہلے اپنے GP کے پاس جاتے ہیں۔ یہ افسر شاہی نہیں، بلکہ ایک سوچا سمجھا نظام ہے جو یقینی بناتا ہے کہ آپ کو وقت ضائع کیے بغیر صحیح علاج ملے۔</p>
+<p><strong>GP کے ساتھ رجسٹر ہونے کا طریقہ:</strong></p>
 <ol class="step-list">
   <li><span class="step-num">1</span><a href="https://www.sundhed.dk" target="_blank" rel="noopener">sundhed.dk</a> پر جائیں اور "Find a doctor" پر کلک کریں</li>
-  <li><span class="step-num">2</span>اپنا پوسٹ کوڈ ڈال کر تلاش کریں — آپ کو اپنے علاقے میں GP کے پاس رجسٹر ہونا ضروری ہے</li>
-  <li><span class="step-num">3</span>چیک کریں کہ کلینک نئے مریض قبول کر رہا ہے ("ledig" = دستیاب، "optaget" = بھرا ہوا)</li>
-  <li><span class="step-num">4</span>رجسٹریشن کے لیے کلینک سے رابطہ کریں — آن لائن یا فون پر</li>
+  <li><span class="step-num">2</span>اپنے پوسٹ کوڈ سے تلاش کریں، آپ کو اپنے ریجن کے کسی GP کے ساتھ رجسٹر ہونا ضروری ہے</li>
+  <li><span class="step-num">3</span>دیکھیں کہ کلینک نئے مریض قبول کر رہا ہے یا نہیں ("optaget" = بھرا ہوا، "ledig" = جگہ دستیاب)</li>
+  <li><span class="step-num">4</span>رجسٹر ہونے کے لیے کلینک سے رابطہ کریں، آن لائن یا فون پر</li>
 </ol>
-<p><strong>آپ کا GP کیا کور کرتا ہے (sundhedskort کے ساتھ مفت):</strong> مشاورت، ماہرین کو ریفرل، نسخے، خون کے ٹیسٹ، معمولی جراحی، ذہنی صحت کا ریفرل، ٹیکے اور احتیاطی نگہداشت۔</p>
-<p><strong>اپائنٹمنٹ بک کریں:</strong> <strong>Min Læge app</strong> کے ذریعے، فون پر یا کلینک کی ویب سائٹ سے۔ اگر علاقے میں کوئی GP دستیاب نہ ہو تو اپنی میونسپلٹی کے Borgerservice سے رابطہ کریں۔</p>`,
-          fa:`<p>پزشک عمومی شما (praktiserende læge) <strong>دروازه ورودی کل سیستم بهداشتی دانمارک است.</strong> نمی‌توانید مستقیم به متخصص مراجعه کنید — همیشه ابتدا باید به پزشک عمومی بروید.</p>` }
+<p><strong>آپ کا GP کن چیزوں کا احاطہ کرتا ہے (sundhedskort کے ساتھ سب مفت):</strong> مشاورت، ماہرین کے پاس ریفرل، نسخے، خون کے ٹیسٹ، بنیادی چھوٹی سرجری، ذہنی صحت کے لیے ریفرل، ٹیکے اور احتیاطی نگہداشت۔</p>
+<p><strong>اپائنٹمنٹ بک کریں:</strong> <strong>Min Læge app</strong> کے ذریعے، فون پر، یا کلینک کی ویب سائٹ پر آن لائن۔ بہت سے GP پہلے ٹیلی فون یا ویڈیو مشاورت کی سہولت دیتے ہیں۔ معمول کی اپائنٹمنٹ کے لیے انتظار: عموماً اسی دن سے 3 دن تک۔</p>
+<p>اگر آپ کو اپنے علاقے میں کوئی دستیاب GP نہ ملے تو اپنی میونسپلٹی کے Borgerservice کو کال کریں، وہ آپ کو کسی GP کے ساتھ منسلک کروانے میں مدد کر سکتے ہیں۔</p>`,
+          fa:`<p>پزشک عمومی شما (GP) <strong>دروازه‌ی ورود به کل نظام سلامت دانمارک</strong> است. مستقیماً نزد متخصص نمی‌روید؛ همیشه ابتدا از طریق پزشک عمومی خود اقدام می‌کنید. این بوروکراسی نیست؛ نظامی حساب‌شده است که تضمین می‌کند بدون اتلاف وقت، مراقبت درست را دریافت کنید.</p>
+<p><strong>نحوه‌ی ثبت‌نام نزد پزشک عمومی:</strong></p>
+<ol class="step-list">
+  <li><span class="step-num">1</span>به <a href="https://www.sundhed.dk" target="_blank" rel="noopener">sundhed.dk</a> بروید و روی «یافتن پزشک» (Find a doctor) کلیک کنید</li>
+  <li><span class="step-num">2</span>بر اساس کد پستی خود جست‌وجو کنید؛ باید نزد پزشک عمومی‌ای در منطقه‌ی خود ثبت‌نام کنید</li>
+  <li><span class="step-num">3</span>بررسی کنید که مطب بیمار جدید می‌پذیرد یا نه («optaget» یعنی ظرفیت تکمیل است، «ledig» یعنی ظرفیت خالی دارد)</li>
+  <li><span class="step-num">4</span>برای ثبت‌نام با مطب تماس بگیرید، به‌صورت آنلاین یا تلفنی</li>
+</ol>
+<p><strong>آنچه پزشک عمومی پوشش می‌دهد (همه با sundhedskort رایگان است):</strong> ویزیت و مشاوره، ارجاع به متخصص، نسخه، آزمایش خون، جراحی‌های جزئی ساده، ارجاع برای سلامت روان، واکسیناسیون و مراقبت‌های پیشگیرانه.</p>
+<p><strong>گرفتن نوبت:</strong> از طریق <strong>اپلیکیشن Min Læge</strong>، تلفنی، یا آنلاین از طریق وب‌سایت مطب. بسیاری از پزشکان عمومی ابتدا مشاوره‌ی تلفنی یا تصویری ارائه می‌دهند. زمان انتظار برای یک نوبت معمولی: معمولاً از همان روز تا ۳ روز.</p>
+<p>اگر نمی‌توانید پزشک عمومی با ظرفیت خالی در منطقه‌ی خود پیدا کنید، با Borgerservice شهرداری خود تماس بگیرید؛ آن‌ها می‌توانند در تعیین پزشک به شما کمک کنند.</p>` }
       },
       {
         icon: "🚨",
@@ -3083,7 +3267,7 @@ de:`<p>Das ist eines der wichtigsten Dinge, die Sie in Dänemark wissen müssen.
   <tr><td><strong style="font-size:1.1rem">112</strong></td><td>Polizei, Feuerwehr, Krankenwagen</td><td>Sofortiger Einsatz</td><td>NUR lebensbedrohliche Notfälle</td></tr>
   <tr><td><strong style="font-size:1.1rem">1813</strong></td><td>Medizinische Beratung und dringende (nicht lebensbedrohliche) Versorgung</td><td>Krankenschwester oder Arzt telefonisch, dann Weiterleitung</td><td>Krank oder verletzt, aber nicht lebensbedrohlich</td></tr>
 </table>
-<p><strong>1813</strong> wird von der Region Hauptstadt (Region Hoofdstaden, Kopenhagener Region) betrieben. Außerhalb Kopenhagens rufen Sie Ihren lokalen <strong>lægevagt</strong> (ärztlicher Bereitschaftsdienst) an. Die Nummer variiert je nach Region — prüfen Sie auf <a href="https://www.sundhed.dk" target="_blank" rel="noopener">sundhed.dk</a>.</p>
+<p><strong>1813</strong> wird von der Region Hauptstadt (Region Hovedstaden, Kopenhagener Region) betrieben. Außerhalb Kopenhagens rufen Sie Ihren lokalen <strong>lægevagt</strong> (ärztlicher Bereitschaftsdienst) an. Die Nummer variiert je nach Region — prüfen Sie auf <a href="https://www.sundhed.dk" target="_blank" rel="noopener">sundhed.dk</a>.</p>
 <p class="callout-warning">Den Notruf 112 für Nicht-Notfälle anzurufen beansprucht Ressourcen, die für lebensbedrohliche Fälle benötigt werden könnten. Rufen Sie für alles, was nicht unmittelbar lebensbedrohlich ist, zuerst 1813 an. Die Leitstelle schickt einen Krankenwagen, wenn nötig.</p>
 <p><strong>Krankenhaus-Notaufnahme (skadestue):</strong> Sie können auch direkt in eine Notaufnahme gehen, aber 1813 wird Sie oft an eine schnellere Option weiterleiten.</p>`,
           uk:`<p>Це одна з найважливіших речей, які треба знати в Данії. Два номери служать зовсім різним цілям:</p>
@@ -3095,24 +3279,33 @@ de:`<p>Das ist eines der wichtigsten Dinge, die Sie in Dänemark wissen müssen.
 <p><strong>1813</strong> обслуговується Region Hovedstaden (Копенгагенський регіон). За межами Копенгагена дзвоніть до місцевої служби <strong>lægevagt</strong> (лікарська чергова служба). Номер залежить від регіону — перевіряйте на <a href="https://www.sundhed.dk" target="_blank" rel="noopener">sundhed.dk</a>.</p>
 <p class="callout-warning">Дзвінок на 112 через несрочну ситуацію використовує ресурси, які можуть знадобитися для випадків загрози життю. За будь-чим, що безпосередньо не загрожує життю, спочатку дзвоніть на 1813. За потреби вони пришлють швидку.</p>
 <p><strong>Лікарняна невідкладна допомога (skadestue):</strong> Ви також можете прийти безпосередньо у відділення невідкладної допомоги, але 1813 часто направить вас до швидшого варіанта.</p>`,
-               pl:`<p><strong>Jak uzyskać pomoc medyczną w Danii — kiedy dzwonić:</strong></p>
-<ul>
-  <li><strong>112</strong> — zagrożenie życia (zawał serca, wypadek, pożar). Bezpłatny, priorytetowy.</li>
-  <li><strong>1813</strong> — pilna opieka medyczna nie zagrażająca życiu (w Regionie Stołecznym). W innych regionach zadzwoń do swojego lekarza pierwszego kontaktu po godzinach lub sprawdź lokalny numer dyżurny.</li>
-  <li><strong>Lekarz pierwszego kontaktu</strong> — rutynowe schorzenia w godzinach pracy. Zawsze pierwsza opcja dla spraw niepinych.</li>
-  <li><strong>Szpitalny oddział ratunkowy (skadestue)</strong> — urazy i nagłe przypadki. Udaj się bezpośrednio.</li>
-</ul>
-<p class="callout-warning">Dzwonienie pod 112 w sprawach niepilnych zużywa zasoby ratunkowe, które mogą być potrzebne w sytuacjach zagrożenia życia.</p>`,
-ur:`<p>یہ ڈنمارک میں جاننے والی سب سے اہم باتوں میں سے ایک ہے۔ دونوں نمبروں کا مقصد بالکل مختلف ہے:</p>
+               pl:`<p>To jedna z najważniejszych rzeczy, które trzeba wiedzieć w Danii. Te dwa numery służą do zupełnie innych celów:</p>
 <table class="info-table">
-  <tr><th>نمبر</th><th>کس لیے</th><th>کب استعمال کریں</th></tr>
-  <tr><td><strong style="font-size:1.1rem">112</strong></td><td>پولیس، فائر بریگیڈ، ایمبولینس</td><td>صرف جان لیوا ہنگامی صورتحال</td></tr>
-  <tr><td><strong style="font-size:1.1rem">1813</strong></td><td>طبی مشورہ اور فوری (غیر ہنگامی) نگہداشت</td><td>بیمار یا زخمی لیکن جان کو خطرہ نہیں</td></tr>
+  <tr><th>Numer</th><th>Do czego</th><th>Reakcja</th><th>Kiedy</th></tr>
+  <tr><td><strong style="font-size:1.1rem">112</strong></td><td>Policja, straż pożarna, pogotowie ratunkowe</td><td>Natychmiastowe wysłanie służb</td><td>WYŁĄCZNIE w sytuacjach zagrożenia życia</td></tr>
+  <tr><td><strong style="font-size:1.1rem">1813</strong></td><td>Porady medyczne i pilna pomoc (w sytuacjach niezagrażających życiu)</td><td>Pielęgniarka lub lekarz przez telefon, potem wskazanie, gdzie się udać</td><td>Choroba lub uraz, ale bez zagrożenia życia</td></tr>
 </table>
-<p><strong>1813</strong> Region Hovedstaden (کوپن ہیگن علاقہ) چلاتی ہے۔ کوپن ہیگن سے باہر اپنے مقامی <strong>lægevagt</strong> (آؤٹ آف آورز GP سروس) کو کال کریں۔ نمبر علاقے کے مطابق مختلف ہوتا ہے — <a href="https://www.sundhed.dk" target="_blank" rel="noopener">sundhed.dk</a> پر چیک کریں۔</p>
-<p class="callout-warning">غیر ہنگامی صورت میں 112 پر کال کرنا ان وسائل کا استعمال کرتا ہے جو جان لیوا حالات کے لیے درکار ہو سکتے ہیں۔ جو بات فوری طور پر جان لیوا نہ ہو، پہلے 1813 پر کال کریں۔ ضرورت پڑنے پر وہ ایمبولینس بھیجیں گے۔</p>
-<p><strong>ہسپتال ایمرجنسی (skadestue):</strong> آپ سیدھے ہسپتال کے ایمرجنسی وارڈ بھی جا سکتے ہیں، لیکن 1813 اکثر آپ کو تیز تر آپشن کی طرف رہنمائی کرے گا۔</p>`,
-          fa:`<p>این یکی از مهم‌ترین چیزهایی است که باید در دانمارک بدانید. هر دو شماره هدف کاملاً متفاوتی دارند:</p>` }
+<p>Numer <strong>1813</strong> obsługuje Region Hovedstaden (region stołeczny, Kopenhaga). Poza Kopenhagą dzwoń do lokalnej <strong>lægevagt</strong> (dyżurnej pomocy lekarskiej poza godzinami pracy przychodni). Numer zależy od regionu: sprawdź go na <a href="https://www.sundhed.dk" target="_blank" rel="noopener">sundhed.dk</a>.</p>
+<p class="callout-warning">Dzwoniąc pod 112 w sprawie, która nie jest nagłym zagrożeniem, zajmujesz zasoby, które mogą być potrzebne w przypadkach zagrożenia życia. We wszystkich sprawach, które nie zagrażają bezpośrednio życiu, najpierw dzwoń pod 1813. Jeśli będzie trzeba, wyślą do Ciebie karetkę.</p>
+<p><strong>Szpitalny oddział ratunkowy (skadestue):</strong> możesz też zgłosić się bezpośrednio na szpitalny oddział ratunkowy, ale pod numerem 1813 często skierują Cię do szybszej opcji.</p>`,
+ur:`<p>یہ ڈنمارک میں جاننے والی سب سے اہم باتوں میں سے ایک ہے۔ یہ دونوں نمبر بالکل مختلف مقاصد کے لیے ہیں:</p>
+<table class="info-table">
+  <tr><th>نمبر</th><th>کس کے لیے</th><th>ردعمل</th><th>کب</th></tr>
+  <tr><td><strong style="font-size:1.1rem">112</strong></td><td>پولیس، فائر بریگیڈ، ایمبولینس</td><td>مدد فوری طور پر روانہ کی جاتی ہے</td><td>صرف جان لیوا ہنگامی حالات میں</td></tr>
+  <tr><td><strong style="font-size:1.1rem">1813</strong></td><td>طبی مشورہ اور فوری (غیر ہنگامی) نگہداشت</td><td>فون پر نرس یا ڈاکٹر، پھر آگے کی رہنمائی</td><td>بیمار یا زخمی، لیکن جان کو خطرہ نہیں</td></tr>
+</table>
+<p><strong>1813</strong> کو Region Hovedstaden (کوپن ہیگن ریجن) چلاتا ہے۔ کوپن ہیگن سے باہر اپنی مقامی <strong>lægevagt</strong> (دفتری اوقات کے بعد کی GP سروس) کو کال کریں۔ یہ نمبر ہر ریجن میں مختلف ہوتا ہے، اسے <a href="https://www.sundhed.dk" target="_blank" rel="noopener">sundhed.dk</a> پر دیکھیں۔</p>
+<p class="callout-warning">غیر ہنگامی صورتحال میں 112 پر کال کرنے سے وہ وسائل استعمال ہو جاتے ہیں جن کی جان لیوا معاملات میں ضرورت پڑ سکتی ہے۔ جو بھی معاملہ فوری طور پر جان لیوا نہ ہو، اس کے لیے پہلے 1813 پر کال کریں۔ اگر آپ کو ایمبولینس کی ضرورت ہو تو وہ بھیج دیں گے۔</p>
+<p><strong>ہسپتال کی ایمرجنسی (skadestue):</strong> آپ خود بھی ہسپتال کے ایمرجنسی شعبے میں جا سکتے ہیں، لیکن 1813 اکثر آپ کو کسی تیز تر متبادل کی طرف بھیج دیتا ہے۔</p>`,
+          fa:`<p>این یکی از مهم‌ترین چیزهایی است که در دانمارک باید بدانید. این دو شماره کاربردهای کاملاً متفاوتی دارند:</p>
+<table class="info-table">
+  <tr><th>شماره</th><th>برای</th><th>پاسخ</th><th>چه زمانی</th></tr>
+  <tr><td><strong style="font-size:1.1rem">۱۱۲</strong></td><td>پلیس، آتش‌نشانی، آمبولانس</td><td>اعزام فوری</td><td>فقط و فقط برای موارد اضطراری تهدیدکننده‌ی جان</td></tr>
+  <tr><td><strong style="font-size:1.1rem">۱۸۱۳</strong></td><td>مشاوره‌ی پزشکی و مراقبت فوری (غیراورژانسی)</td><td>پرستار یا پزشک پشت تلفن، سپس راهنمایی</td><td>بیمار یا مصدوم، اما بدون خطر جانی</td></tr>
+</table>
+<p><strong>۱۸۱۳</strong> توسط Region Hovedstaden (منطقه‌ی کپنهاگ) اداره می‌شود. خارج از کپنهاگ، با <strong>lægevagt</strong> محلی خود (خدمات پزشک عمومی در ساعات غیراداری) تماس بگیرید. این شماره در هر منطقه متفاوت است؛ آن را در <a href="https://www.sundhed.dk" target="_blank" rel="noopener">sundhed.dk</a> بررسی کنید.</p>
+<p class="callout-warning">تماس با ۱۱۲ برای موارد غیراضطراری منابعی را مصرف می‌کند که ممکن است برای موارد تهدیدکننده‌ی جان لازم باشد. برای هر موردی که فوراً جان را تهدید نمی‌کند، ابتدا با ۱۸۱۳ تماس بگیرید. اگر به آمبولانس نیاز داشته باشید، آن‌ها آمبولانس می‌فرستند.</p>
+<p><strong>اورژانس بیمارستان (skadestue):</strong> می‌توانید مستقیماً به بخش اورژانس بیمارستان هم مراجعه کنید، اما ۱۸۱۳ اغلب شما را به گزینه‌ی سریع‌تری هدایت می‌کند.</p>` }
       },
       {
         icon: "🦷",
@@ -3163,7 +3356,7 @@ fr:`<p><strong>Cela surprend presque tous les nouveaux arrivants :</strong> les 
 <p><strong>Ce qui EST gratuit :</strong> Les soins dentaires pour les enfants jusqu'à 18 ans. Les examens et traitements dentaires scolaires sont inclus.</p>
 <p><strong>Comment réduire les coûts :</strong></p>
 <ul>
-  <li><strong>Sygeforsikring "denmark"</strong> (Groupe 1) rembourse une partie des frais de la plupart des soins dentaires, généralement 50%, dans la limite d’un montant fixé par traitement — inscrivez-vous sur <a href="https://www.sygeforsikring.dk" target="_blank" rel="noopener">sygeforsikring.dk</a> pour 959 DKK par trimestre (2026)</li>
+  <li><strong>Sygeforsikring "danmark"</strong> (Groupe 1) rembourse une partie des frais de la plupart des soins dentaires, généralement 50%, dans la limite d’un montant fixé par traitement — inscrivez-vous sur <a href="https://www.sygeforsikring.dk" target="_blank" rel="noopener">sygeforsikring.dk</a> pour 959 DKK par trimestre (2026)</li>
   <li>Les Tandlægehøjskolen (écoles dentaires) de Copenhague et Aarhus proposent des traitements à ~50% du prix normal, effectués par des étudiants supervisés</li>
   <li>Certaines assurances santé patronales incluent les soins dentaires</li>
 </ul>
@@ -3180,7 +3373,7 @@ ar:`<p><strong>هذا يفاجئ تقريباً كل وافد جديد:</strong>
 <p><strong>ما هو مجاني:</strong> رعاية الأسنان للأطفال حتى سن 18. الفحوصات والعلاجات المدرسية مشمولة.</p>
 <p><strong>كيف تُخفّض التكاليف:</strong></p>
 <ul>
-  <li><strong>Sygeforsikring "denmark"</strong> (المجموعة 1) تُعيد جزءاً من تكاليف معظم علاجات الأسنان، عادةً 50%، حتى مبلغ محدد لكل علاج — انضم على <a href="https://www.sygeforsikring.dk" target="_blank" rel="noopener">sygeforsikring.dk</a> مقابل 959 DKK كل ثلاثة أشهر (2026)</li>
+  <li><strong>Sygeforsikring "danmark"</strong> (المجموعة 1) تُعيد جزءاً من تكاليف معظم علاجات الأسنان، عادةً 50%، حتى مبلغ محدد لكل علاج — انضم على <a href="https://www.sygeforsikring.dk" target="_blank" rel="noopener">sygeforsikring.dk</a> مقابل 959 DKK كل ثلاثة أشهر (2026)</li>
   <li>Tandlægehøjskolen (كليات طب الأسنان) في كوبنهاغن وأوروس توفر علاجات بـ ~50% من السعر العادي، تُجرى من طلاب تحت إشراف</li>
   <li>بعض حزم التأمين الصحي للموظفين تشمل طب الأسنان</li>
 </ul>
@@ -3197,7 +3390,7 @@ es:`<p><strong>Esto sorprende a casi todos los recién llegados:</strong> la ate
 <p><strong>Qué SÍ es gratuito:</strong> Atención dental para niños hasta los 18 años. Los exámenes y tratamientos dentales escolares están incluidos.</p>
 <p><strong>Cómo reducir los costes:</strong></p>
 <ul>
-  <li><strong>Sygeforsikring "denmark"</strong> (Grupo 1) reembolsa parte de los gastos de la mayoría de los tratamientos dentales, normalmente el 50%, hasta un importe máximo por tratamiento — únete en <a href="https://www.sygeforsikring.dk" target="_blank" rel="noopener">sygeforsikring.dk</a> por 959 DKK por trimestre (2026)</li>
+  <li><strong>Sygeforsikring "danmark"</strong> (Grupo 1) reembolsa parte de los gastos de la mayoría de los tratamientos dentales, normalmente el 50%, hasta un importe máximo por tratamiento — únete en <a href="https://www.sygeforsikring.dk" target="_blank" rel="noopener">sygeforsikring.dk</a> por 959 DKK por trimestre (2026)</li>
   <li>Tandlægehøjskolen (escuelas de odontología) en Copenhague y Aarhus ofrecen tratamientos a ~50% del precio normal, realizados por estudiantes supervisados</li>
   <li>Algunos paquetes de seguro médico de empresa incluyen odontología</li>
 </ul>
@@ -3214,7 +3407,7 @@ de:`<p><strong>Das überrascht fast alle Neuankömmlinge:</strong> Zahnbehandlun
 <p><strong>Was kostenlos IST:</strong> Zahnversorgung für Kinder bis 18 Jahre. Schulzahnuntersuchungen und -behandlungen sind inbegriffen.</p>
 <p><strong>So senken Sie die Kosten:</strong></p>
 <ul>
-  <li><strong>Sygeforsikring "denmark"</strong> (Gruppe 1) erstattet bei den meisten Zahnbehandlungen einen Teil der Kosten, in der Regel 50%, bis zu einem festgelegten Höchstbetrag pro Behandlung — treten Sie auf <a href="https://www.sygeforsikring.dk" target="_blank" rel="noopener">sygeforsikring.dk</a> für 959 DKK pro Quartal (2026) bei</li>
+  <li><strong>Sygeforsikring "danmark"</strong> (Gruppe 1) erstattet bei den meisten Zahnbehandlungen einen Teil der Kosten, in der Regel 50%, bis zu einem festgelegten Höchstbetrag pro Behandlung — treten Sie auf <a href="https://www.sygeforsikring.dk" target="_blank" rel="noopener">sygeforsikring.dk</a> für 959 DKK pro Quartal (2026) bei</li>
   <li>Tandlægehøjskolen (Zahnmedizinische Hochschulen) in Kopenhagen und Aarhus bieten Behandlungen zu ~50 % des normalen Preises an, durchgeführt von Studierenden unter Aufsicht</li>
   <li>Manche betrieblichen Krankenversicherungen schließen Zahnbehandlungen ein</li>
 </ul>
@@ -3231,38 +3424,62 @@ de:`<p><strong>Das überrascht fast alle Neuankömmlinge:</strong> Zahnbehandlun
 <p><strong>Що є безкоштовним:</strong> стоматологічна допомога для дітей до 18 років. Шкільні огляди та лікування включені.</p>
 <p><strong>Як знизити витрати:</strong></p>
 <ul>
-  <li><strong>Sygeforsikring "denmark"</strong> (Група 1) частково відшкодовує витрати на більшість видів стоматологічного лікування, зазвичай 50%, у межах установленої суми за кожен вид лікування — вступайте на <a href="https://www.sygeforsikring.dk" target="_blank" rel="noopener">sygeforsikring.dk</a> за 959 DKK на квартал (2026)</li>
+  <li><strong>Sygeforsikring "danmark"</strong> (Група 1) частково відшкодовує витрати на більшість видів стоматологічного лікування, зазвичай 50%, у межах установленої суми за кожен вид лікування — вступайте на <a href="https://www.sygeforsikring.dk" target="_blank" rel="noopener">sygeforsikring.dk</a> за 959 DKK на квартал (2026)</li>
   <li>Tandlægehøjskolen (стоматологічні коледжі) у Копенгагені та Орхусі пропонують лікування за ~50% звичайної ціни, яке виконують студенти під наглядом</li>
   <li>Деякі пакети медичного страхування від роботодавця включають стоматологію</li>
 </ul>
 <p>Стоматологічна невідкладна допомога: дзвоніть <strong>70 11 31 31</strong> (поза робочим часом)</p>`,
-               pl:`<p>Opieka dentystyczna w Danii jest <strong>częściowo refundowana</strong> dla dorosłych (zazwyczaj 40–60% zniżki), ale niezbędne jest ubezpieczenie uzupełniające lub posiadanie środków własnych.</p>
-<p><strong>Co jest objęte:</strong></p>
+               pl:`<p><strong>To zaskakuje niemal każdego nowo przybyłego:</strong> opieka stomatologiczna dla dorosłych w Danii NIE jest objęta publicznym systemem opieki zdrowotnej. Płacisz z własnej kieszeni, a ceny leczenia stomatologicznego w Danii są wysokie.</p>
+<p><strong>Typowe koszty (szacunkowe, ceny różnią się w zależności od gabinetu):</strong></p>
 <ul>
-  <li>Dzieci do 18. roku życia: <strong>bezpłatna</strong> opieka dentystyczna</li>
-  <li>Dorośli: refundacja państwowa obejmuje część kosztów standardowych zabiegów</li>
-  <li>Ortodoncja i leczenie estetyczne: zazwyczaj w całości pokrywane przez pacjenta</li>
+  <li>Rutynowy przegląd i czyszczenie: 600–1 400 DKK</li>
+  <li>Wypełnienie (kompozytowe): 600–1 200 DKK za ząb</li>
+  <li>Leczenie kanałowe: 3 000–7 000 DKK</li>
+  <li>Korona: 5 000–12 000 DKK</li>
+  <li>Ekstrakcja zęba: 600–1 500 DKK</li>
 </ul>
-<p><strong>Jak znaleźć dentystę:</strong> Wyszukaj "tandlæge" na <a href="https://www.sundhed.dk" target="_blank" rel="noopener">sundhed.dk</a> lub w Google Maps. Wiele gabinetów przyjmuje nowych pacjentów — inaczej niż lekarze pierwszego kontaktu.</p>
-<p><strong>Sygeforsikring "denmark"</strong> — prywatne uzupełniające ubezpieczenie zdrowotne za 959 DKK na kwartał (2026), które pokrywa część kosztów dentystycznych, zwykle 50%, do ustalonej kwoty za dany zabieg. Warto się zarejestrować wcześnie (lista oczekujących może trwać do 6 miesięcy).</p>
-<p>Dentysta dyżurny (tandlægevagt) dla nagłych bólów zębów: dzwoń <strong>70 11 31 31</strong> (poza godzinami pracy)</p>`,
-ur:`<p><strong>یہ تقریباً ہر نئے آنے والے کو حیران کرتا ہے:</strong> ڈنمارک میں بالغوں کے لیے دانتوں کی دیکھ بھال سرکاری صحت نظام میں شامل <strong>نہیں</strong> ہے۔ آپ خود جیب سے ادا کرتے ہیں اور ڈنمارکی دانتوں کے اخراجات کافی زیادہ ہیں۔</p>
+<p><strong>Co JEST bezpłatne:</strong> opieka stomatologiczna dla dzieci do 18. roku życia. Obejmuje ona szkolne badania stomatologiczne i leczenie.</p>
+<p><strong>Jak obniżyć koszty:</strong></p>
+<ul>
+  <li><strong>Sygeforsikring "danmark"</strong> (Grupa 1) zwraca część kosztów większości zabiegów stomatologicznych, zwykle 50%, do ustalonej kwoty za dany zabieg. Możesz dołączyć na <a href="https://www.sygeforsikring.dk" target="_blank" rel="noopener">sygeforsikring.dk</a> za 959 DKK na kwartał (2026)</li>
+  <li>Tandlægehøjskolen (szkoły stomatologiczne) w Kopenhadze i Aarhus oferują leczenie za ~50% zwykłej ceny, wykonywane przez studentów pod nadzorem</li>
+  <li>Niektóre pracownicze pakiety ubezpieczenia zdrowotnego obejmują leczenie stomatologiczne</li>
+</ul>
+<p>Nagły ból zęba: dzwoń pod <strong>70 11 31 31</strong> (poza godzinami pracy)</p>`,
+ur:`<p><strong>یہ بات تقریباً ہر نئے آنے والے کو حیران کر دیتی ہے:</strong> ڈنمارک میں بالغوں کے لیے دانتوں کا علاج سرکاری صحت کے نظام میں شامل نہیں ہے۔ آپ اس کی ادائیگی اپنی جیب سے کرتے ہیں، اور ڈنمارک میں دانتوں کے علاج کی قیمتیں زیادہ ہیں۔</p>
 <p><strong>عام اخراجات (اندازے، قیمتیں کلینک کے لحاظ سے مختلف ہوتی ہیں):</strong></p>
 <ul>
   <li>معمول کا معائنہ اور صفائی: 600–1,400 DKK</li>
-  <li>فلنگ: 600–1,200 DKK فی دانت</li>
+  <li>فلنگ (کمپوزٹ): 600–1,200 DKK فی دانت</li>
   <li>روٹ کینال: 3,000–7,000 DKK</li>
   <li>کراؤن: 5,000–12,000 DKK</li>
   <li>دانت نکلوانا: 600–1,500 DKK</li>
 </ul>
-<p><strong>جو مفت ہے:</strong> 18 سال تک کے بچوں کی دانتوں کی دیکھ بھال مفت ہے۔</p>
+<p><strong>جو واقعی مفت ہے:</strong> 18 سال کی عمر تک کے بچوں کے دانتوں کا علاج۔ اسکول میں دانتوں کے معائنے اور علاج اس میں شامل ہیں۔</p>
 <p><strong>اخراجات کم کرنے کے طریقے:</strong></p>
 <ul>
-  <li><strong>Sygeforsikring "denmark"</strong> (گروپ 1) دانتوں کے بیشتر علاج کے اخراجات کا ایک حصہ، عموماً 50%، ہر علاج کے لیے مقررہ حد تک واپس کرتا ہے — <a href="https://www.sygeforsikring.dk" target="_blank" rel="noopener">sygeforsikring.dk</a> پر 959 DKK فی سہ ماہی (2026) کی فیس پر شامل ہوں</li>
-  <li>کوپن ہیگن اور آروس کی Tandlægehøjskolen (ڈینٹل اسکول) عام قیمت کے ~50% پر زیرنگرانی طلبہ سے علاج فراہم کرتی ہیں</li>
+  <li><strong>Sygeforsikring "danmark"</strong> (گروپ 1) دانتوں کے زیادہ تر اخراجات کا ایک حصہ، عموماً 50%، ہر علاج کے لیے ایک مقررہ رقم تک واپس کرتا ہے۔ <a href="https://www.sygeforsikring.dk" target="_blank" rel="noopener">sygeforsikring.dk</a> پر 959 DKK فی سہ ماہی (2026) کے عوض اس میں شامل ہوں</li>
+  <li>کوپن ہیگن اور آروس میں Tandlægehøjskolen (ڈینٹل اسکول) عام قیمتوں کے تقریباً 50% پر علاج فراہم کرتے ہیں، جو نگرانی میں طلبہ انجام دیتے ہیں</li>
+  <li>کچھ آجروں کے ہیلتھ انشورنس پیکجز میں دانتوں کا علاج بھی شامل ہوتا ہے</li>
 </ul>
-<p>دانت کی ہنگامی تکلیف کے لیے: <strong>70 11 31 31</strong> (آؤٹ آف آورز) پر کال کریں</p>`,
-          fa:`<p><strong>این تقریباً همه تازه‌واردان را شگفت‌زده می‌کند:</strong> مراقبت از دندان برای بزرگسالان در دانمارک در سیستم بهداشتی دولتی <strong>گنجانده نشده</strong> است. هزینه‌ها از جیب خودتان پرداخت می‌شود و هزینه‌های دندانپزشکی در دانمارک قابل توجه است.</p>` }
+<p>دانت کے شدید درد کی ہنگامی صورت میں: <strong>70 11 31 31</strong> پر کال کریں (دفتری اوقات کے بعد)</p>`,
+          fa:`<p><strong>این موضوع تقریباً همه‌ی تازه‌واردان را غافلگیر می‌کند:</strong> خدمات دندان‌پزشکی بزرگسالان در دانمارک تحت پوشش نظام درمانی دولتی نیست. هزینه را از جیب خودتان می‌پردازید و قیمت‌های دندان‌پزشکی در دانمارک بالاست.</p>
+<p><strong>هزینه‌های معمول (برآوردی است و قیمت‌ها در هر کلینیک فرق می‌کند):</strong></p>
+<ul>
+  <li>معاینه‌ی دوره‌ای و جرم‌گیری: ۶۰۰ تا ۱٬۴۰۰ DKK</li>
+  <li>پرکردن دندان (کامپوزیت): ۶۰۰ تا ۱٬۲۰۰ DKK برای هر دندان</li>
+  <li>عصب‌کشی: ۳٬۰۰۰ تا ۷٬۰۰۰ DKK</li>
+  <li>روکش: ۵٬۰۰۰ تا ۱۲٬۰۰۰ DKK</li>
+  <li>کشیدن دندان: ۶۰۰ تا ۱٬۵۰۰ DKK</li>
+</ul>
+<p><strong>آنچه رایگان است:</strong> خدمات دندان‌پزشکی برای کودکان تا ۱۸ سالگی. معاینه و درمان دندان‌پزشکی در مدرسه هم جزو آن است.</p>
+<p><strong>چگونه هزینه‌ها را کاهش دهید:</strong></p>
+<ul>
+  <li><strong>Sygeforsikring "danmark"</strong> (گروه ۱) بخشی از بیشتر هزینه‌های دندان‌پزشکی را، معمولاً ۵۰٪، تا سقف مبلغ مشخصی برای هر درمان بازپرداخت می‌کند. می‌توانید در <a href="https://www.sygeforsikring.dk" target="_blank" rel="noopener">sygeforsikring.dk</a> با پرداخت ۹۵۹ DKK برای هر سه ماه (۲۰۲۶) عضو شوید</li>
+  <li>Tandlægehøjskolen (دانشکده‌های دندان‌پزشکی) در کپنهاگ و آرهوس درمان‌ها را با حدود ۵۰٪ قیمت معمول ارائه می‌کنند و این درمان‌ها را دانشجویان زیر نظر استاد انجام می‌دهند</li>
+  <li>برخی بسته‌های بیمه‌ی درمانی کارفرمایان، دندان‌پزشکی را هم پوشش می‌دهند</li>
+</ul>
+<p>درد اورژانسی دندان: با <strong>۷۰ ۱۱ ۳۱ ۳۱</strong> تماس بگیرید (خارج از ساعت کاری)</p>` }
       },
       {
         icon: "🧠",
@@ -3372,19 +3589,21 @@ de:`<p>In ein anderes Land zu ziehen ist eine der psychologisch anspruchsvollste
 </ul>
 <p>Багато експатів знаходять адаптацію до данської соціальної культури (стримана, непряма, важкопроникна) справді складною. Це нормально, а не особиста невдача. Дозвольте собі 1–2 роки на побудову справжньої соціальної мережі.</p>
 <a href="https://www.sundhed.dk/borger/patienthaandbogen/psyke/" target="_blank" rel="noopener">→ Ресурси з психічного здоров'я (sundhed.dk)</a>`,
-               pl:`<p>Usługi zdrowia psychicznego dostępne są przez system publiczny i prywatnie. Szukanie pomocy przy stresie adaptacyjnym, samotności lub trudnościach kulturowych jest naturalne.</p>
-<p><strong>Opcje publiczne:</strong></p>
+               pl:`<p>Przeprowadzka do innego kraju to jedna z najbardziej obciążających psychicznie rzeczy, jakich może się podjąć człowiek. Dania traktuje zdrowie psychiczne poważnie. Oto jak działa system:</p>
+<p><strong>Bezpłatnie w ramach systemu publicznego:</strong></p>
 <ul>
-  <li>Lekarz pierwszego kontaktu — może skierować do psychologa/psychiatry z refundacją</li>
-  <li>Centrum zdrowia psychicznego — przy poważniejszych stanach, przez skierowanie</li>
+  <li><strong>Twój lekarz rodzinny</strong> jest pierwszym krokiem: w razie potrzeby może skierować Cię do psychologa (psykolog)</li>
+  <li>Dofinansowana pomoc psychologiczna (ydernummer): ze skierowaniem od lekarza rodzinnego przy określonych schorzeniach płacisz ~400 DKK za sesję, resztę pokrywa SKAT</li>
+  <li>Leczenie psychiatryczne: w pełni bezpłatne, jeśli skieruje Cię lekarz rodzinny, a nasilenie problemu tego wymaga</li>
 </ul>
-<p><strong>Opcje prywatne:</strong></p>
+<p><strong>Wsparcie w kryzysie (bezpłatne, 24/7):</strong></p>
 <ul>
-  <li>Prywatny psycholog: 800–1200 DKK/sesja (część refundowana przy skierowaniu)</li>
-  <li>Online: <a href="https://mindhelper.dk/" target="_blank" rel="noopener">mindhelper.dk</a></li>
-  <li>Telefon zaufania (Livslinjen): <strong>70 201 201</strong> (24/7)</li>
+  <li><strong>Livslinien:</strong> 70 201 201, duńskojęzyczny telefon wsparcia w kryzysie psychicznym</li>
+  <li><strong>Headspace Denmark:</strong> bezpłatne poradnictwo dla młodych ludzi (12–25 lat)</li>
+  <li><strong>Expat Counselling Copenhagen:</strong> terapia w języku angielskim, prywatna, ~900–1 400 DKK/sesja</li>
 </ul>
-<a href="https://www.sundhed.dk/borger/patienthaandbogen/psykiatri-og-psykologi/" target="_blank" rel="noopener">→ Zasoby zdrowia psychicznego (sundhed.dk)</a>`,
+<p>Dla wielu nowo przybyłych przystosowanie się do duńskiej kultury społecznej jest na początku naprawdę trudne. W tej kulturze zaufanie buduje się powoli, ale głęboko, co jest zaletą, a nie wadą. Takie trudności są normalne i nie oznaczają osobistej porażki. Daj sobie 1–2 lata na zbudowanie prawdziwej sieci kontaktów.</p>
+<a href="https://www.sundhed.dk/borger/patienthaandbogen/psyke/" target="_blank" rel="noopener">→ Zasoby dotyczące zdrowia psychicznego (sundhed.dk)</a>`,
 ur:`<p>کسی نئے ملک میں منتقل ہونا ذہنی طور پر سب سے مشکل تجربات میں سے ایک ہے۔ ڈنمارک ذہنی صحت کو سنجیدگی سے لیتا ہے۔ نظام اس طرح کام کرتا ہے:</p>
 <p><strong>سرکاری نظام کے ذریعے مفت:</strong></p>
 <ul>
@@ -3400,12 +3619,26 @@ ur:`<p>کسی نئے ملک میں منتقل ہونا ذہنی طور پر سب
 </ul>
 <p>بہت سے تارکین وطن کو ڈنمارکی سماجی ثقافت (محفوظ، بالواسطہ، مشکل سے قابل رسائی) سے موافقت مشکل لگتی ہے۔ یہ معمول ہے، ذاتی ناکامی نہیں۔ حقیقی سوشل نیٹ ورک بنانے میں 1–2 سال دیں۔</p>
 <a href="https://www.sundhed.dk/borger/patienthaandbogen/psyke/" target="_blank" rel="noopener">→ ذہنی صحت کے وسائل (sundhed.dk)</a>`,
-          fa:`<p>نقل مکان به کشوری جدید از نظر روانی یکی از سخت‌ترین تجربیات است. دانمارک سلامت روان را جدی می‌گیرد. سیستم اینگونه کار می‌کند:</p>` }
+          fa:`<p>مهاجرت به کشوری دیگر یکی از دشوارترین تجربه‌های روانی است که یک انسان ممکن است از سر بگذراند. دانمارک سلامت روان را جدی می‌گیرد. نظام آن این‌گونه کار می‌کند:</p>
+<p><strong>رایگان از طریق نظام عمومی:</strong></p>
+<ul>
+  <li><strong>پزشک عمومی شما</strong> نخستین گام است؛ در صورت لزوم می‌تواند شما را به روان‌شناس (psykolog) ارجاع دهد</li>
+  <li>خدمات روان‌شناسی یارانه‌ای (ydernummer): با ارجاع پزشک عمومی برای مشکلات مشخص‌شده، حدود ۴۰۰ DKK برای هر جلسه می‌پردازید و SKAT بقیه را می‌پردازد</li>
+  <li>درمان روان‌پزشکی: اگر پزشک عمومی ارجاع دهد و شدت مشکل آن را ایجاب کند، کاملاً رایگان است</li>
+</ul>
+<p><strong>پشتیبانی در بحران (رایگان، ۲۴ ساعته و ۷ روز هفته):</strong></p>
+<ul>
+  <li><strong>Livslinien:</strong> ۷۰ ۲۰۱ ۲۰۱، خط بحران سلامت روان به زبان دانمارکی</li>
+  <li><strong>Headspace Denmark:</strong> مشاوره‌ی رایگان برای جوانان (۱۲ تا ۲۵ سال)</li>
+  <li><strong>Expat Counselling Copenhagen:</strong> روان‌درمانی به زبان انگلیسی، خصوصی، حدود ۹۰۰ تا ۱٬۴۰۰ DKK برای هر جلسه</li>
+</ul>
+<p>بسیاری از تازه‌واردان در ابتدا سازگاری با فرهنگ اجتماعی دانمارک را واقعاً دشوار می‌یابند. این فرهنگی است که در آن اعتماد آرام‌آرام و به شکلی عمیق ساخته می‌شود؛ این یک ویژگی است، نه یک نقص. این وضعیت طبیعی است و شکست شخصی شما نیست. برای ساختن یک شبکه‌ی اجتماعی واقعی ۱ تا ۲ سال زمان بدهید.</p>
+<a href="https://www.sundhed.dk/borger/patienthaandbogen/psyke/" target="_blank" rel="noopener">→ منابع سلامت روان (sundhed.dk)</a>` }
       },
       {
         icon: "🛡️",
-        title: { en:"Sygeforsikring \"denmark\" — The One Insurance Worth Having", da:"Sygeforsikring \"danmark\" — den ene forsikring der er værd at have", fr:"Sygeforsikring \"denmark\" — la seule assurance qui en vaut la peine", ar:"Sygeforsikring \"denmark\" — التأمين الوحيد الذي يستحق الاقتناء", es:"Sygeforsikring \"denmark\" — el único seguro que merece la pena", de:"Sygeforsikring \"denmark\" — die einzige Versicherung, die sich lohnt", uk:"Sygeforsikring \"denmark\" — єдина страховка, яку варто мати", pl:"Sygeforsikring \"denmark\" — jedyne ubezpieczenie warte posiadania", ur:"Sygeforsikring \"denmark\" — واحد بیمہ جو رکھنے کے قابل ہے", fa:"Sygeforsikring \"denmark\" — تنها بیمه‌ای که ارزش داشتن دارد" },
-        content: { en:`<p><strong>Sygeforsikring "denmark"</strong> is a non-profit mutual insurance fund that more than 2.3 million Danes belong to. For a small monthly fee, it refunds a portion of expenses the public system doesn't cover.</p>
+        title: { en:"Sygeforsikring \"danmark\" — The One Insurance Worth Having", da:"Sygeforsikring \"danmark\" — den ene forsikring der er værd at have", fr:"Sygeforsikring \"danmark\" — la seule assurance qui en vaut la peine", ar:"Sygeforsikring \"danmark\" — التأمين الوحيد الذي يستحق الاقتناء", es:"Sygeforsikring \"danmark\" — el único seguro que merece la pena", de:"Sygeforsikring \"danmark\" — die einzige Versicherung, die sich lohnt", uk:"Sygeforsikring \"danmark\" — єдина страховка, яку варто мати", pl:"Sygeforsikring \"danmark\" — jedyne ubezpieczenie warte posiadania", ur:"Sygeforsikring \"danmark\" — واحد بیمہ جو رکھنے کے قابل ہے", fa:"Sygeforsikring \"danmark\" — تنها بیمه‌ای که ارزش داشتن دارد" },
+        content: { en:`<p><strong>Sygeforsikring "danmark"</strong> is a non-profit mutual insurance fund that more than 2.3 million Danes belong to. For a small monthly fee, it refunds a portion of expenses the public system doesn't cover.</p>
 <p><strong>What it covers (Group 1, DKK 959 per quarter in 2026):</strong></p>
 <ul>
   <li>Dental treatment: typically 50% of your cost, up to a set amount per treatment</li>
@@ -3416,7 +3649,7 @@ ur:`<p>کسی نئے ملک میں منتقل ہونا ذہنی طور پر سب
   <li>Medical aids and orthopaedic devices</li>
 </ul>
 <p class="callout-warning"><strong>Join within 6 months of arriving in Denmark</strong> — there is a waiting period rule, and joining early gives maximum benefit. The longer you wait, the more dental bills you pay before you're covered.</p>
-<a href="https://www.sygeforsikring.dk/health-insurance" target="_blank" rel="noopener">→ Join Sygeforsikring "denmark" (English page)</a>`,
+<a href="https://www.sygeforsikring.dk/health-insurance" target="_blank" rel="noopener">→ Join Sygeforsikring "danmark" (English page)</a>`,
 da:`<p><strong>Sygeforsikring "danmark"</strong> er en non-profit gensidig forsikringsfond med mere end 2,3 millioner medlemmer. For et lille månedligt beløb refunderer den en del af udgifter, det offentlige system ikke dækker.</p>
 <p><strong>Hvad den dækker (Gruppe 1, 959 kr. per kvartal i 2026):</strong></p>
 <ul>
@@ -3429,7 +3662,7 @@ da:`<p><strong>Sygeforsikring "danmark"</strong> er en non-profit gensidig forsi
 </ul>
 <p class="callout-warning"><strong>Tilmeld dig inden for 6 måneder efter ankomst til Danmark</strong> — der er en karensregel, og tidlig tilmelding giver maksimal fordel. Jo længere du venter, jo flere tandlægeregninger betaler du selv.</p>
 <a href="https://www.sygeforsikring.dk/health-insurance" target="_blank" rel="noopener">→ Tilmeld dig Sygeforsikring "danmark" (engelsk side)</a>`,
-fr:`<p><strong>Sygeforsikring "denmark"</strong> est une mutuelle à but non lucratif à laquelle appartiennent plus de 2,3 millions de Danois. Pour une petite cotisation mensuelle, elle rembourse une partie des dépenses non couvertes par le système public.</p>
+fr:`<p><strong>Sygeforsikring "danmark"</strong> est une mutuelle à but non lucratif à laquelle appartiennent plus de 2,3 millions de Danois. Pour une petite cotisation mensuelle, elle rembourse une partie des dépenses non couvertes par le système public.</p>
 <p><strong>Ce qu'elle couvre (Groupe 1, 959 DKK par trimestre en 2026) :</strong></p>
 <ul>
   <li>Soins dentaires : généralement 50% des frais à votre charge, dans la limite d’un montant fixé par traitement</li>
@@ -3440,8 +3673,8 @@ fr:`<p><strong>Sygeforsikring "denmark"</strong> est une mutuelle à but non luc
   <li>Aides médicales et dispositifs orthopédiques</li>
 </ul>
 <p class="callout-warning"><strong>Inscrivez-vous dans les 6 mois suivant votre arrivée au Danemark</strong> — il y a une règle de délai de carence, et s'inscrire tôt donne un bénéfice maximal. Plus vous attendez, plus vous payez de factures dentaires avant d'être couvert.</p>
-<a href="https://www.sygeforsikring.dk/health-insurance" target="_blank" rel="noopener">→ Rejoindre Sygeforsikring "denmark" (page en anglais)</a>`,
-ar:`<p><strong>Sygeforsikring "denmark"</strong> صندوق تأمين تعاوني غير ربحي يضم أكثر من 2.3 مليون دنماركي. مقابل رسوم شهرية بسيطة، يُعيد جزءاً من النفقات غير المشمولة بالنظام العام.</p>
+<a href="https://www.sygeforsikring.dk/health-insurance" target="_blank" rel="noopener">→ Rejoindre Sygeforsikring "danmark" (page en anglais)</a>`,
+ar:`<p><strong>Sygeforsikring "danmark"</strong> صندوق تأمين تعاوني غير ربحي يضم أكثر من 2.3 مليون دنماركي. مقابل رسوم شهرية بسيطة، يُعيد جزءاً من النفقات غير المشمولة بالنظام العام.</p>
 <p><strong>ما يشمله (المجموعة 1، 959 DKK كل ثلاثة أشهر في 2026):</strong></p>
 <ul>
   <li>علاج الأسنان: استرداد 50% عادةً من التكلفة التي تتحملها، حتى مبلغ محدد لكل علاج</li>
@@ -3452,8 +3685,8 @@ ar:`<p><strong>Sygeforsikring "denmark"</strong> صندوق تأمين تعاو�
   <li>المساعدات الطبية والأجهزة التعويضية</li>
 </ul>
 <p class="callout-warning"><strong>انضم خلال 6 أشهر من وصولك إلى الدنمارك</strong> — هناك فترة انتظار، والانضمام المبكر يمنحك أقصى استفادة. كلما تأخرت، دفعت المزيد من فواتير الأسنان قبل أن تُغطّى.</p>
-<a href="https://www.sygeforsikring.dk/health-insurance" target="_blank" rel="noopener">← انضم لـ Sygeforsikring "denmark" (صفحة إنجليزية)</a>`,
-es:`<p><strong>Sygeforsikring "denmark"</strong> es un fondo de seguro mutuo sin ánimo de lucro al que pertenecen más de 2,3 millones de daneses. Por una pequeña cuota mensual, reembolsa parte de los gastos que el sistema público no cubre.</p>
+<a href="https://www.sygeforsikring.dk/health-insurance" target="_blank" rel="noopener">← انضم لـ Sygeforsikring "danmark" (صفحة إنجليزية)</a>`,
+es:`<p><strong>Sygeforsikring "danmark"</strong> es un fondo de seguro mutuo sin ánimo de lucro al que pertenecen más de 2,3 millones de daneses. Por una pequeña cuota mensual, reembolsa parte de los gastos que el sistema público no cubre.</p>
 <p><strong>Qué cubre (Grupo 1, 959 DKK por trimestre en 2026):</strong></p>
 <ul>
   <li>Tratamiento dental: normalmente el 50% del coste a tu cargo, hasta un importe máximo por tratamiento</li>
@@ -3464,8 +3697,8 @@ es:`<p><strong>Sygeforsikring "denmark"</strong> es un fondo de seguro mutuo sin
   <li>Ayudas médicas y dispositivos ortopédicos</li>
 </ul>
 <p class="callout-warning"><strong>Únete en los primeros 6 meses tras tu llegada a Dinamarca</strong> — existe un período de carencia, y unirte pronto te da el máximo beneficio. Cuanto más esperes, más facturas dentales pagarás de tu bolsillo.</p>
-<a href="https://www.sygeforsikring.dk/health-insurance" target="_blank" rel="noopener">→ Únete a Sygeforsikring "denmark" (página en inglés)</a>`,
-de:`<p><strong>Sygeforsikring "denmark"</strong> ist ein gemeinnütziger Versicherungsverein auf Gegenseitigkeit, dem mehr als 2,3 Millionen Dänen angehören. Für einen kleinen monatlichen Beitrag erstattet er einen Teil der Ausgaben, die das öffentliche System nicht übernimmt.</p>
+<a href="https://www.sygeforsikring.dk/health-insurance" target="_blank" rel="noopener">→ Únete a Sygeforsikring "danmark" (página en inglés)</a>`,
+de:`<p><strong>Sygeforsikring "danmark"</strong> ist ein gemeinnütziger Versicherungsverein auf Gegenseitigkeit, dem mehr als 2,3 Millionen Dänen angehören. Für einen kleinen monatlichen Beitrag erstattet er einen Teil der Ausgaben, die das öffentliche System nicht übernimmt.</p>
 <p><strong>Was abgedeckt ist (Gruppe 1, 959 DKK pro Quartal im Jahr 2026):</strong></p>
 <ul>
   <li>Zahnbehandlung: in der Regel 50% Ihres Eigenanteils, bis zu einem festgelegten Höchstbetrag pro Behandlung</li>
@@ -3476,8 +3709,8 @@ de:`<p><strong>Sygeforsikring "denmark"</strong> ist ein gemeinnütziger Versich
   <li>Medizinische Hilfsmittel und orthopädische Geräte</li>
 </ul>
 <p class="callout-warning"><strong>Treten Sie innerhalb von 6 Monaten nach Ihrer Ankunft in Dänemark bei</strong> — es gilt eine Wartezeit-Regelung, und ein früher Beitritt bringt den maximalen Vorteil. Je länger Sie warten, desto mehr Zahnarztkosten zahlen Sie vor der Deckung selbst.</p>
-<a href="https://www.sygeforsikring.dk/health-insurance" target="_blank" rel="noopener">→ Sygeforsikring "denmark" beitreten (Seite auf Englisch)</a>`,
-          uk:`<p><strong>Sygeforsikring "denmark"</strong> — некомерційний взаємний страховий фонд, до якого належать понад 2,3 мільйони данців. За невеликий місячний внесок він відшкодовує частину витрат, які не покриває державна система.</p>
+<a href="https://www.sygeforsikring.dk/health-insurance" target="_blank" rel="noopener">→ Sygeforsikring "danmark" beitreten (Seite auf Englisch)</a>`,
+          uk:`<p><strong>Sygeforsikring "danmark"</strong> — некомерційний взаємний страховий фонд, до якого належать понад 2,3 мільйони данців. За невеликий місячний внесок він відшкодовує частину витрат, які не покриває державна система.</p>
 <p><strong>Що покриває (Група 1, 959 DKK на квартал у 2026 році):</strong></p>
 <ul>
   <li>Стоматологічне лікування: зазвичай 50% ваших витрат у межах установленої суми за кожен вид лікування</li>
@@ -3488,36 +3721,50 @@ de:`<p><strong>Sygeforsikring "denmark"</strong> ist ein gemeinnütziger Versich
   <li>Медичні засоби та ортопедичні пристрої</li>
 </ul>
 <p class="callout-warning"><strong>Вступайте протягом 6 місяців після прибуття до Данії</strong> — діє правило очікувального терміну, і ранній вступ дає максимальну вигоду. Що довше чекаєте, то більше стоматологічних рахунків сплатите самостійно.</p>
-<a href="https://www.sygeforsikring.dk/health-insurance" target="_blank" rel="noopener">→ Приєднатися до Sygeforsikring "denmark" (сторінка англійською)</a>`,
-               pl:`<p><strong>Sygeforsikring "denmark"</strong> to dobrowolne uzupełniające ubezpieczenie zdrowotne, z którego korzysta ponad 2 miliony Duńczyków (~35% populacji). Pokrywa ono część kosztów, które publiczny system ochrony zdrowia pozostawia do zapłaty przez pacjenta.</p>
+<a href="https://www.sygeforsikring.dk/health-insurance" target="_blank" rel="noopener">→ Приєднатися до Sygeforsikring "danmark" (сторінка англійською)</a>`,
+               pl:`<p><strong>Sygeforsikring "danmark"</strong> to niekomercyjne towarzystwo ubezpieczeń wzajemnych, do którego należy ponad 2,3 miliona Duńczyków. Za niewielką miesięczną opłatą zwraca część wydatków, których nie pokrywa system publiczny.</p>
 <p><strong>Co obejmuje (Grupa 1, 959 DKK na kwartał w 2026 r.):</strong></p>
 <ul>
-  <li>Opieka dentystyczna: zwykle zwrot 50% poniesionych kosztów, do ustalonej kwoty za dany zabieg</li>
-  <li>Okulista i okulary/soczewki kontaktowe: częściowy zwrot (do 850 DKK rocznie na okulary)</li>
-  <li>Fizjoterapia i chiropraktyka: częściowy zwrot</li>
-  <li>Niektóre leki bez recepty</li>
+  <li>Leczenie stomatologiczne: zwykle 50% Twoich kosztów, do ustalonej kwoty za dany zabieg</li>
+  <li>Okulary i soczewki kontaktowe: roczna dopłata (do 850 DKK na okulary)</li>
+  <li>Fizjoterapia: częściowy zwrot</li>
+  <li>Leczenie chiropraktyczne: częściowy zwrot</li>
+  <li>Pomoc psychologiczna (bez skierowania od lekarza rodzinnego): częściowy zwrot</li>
+  <li>Pomoce medyczne i sprzęt ortopedyczny</li>
 </ul>
-<p class="callout-warning">Możesz dołączyć tylko w ciągu 6 miesięcy od zameldowania w Danii lub ukończenia 30 lat. Nie przegap tego okna!</p>
-<a href="https://www.sygeforsikring.dk/health-insurance" target="_blank" rel="noopener">→ Dołącz do Sygeforsikring "denmark" (strona po angielsku)</a>`,
-ur:`<p><strong>Sygeforsikring "denmark"</strong> ایک غیر منافع بخش باہمی انشورنس فنڈ ہے جس کے ساتھ 23 لاکھ سے زیادہ ڈنمارکی جڑے ہوئے ہیں۔ معمولی ماہانہ فیس کے عوض یہ ان اخراجات کا ایک حصہ واپس کرتا ہے جو سرکاری نظام کور نہیں کرتا۔</p>
-<p><strong>یہ کیا کور کرتا ہے (گروپ 1، 2026 میں 959 DKK فی سہ ماہی):</strong></p>
+<p class="callout-warning"><strong>Dołącz w ciągu 6 miesięcy od przyjazdu do Danii</strong>: obowiązują zasady dotyczące okresu karencji, a wczesne dołączenie daje największe korzyści. Im dłużej zwlekasz, tym więcej rachunków za dentystę zapłacisz, zanim zostaniesz objęty ochroną.</p>
+<a href="https://www.sygeforsikring.dk/health-insurance" target="_blank" rel="noopener">→ Dołącz do Sygeforsikring "danmark" (strona po angielsku)</a>`,
+ur:`<p><strong>Sygeforsikring "danmark"</strong> ایک غیر منافع بخش باہمی بیمہ فنڈ ہے جس کے 2.3 ملین سے زیادہ ڈنمارکی رکن ہیں۔ معمولی ماہانہ فیس کے عوض یہ ان اخراجات کا ایک حصہ واپس کرتا ہے جو سرکاری نظام پورے نہیں کرتا۔</p>
+<p><strong>یہ کن چیزوں کا احاطہ کرتا ہے (گروپ 1، 2026 میں 959 DKK فی سہ ماہی):</strong></p>
 <ul>
-  <li>دانتوں کا علاج: آپ کے خرچ کا عموماً 50%، ہر علاج کے لیے مقررہ حد تک واپس</li>
-  <li>چشمہ اور کانٹیکٹ لینز: سالانہ معاونت (چشمے کے لیے زیادہ سے زیادہ 850 DKK)</li>
+  <li>دانتوں کا علاج: عموماً آپ کے خرچ کا 50%، ہر علاج کے لیے ایک مقررہ رقم تک</li>
+  <li>چشمے اور کانٹیکٹ لینز: سالانہ مالی معاونت (چشموں کے لیے زیادہ سے زیادہ 850 DKK)</li>
   <li>فزیوتھراپی: جزوی واپسی</li>
-  <li>چائروپریکٹک علاج: جزوی واپسی</li>
-  <li>نفسیات (GP ریفرل کے بغیر): جزوی واپسی</li>
+  <li>کائروپریکٹک علاج: جزوی واپسی</li>
+  <li>نفسیاتی علاج (GP کے ریفرل کے بغیر): جزوی واپسی</li>
+  <li>طبی معاون آلات اور آرتھوپیڈک آلات</li>
 </ul>
-<p class="callout-warning"><strong>ڈنمارک آنے کے 6 ماہ کے اندر شامل ہوں</strong> — انتظار کی مدت کا قاعدہ ہے، اور جلد شامل ہونے سے زیادہ سے زیادہ فائدہ ملتا ہے۔ جتنا انتظار کریں گے، اتنے زیادہ دانتوں کے بل خود ادا کرنے پڑیں گے۔</p>
-<a href="https://www.sygeforsikring.dk/health-insurance" target="_blank" rel="noopener">→ Sygeforsikring "denmark" میں شامل ہوں (انگریزی صفحہ)</a>`,
-          fa:`<p><strong>Sygeforsikring "denmark"</strong> یک صندوق بیمه متقابل غیرانتفاعی است که بیش از ۲٫۳ میلیون دانمارکی به آن پیوسته‌اند. در ازای حق عضویت ماهانه اندک، بخشی از هزینه‌هایی که سیستم دولتی پوشش نمی‌دهد را بازمی‌گرداند.</p>` }
+<p class="callout-warning"><strong>ڈنمارک آنے کے 6 ماہ کے اندر شامل ہو جائیں</strong>، کیونکہ اس پر انتظار کی مدت کا ایک قاعدہ لاگو ہوتا ہے، اور جلد شامل ہونے سے آپ کو زیادہ سے زیادہ فائدہ ملتا ہے۔ آپ جتنا زیادہ انتظار کریں گے، کوریج شروع ہونے سے پہلے اتنے ہی زیادہ دانتوں کے بل آپ کو خود ادا کرنے پڑیں گے۔</p>
+<a href="https://www.sygeforsikring.dk/health-insurance" target="_blank" rel="noopener">→ Sygeforsikring "danmark" میں شامل ہوں (انگریزی صفحہ)</a>`,
+          fa:`<p><strong>Sygeforsikring "danmark"</strong> یک صندوق بیمه‌ی متقابل غیرانتفاعی است که بیش از ۲٫۳ میلیون دانمارکی عضو آن هستند. در ازای حق عضویت ماهانه‌ی اندک، بخشی از هزینه‌هایی را که نظام دولتی پوشش نمی‌دهد بازپرداخت می‌کند.</p>
+<p><strong>آنچه پوشش می‌دهد (گروه ۱، ۹۵۹ DKK برای هر سه ماه در سال ۲۰۲۶):</strong></p>
+<ul>
+  <li>درمان دندان‌پزشکی: معمولاً ۵۰٪ هزینه‌ی شما، تا سقف مبلغ مشخصی برای هر درمان</li>
+  <li>عینک و لنز تماسی: کمک‌هزینه‌ی سالانه (تا ۸۵۰ DKK برای عینک)</li>
+  <li>فیزیوتراپی: بازپرداخت بخشی از هزینه</li>
+  <li>درمان کایروپراکتیک: بازپرداخت بخشی از هزینه</li>
+  <li>روان‌شناسی (بدون ارجاع پزشک عمومی): بازپرداخت بخشی از هزینه</li>
+  <li>وسایل کمک‌پزشکی و وسایل ارتوپدی</li>
+</ul>
+<p class="callout-warning"><strong>ظرف ۶ ماه پس از ورود به دانمارک عضو شوید</strong>: قاعده‌ای درباره‌ی دوره‌ی انتظار وجود دارد و عضویت زودهنگام بیشترین فایده را دارد. هرچه بیشتر صبر کنید، پیش از آنکه تحت پوشش قرار بگیرید هزینه‌ی بیشتری بابت دندان‌پزشکی خواهید پرداخت.</p>
+<a href="https://www.sygeforsikring.dk/health-insurance" target="_blank" rel="noopener">→ عضویت در Sygeforsikring "danmark" (صفحه‌ی انگلیسی)</a>` }
       }
     ],
     checklist: [
       { id:"ch5_gp", text:{en:"Register with a GP at sundhed.dk", da:"Tilmeld dig en praktiserende læge via sundhed.dk", ar:"سجّل لدى طبيب عام عبر sundhed.dk", de:"Bei einem Hausarzt auf sundhed.dk anmelden", es:"Regístrate con un médico de cabecera en sundhed.dk", fa:"نزد یک پزشک عمومی در sundhed.dk ثبت‌نام کنید", fr:"Inscrivez-vous chez un médecin généraliste sur sundhed.dk", pl:"Zapisz się do lekarza rodzinnego na sundhed.dk", uk:"Зареєструйтесь у сімейного лікаря на sundhed.dk", ur:"sundhed.dk پر جی پی کے ساتھ رجسٹر ہوں" }, xp:40 },
       { id:"ch5_card", text:{en:"Receive and check your yellow sundhedskort", da:"Modtag og tjek dit gule sygesikringskort", ar:"استلم بطاقة sundhedskort الصفراء وافحصها", de:"Ihre gelbe sundhedskort erhalten und überprüfen", es:"Recibe y revisa tu sundhedskort amarilla", fa:"sundhedskort زرد خود را دریافت و بررسی کنید", fr:"Recevez et vérifiez votre sundhedskort jaune", pl:"Odbierz i sprawdź swoją żółtą sundhedskort", uk:"Отримайте та перевірте свою жовту sundhedskort", ur:"اپنا پیلا sundhedskort وصول کریں اور چیک کریں" }, xp:25 },
       { id:"ch5_1813", text:{en:"Save 1813 in your phone (urgent medical help)", da:"Gem 1813 i din telefon (akut lægehjælp)", ar:"احفظ رقم 1813 في هاتفك (للمساعدة الطبية العاجلة)", de:"Speichern Sie 1813 in Ihrem Handy (medizinische Notfallhilfe)", es:"Guarda el 1813 en el móvil (ayuda médica urgente)", fa:"شماره‌ی ۱۸۱۳ را در گوشی خود ذخیره کنید (کمک‌های اورژانسی پزشکی)", fr:"Enregistrez le 1813 dans votre téléphone (aide médicale urgente)", pl:"Zapisz 1813 w telefonie (pilna pomoc medyczna)", uk:"Збережіть 1813 у телефоні (термінова медична допомога)", ur:"اپنے فون میں 1813 محفوظ کریں (ہنگامی طبی مدد)" }, xp:15 },
-      { id:"ch5_dental", text:{ en:"Join Sygeforsikring \"denmark\" for dental coverage", da:"Tilmeld dig Sygeforsikring \"danmark\"", fr:"Adhérez à Sygeforsikring \"denmark\" pour la couverture dentaire", ar:"انضم إلى Sygeforsikring \"denmark\" للتأمين على الأسنان", es:"Únete a Sygeforsikring \"denmark\" para la cobertura dental", de:"Treten Sie Sygeforsikring \"denmark\" für die Zahnversicherung bei", uk:"Приєднайтеся до Sygeforsikring \"denmark\" для стоматологічного страхування", pl:"Dołącz do Sygeforsikring \"denmark\" dla pokrycia stomatologicznego", ur:"دانتوں کے کور کے لیے Sygeforsikring \"denmark\" میں شامل ہوں", fa:"برای پوشش دندانپزشکی به Sygeforsikring \"denmark\" بپیوندید" }, xp:25 },
+      { id:"ch5_dental", text:{ en:"Join Sygeforsikring \"danmark\" for dental coverage", da:"Tilmeld dig Sygeforsikring \"danmark\"", fr:"Adhérez à Sygeforsikring \"danmark\" pour la couverture dentaire", ar:"انضم إلى Sygeforsikring \"danmark\" للتأمين على الأسنان", es:"Únete a Sygeforsikring \"danmark\" para la cobertura dental", de:"Treten Sie Sygeforsikring \"danmark\" für die Zahnversicherung bei", uk:"Приєднайтеся до Sygeforsikring \"danmark\" для стоматологічного страхування", pl:"Dołącz do Sygeforsikring \"danmark\" dla pokrycia stomatologicznego", ur:"دانتوں کے کور کے لیے Sygeforsikring \"danmark\" میں شامل ہوں", fa:"برای پوشش دندانپزشکی به Sygeforsikring \"danmark\" بپیوندید" }, xp:25 },
       { id:"ch5_minlaege", text:{en:"Download Min Læge app to book appointments", da:"Download Min Læge-appen", ar:"حمّل تطبيق Min Læge لحجز المواعيد", de:"Laden Sie die Min Læge-App herunter, um Termine zu buchen", es:"Descarga la app Min Læge para reservar citas", fa:"اپلیکیشن Min Læge را برای رزرو نوبت دانلود کنید", fr:"Téléchargez l'application Min Læge pour prendre rendez-vous", pl:"Pobierz aplikację Min Læge do umawiania wizyt", uk:"Завантажте застосунок Min Læge для запису на прийом", ur:"اپوائنٹمنٹس بک کرنے کے لیے Min Læge ایپ ڈاؤن لوڈ کریں" }, xp:15 },
       { id:"ch5_sundhed", text:{en:"Create profile on sundhed.dk to access health records", da:"Opret profil på sundhed.dk", ar:"أنشئ حساباً على sundhed.dk للوصول إلى سجلاتك الصحية", de:"Erstellen Sie ein Profil auf sundhed.dk, um auf Ihre Krankenakten zuzugreifen", es:"Crea tu perfil en sundhed.dk para acceder a tus registros médicos", fa:"برای دسترسی به سوابق سلامت، در sundhed.dk پروفایل بسازید", fr:"Créez un profil sur sundhed.dk pour accéder à votre dossier médical", pl:"Załóż profil na sundhed.dk, aby uzyskać dostęp do dokumentacji medycznej", uk:"Створіть профіль на sundhed.dk для доступу до медичних записів", ur:"صحت کے ریکارڈز تک رسائی کے لیے sundhed.dk پر پروفائل بنائیں" }, xp:20 },
     ]
@@ -3526,7 +3773,7 @@ ur:`<p><strong>Sygeforsikring "denmark"</strong> ایک غیر منافع بخش
     id: 6, icon: "👧", color: "#6A9E6A",
     title: { en:"Children & Family", fr:"Enfants et Famille", ar:"الأطفال والعائلة", es:"Niños y Familia", da:"Børn og Familie", de:"Kinder und Familie", uk:"Діти та Сім'я", pl:"Dzieci i Rodzina", ur:"بچے اور خاندان", fa:"کودکان و خانواده" },
     subtitle: { en:"Raising Little Vikings", fr:"Élever de Petits Vikings", ar:"تربية فايكنج صغار", es:"Criando Pequeños Vikingos", da:"At opdrage små vikinger", de:"Kleine Wikinger großziehen", uk:"Виховуємо Маленьких Вікінгів", pl:"Wychowujemy Małych Wikingów", ur:"چھوٹے وائکنگز کی پرورش", fa:"پرورش وایکینگ‌های کوچک" },
-    intro: { en:"Denmark is consistently rated among the top countries in the world for raising children. Here's everything you need to know.", fr:"Le Danemark est régulièrement classé parmi les meilleurs pays au monde pour élever des enfants.", ar:"تُصنَّف الدنمارك باستمرار ضمن أفضل دول العالم لتربية الأطفال.", es:"Dinamarca está consistentemente clasificada entre los mejores países del mundo para criar niños.", da:"Danmark er konsekvent rangeret blandt verdens bedste lande at opdrage børn i.", de:"Dänemark wird regelmäßig zu den weltweit besten Ländern für die Kindererziehung gezählt. Hier ist alles, was Sie wissen müssen.", uk:"Данія регулярно входить до найкращих країн світу для виховання дітей. Ось усе, що вам потрібно знати.", pl:"Dania jest stale klasyfikowana wśród najlepszych krajów na świecie do wychowywania dzieci. Oto wszystko, co musisz wiedzieć.", ur:"ڈنمارک کو بچوں کی پرورش کے لیے دنیا کے بہترین ممالک میں مسلسل شمار کیا جاتا ہے۔ یہاں وہ سب کچھ ہے جو آپ کو جاننا چاہیے۔", fa:"دانمارک به‌طور پیوسته در میان برترین کشورهای جهان برای بزرگ‌کردن فرزندان رتبه‌بندی می‌شود. اینجا همه چیزی است که باید بدانید." },
+    intro: { en:"Denmark is consistently rated among the top countries in the world for raising children. Here's everything you need to know.", fr:"Le Danemark est régulièrement classé parmi les meilleurs pays au monde pour élever des enfants.", ar:"تُصنَّف الدنمارك باستمرار ضمن أفضل دول العالم لتربية الأطفال. إليك كل ما تحتاج إلى معرفته.", es:"Dinamarca está consistentemente clasificada entre los mejores países del mundo para criar niños.", da:"Danmark er konsekvent rangeret blandt verdens bedste lande at opdrage børn i.", de:"Dänemark wird regelmäßig zu den weltweit besten Ländern für die Kindererziehung gezählt. Hier ist alles, was Sie wissen müssen.", uk:"Данія регулярно входить до найкращих країн світу для виховання дітей. Ось усе, що вам потрібно знати.", pl:"Dania jest stale klasyfikowana wśród najlepszych krajów na świecie do wychowywania dzieci. Oto wszystko, co musisz wiedzieć.", ur:"ڈنمارک کو بچوں کی پرورش کے لیے دنیا کے بہترین ممالک میں مسلسل شمار کیا جاتا ہے۔ یہاں وہ سب کچھ ہے جو آپ کو جاننا چاہیے۔", fa:"دانمارک به‌طور پیوسته در میان برترین کشورهای جهان برای بزرگ‌کردن فرزندان رتبه‌بندی می‌شود. اینجا همه چیزی است که باید بدانید." },
     readTime: "16 min",
     lastUpdated: "2026-12",
     sections: [
@@ -3609,7 +3856,7 @@ de:`<p>Das dänische Elternurlaubssystem ist eines der großzügigsten der Welt.
   <tr><th>Block</th><th>Wer</th><th>Dauer</th><th>Übertragbar?</th></tr>
   <tr><td>Schwangerschaftsurlaub</td><td>Gebärendes Elternteil</td><td>4 Wochen vor der Geburt</td><td>Nein</td></tr>
   <tr><td>Mutterschaftsurlaub</td><td>Gebärendes Elternteil</td><td>2 Wochen unmittelbar nach der Geburt (Pflicht)</td><td>Nein</td></tr>
-  <tr><td>Vaterschafts- / Miteltternurlaub</td><td>Das andere Elternteil</td><td>2 Wochen innerhalb der ersten 10 Wochen</td><td>Nein</td></tr>
+  <tr><td>Vaterschafts- / Mitelternurlaub</td><td>Das andere Elternteil</td><td>2 Wochen innerhalb der ersten 10 Wochen</td><td>Nein</td></tr>
   <tr><td>Reservierter Elternurlaub (øremærket)</td><td>Jedes Elternteil</td><td><strong>11 Wochen jeweils</strong> — nutzen oder verlieren</td><td>Nein</td></tr>
   <tr><td>Übertragbarer Elternurlaub</td><td>Jedes Elternteil</td><td><strong>13 Wochen jeweils</strong> — flexibel</td><td>Ja — zwischen den Elternteilen</td></tr>
 </table>
@@ -3631,30 +3878,48 @@ de:`<p>Das dänische Elternurlaubssystem ist eines der großzügigsten der Welt.
 <p><strong>Умови отримання — підводний камінь для новоприбулих:</strong> для отримання barselsdagpenge від держави потрібно відпрацювати <strong>щонайменше 160 годин у Данії за 4 місяці</strong> безпосередньо перед початком відпустки. Новоприбулі можуть ще не відповідати вимогам — уточніть у своїй комуні та Udbetaling Danmark перед тим, як планувати.</p>
 <p>Подайте заявку на barsel через роботодавця та на <a href="https://www.borger.dk/familie-og-boern/barsel-oversigt" target="_blank" rel="noopener">borger.dk</a> не менш ніж за 8 тижнів до очікуваної дати пологів.</p>
 <a href="https://www.borger.dk/familie-og-boern/barsel-oversigt" target="_blank" rel="noopener">→ Повний посібник з декретної відпустки (borger.dk офіційний)</a>`,
-               pl:`<p>Duński urlop rodzicielski należy do najhojniejszych na świecie. System zmieniono w 2022 r.</p>
-<p><strong>Podział urlopu:</strong></p>
-<ul>
-  <li><strong>2 tygodnie przed porodem</strong> dla matki</li>
-  <li><strong>10 tygodni zarezerwowanych dla matki</strong> po porodzie (nieprzenoszalne)</li>
-  <li><strong>10 tygodni zarezerwowanych dla drugiego rodzica</strong> (nieprzenoszalne)</li>
-  <li><strong>22 tygodnie wspólne</strong> do podziału — łącznie <strong>52 tygodnie</strong></li>
-</ul>
-<p><strong>Zasiłek (barselsdagpenge):</strong> maks. 5 085 DKK/tydz. (2026). Wiele umów zbiorowych uzupełnia do pełnej pensji.</p>
-<p class="callout-warning">Jako pracownik migrujący Twoje prawa mogą się różnić — sprawdź z Udbetaling Danmark i działem HR.</p>
-<a href="https://www.borger.dk/familie-og-boern/barsel-oversigt" target="_blank" rel="noopener">→ Pełny przewodnik po urlopie rodzicielskim (borger.dk oficjalne)</a>`,
-ur:`<p>ڈنمارک کا والدین کی چھٹی کا نظام (barsel) دنیا کے سب سے فیاضانہ نظاموں میں سے ایک ہے۔ اس نظام کو <strong>2 اگست 2022</strong> کو اصلاح کیا گیا تاکہ دونوں والدین کو برابر اور انفرادی حقوق ملیں۔</p>
-<p><strong>چھٹی کی تقسیم (فی والدین):</strong></p>
+               pl:`<p>Duński system urlopów rodzicielskich należy do najhojniejszych na świecie. Ustawę Barselslov zreformowano <strong>2 sierpnia 2022 r.</strong>, aby dać obojgu rodzicom równe i indywidualne prawa, a w 2024 r. wprowadzono kolejne zmiany.</p>
+<p><strong>Jak dzieli się urlop w modelu obowiązującym od 2022 r. (na każdego rodzica):</strong></p>
+<table class="info-table">
+  <tr><th>Część urlopu</th><th>Kto</th><th>Długość</th><th>Można przenieść?</th></tr>
+  <tr><td>Urlop ciążowy</td><td>Rodzic rodzący</td><td>4 tygodnie przed porodem</td><td>Nie</td></tr>
+  <tr><td>Urlop macierzyński</td><td>Rodzic rodzący</td><td>2 tygodnie bezpośrednio po porodzie (obowiązkowo)</td><td>Nie</td></tr>
+  <tr><td>Urlop ojcowski / urlop drugiego rodzica</td><td>Drugi rodzic</td><td>2 tygodnie w ciągu pierwszych 10 tygodni</td><td>Nie</td></tr>
+  <tr><td>Zarezerwowany urlop rodzicielski (øremærket)</td><td>Każdy z rodziców</td><td><strong>Po 11 tygodni dla każdego</strong>: niewykorzystane przepadają</td><td>Nie</td></tr>
+  <tr><td>Przenoszalny urlop rodzicielski</td><td>Każdy z rodziców</td><td><strong>Po 13 tygodni dla każdego</strong>: elastycznie</td><td>Tak, między rodzicami</td></tr>
+</table>
+<p><strong>Świadczenie:</strong> barselsdagpenge w maksymalnej wysokości <strong>5 085 DKK tygodniowo</strong> (2026) z Udbetaling Danmark. Wielu pracodawców dopłaca do pełnej pensji: sprawdź swoją umowę o pracę lub układ zbiorowy.</p>
+<p><strong>Prawo do świadczenia, czyli pułapka dla nowo przybyłych:</strong> aby otrzymywać barselsdagpenge od państwa, musisz przepracować <strong>co najmniej 160 godzin w Danii w ciągu 4 miesięcy</strong> bezpośrednio przed rozpoczęciem urlopu. Osoby, które dopiero przyjechały, mogą jeszcze nie spełniać tego warunku: zanim założysz, że świadczenie Ci przysługuje, sprawdź to w swojej kommune i w Udbetaling Danmark.</p>
+<p>O barsel wnioskuj przez pracodawcę oraz przez <a href="https://www.borger.dk/familie-og-boern/barsel-oversigt" target="_blank" rel="noopener">borger.dk</a> co najmniej 8 tygodni przed przewidywaną datą porodu.</p>
+<a href="https://www.borger.dk/familie-og-boern/barsel-oversigt" target="_blank" rel="noopener">→ Pełny przewodnik po urlopie rodzicielskim (oficjalna strona borger.dk)</a>`,
+ur:`<p>ڈنمارک کا والدین کی چھٹی کا نظام دنیا کے سب سے فیاضانہ نظاموں میں سے ایک ہے۔ Barselslov میں <strong>2 اگست 2022</strong> کو اصلاح کی گئی تاکہ دونوں والدین کو برابر اور انفرادی حقوق ملیں، اور 2024 میں اس میں مزید تبدیلیاں کی گئیں۔</p>
+<p><strong>2022 کے بعد والے ماڈل کے تحت چھٹی کی تقسیم (ہر والد یا والدہ کے لیے):</strong></p>
 <table class="info-table">
   <tr><th>بلاک</th><th>کون</th><th>مدت</th><th>منتقل ہو سکتی ہے؟</th></tr>
-  <tr><td>حمل کی چھٹی</td><td>جنم دینے والے والدین</td><td>پیدائش سے 4 ہفتے پہلے</td><td>نہیں</td></tr>
-  <tr><td>مادری چھٹی</td><td>جنم دینے والے والدین</td><td>پیدائش کے فوری بعد 2 ہفتے (لازمی)</td><td>نہیں</td></tr>
-  <tr><td>والدانہ/دوسرے والدین کی چھٹی</td><td>دوسرے والدین</td><td>پہلے 10 ہفتوں میں 2 ہفتے</td><td>نہیں</td></tr>
-  <tr><td>مخصوص والدین کی چھٹی</td><td>ہر والدین</td><td><strong>11 ہفتے ہر ایک</strong> — استعمال کریں یا کھو دیں</td><td>نہیں</td></tr>
-  <tr><td>منتقل ہونے والی چھٹی</td><td>ہر والدین</td><td><strong>13 ہفتے ہر ایک</strong></td><td>ہاں</td></tr>
+  <tr><td>حمل کی چھٹی</td><td>بچے کو جنم دینے والا والد یا والدہ</td><td>پیدائش سے 4 ہفتے پہلے</td><td>نہیں</td></tr>
+  <tr><td>زچگی کی چھٹی</td><td>بچے کو جنم دینے والا والد یا والدہ</td><td>پیدائش کے فوراً بعد 2 ہفتے (لازمی)</td><td>نہیں</td></tr>
+  <tr><td>والد / شریک والدین کی چھٹی</td><td>دوسرے والد یا والدہ</td><td>پہلے 10 ہفتوں کے اندر 2 ہفتے</td><td>نہیں</td></tr>
+  <tr><td>مخصوص والدین کی چھٹی (øremærket)</td><td>ہر والد یا والدہ</td><td><strong>ہر ایک کے لیے 11 ہفتے</strong>، استعمال کریں ورنہ ضائع ہو جائیں گے</td><td>نہیں</td></tr>
+  <tr><td>قابل منتقلی والدین کی چھٹی</td><td>ہر والد یا والدہ</td><td><strong>ہر ایک کے لیے 13 ہفتے</strong>، لچکدار</td><td>ہاں، والدین کے درمیان</td></tr>
 </table>
-<p><strong>ادائیگی:</strong> barselsdagpenge زیادہ سے زیادہ <strong>5,085 DKK فی ہفتہ</strong> (2026) Udbetaling Danmark سے۔ بہت سے آجر اسے مکمل تنخواہ تک پورا کرتے ہیں۔</p>
+<p><strong>ادائیگی:</strong> Udbetaling Danmark کی طرف سے barselsdagpenge، زیادہ سے زیادہ <strong>5,085 DKK فی ہفتہ</strong> (2026) کی شرح سے۔ بہت سے آجر اسے بڑھا کر پوری تنخواہ کے برابر کر دیتے ہیں، اپنا ملازمت کا معاہدہ یا اجتماعی معاہدہ دیکھیں۔</p>
+<p><strong>اہلیت، نئے آنے والوں کے لیے چھپی ہوئی شرط:</strong> ریاست سے barselsdagpenge حاصل کرنے کے لیے ضروری ہے کہ آپ نے چھٹی شروع ہونے سے فوراً پہلے کے <strong>4 ماہ میں ڈنمارک میں کم از کم 160 گھنٹے</strong> کام کیا ہو۔ جو لوگ ابھی ابھی آئے ہیں وہ شاید ابھی اہل نہ ہوں، یہ فرض کرنے سے پہلے اپنی kommune اور Udbetaling Danmark سے معلوم کر لیں۔</p>
+<p>barsel کے لیے اپنے آجر کے ذریعے اور <a href="https://www.borger.dk/familie-og-boern/barsel-oversigt" target="_blank" rel="noopener">borger.dk</a> پر متوقع پیدائش سے کم از کم 8 ہفتے پہلے درخواست دیں۔</p>
 <a href="https://www.borger.dk/familie-og-boern/barsel-oversigt" target="_blank" rel="noopener">→ والدین کی چھٹی کی مکمل رہنمائی (borger.dk سرکاری)</a>`,
-          fa:`<p>سیستم مرخصی والدین در دانمارک (barsel) یکی از سخاوتمندانه‌ترین سیستم‌های جهان است. این سیستم در <strong>۲ اوت ۲۰۲۲</strong> اصلاح شد تا هر دو والدین از حقوق برابر و فردی برخوردار شوند.</p>` }
+          fa:`<p>نظام مرخصی والدین در دانمارک یکی از سخاوتمندانه‌ترین نظام‌های جهان است. Barselslov در <strong>۲ اوت ۲۰۲۲</strong> اصلاح شد تا به هر دو والد حقوق برابر و فردی بدهد، و در سال ۲۰۲۴ نیز به‌روزرسانی‌های دیگری در آن انجام شد.</p>
+<p><strong>تقسیم مرخصی بر اساس مدل پس از ۲۰۲۲ (برای هر والد):</strong></p>
+<table class="info-table">
+  <tr><th>بخش</th><th>چه کسی</th><th>مدت</th><th>قابل انتقال؟</th></tr>
+  <tr><td>مرخصی بارداری</td><td>والد زایمان‌کننده</td><td>۴ هفته پیش از زایمان</td><td>خیر</td></tr>
+  <tr><td>مرخصی زایمان</td><td>والد زایمان‌کننده</td><td>۲ هفته بلافاصله پس از زایمان (اجباری)</td><td>خیر</td></tr>
+  <tr><td>مرخصی پدر / والد دوم</td><td>والد دیگر</td><td>۲ هفته در ۱۰ هفته‌ی نخست</td><td>خیر</td></tr>
+  <tr><td>مرخصی والدین اختصاصی (øremærket)</td><td>هر والد</td><td><strong>برای هر کدام ۱۱ هفته</strong>؛ اگر استفاده نشود، از دست می‌رود</td><td>خیر</td></tr>
+  <tr><td>مرخصی والدین قابل انتقال</td><td>هر والد</td><td><strong>برای هر کدام ۱۳ هفته</strong>؛ انعطاف‌پذیر</td><td>بله، بین والدین</td></tr>
+</table>
+<p><strong>پرداخت:</strong> barselsdagpenge با حداکثر نرخ <strong>۵٬۰۸۵ DKK در هفته</strong> (۲۰۲۶) از Udbetaling Danmark. بسیاری از کارفرمایان این مبلغ را تا سطح حقوق کامل افزایش می‌دهند؛ قرارداد کاری یا قرارداد جمعی خود را بررسی کنید.</p>
+<p><strong>شرایط برخورداری، نکته‌ای که تازه‌واردان را غافلگیر می‌کند:</strong> برای دریافت barselsdagpenge از دولت، باید <strong>دست‌کم ۱۶۰ ساعت در دانمارک در ۴ ماه</strong> بلافاصله پیش از آغاز مرخصی‌تان کار کرده باشید. تازه‌واردانی که به‌تازگی رسیده‌اند ممکن است هنوز واجد شرایط نباشند؛ پیش از آنکه چنین فرضی بکنید، موضوع را با kommune خود و Udbetaling Danmark بررسی کنید.</p>
+<p>درخواست barsel را از طریق کارفرمای خود و در <a href="https://www.borger.dk/familie-og-boern/barsel-oversigt" target="_blank" rel="noopener">borger.dk</a> دست‌کم ۸ هفته پیش از تاریخ پیش‌بینی‌شده‌ی زایمان ثبت کنید.</p>
+<a href="https://www.borger.dk/familie-og-boern/barsel-oversigt" target="_blank" rel="noopener">→ راهنمای کامل مرخصی والدین (منبع رسمی borger.dk)</a>` }
       },
       {
         icon: "🏫",
@@ -3743,27 +4008,42 @@ de:`<p>Dänemarks öffentlich subventionierte Kinderbetreuung ist weltklasse. De
 <p><strong>Зниження залежно від доходу:</strong> Сім'ї з низьким доходом платять менше. Максимальний внесок — це стеля; ви можете мати право на значно знижену ставку.</p>
 <p class="callout-warning">Подавайте заявку на місце в дитячому закладі одразу після отримання номера CPR — у Копенгагені черги можуть становити 3–9 місяців, особливо для vuggestue. Подавайте через цифровий портал самообслуговування вашої комуни.</p>
 <a href="https://www.borger.dk/familie-og-boern/pasning-og-skole/pasning-og-lege-institutioner" target="_blank" rel="noopener">→ Інформація про догляд за дітьми (borger.dk)</a>`,
-               pl:`<p>Duńska opieka nad dziećmi jest dotowana przez państwo i powszechnie dostępna.</p>
-<p><strong>Rodzaje opieki:</strong></p>
-<ul>
-  <li><strong>Dagpleje</strong>: rodzinna opieka dzienna, 0–2,9 roku</li>
-  <li><strong>Vuggestue</strong>: żłobek, 0–2,9 roku</li>
-  <li><strong>Børnehave</strong>: przedszkole, 3–5,9 roku (bezpłatne od 3 lat w większości gmin)</li>
-  <li><strong>SFO/fritidshjem</strong>: świetlica szkolna, 6–9 lat</li>
-</ul>
-<p><strong>Koszty:</strong> Maks. 25% rzeczywistych kosztów — reszta pokrywana przez rząd. Ulgi dochodowe mogą zmniejszyć kwotę do 0 DKK.</p>
-<p><strong>Jak się zapisać:</strong> Przez stronę gminy lub bezpośrednio. W Kopenhadze listy oczekujących bywają długie — zapisz się już w ciąży.</p>
-<a href="https://www.borger.dk/familie-og-boern/boernepasning" target="_blank" rel="noopener">→ Informacje o opiece nad dziećmi (borger.dk)</a>`,
-ur:`<p>ڈنمارک کی سرکاری سبسڈی والی چائلڈ کیئر عالمی معیار کی ہے۔ ریاست اصل لاگت کا بڑا حصہ برداشت کرتی ہے — آپ <strong>زیادہ سے زیادہ اصل لاگت کا 25%</strong> ادا کرتے ہیں۔</p>
+               pl:`<p>Dotowana ze środków publicznych opieka nad dziećmi w Danii jest na światowym poziomie. Państwo pokrywa większość kosztów: płacisz <strong>maksymalnie 25% rzeczywistego kosztu</strong>.</p>
 <table class="info-table">
-  <tr><th>قسم</th><th>عمر</th><th>کوپن ہیگن میں فیس (2026)</th></tr>
-  <tr><td><strong>Vuggestue</strong> (نرسری)</td><td>6 ماہ – 3 سال</td><td>4,289 DKK/ماہ دوپہر کے کھانے سمیت</td></tr>
-  <tr><td><strong>Børnehave</strong> (کنڈرگارٹن)</td><td>3 – 6 سال</td><td>2,816 DKK/ماہ دوپہر کے کھانے سمیت</td></tr>
-  <tr><td><strong>SFO</strong> (اسکول کے بعد)</td><td>6 – 10 سال</td><td>2,042 DKK/ماہ</td></tr>
+  <tr><th>Rodzaj</th><th>Wiek</th><th>Opłata w Kopenhadze (2026)</th><th>Godziny</th></tr>
+  <tr><td><strong>Vuggestue</strong> (żłobek)</td><td>Od 6 miesięcy do 3 lat</td><td>4 289 DKK/miesiąc z obiadem</td><td>Cały dzień</td></tr>
+  <tr><td><strong>Børnehave</strong> (przedszkole)</td><td>3–6 lat</td><td>2 816 DKK/miesiąc z obiadem</td><td>Cały dzień</td></tr>
+  <tr><td><strong>SFO</strong> (świetlica po lekcjach)</td><td>6–10 lat</td><td>2 042 DKK/miesiąc</td><td>Po lekcjach + ferie</td></tr>
+  <tr><td><strong>Dagpleje</strong> (opiekunka dzienna)</td><td>0–3 lata</td><td>Podobnie jak vuggestue</td><td>Mniejsza grupa, w warunkach domowych</td></tr>
 </table>
-<p class="callout-warning">CPR نمبر ملتے ہی بچے کی جگہ کے لیے درخواست دیں — کوپن ہیگن میں خاص طور پر vuggestue کے لیے 3–9 ماہ کی ویٹنگ لسٹ ہو سکتی ہے۔</p>
+<p><strong>Zniżka dla rodzeństwa:</strong> 50% zniżki na najniższą opłatę za opiekę nad dzieckiem, jeśli masz dwoje lub więcej dzieci w publicznej opiece.</p>
+<p><strong>Obniżka zależna od dochodu:</strong> rodziny o niskich dochodach płacą mniej. Opłata maksymalna jest górnym pułapem: możesz kwalifikować się do znacznie obniżonej stawki.</p>
+<p class="callout-warning">Złóż wniosek o miejsce w placówce, gdy tylko dostaniesz numer CPR: w Kopenhadze czas oczekiwania może wynosić 3–9 miesięcy, zwłaszcza w przypadku vuggestue. Wniosek złożysz przez cyfrowy portal samoobsługowy swojej gminy.</p>
+<a href="https://www.borger.dk/familie-og-boern/pasning-og-skole/pasning-og-lege-institutioner" target="_blank" rel="noopener">→ Informacje o opiece nad dziećmi (borger.dk)</a>`,
+ur:`<p>ڈنمارک میں سرکاری سبسڈی والی بچوں کی نگہداشت عالمی معیار کی ہے۔ ریاست زیادہ تر اخراجات برداشت کرتی ہے، آپ <strong>اصل لاگت کا زیادہ سے زیادہ 25%</strong> ادا کرتے ہیں۔</p>
+<table class="info-table">
+  <tr><th>قسم</th><th>عمر</th><th>کوپن ہیگن میں فیس (2026)</th><th>اوقات</th></tr>
+  <tr><td><strong>Vuggestue</strong> (نرسری)</td><td>6 ماہ سے 3 سال</td><td>4,289 DKK/ماہ، دوپہر کے کھانے سمیت</td><td>پورا دن</td></tr>
+  <tr><td><strong>Børnehave</strong> (کنڈرگارٹن)</td><td>3 – 6 سال</td><td>2,816 DKK/ماہ، دوپہر کے کھانے سمیت</td><td>پورا دن</td></tr>
+  <tr><td><strong>SFO</strong> (اسکول کے بعد کی نگہداشت)</td><td>6 – 10 سال</td><td>2,042 DKK/ماہ</td><td>اسکول کے بعد + چھٹیاں</td></tr>
+  <tr><td><strong>Dagpleje</strong> (گھر پر بچوں کی دیکھ بھال کرنے والی)</td><td>0 – 3 سال</td><td>vuggestue کے لگ بھگ برابر</td><td>چھوٹا ماحول، گھر پر</td></tr>
+</table>
+<p><strong>بہن بھائیوں کی رعایت:</strong> جب آپ کے دو یا زیادہ بچے سرکاری نگہداشت میں ہوں تو سب سے کم فیس والے بچے کی فیس میں 50% کمی۔</p>
+<p><strong>آمدنی کی بنیاد پر کمی:</strong> کم آمدنی والے خاندان کم ادا کرتے ہیں۔ زیادہ سے زیادہ فیس صرف بالائی حد ہے، ہو سکتا ہے آپ کافی کم شرح کے اہل ہوں۔</p>
+<p class="callout-warning">CPR نمبر ملتے ہی بچوں کی نگہداشت کے لیے درخواست دیں، کوپن ہیگن میں انتظار کا وقت 3–9 ماہ ہو سکتا ہے، خاص طور پر vuggestue کے لیے۔ درخواست اپنی میونسپلٹی کے ڈیجیٹل سیلف سروس پورٹل کے ذریعے دیں۔</p>
 <a href="https://www.borger.dk/familie-og-boern/pasning-og-skole/pasning-og-lege-institutioner" target="_blank" rel="noopener">→ بچوں کی نگہداشت کی معلومات (borger.dk)</a>`,
-          fa:`<p>مراقبت از کودک یارانه‌ای دانمارک در سطح جهانی است. دولت بخش اعظم هزینه واقعی را می‌پردازد — شما <strong>حداکثر ۲۵٪ هزینه واقعی</strong> را پرداخت می‌کنید.</p>` }
+          fa:`<p>مراقبت از کودک با یارانه‌ی دولتی در دانمارک در سطح جهانی است. دولت بیشتر هزینه‌ها را می‌پردازد و شما <strong>حداکثر ۲۵٪ هزینه‌ی واقعی</strong> را پرداخت می‌کنید.</p>
+<table class="info-table">
+  <tr><th>نوع</th><th>سن</th><th>شهریه در کپنهاگ (۲۰۲۶)</th><th>ساعات</th></tr>
+  <tr><td><strong>Vuggestue</strong> (مهدکودک خردسالان)</td><td>۶ ماه تا ۳ سال</td><td>۴٬۲۸۹ DKK در ماه با ناهار</td><td>تمام روز</td></tr>
+  <tr><td><strong>Børnehave</strong> (کودکستان)</td><td>۳ تا ۶ سال</td><td>۲٬۸۱۶ DKK در ماه با ناهار</td><td>تمام روز</td></tr>
+  <tr><td><strong>SFO</strong> (مراقبت پس از مدرسه)</td><td>۶ تا ۱۰ سال</td><td>۲٬۰۴۲ DKK در ماه</td><td>پس از مدرسه + تعطیلات</td></tr>
+  <tr><td><strong>Dagpleje</strong> (مراقب کودک در خانه)</td><td>۰ تا ۳ سال</td><td>مشابه vuggestue</td><td>محیطی کوچک‌تر، در خانه</td></tr>
+</table>
+<p><strong>تخفیف خواهر و برادر:</strong> وقتی دو فرزند یا بیشتر در مراکز مراقبت عمومی دارید، کمترین شهریه در میان فرزندانتان ۵۰٪ کاهش می‌یابد.</p>
+<p><strong>کاهش بر اساس درآمد:</strong> خانواده‌های کم‌درآمد کمتر می‌پردازند. حداکثر شهریه سقف است؛ ممکن است واجد شرایط نرخی به‌مراتب کمتر باشید.</p>
+<p class="callout-warning">به محض اینکه شماره‌ی CPR گرفتید، برای مراقبت از کودک درخواست بدهید؛ زمان انتظار در کپنهاگ می‌تواند ۳ تا ۹ ماه باشد، به‌ویژه برای vuggestue. درخواست را از طریق درگاه خدمات دیجیتال شهرداری خود ثبت کنید.</p>
+<a href="https://www.borger.dk/familie-og-boern/pasning-og-skole/pasning-og-lege-institutioner" target="_blank" rel="noopener">→ اطلاعات مراقبت از کودک (borger.dk)</a>` }
       },
       {
         icon: "💰",
@@ -3790,28 +4070,29 @@ ur:`<p>ڈنمارک کی سرکاری سبسڈی والی چائلڈ کیئر ع
 <p>EU/EEA work counts towards this. Income from employment in Denmark also counts. Don't budget for the full amount until you've crossed the 2-year mark.</p>
 <p>Your NemKonto must be set up for this to arrive. If you're new and haven't received it within 3 months of your child registering, check with Udbetaling Danmark.</p>
 <a href="https://lifeindenmark.borger.dk/family-and-children/family-benefits/child-and-youth-benefits" target="_blank" rel="noopener">→ Child &amp; Youth benefits (lifeindenmark.borger.dk)</a>`,
-da:`<p><strong>Børnecheck</strong> (formelt børne- og ungeydelse) er en skattefri betaling fra staten for hvert barn under 18 år. Det bemærkelsesværdige: <strong>du skal ikke søge om den</strong>. Den udbetales automatisk til din NemKonto, når dit barn er registreret med et CPR-nummer — kvartalsvis for under-15, månedligt fra 15 år.</p>
-<p><strong>Satser (2026), pr. Skatteministeriet:</strong></p>
+da:`<p><strong>Børnecheck</strong> (formelt <em>børne- og ungeydelse</em>) er en skattefri betaling fra staten for hvert barn under 18 år. Det bemærkelsesværdige: <strong>du skal ikke søge om den</strong>. Den udbetales automatisk til din NemKonto, når dit barn er registreret med et CPR-nummer: kvartalsvis for børn under 15 år, månedligt fra 15 år.</p>
+<p><strong>Satser (2026) ifølge Skatteministeriet:</strong></p>
 <table class="info-table">
-  <tr><th>Barnets alder</th><th>Beløb</th><th>Per år</th><th>Hyppighed</th></tr>
+  <tr><th>Barnets alder</th><th>Beløb</th><th>Pr. år</th><th>Hyppighed</th></tr>
   <tr><td>0 – 2 år</td><td>5.370 kr.</td><td>21.480 kr.</td><td>Kvartalsvis</td></tr>
   <tr><td>3 – 6 år</td><td>4.248 kr.</td><td>16.992 kr.</td><td>Kvartalsvis</td></tr>
   <tr><td>7 – 14 år</td><td>3.342 kr.</td><td>13.368 kr.</td><td>Kvartalsvis</td></tr>
   <tr><td>15 – 17 år</td><td>1.114 kr.</td><td>13.368 kr.</td><td>Månedligt</td></tr>
 </table>
-<p>Kvartalsvise udbetalinger ankommer den 20. januar, april, juli, oktober. Månedlige udbetalinger (15–17 år) ankommer den 20. i hver måned.</p>
-<p class="callout-warning" style="background:rgba(232,160,32,0.08);border-left:4px solid var(--amber);padding:12px 14px;border-radius:8px;margin:14px 0;"><strong>⚠️ 2-årsreglen der fanger nyankomne:</strong> Fuld børnecheck kræver <strong>2 års bopæl eller beskæftigelse i Danmark/EØS inden for de seneste 10 år</strong>. Nyankomne modtager en trinvis procentdel:</p>
+<p>Kvartalsvise udbetalinger kommer den 20. januar, april, juli og oktober. Månedlige udbetalinger (15–17 år) kommer den 20. i hver måned.</p>
+<p class="callout-warning" style="background:rgba(232,160,32,0.08);border-left:4px solid var(--amber);padding:12px 14px;border-radius:8px;margin:14px 0;"><strong>⚠️ 2-årsreglen, der overrasker mange nyankomne:</strong> Fuld børnecheck kræver <strong>2 års bopæl eller beskæftigelse i Danmark/EØS inden for de seneste 10 år</strong>. Nyankomne får en trinvis procentdel:</p>
 <table class="info-table">
   <tr><th>Tid i DK/EØS</th><th>Udbetaling %</th></tr>
   <tr><td>Under 6 måneder</td><td>0%</td></tr>
-  <tr><td>6 måneder – 1 år</td><td>25%</td></tr>
+  <tr><td>Fra 6 måneder til 1 år</td><td>25%</td></tr>
   <tr><td>1 – 1,5 år</td><td>50%</td></tr>
   <tr><td>1,5 – 2 år</td><td>75%</td></tr>
   <tr><td>2 år eller mere</td><td>100% (fuldt beløb)</td></tr>
 </table>
-<p>EU/EØS-arbejde tæller med. Hav din NemKonto klar. Har du ikke modtaget det inden for 3 måneder efter dit barns registrering, kontakt Udbetaling Danmark.</p>
+<p>Arbejde i EU/EØS tæller med. Indkomst fra beskæftigelse i Danmark tæller også med. Regn ikke med det fulde beløb i dit budget, før du har passeret 2-årsgrænsen.</p>
+<p>Din NemKonto skal være oprettet, for at pengene kan blive udbetalt. Hvis du er ny og ikke har modtaget dem inden for 3 måneder efter, at dit barn er blevet registreret, så kontakt Udbetaling Danmark.</p>
 <a href="https://lifeindenmark.borger.dk/family-and-children/family-benefits/child-and-youth-benefits" target="_blank" rel="noopener">→ Børne- og ungeydelse (lifeindenmark.borger.dk)</a>`,
-fr:`<p>Le <strong>børnecheck</strong> (formellement <em>børne- og ungeydelse</em>) est un paiement non imposable de l'État pour chaque enfant de moins de 18 ans. Ce qui est remarquable : <strong>vous n'avez pas à le demander</strong>. Il est versé automatiquement sur votre NemKonto dès que votre enfant est enregistré avec un numéro CPR — trimestriellement pour les moins de 15 ans, mensuellement à partir de 15 ans.</p>
+fr:`<p>Le <strong>børnecheck</strong> (officiellement <em>børne- og ungeydelse</em>) est un versement non imposable de l'État pour chaque enfant de moins de 18 ans. Ce qui est remarquable : <strong>vous n'avez pas à le demander</strong>. Il est versé automatiquement sur votre NemKonto dès que votre enfant est enregistré avec un numéro CPR : tous les trimestres pour les moins de 15 ans, tous les mois à partir de 15 ans.</p>
 <p><strong>Montants (2026), selon le Skatteministeriet :</strong></p>
 <table class="info-table">
   <tr><th>Âge de l'enfant</th><th>Montant</th><th>Par an</th><th>Fréquence</th></tr>
@@ -3820,40 +4101,42 @@ fr:`<p>Le <strong>børnecheck</strong> (formellement <em>børne- og ungeydelse</
   <tr><td>7 – 14 ans</td><td>3 342 DKK</td><td>13 368 DKK</td><td>Trimestriel</td></tr>
   <tr><td>15 – 17 ans</td><td>1 114 DKK</td><td>13 368 DKK</td><td>Mensuel</td></tr>
 </table>
-<p>Les paiements trimestriels arrivent le 20 janvier, avril, juillet, octobre. Les paiements mensuels (15–17 ans) arrivent le 20 de chaque mois.</p>
-<p class="callout-warning" style="background:rgba(232,160,32,0.08);border-left:4px solid var(--amber);padding:12px 14px;border-radius:8px;margin:14px 0;"><strong>⚠️ La règle des 2 ans qui surprend les nouveaux arrivants :</strong> Le børnecheck complet requiert <strong>2 ans de résidence ou d'emploi au Danemark/EEE dans les 10 dernières années</strong>. Les nouveaux arrivants reçoivent un pourcentage progressif :</p>
+<p>Les versements trimestriels arrivent le 20 janvier, avril, juillet et octobre. Les versements mensuels (15–17 ans) arrivent le 20 de chaque mois.</p>
+<p class="callout-warning" style="background:rgba(232,160,32,0.08);border-left:4px solid var(--amber);padding:12px 14px;border-radius:8px;margin:14px 0;"><strong>⚠️ La règle des 2 ans qui piège les nouveaux arrivants :</strong> Le børnecheck complet exige <strong>2 ans de résidence ou d'emploi au Danemark/dans l'EEE au cours des 10 dernières années</strong>. Les nouveaux arrivants reçoivent un pourcentage progressif :</p>
 <table class="info-table">
-  <tr><th>Temps au DK/EEE</th><th>Paiement %</th></tr>
+  <tr><th>Durée au DK/EEE</th><th>% versé</th></tr>
   <tr><td>Moins de 6 mois</td><td>0%</td></tr>
-  <tr><td>6 mois – 1 an</td><td>25%</td></tr>
+  <tr><td>6 mois à 1 an</td><td>25%</td></tr>
   <tr><td>1 – 1,5 an</td><td>50%</td></tr>
   <tr><td>1,5 – 2 ans</td><td>75%</td></tr>
-  <tr><td>2 ans ou plus</td><td>100% (montant complet)</td></tr>
+  <tr><td>2 ans ou plus</td><td>100% (montant intégral)</td></tr>
 </table>
-<p>Le travail en UE/EEE est pris en compte. Votre NemKonto doit être configuré. Si vous ne l'avez pas reçu dans les 3 mois suivant l'enregistrement de votre enfant, contactez Udbetaling Danmark.</p>
+<p>Le travail dans l'UE/EEE est pris en compte. Les revenus d'un emploi au Danemark comptent également. N'intégrez pas le montant complet à votre budget avant d'avoir passé le cap des 2 ans.</p>
+<p>Votre NemKonto doit être configuré pour que le versement arrive. Si vous venez d'arriver et ne l'avez pas reçu dans les 3 mois suivant l'enregistrement de votre enfant, renseignez-vous auprès d'Udbetaling Danmark.</p>
 <a href="https://lifeindenmark.borger.dk/family-and-children/family-benefits/child-and-youth-benefits" target="_blank" rel="noopener">→ Allocations enfants et jeunes (lifeindenmark.borger.dk)</a>`,
-ar:`<p><strong>Børnecheck</strong> (رسمياً <em>børne- og ungeydelse</em>) هو دفع معفى من الضرائب من الدولة لكل طفل دون 18 عاماً. المميز: <strong>لا تتقدم بطلب للحصول عليه</strong>. يُدفع تلقائياً إلى NemKonto بمجرد تسجيل طفلك برقم CPR — ربع سنوياً للأقل من 15 سنة، وشهرياً من 15 سنة فصاعداً.</p>
+ar:`<p><strong>Børnecheck</strong> (رسمياً <em>børne- og ungeydelse</em>) مبلغ معفى من الضرائب تصرفه الدولة عن كل طفل دون 18 عاماً. والأمر اللافت: <strong>لا تحتاج إلى التقديم بطلب للحصول عليه</strong>. يُدفع تلقائياً إلى NemKonto الخاص بك بمجرد تسجيل طفلك برقم CPR: كل ربع سنة لمن هم دون 15 عاماً، وشهرياً ابتداءً من 15 عاماً.</p>
 <p><strong>المعدلات (2026)، وفق Skatteministeriet:</strong></p>
 <table class="info-table">
   <tr><th>عمر الطفل</th><th>المبلغ</th><th>سنوياً</th><th>التكرار</th></tr>
-  <tr><td>0 – 2 سنوات</td><td>5,370 DKK</td><td>21,480 DKK</td><td>ربع سنوي</td></tr>
+  <tr><td>من صفر إلى سنتين</td><td>5,370 DKK</td><td>21,480 DKK</td><td>ربع سنوي</td></tr>
   <tr><td>3 – 6 سنوات</td><td>4,248 DKK</td><td>16,992 DKK</td><td>ربع سنوي</td></tr>
   <tr><td>7 – 14 سنة</td><td>3,342 DKK</td><td>13,368 DKK</td><td>ربع سنوي</td></tr>
   <tr><td>15 – 17 سنة</td><td>1,114 DKK</td><td>13,368 DKK</td><td>شهري</td></tr>
 </table>
-<p>المدفوعات الربع سنوية تصل في 20 يناير وأبريل ويوليو وأكتوبر. المدفوعات الشهرية (15–17 سنة) تصل في اليوم 20 من كل شهر.</p>
-<p class="callout-warning" style="background:rgba(232,160,32,0.08);border-left:4px solid var(--amber);padding:12px 14px;border-radius:8px;margin:14px 0;"><strong>⚠️ قاعدة السنتين التي تفاجئ الوافدين الجدد:</strong> يستلزم børnecheck الكامل <strong>سنتان من الإقامة أو العمل في الدنمارك/المنطقة الاقتصادية الأوروبية خلال آخر 10 سنوات</strong>. يتلقى الوافدون الجدد نسبة مئوية متدرجة:</p>
+<p>تصل الدفعات الربع سنوية في يوم 20 من يناير وأبريل ويوليو وأكتوبر. وتصل الدفعات الشهرية (15–17 سنة) في يوم 20 من كل شهر.</p>
+<p class="callout-warning" style="background:rgba(232,160,32,0.08);border-left:4px solid var(--amber);padding:12px 14px;border-radius:8px;margin:14px 0;"><strong>⚠️ قاعدة السنتين التي تفاجئ الوافدين الجدد:</strong> يتطلب الحصول على børnecheck كاملاً <strong>سنتين من الإقامة أو العمل في الدنمارك/المنطقة الاقتصادية الأوروبية خلال آخر 10 سنوات</strong>. ويحصل الوافدون الجدد على نسبة متدرّجة:</p>
 <table class="info-table">
-  <tr><th>المدة في الدنمارك/المنطقة</th><th>نسبة الدفع</th></tr>
+  <tr><th>المدة في الدنمارك/المنطقة الاقتصادية الأوروبية</th><th>نسبة الدفع</th></tr>
   <tr><td>أقل من 6 أشهر</td><td>0%</td></tr>
-  <tr><td>6 أشهر – سنة</td><td>25%</td></tr>
+  <tr><td>من 6 أشهر إلى سنة واحدة</td><td>25%</td></tr>
   <tr><td>1 – 1.5 سنة</td><td>50%</td></tr>
   <tr><td>1.5 – 2 سنة</td><td>75%</td></tr>
   <tr><td>سنتان أو أكثر</td><td>100% (المبلغ الكامل)</td></tr>
 </table>
-<p>العمل في دول الاتحاد الأوروبي/المنطقة الاقتصادية الأوروبية يُحتسب. يجب إعداد NemKonto لوصول الدفعات. إن لم تستلمه خلال 3 أشهر من تسجيل طفلك، تواصل مع Udbetaling Danmark.</p>
+<p>يُحتسب العمل في دول الاتحاد الأوروبي/المنطقة الاقتصادية الأوروبية ضمن هذه المدة. ويُحتسب كذلك الدخل من العمل في الدنمارك. لا تُدرج المبلغ الكامل في ميزانيتك قبل أن تتجاوز عتبة السنتين.</p>
+<p>يجب أن يكون NemKonto الخاص بك مُعدّاً حتى تصلك هذه الدفعات. إذا كنت وافداً جديداً ولم تستلمها خلال 3 أشهر من تسجيل طفلك، فتواصل مع Udbetaling Danmark.</p>
 <a href="https://lifeindenmark.borger.dk/family-and-children/family-benefits/child-and-youth-benefits" target="_blank" rel="noopener">← إعانات الأطفال والشباب (lifeindenmark.borger.dk)</a>`,
-es:`<p>El <strong>børnecheck</strong> (formalmente <em>børne- og ungeydelse</em>) es un pago libre de impuestos del Estado por cada hijo menor de 18 años. Lo llamativo: <strong>no tienes que solicitarlo</strong>. Se paga automáticamente en tu NemKonto en cuanto tu hijo se registra con un número CPR — trimestralmente para menores de 15, mensualmente desde los 15 años.</p>
+es:`<p>El <strong>børnecheck</strong> (oficialmente <em>børne- og ungeydelse</em>) es un pago libre de impuestos del Estado por cada hijo menor de 18 años. Lo llamativo: <strong>no tienes que solicitarlo</strong>. Se ingresa automáticamente en tu NemKonto en cuanto tu hijo queda registrado con un número CPR: cada trimestre para menores de 15 años y cada mes a partir de los 15.</p>
 <p><strong>Importes (2026), según el Skatteministeriet:</strong></p>
 <table class="info-table">
   <tr><th>Edad del hijo</th><th>Importe</th><th>Al año</th><th>Frecuencia</th></tr>
@@ -3862,19 +4145,20 @@ es:`<p>El <strong>børnecheck</strong> (formalmente <em>børne- og ungeydelse</e
   <tr><td>7 – 14 años</td><td>3.342 DKK</td><td>13.368 DKK</td><td>Trimestral</td></tr>
   <tr><td>15 – 17 años</td><td>1.114 DKK</td><td>13.368 DKK</td><td>Mensual</td></tr>
 </table>
-<p>Los pagos trimestrales llegan el 20 de enero, abril, julio y octubre. Los pagos mensuales (15–17 años) llegan el día 20 de cada mes.</p>
-<p class="callout-warning" style="background:rgba(232,160,32,0.08);border-left:4px solid var(--amber);padding:12px 14px;border-radius:8px;margin:14px 0;"><strong>⚠️ La regla de los 2 años que sorprende a los recién llegados:</strong> El børnecheck completo requiere <strong>2 años de residencia o empleo en Dinamarca/EEE en los últimos 10 años</strong>. Los recién llegados reciben un porcentaje progresivo:</p>
+<p>Los pagos trimestrales llegan el día 20 de enero, abril, julio y octubre. Los pagos mensuales (15–17 años) llegan el día 20 de cada mes.</p>
+<p class="callout-warning" style="background:rgba(232,160,32,0.08);border-left:4px solid var(--amber);padding:12px 14px;border-radius:8px;margin:14px 0;"><strong>⚠️ La regla de los 2 años que sorprende a los recién llegados:</strong> El børnecheck completo exige <strong>2 años de residencia o empleo en Dinamarca/EEE en los últimos 10 años</strong>. Los recién llegados reciben un porcentaje progresivo:</p>
 <table class="info-table">
   <tr><th>Tiempo en DK/EEE</th><th>% del pago</th></tr>
   <tr><td>Menos de 6 meses</td><td>0%</td></tr>
-  <tr><td>6 meses – 1 año</td><td>25%</td></tr>
+  <tr><td>De 6 meses a 1 año</td><td>25%</td></tr>
   <tr><td>1 – 1,5 años</td><td>50%</td></tr>
   <tr><td>1,5 – 2 años</td><td>75%</td></tr>
   <tr><td>2 años o más</td><td>100% (importe completo)</td></tr>
 </table>
-<p>El trabajo en la UE/EEE cuenta para este cómputo. Tu NemKonto debe estar configurado para que lleguen los pagos. Si eres nuevo y no lo has recibido en los 3 meses siguientes al registro de tu hijo, consulta con Udbetaling Danmark.</p>
-<a href="https://lifeindenmark.borger.dk/family-and-children/family-benefits/child-and-youth-benefits" target="_blank" rel="noopener">→ Prestaciones por hijo y juventud (lifeindenmark.borger.dk)</a>`,
-de:`<p>Der <strong>børnecheck</strong> (offiziell <em>børne- og ungeydelse</em>) ist eine steuerfreie Zahlung des Staates für jedes Kind unter 18 Jahren. Das Besondere: <strong>Sie müssen ihn nicht beantragen</strong>. Er wird automatisch auf Ihre NemKonto überwiesen, sobald Ihr Kind mit einer CPR-Nummer registriert ist — vierteljährlich für unter 15-Jährige, monatlich ab 15 Jahren.</p>
+<p>El trabajo en la UE/EEE cuenta para este cómputo. Los ingresos por un empleo en Dinamarca también cuentan. No incluyas el importe completo en tu presupuesto hasta haber superado la marca de los 2 años.</p>
+<p>Tu NemKonto debe estar configurado para que llegue el pago. Si acabas de llegar y no lo has recibido en los 3 meses siguientes al registro de tu hijo, consulta con Udbetaling Danmark.</p>
+<a href="https://lifeindenmark.borger.dk/family-and-children/family-benefits/child-and-youth-benefits" target="_blank" rel="noopener">→ Prestaciones por hijos y jóvenes (lifeindenmark.borger.dk)</a>`,
+de:`<p>Der <strong>børnecheck</strong> (offiziell <em>børne- og ungeydelse</em>) ist eine steuerfreie Zahlung des Staates für jedes Kind unter 18 Jahren. Das Besondere: <strong>Sie müssen ihn nicht beantragen</strong>. Er wird automatisch auf Ihr NemKonto überwiesen, sobald Ihr Kind mit einer CPR-Nummer registriert ist: vierteljährlich für Kinder unter 15 Jahren, monatlich ab 15 Jahren.</p>
 <p><strong>Beträge (2026), laut Skatteministeriet:</strong></p>
 <table class="info-table">
   <tr><th>Alter des Kindes</th><th>Betrag</th><th>Pro Jahr</th><th>Häufigkeit</th></tr>
@@ -3883,20 +4167,21 @@ de:`<p>Der <strong>børnecheck</strong> (offiziell <em>børne- og ungeydelse</em
   <tr><td>7 – 14 Jahre</td><td>3.342 DKK</td><td>13.368 DKK</td><td>Vierteljährlich</td></tr>
   <tr><td>15 – 17 Jahre</td><td>1.114 DKK</td><td>13.368 DKK</td><td>Monatlich</td></tr>
 </table>
-<p>Vierteljährliche Zahlungen kommen am 20. Januar, April, Juli und Oktober an. Monatliche Zahlungen (15–17 Jahre) kommen am 20. jedes Monats an.</p>
-<p class="callout-warning" style="background:rgba(232,160,32,0.08);border-left:4px solid var(--amber);padding:12px 14px;border-radius:8px;margin:14px 0;"><strong>⚠️ Die 2-Jahres-Regel, die Neuankömmlinge überrascht:</strong> Der volle børnecheck erfordert <strong>2 Jahre Aufenthalt oder Beschäftigung in Dänemark/EWR innerhalb der letzten 10 Jahre</strong>. Neuankömmlinge erhalten einen gestaffelten Prozentsatz:</p>
+<p>Vierteljährliche Zahlungen gehen am 20. Januar, April, Juli und Oktober ein. Monatliche Zahlungen (15–17 Jahre) gehen am 20. jedes Monats ein.</p>
+<p class="callout-warning" style="background:rgba(232,160,32,0.08);border-left:4px solid var(--amber);padding:12px 14px;border-radius:8px;margin:14px 0;"><strong>⚠️ Die 2-Jahres-Regel, über die Neuankömmlinge stolpern:</strong> Der volle børnecheck setzt <strong>2 Jahre Aufenthalt oder Beschäftigung in Dänemark/im EWR innerhalb der letzten 10 Jahre</strong> voraus. Neuankömmlinge erhalten einen gestaffelten Prozentsatz:</p>
 <table class="info-table">
-  <tr><th>Zeit in DK/EWR</th><th>Auszahlung %</th></tr>
+  <tr><th>Zeit in DK/EWR</th><th>Auszahlung in %</th></tr>
   <tr><td>Weniger als 6 Monate</td><td>0%</td></tr>
-  <tr><td>6 Monate – 1 Jahr</td><td>25%</td></tr>
+  <tr><td>6 Monate bis 1 Jahr</td><td>25%</td></tr>
   <tr><td>1 – 1,5 Jahre</td><td>50%</td></tr>
   <tr><td>1,5 – 2 Jahre</td><td>75%</td></tr>
   <tr><td>2 Jahre oder mehr</td><td>100% (voller Betrag)</td></tr>
 </table>
-<p>Arbeit in der EU/dem EWR wird angerechnet. Ihre NemKonto muss eingerichtet sein. Wenn Sie neu sind und den Betrag nicht innerhalb von 3 Monaten nach der Registrierung Ihres Kindes erhalten haben, wenden Sie sich an Udbetaling Danmark.</p>
-<a href="https://lifeindenmark.borger.dk/family-and-children/family-benefits/child-and-youth-benefits" target="_blank" rel="noopener">→ Kinder- und Jugendhilfe (lifeindenmark.borger.dk)</a>`,
-          uk:`<p><strong>Børnecheck</strong> (офіційна назва — <em>børne- og ungeydelse</em>) — неоподатковувана державна виплата на кожну дитину до 18 років. Головне: <strong>заявку подавати не потрібно</strong>. Виплата надходить автоматично на вашу NemKonto щойно дитину зареєстровано з номером CPR — щоквартально для дітей до 15 років, щомісячно від 15 років.</p>
-<p><strong>Розміри (2026), за Skatteministeriet:</strong></p>
+<p>Arbeit in der EU/im EWR wird angerechnet. Einkommen aus einer Beschäftigung in Dänemark zählt ebenfalls. Planen Sie den vollen Betrag erst ein, wenn Sie die 2-Jahres-Marke überschritten haben.</p>
+<p>Ihr NemKonto muss eingerichtet sein, damit die Zahlung ankommt. Wenn Sie neu sind und die Zahlung nicht innerhalb von 3 Monaten nach der Registrierung Ihres Kindes erhalten haben, wenden Sie sich an Udbetaling Danmark.</p>
+<a href="https://lifeindenmark.borger.dk/family-and-children/family-benefits/child-and-youth-benefits" target="_blank" rel="noopener">→ Leistungen für Kinder und Jugendliche (lifeindenmark.borger.dk)</a>`,
+          uk:`<p><strong>Børnecheck</strong> (офіційна назва <em>børne- og ungeydelse</em>) є неоподатковуваною державною виплатою на кожну дитину до 18 років. Примітно, що <strong>подавати заяву на неї не потрібно</strong>. Виплата автоматично надходить на ваш NemKonto, щойно дитину зареєстровано з номером CPR: щоквартально для дітей до 15 років, щомісячно з 15 років.</p>
+<p><strong>Розміри (2026), за даними Skatteministeriet:</strong></p>
 <table class="info-table">
   <tr><th>Вік дитини</th><th>Сума</th><th>На рік</th><th>Частота</th></tr>
   <tr><td>0 – 2 роки</td><td>5 370 DKK</td><td>21 480 DKK</td><td>Щоквартально</td></tr>
@@ -3904,39 +4189,85 @@ de:`<p>Der <strong>børnecheck</strong> (offiziell <em>børne- og ungeydelse</em
   <tr><td>7 – 14 років</td><td>3 342 DKK</td><td>13 368 DKK</td><td>Щоквартально</td></tr>
   <tr><td>15 – 17 років</td><td>1 114 DKK</td><td>13 368 DKK</td><td>Щомісячно</td></tr>
 </table>
-<p>Квартальні виплати надходять 20 січня, квітня, липня, жовтня. Місячні (15–17 років) — 20-го кожного місяця.</p>
-<p class="callout-warning" style="background:rgba(232,160,32,0.08);border-left:4px solid var(--amber);padding:12px 14px;border-radius:8px;margin:14px 0;"><strong>⚠️ Правило 2 років, яке застає новоприбулих зненацька:</strong> Повний розмір børnecheck вимагає <strong>2 роки проживання або роботи в Данії/ЄЕА протягом останніх 10 років</strong>. Новоприбулі отримують поетапний відсоток:</p>
+<p>Квартальні виплати надходять 20 січня, квітня, липня та жовтня. Щомісячні виплати (15–17 років) надходять 20-го числа кожного місяця.</p>
+<p class="callout-warning" style="background:rgba(232,160,32,0.08);border-left:4px solid var(--amber);padding:12px 14px;border-radius:8px;margin:14px 0;"><strong>⚠️ Правило 2 років, яке застає новоприбулих зненацька:</strong> Для повного børnecheck потрібно <strong>2 роки проживання або роботи в Данії/ЄЕЗ протягом останніх 10 років</strong>. Новоприбулі отримують поетапний відсоток:</p>
 <table class="info-table">
-  <tr><th>Час у Данії/ЄЕА</th><th>% виплати</th></tr>
-  <tr><td>До 6 місяців</td><td>0%</td></tr>
-  <tr><td>6 місяців – 1 рік</td><td>25%</td></tr>
-  <tr><td>1 – 1,5 роки</td><td>50%</td></tr>
+  <tr><th>Час у Данії/ЄЕЗ</th><th>% виплати</th></tr>
+  <tr><td>Менше 6 місяців</td><td>0%</td></tr>
+  <tr><td>Від 6 місяців до 1 року</td><td>25%</td></tr>
+  <tr><td>1 – 1,5 року</td><td>50%</td></tr>
   <tr><td>1,5 – 2 роки</td><td>75%</td></tr>
   <tr><td>2 роки і більше</td><td>100% (повна сума)</td></tr>
 </table>
-<p>Робота в ЄС/ЄЕА зараховується. NemKonto має бути налаштований. Якщо ви нещодавно приїхали і не отримали виплату протягом 3 місяців після реєстрації дитини, зверніться до Udbetaling Danmark.</p>
+<p>Робота в ЄС/ЄЕЗ зараховується. Дохід від роботи за наймом у Данії також зараховується. Не закладайте повну суму в бюджет, доки не перетнете позначку у 2 роки.</p>
+<p>Щоб виплата надходила, ваш NemKonto має бути налаштований. Якщо ви нещодавно приїхали і не отримали виплату протягом 3 місяців після реєстрації дитини, зверніться до Udbetaling Danmark.</p>
 <a href="https://lifeindenmark.borger.dk/family-and-children/family-benefits/child-and-youth-benefits" target="_blank" rel="noopener">→ Виплати на дітей та молодь (lifeindenmark.borger.dk)</a>`,
-               pl:`<p>Dania wypłaca automatyczne świadczenia na dzieci (børnefamilieydelse) za pośrednictwem Udbetaling Danmark — nie trzeba składać wniosku.</p>
-<p><strong>Stawki 2026 (kwartalne dla dzieci poniżej 15 lat, miesięczne od 15. roku życia):</strong></p>
-<ul>
-  <li>0–2 lata: <strong>5 370 DKK/kwartał</strong></li>
-  <li>3–6 lat: <strong>4 248 DKK/kwartał</strong></li>
-  <li>7–14 lat: <strong>3 342 DKK/kwartał</strong></li>
-  <li>15–17 lat: <strong>1 114 DKK/miesiąc</strong></li>
-</ul>
-<p>Świadczenia wypłacane automatycznie na NemKonto po rejestracji dziecka z numerem CPR.</p>
-<a href="https://www.borger.dk/familie-og-boern/familieydelser-oversigt/boerne-ungeydelse" target="_blank" rel="noopener">→ Świadczenia na dzieci (lifeindenmark.borger.dk)</a>`,
-ur:`<p><strong>Børnecheck</strong> (سرکاری نام: børne- og ungeydelse) ریاست کی طرف سے ہر 18 سال سے کم عمر بچے کے لیے ٹیکس سے پاک ادائیگی ہے۔ قابل ذکر بات: <strong>آپ کو درخواست نہیں دینی ہوتی۔</strong> یہ آپ کے NemKonto میں خود بخود ادا ہو جاتا ہے جب آپ کا بچہ CPR نمبر کے ساتھ رجسٹر ہو۔</p>
-<p><strong>شرحیں (2026):</strong></p>
+               pl:`<p><strong>Børnecheck</strong> (oficjalnie <em>børne- og ungeydelse</em>) to wolne od podatku świadczenie od państwa na każde dziecko poniżej 18 lat. Co niezwykłe: <strong>nie musisz składać o nie wniosku</strong>. Jest wypłacane automatycznie na Twoje NemKonto, gdy tylko dziecko zostanie zarejestrowane z numerem CPR: co kwartał na dzieci poniżej 15 lat, co miesiąc od 15. roku życia.</p>
+<p><strong>Stawki (2026) według Skatteministeriet:</strong></p>
 <table class="info-table">
-  <tr><th>بچے کی عمر</th><th>رقم</th><th>فی سال</th></tr>
-  <tr><td>0 – 2 سال</td><td>5,370 DKK</td><td>21,480 DKK</td></tr>
-  <tr><td>3 – 6 سال</td><td>4,194 DKK</td><td>16,776 DKK</td></tr>
-  <tr><td>7 – 14 سال</td><td>3,300 DKK</td><td>13,200 DKK</td></tr>
-  <tr><td>15 – 17 سال</td><td>1,100 DKK</td><td>13,200 DKK</td></tr>
+  <tr><th>Wiek dziecka</th><th>Kwota</th><th>Rocznie</th><th>Częstotliwość</th></tr>
+  <tr><td>0–2 lata</td><td>5 370 DKK</td><td>21 480 DKK</td><td>Co kwartał</td></tr>
+  <tr><td>3–6 lat</td><td>4 248 DKK</td><td>16 992 DKK</td><td>Co kwartał</td></tr>
+  <tr><td>7–14 lat</td><td>3 342 DKK</td><td>13 368 DKK</td><td>Co kwartał</td></tr>
+  <tr><td>15–17 lat</td><td>1 114 DKK</td><td>13 368 DKK</td><td>Co miesiąc</td></tr>
 </table>
-<a href="https://lifeindenmark.borger.dk/family-and-children/family-benefits/child-and-youth-benefits" target="_blank" rel="noopener">→ بچوں کی فوائد (lifeindenmark.borger.dk)</a>`,
-          fa:`<p><strong>Børnecheck</strong> (نام رسمی: børne- og ungeydelse — børnetilskud یا کمک هزینه کودک) پرداخت معاف از مالیات دولتی برای هر کودک زیر ۱۸ سال است. نکته قابل توجه: <strong>نیازی به درخواست ندارید.</strong> به‌طور خودکار به NemKonto شما واریز می‌شود وقتی فرزندتان با شماره CPR ثبت شود.</p>` }
+<p>Wypłaty kwartalne przychodzą 20 stycznia, kwietnia, lipca i października. Wypłaty miesięczne (15–17 lat) przychodzą 20. dnia każdego miesiąca.</p>
+<p class="callout-warning" style="background:rgba(232,160,32,0.08);border-left:4px solid var(--amber);padding:12px 14px;border-radius:8px;margin:14px 0;"><strong>⚠️ Zasada 2 lat, na której potykają się nowo przybyli:</strong> pełny børnecheck wymaga <strong>2 lat zamieszkania lub zatrudnienia w Danii/EOG w ciągu ostatnich 10 lat</strong>. Nowo przybyli otrzymują stopniowo rosnący % kwoty:</p>
+<table class="info-table">
+  <tr><th>Czas w DK/EOG</th><th>% świadczenia</th></tr>
+  <tr><td>Mniej niż 6 miesięcy</td><td>0%</td></tr>
+  <tr><td>Od 6 miesięcy do 1 roku</td><td>25%</td></tr>
+  <tr><td>1–1,5 roku</td><td>50%</td></tr>
+  <tr><td>1,5–2 lata</td><td>75%</td></tr>
+  <tr><td>2 lata lub dłużej</td><td>100% (pełna kwota)</td></tr>
+</table>
+<p>Wlicza się do tego praca w UE/EOG. Liczą się też dochody z zatrudnienia w Danii. Nie planuj budżetu z pełną kwotą, dopóki nie przekroczysz progu 2 lat.</p>
+<p>Aby świadczenie do Ciebie dotarło, musisz mieć założone NemKonto. Jeśli jesteś tu od niedawna i nie otrzymałeś go w ciągu 3 miesięcy od zarejestrowania dziecka, skontaktuj się z Udbetaling Danmark.</p>
+<a href="https://lifeindenmark.borger.dk/family-and-children/family-benefits/child-and-youth-benefits" target="_blank" rel="noopener">→ Świadczenia na dzieci i młodzież (lifeindenmark.borger.dk)</a>`,
+ur:`<p><strong>Børnecheck</strong> (سرکاری نام <em>børne- og ungeydelse</em>) ریاست کی طرف سے 18 سال سے کم عمر ہر بچے کے لیے ٹیکس سے پاک ادائیگی ہے۔ قابل ذکر بات یہ ہے کہ <strong>آپ کو اس کے لیے درخواست نہیں دینی پڑتی</strong>۔ جیسے ہی آپ کا بچہ CPR نمبر کے ساتھ رجسٹر ہوتا ہے، یہ خود بخود آپ کے NemKonto میں ادا کر دی جاتی ہے: 15 سال سے کم عمر بچوں کے لیے سہ ماہی، اور 15 سال کی عمر سے ماہانہ۔</p>
+<p><strong>شرحیں (2026)، Skatteministeriet کے مطابق:</strong></p>
+<table class="info-table">
+  <tr><th>بچے کی عمر</th><th>رقم</th><th>فی سال</th><th>ادائیگی کا وقفہ</th></tr>
+  <tr><td>0 – 2 سال</td><td>5,370 DKK</td><td>21,480 DKK</td><td>سہ ماہی</td></tr>
+  <tr><td>3 – 6 سال</td><td>4,248 DKK</td><td>16,992 DKK</td><td>سہ ماہی</td></tr>
+  <tr><td>7 – 14 سال</td><td>3,342 DKK</td><td>13,368 DKK</td><td>سہ ماہی</td></tr>
+  <tr><td>15 – 17 سال</td><td>1,114 DKK</td><td>13,368 DKK</td><td>ماہانہ</td></tr>
+</table>
+<p>سہ ماہی ادائیگیاں جنوری، اپریل، جولائی اور اکتوبر کی 20 تاریخ کو آتی ہیں۔ ماہانہ ادائیگیاں (15–17 سال) ہر ماہ کی 20 تاریخ کو آتی ہیں۔</p>
+<p class="callout-warning" style="background:rgba(232,160,32,0.08);border-left:4px solid var(--amber);padding:12px 14px;border-radius:8px;margin:14px 0;"><strong>⚠️ 2 سال کا اصول جو نئے آنے والوں کو مشکل میں ڈالتا ہے:</strong> مکمل børnecheck کے لیے <strong>پچھلے 10 سال میں ڈنمارک/EEA میں 2 سال کی رہائش یا ملازمت</strong> ضروری ہے۔ نئے آنے والوں کو مرحلہ وار فیصد کے حساب سے رقم ملتی ہے:</p>
+<table class="info-table">
+  <tr><th>ڈنمارک/EEA میں گزارا گیا وقت</th><th>ادائیگی %</th></tr>
+  <tr><td>6 ماہ سے کم</td><td>0%</td></tr>
+  <tr><td>6 ماہ سے 1 سال</td><td>25%</td></tr>
+  <tr><td>1 – 1.5 سال</td><td>50%</td></tr>
+  <tr><td>1.5 – 2 سال</td><td>75%</td></tr>
+  <tr><td>2 سال یا زیادہ</td><td>100% (پوری رقم)</td></tr>
+</table>
+<p>EU/EEA میں کام اس میں شمار ہوتا ہے۔ ڈنمارک میں ملازمت سے حاصل ہونے والی آمدنی بھی شمار ہوتی ہے۔ جب تک آپ 2 سال کی حد پار نہ کر لیں، اپنے بجٹ میں پوری رقم شامل نہ کریں۔</p>
+<p>یہ رقم آنے کے لیے آپ کا NemKonto بنا ہونا ضروری ہے۔ اگر آپ نئے ہیں اور بچے کی رجسٹریشن کے 3 ماہ کے اندر یہ رقم نہیں ملی تو Udbetaling Danmark سے معلوم کریں۔</p>
+<a href="https://lifeindenmark.borger.dk/family-and-children/family-benefits/child-and-youth-benefits" target="_blank" rel="noopener">→ بچوں اور نوجوانوں کے لیے مالی فوائد (lifeindenmark.borger.dk)</a>`,
+          fa:`<p><strong>Børnecheck</strong> (با نام رسمی <em>børne- og ungeydelse</em>) مبلغی معاف از مالیات است که دولت برای هر فرزند زیر ۱۸ سال پرداخت می‌کند. نکته‌ی قابل توجه این است که <strong>لازم نیست برای آن درخواست بدهید</strong>. پس از آنکه فرزندتان با شماره‌ی CPR ثبت شد، این مبلغ به‌طور خودکار به NemKonto شما واریز می‌شود: برای فرزندان زیر ۱۵ سال به‌صورت فصلی و از ۱۵ سالگی به‌صورت ماهانه.</p>
+<p><strong>نرخ‌ها (۲۰۲۶)، به نقل از Skatteministeriet:</strong></p>
+<table class="info-table">
+  <tr><th>سن فرزند</th><th>مبلغ</th><th>در سال</th><th>تناوب پرداخت</th></tr>
+  <tr><td>۰ تا ۲ سال</td><td>۵٬۳۷۰ DKK</td><td>۲۱٬۴۸۰ DKK</td><td>فصلی</td></tr>
+  <tr><td>۳ تا ۶ سال</td><td>۴٬۲۴۸ DKK</td><td>۱۶٬۹۹۲ DKK</td><td>فصلی</td></tr>
+  <tr><td>۷ تا ۱۴ سال</td><td>۳٬۳۴۲ DKK</td><td>۱۳٬۳۶۸ DKK</td><td>فصلی</td></tr>
+  <tr><td>۱۵ تا ۱۷ سال</td><td>۱٬۱۱۴ DKK</td><td>۱۳٬۳۶۸ DKK</td><td>ماهانه</td></tr>
+</table>
+<p>پرداخت‌های فصلی در روز ۲۰ ماه‌های ژانویه، آوریل، ژوئیه و اکتبر واریز می‌شوند. پرداخت‌های ماهانه (۱۵ تا ۱۷ سال) در روز ۲۰ هر ماه واریز می‌شوند.</p>
+<p class="callout-warning" style="background:rgba(232,160,32,0.08);border-left:4px solid var(--amber);padding:12px 14px;border-radius:8px;margin:14px 0;"><strong>⚠️ قانون ۲ ساله‌ای که تازه‌واردان را غافلگیر می‌کند:</strong> برای دریافت børnecheck کامل، <strong>۲ سال اقامت یا اشتغال در دانمارک/EEA در طول ۱۰ سال گذشته</strong> لازم است. تازه‌واردان درصدی پلکانی از مبلغ را دریافت می‌کنند:</p>
+<table class="info-table">
+  <tr><th>مدت حضور در دانمارک/EEA</th><th>درصد پرداخت</th></tr>
+  <tr><td>کمتر از ۶ ماه</td><td>۰٪</td></tr>
+  <tr><td>۶ ماه تا ۱ سال</td><td>۲۵٪</td></tr>
+  <tr><td>۱ تا ۱٫۵ سال</td><td>۵۰٪</td></tr>
+  <tr><td>۱٫۵ تا ۲ سال</td><td>۷۵٪</td></tr>
+  <tr><td>۲ سال یا بیشتر</td><td>۱۰۰٪ (مبلغ کامل)</td></tr>
+</table>
+<p>سابقه‌ی کار در کشورهای اتحادیه‌ی اروپا/EEA در این محاسبه لحاظ می‌شود. درآمد حاصل از اشتغال در دانمارک نیز لحاظ می‌شود. تا زمانی که از مرز ۲ سال عبور نکرده‌اید، مبلغ کامل را در بودجه‌ی خود حساب نکنید.</p>
+<p>برای واریز این مبلغ، NemKonto شما باید راه‌اندازی شده باشد. اگر تازه‌وارد هستید و ظرف ۳ ماه پس از ثبت فرزندتان آن را دریافت نکرده‌اید، موضوع را با Udbetaling Danmark پیگیری کنید.</p>
+<a href="https://lifeindenmark.borger.dk/family-and-children/family-benefits/child-and-youth-benefits" target="_blank" rel="noopener">→ کمک‌هزینه‌های کودک و نوجوان (lifeindenmark.borger.dk)</a>` }
       },
       {
         icon: "🏫",
@@ -4018,25 +4349,39 @@ de:`<p>Die <strong>folkeskole</strong> ist das öffentliche Schulsystem Dänemar
 </ul>
 <p><strong>Запишіть дитину:</strong> Зверніться до Børne- og Ungeforvaltning (відділу у справах дітей та молоді) вашої комуни. Діти громадян ЄС мають право вступити до місцевої folkeskole. Зарахування відбувається за адресою проживання.</p>
 <p>Багато міжнародних дітей добре інтегруються навіть без знання данської — данські діти загалом відкриті, а школи надають мовну підтримку (modtageklasse) для новоприбулих.</p>`,
-               pl:`<p>Duński system edukacji obejmuje:</p>
-<table class="info-table">
-  <tr><th>Etap</th><th>Wiek</th><th>Szczegóły</th></tr>
-  <tr><td><strong>Børnehaveklasse</strong></td><td>6 lat</td><td>Klasa przygotowawcza — obowiązkowa</td></tr>
-  <tr><td><strong>Folkeskole</strong></td><td>6–16 lat</td><td>Szkoła podstawowa (klasy 1–9), bezpłatna i obowiązkowa</td></tr>
-  <tr><td><strong>Gymnasium (STX/HF/HTX/HHX)</strong></td><td>16–19 lat</td><td>Liceum/szkoła techniczna — kilka profilów</td></tr>
-  <tr><td><strong>Videregående uddannelse</strong></td><td>19+</td><td>Wyższe uczelnie: bezpłatne dla obywateli UE/EOG</td></tr>
-</table>
-<p><strong>Dla nowo przybyłych dzieci:</strong> Skontaktuj się z lokalną gminą — mają obowiązek zapewnić dziecku miejsce w szkole. Szkoły oferują klasy recepcyjne (modtageklasse) dla dzieci nieznających duńskiego.</p>
-<p><strong>Szkoły prywatne i alternatywne:</strong> Dania ma wiele szkół prywatnych i friskoler (wolne szkoły) — częściowo dotowane przez państwo. Czesne to zazwyczaj 1 000–2 500 DKK/mies.</p>`,
-ur:`<p><strong>folkeskole</strong> ڈنمارک کا سرکاری اسکول نظام ہے۔ یہ مفت ہے، کتابیں بھی شامل ہیں، اور کلاس 0 (عمر 6) سے کلاس 9 (عمر 15/16) تک چلتا ہے، اختیاری 10ویں جماعت کے ساتھ۔</p>
-<p><strong>folkeskole کی اہم باتیں:</strong></p>
+               pl:`<p><strong>Folkeskole</strong> to duński system szkół publicznych. Jest bezpłatny, obejmuje materiały szkolne i trwa od klasy 0 (børnehaveklasse, wiek 6 lat) do klasy 9 (wiek 15/16 lat), z możliwością nieobowiązkowej klasy 10.</p>
+<p><strong>Najważniejsze informacje o folkeskole:</strong></p>
 <ul>
-  <li><strong>انگریزی</strong> پہلی جماعت سے پڑھائی جاتی ہے۔ زیادہ تر بچے 5ویں جماعت تک بہترین انگریزی بولتے ہیں۔</li>
-  <li><strong>یونیفارم نہیں۔</strong> ڈنمارکی اسکول تعلیمی مسابقت کے بجائے فلاح، تخلیقیت اور آزاد سوچ پر زور دیتے ہیں۔</li>
-  <li>زیادہ تر اسکولوں میں کھانا <strong>فراہم نہیں کیا جاتا</strong> — بچے اپنا لنچ (madpakke) لے کر آتے ہیں۔</li>
+  <li><strong>Angielskiego</strong> uczy się od 1. klasy. Większość dzieci mówi świetnie po angielsku już w 5. klasie.</li>
+  <li><strong>Brak mundurków.</strong> Duńskie szkoły stawiają dobre samopoczucie, kreatywność i samodzielne myślenie ponad rywalizację w nauce.</li>
+  <li>W większości szkół <strong>nie zapewnia się</strong> posiłków: dzieci przynoszą z domu zapakowany lunch (madpakke).</li>
+  <li><strong>Oceny</strong> wystawia się od klasy 8. Wcześniej postępy w nauce ocenia się na podstawie pisemnych informacji zwrotnych, a nie stopni.</li>
+  <li><strong>Liczebność klas:</strong> średnio 22–24 uczniów</li>
 </ul>
-<p><strong>نئے آنے والے بچوں کے لیے:</strong> اپنی میونسپلٹی سے رابطہ کریں — وہ بچے کو اسکول میں جگہ دینے کے پابند ہیں۔ ڈنمارکی نہ جاننے والے بچوں کے لیے modtageklasse (استقبالیہ کلاس) موجود ہوتی ہے۔</p>`,
-          fa:`<p><strong>folkeskole</strong> (مدرسه دولتی دانمارک) سیستم مدرسه دولتی دانمارک است. رایگان است، شامل کتاب‌ها می‌شود، و از کلاس ۰ (سن ۶ سال) تا کلاس ۹ (سن ۱۵/۱۶ سال) با یک کلاس دهم اختیاری ادامه دارد.</p>` }
+<p><strong>Zapisz dziecko do szkoły:</strong> skontaktuj się z Børne- og Ungeforvaltning (wydziałem ds. dzieci i młodzieży) w swojej gminie. Dzieci z UE mają prawo zapisać się do lokalnej folkeskole. O przyjęciu do szkoły decyduje adres.</p>
+<p>Wiele dzieci z zagranicy dobrze się integruje, nawet nie znając duńskiego: duńskie dzieci są zazwyczaj otwarte, a szkoły zapewniają wsparcie językowe (modtageklasse) dla nowo przybyłych dzieci.</p>`,
+ur:`<p><strong>folkeskole</strong> ڈنمارک کا سرکاری اسکول نظام ہے۔ یہ مفت ہے، اس میں اسکول کا تعلیمی سامان بھی شامل ہے، اور یہ کلاس 0 (børnehaveklasse، عمر 6 سال) سے کلاس 9 (عمر 15/16 سال) تک چلتا ہے، جبکہ 10ویں جماعت اختیاری ہے۔</p>
+<p><strong>folkeskole کے بارے میں اہم حقائق:</strong></p>
+<ul>
+  <li><strong>انگریزی</strong> کلاس 1 سے پڑھائی جاتی ہے۔ زیادہ تر بچے کلاس 5 تک بہترین انگریزی بولنے لگتے ہیں۔</li>
+  <li><strong>یونیفارم نہیں۔</strong> ڈنمارکی اسکول تعلیمی مقابلے کے بجائے بہبود، تخلیقی صلاحیت اور آزادانہ سوچ پر زور دیتے ہیں۔</li>
+  <li>زیادہ تر اسکولوں میں کھانا <strong>فراہم نہیں کیا جاتا</strong>، بچے گھر سے پیک کیا ہوا لنچ (madpakke) لاتے ہیں۔</li>
+  <li><strong>گریڈنگ</strong> کلاس 8 سے شروع ہوتی ہے۔ اس سے پہلے سیکھنے کا جائزہ گریڈز کے بجائے تحریری فیڈ بیک کے ذریعے لیا جاتا ہے۔</li>
+  <li><strong>کلاس کا سائز:</strong> اوسطاً 22–24 طلبہ</li>
+</ul>
+<p><strong>اپنے بچے کا داخلہ کروائیں:</strong> اپنی مقامی میونسپلٹی کی Børne- og Ungeforvaltning (بچوں اور نوجوانوں کی انتظامیہ) سے رابطہ کریں۔ EU کے بچوں کو مقامی folkeskole میں داخلے کا حق حاصل ہے۔ داخلہ پتے کی بنیاد پر ہوتا ہے۔</p>
+<p>بہت سے بین الاقوامی بچے ڈینش نہ جاننے کے باوجود اچھی طرح گھل مل جاتے ہیں، ڈنمارکی بچے عام طور پر خوش دلی سے اپناتے ہیں، اور اسکول نئے آنے والے بچوں کے لیے زبان کی مدد (modtageklasse) فراہم کرتے ہیں۔</p>`,
+          fa:`<p><strong>folkeskole</strong> نظام مدارس دولتی دانمارک است. این مدارس رایگان‌اند، لوازم آموزشی را هم در بر می‌گیرند و از کلاس ۰ (børnehaveklasse، در سن ۶ سالگی) تا کلاس ۹ (در سن ۱۵ یا ۱۶ سالگی) ادامه دارند و یک کلاس ۱۰ اختیاری هم دارند.</p>
+<p><strong>نکات کلیدی درباره‌ی folkeskole:</strong></p>
+<ul>
+  <li><strong>زبان انگلیسی</strong> از کلاس ۱ آموزش داده می‌شود. بیشتر کودکان تا کلاس ۵ انگلیسی را بسیار خوب صحبت می‌کنند.</li>
+  <li><strong>لباس فرم وجود ندارد.</strong> مدارس دانمارک بیش از رقابت تحصیلی، بر بهزیستی، خلاقیت و تفکر مستقل تأکید دارند.</li>
+  <li>در بیشتر مدارس <strong>غذا ارائه نمی‌شود</strong>؛ کودکان ناهار خود را در ظرف غذا از خانه می‌آورند (madpakke).</li>
+  <li><strong>نمره‌دهی</strong> از کلاس ۸ شروع می‌شود. پیش از آن، یادگیری با بازخورد کتبی ارزیابی می‌شود، نه با نمره.</li>
+  <li><strong>تعداد دانش‌آموزان هر کلاس:</strong> به‌طور میانگین ۲۲ تا ۲۴ دانش‌آموز</li>
+</ul>
+<p><strong>ثبت‌نام فرزندتان:</strong> با Børne- og Ungeforvaltning (اداره‌ی کودکان و نوجوانان) شهرداری محل زندگی خود تماس بگیرید. کودکان شهروند اتحادیه‌ی اروپا حق دارند در folkeskole محل خود ثبت‌نام کنند. ثبت‌نام بر اساس نشانی محل سکونت انجام می‌شود.</p>
+<p>بسیاری از کودکان خارجی حتی بدون دانستن زبان دانمارکی به‌خوبی با محیط مدرسه سازگار می‌شوند؛ کودکان دانمارکی معمولاً پذیرا هستند و مدارس برای کودکان تازه‌وارد پشتیبانی زبانی (modtageklasse) فراهم می‌کنند.</p>` }
       },
       {
         icon: "🌍",
@@ -4104,23 +4449,33 @@ de:`<p>Wenn Sie planen, Dänemark in einigen Jahren zu verlassen, oder eine engl
   <tr><td><strong>Aarhus International School</strong></td><td>Орхус</td><td>IB / дансько-двомовна</td><td>80 000–110 000 DKK</td></tr>
 </table>
 <p>Багато роботодавців, які мають міжнародних співробітників, надають допомогу з оплатою навчання в рамках переїзного пакета — запитайте свій відділ кадрів, перш ніж вважати, що доведеться платити самостійно.</p>`,
-               pl:`<p>Duńskie uczelnie są bezpłatne dla obywateli UE/EOG i wymagają czesnego dla osób spoza UE (zazwyczaj 45 000–150 000 DKK/rok).</p>
-<p><strong>Jak aplikować:</strong></p>
-<ol class="step-list">
-  <li><span class="step-num">1</span>Złóż wniosek przez <a href="https://www.optagelse.dk" target="_blank" rel="noopener">optagelse.dk</a> (centralne przyjęcia) lub bezpośrednio na uczelnię</li>
-  <li><span class="step-num">2</span>Wyniki przyjęć opublikowane w lipcu (główna runda)</li>
-  <li><span class="step-num">3</span>Zarejestruj się przez MitID po przyjęciu</li>
-</ol>
-<p><strong>SU — duńskie stypendium studenckie:</strong> Studenci zarejestrowani w Danii mogą ubiegać się o SU (Statens Uddannelsesstøtte) — ok. 7 426 DKK/mies. (2026) dla studentów mieszkających samodzielnie. Dostępne dla obywateli UE pracujących w Danii. Sprawdź swój dział kadr zanim założysz, że musisz płacić sam.</p>`,
-ur:`<p>اگر آپ چند سالوں میں ڈنمارک چھوڑنے کا ارادہ رکھتے ہیں، یا انگریزی نصاب کی تعلیم پسند کرتے ہیں، تو بین الاقوامی اسکول ایک اچھا آپشن ہے۔ یہ نجی ہیں اور فیس لی جاتی ہے۔</p>
+               pl:`<p>Jeśli planujesz wyjechać z Danii w ciągu kilku lat albo wolisz edukację według anglojęzycznego programu nauczania, szkoły międzynarodowe są dobrym wyborem. Są to szkoły prywatne i obowiązuje w nich czesne.</p>
 <table class="info-table">
-  <tr><th>اسکول</th><th>شہر</th><th>سالانہ فیس (تخمینہ)</th></tr>
-  <tr><td><strong>Copenhagen International School (CIS)</strong></td><td>کوپن ہیگن</td><td>105,000–135,000 DKK</td></tr>
-  <tr><td><strong>Rygaards School</strong></td><td>ہیلروپ، CPH</td><td>85,000–105,000 DKK</td></tr>
-  <tr><td><strong>Aarhus International School</strong></td><td>آروس</td><td>80,000–110,000 DKK</td></tr>
+  <tr><th>Szkoła</th><th>Miasto</th><th>Program nauczania</th><th>Roczne czesne (ok.)</th></tr>
+  <tr><td><strong>Copenhagen International School (CIS)</strong></td><td>Kopenhaga</td><td>IB (International Baccalaureate)</td><td>105 000–135 000 DKK</td></tr>
+  <tr><td><strong>Rygaards School</strong></td><td>Hellerup, Kopenhaga</td><td>Brytyjski / IB</td><td>85 000–105 000 DKK</td></tr>
+  <tr><td><strong>Skals Efterskole</strong></td><td>Skals</td><td>Duński + angielski</td><td>30 000–60 000 DKK</td></tr>
+  <tr><td><strong>Aarhus International School</strong></td><td>Aarhus</td><td>Dwujęzyczny IB/duński</td><td>80 000–110 000 DKK</td></tr>
 </table>
-<p>بین الاقوامی عملے والے بہت سے آجر ریلوکیشن پیکج میں اسکول فیس کی مدد فراہم کرتے ہیں — اپنے HR ڈیپارٹمنٹ سے پوچھیں۔</p>`,
-          fa:`<p>اگر قصد دارید در عرض چند سال دانمارک را ترک کنید، یا آموزش با برنامه درسی انگلیسی را ترجیح می‌دهید، مدارس بین‌المللی گزینه خوبی هستند. این مدارس خصوصی هستند و شهریه دارند.</p>` }
+<p>Wielu pracodawców zatrudniających pracowników z zagranicy oferuje dofinansowanie czesnego w ramach pakietów relokacyjnych. Zapytaj w swoim dziale HR, zanim uznasz, że całość musisz opłacić samodzielnie.</p>`,
+ur:`<p>اگر آپ چند سال کے اندر ڈنمارک چھوڑنے کا ارادہ رکھتے ہیں، یا انگریزی نصاب والی تعلیم کو ترجیح دیتے ہیں، تو بین الاقوامی اسکول ایک اچھا انتخاب ہیں۔ یہ نجی اسکول ہیں اور ان میں فیس لی جاتی ہے۔</p>
+<table class="info-table">
+  <tr><th>اسکول</th><th>شہر</th><th>نصاب</th><th>سالانہ فیس (تقریباً)</th></tr>
+  <tr><td><strong>Copenhagen International School (CIS)</strong></td><td>کوپن ہیگن</td><td>IB (International Baccalaureate)</td><td>105,000–135,000 DKK</td></tr>
+  <tr><td><strong>Rygaards School</strong></td><td>ہیلروپ، CPH</td><td>برطانوی / IB</td><td>85,000–105,000 DKK</td></tr>
+  <tr><td><strong>Skals Efterskole</strong></td><td>اسکالس</td><td>ڈینش + انگریزی</td><td>30,000–60,000 DKK</td></tr>
+  <tr><td><strong>Aarhus International School</strong></td><td>آروس</td><td>IB/ڈینش دو لسانی</td><td>80,000–110,000 DKK</td></tr>
+</table>
+<p>بین الاقوامی عملہ رکھنے والے بہت سے آجر ریلوکیشن پیکج کے حصے کے طور پر اسکول فیس میں مدد دیتے ہیں، یہ فرض کرنے سے پہلے کہ آپ کو اکیلے ادائیگی کرنی ہوگی، اپنے HR ڈیپارٹمنٹ سے پوچھ لیں۔</p>`,
+          fa:`<p>اگر قصد دارید ظرف چند سال دانمارک را ترک کنید، یا آموزش با برنامه‌ی درسی انگلیسی را ترجیح می‌دهید، مدارس بین‌المللی گزینه‌ی خوبی هستند. این مدارس خصوصی‌اند و شهریه دارند.</p>
+<table class="info-table">
+  <tr><th>مدرسه</th><th>شهر</th><th>برنامه‌ی درسی</th><th>شهریه‌ی سالانه (تقریبی)</th></tr>
+  <tr><td><strong>Copenhagen International School (CIS)</strong></td><td>کپنهاگ</td><td>IB (بکالوریای بین‌المللی)</td><td>۱۰۵٬۰۰۰ تا ۱۳۵٬۰۰۰ DKK</td></tr>
+  <tr><td><strong>Rygaards School</strong></td><td>Hellerup، کپنهاگ</td><td>بریتانیایی / IB</td><td>۸۵٬۰۰۰ تا ۱۰۵٬۰۰۰ DKK</td></tr>
+  <tr><td><strong>Skals Efterskole</strong></td><td>Skals</td><td>دانمارکی + انگلیسی</td><td>۳۰٬۰۰۰ تا ۶۰٬۰۰۰ DKK</td></tr>
+  <tr><td><strong>Aarhus International School</strong></td><td>آرهوس</td><td>IB / دوزبانه‌ی دانمارکی</td><td>۸۰٬۰۰۰ تا ۱۱۰٬۰۰۰ DKK</td></tr>
+</table>
+<p>بسیاری از کارفرمایانی که کارکنان بین‌المللی دارند، کمک‌هزینه‌ی شهریه‌ی مدرسه را به‌عنوان بخشی از بسته‌ی جابه‌جایی ارائه می‌کنند؛ پیش از آنکه فرض کنید باید خودتان به‌تنهایی هزینه را بپردازید، از بخش منابع انسانی (HR) خود بپرسید.</p>` }
       }
     ],
     checklist: [
@@ -4135,7 +4490,7 @@ ur:`<p>اگر آپ چند سالوں میں ڈنمارک چھوڑنے کا ار�
     id: 7, icon: "🎓", color: "#2E6DA4",
     title: { en:"Education & University", fr:"Éducation et Université", ar:"التعليم والجامعة", es:"Educación y Universidad", da:"Uddannelse og Universitet", de:"Bildung und Universität", uk:"Освіта та Університет", pl:"Edukacja i Uczelnie", ur:"تعلیم اور یونیورسٹی", fa:"آموزش و دانشگاه" },
     subtitle: { en:"The Life of the Mind", fr:"La Vie de l'Esprit", ar:"حياة العقل", es:"La Vida Intelectual", da:"Åndens liv", de:"Das Leben des Geistes", uk:"Розумове Життя", pl:"Życie Intelektualne", ur:"ذہن کی زندگی", fa:"زندگی ذهنی" },
-    intro: { en:"Danish universities are world-class, tuition-free for EU students, and culturally unlike anything you've experienced.", fr:"Les universités danoises sont de classe mondiale et gratuites pour les étudiants UE.", ar:"الجامعات الدنماركية ذات مستوى عالمي ومجانية لطلاب الاتحاد الأوروبي.", es:"Las universidades danesas son de clase mundial y gratuitas para estudiantes UE.", da:"Danske universiteter er verdensklasse og gratis for EU-studerende.", de:"Dänische Universitäten sind weltklasse, für EU-Studierende gebührenfrei und kulturell einzigartig.", uk:"Данські університети — світового класу, безкоштовні для студентів ЄС і культурно несхожі на все, що ви знали раніше.", pl:"Duńskie uczelnie są światowej klasy, bezpłatne dla studentów UE i kulturowo niepodobne do niczego, co znałeś wcześniej.", ur:"ڈنمارکی یونیورسٹیاں عالمی معیار کی ہیں، EU طلبہ کے لیے ٹیوشن فری ہیں، اور ثقافتی طور پر آپ کے تجربے سے بالکل مختلف ہیں۔" },
+    intro: { en:"Danish universities are world-class, tuition-free for EU students, and culturally unlike anything you've experienced.", fr:"Les universités danoises sont de classe mondiale et gratuites pour les étudiants UE.", ar:"الجامعات الدنماركية ذات مستوى عالمي ومجانية لطلاب الاتحاد الأوروبي.", es:"Las universidades danesas son de clase mundial y gratuitas para estudiantes UE.", da:"Danske universiteter er verdensklasse og gratis for EU-studerende.", de:"Dänische Universitäten sind weltklasse, für EU-Studierende gebührenfrei und kulturell einzigartig.", uk:"Данські університети — світового класу, безкоштовні для студентів ЄС і культурно несхожі на все, що ви знали раніше.", pl:"Duńskie uczelnie są światowej klasy, bezpłatne dla studentów UE i kulturowo niepodobne do niczego, co znałeś wcześniej.", ur:"ڈنمارکی یونیورسٹیاں عالمی معیار کی ہیں، EU طلبہ کے لیے ٹیوشن فری ہیں، اور ثقافتی طور پر آپ کے تجربے سے بالکل مختلف ہیں۔", fa:"دانشگاه‌های دانمارک در سطح جهانی‌اند، برای دانشجویان اتحادیه اروپا شهریه ندارند و از نظر فرهنگی با هر آنچه تجربه کرده‌اید فرق دارند." },
     readTime: "14 min",
     lastUpdated: "2026-12",
     sections: [
@@ -4230,16 +4585,28 @@ de:`<p>Dänemark verfügt über acht öffentliche Universitäten und Dutzende sp
   <tr><td><strong>AAU</strong></td><td>Aalborg</td><td>Nauka oparta na problemach, inżynieria</td><td>Top 400 na świecie</td></tr>
 </table>
 <p><strong>Aplikacje przez:</strong> <a href="https://www.optagelse.dk" target="_blank" rel="noopener">optagelse.dk</a> (programy po duńsku) lub bezpośrednio do uczelni dla programów magisterskich po angielsku. Główny termin składania: <strong>15 marca (skoordynowany)</strong> lub <strong>15 maja (indywidualne)</strong>.</p>`,
-ur:`<p>ڈنمارک کے آٹھ سرکاری یونیورسٹیاں اور درجنوں خصوصی ادارے ہیں، سب اچھی طرح مالی اعانت یافتہ اور مستقل طور پر یورپ کی بہترین یونیورسٹیوں میں شمار ہوتے ہیں۔</p>
+ur:`<p>ڈنمارک میں آٹھ سرکاری یونیورسٹیاں اور درجنوں خصوصی ادارے ہیں۔ سب کو اچھی مالی معاونت حاصل ہے اور یہ مسلسل یورپ کے بہترین اداروں میں شمار ہوتے ہیں۔</p>
 <table class="info-table">
-  <tr><th>یونیورسٹی</th><th>شہر</th><th>معروف بذریعہ</th><th>عالمی رینکنگ</th></tr>
-  <tr><td><strong>یونیورسٹی آف کوپن ہیگن (KU)</strong></td><td>کوپن ہیگن</td><td>تحقیق، طب، علوم انسانی، سائنس</td><td>عالمی سطح پر Top 100</td></tr>
-  <tr><td><strong>DTU</strong></td><td>Kongens Lyngby</td><td>انجینئرنگ، ٹیکنالوجی، پائیداری</td><td>عالمی سطح پر Top 150</td></tr>
-  <tr><td><strong>CBS</strong></td><td>کوپن ہیگن</td><td>کاروبار، انتظام، معاشیات</td><td>یورپ میں کاروبار کے لیے Top 50</td></tr>
-  <tr><td><strong>یونیورسٹی آف آروس (AU)</strong></td><td>آروس</td><td>تحقیقی یونیورسٹی، وسیع پروگرام</td><td>عالمی سطح پر Top 150</td></tr>
+  <tr><th>یونیورسٹی</th><th>شہر</th><th>کس چیز کے لیے مشہور</th><th>بین الاقوامی رینکنگ (تقریباً)</th></tr>
+  <tr><td><strong>یونیورسٹی آف کوپن ہیگن (KU)</strong></td><td>کوپن ہیگن</td><td>تحقیق، طب، علوم انسانی، سائنس</td><td>عالمی سطح پر ٹاپ 100</td></tr>
+  <tr><td><strong>DTU</strong></td><td>Kongens Lyngby</td><td>انجینئرنگ، ٹیکنالوجی، پائیداری</td><td>عالمی سطح پر ٹاپ 150</td></tr>
+  <tr><td><strong>CBS</strong></td><td>کوپن ہیگن</td><td>کاروبار، مینجمنٹ، معاشیات</td><td>کاروبار کے لیے یورپ میں ٹاپ 50</td></tr>
+  <tr><td><strong>آروس یونیورسٹی (AU)</strong></td><td>آروس</td><td>تحقیقی یونیورسٹی، وسیع پروگرام</td><td>عالمی سطح پر ٹاپ 150</td></tr>
+  <tr><td><strong>SDU</strong></td><td>اوڈینسے (+ ذیلی کیمپس)</td><td>صحت، انجینئرنگ، علوم انسانی</td><td>عالمی سطح پر ٹاپ 400</td></tr>
+  <tr><td><strong>AAU</strong></td><td>آلبورگ</td><td>مسئلہ پر مبنی تعلیم، انجینئرنگ</td><td>عالمی سطح پر ٹاپ 400</td></tr>
 </table>
-<p><strong>درخواست کا طریقہ:</strong> <a href="https://www.optagelse.dk" target="_blank" rel="noopener">optagelse.dk</a> (ڈنمارکی پروگراموں کے لیے) یا انگریزی ماسٹرز کے لیے یونیورسٹیوں کو براہ راست۔ خزاں کے داخلے کی آخری تاریخ عموماً <strong>15 مارچ (مربوط)</strong> یا <strong>15 مئی (انفرادی)</strong> ہوتی ہے۔</p>`,
-          fa:`<p>دانمارک هشت دانشگاه دولتی و ده‌ها مؤسسه تخصصی دارد، همگی به‌خوبی تأمین مالی شده و به‌طور مداوم در صدر دانشگاه‌های برتر اروپا قرار دارند.</p>` }
+<p><strong>درخواست کہاں دیں:</strong> <a href="https://www.optagelse.dk" target="_blank" rel="noopener">optagelse.dk</a> (ڈینش پروگراموں کے لیے) یا انگریزی زبان کے ماسٹرز پروگراموں کے لیے براہ راست یونیورسٹیوں کو۔ خزاں کے داخلے کے لیے درخواست کی مرکزی آخری تاریخ عموماً <strong>15 مارچ (مربوط داخلہ)</strong> یا <strong>15 مئی (انفرادی درخواستیں)</strong> ہوتی ہے۔</p>`,
+          fa:`<p>دانمارک هشت دانشگاه دولتی و ده‌ها مؤسسه‌ی تخصصی آموزش عالی دارد. همه‌ی آن‌ها از بودجه‌ی خوبی برخوردارند و همواره در میان بهترین دانشگاه‌های اروپا قرار می‌گیرند.</p>
+<table class="info-table">
+  <tr><th>دانشگاه</th><th>شهر</th><th>شناخته‌شده برای</th><th>رتبه‌ی بین‌المللی (تقریبی)</th></tr>
+  <tr><td><strong>دانشگاه کپنهاگ (KU)</strong></td><td>کپنهاگ</td><td>پژوهش، پزشکی، علوم انسانی، علوم پایه</td><td>جزو ۱۰۰ دانشگاه برتر جهان</td></tr>
+  <tr><td><strong>DTU</strong></td><td>Kongens Lyngby</td><td>مهندسی، فناوری، پایداری</td><td>جزو ۱۵۰ دانشگاه برتر جهان</td></tr>
+  <tr><td><strong>CBS</strong></td><td>کپنهاگ</td><td>کسب‌وکار، مدیریت، اقتصاد</td><td>جزو ۵۰ دانشگاه برتر اروپا در رشته‌ی کسب‌وکار</td></tr>
+  <tr><td><strong>دانشگاه آرهوس (AU)</strong></td><td>آرهوس</td><td>دانشگاه پژوهشی با رشته‌های متنوع</td><td>جزو ۱۵۰ دانشگاه برتر جهان</td></tr>
+  <tr><td><strong>SDU</strong></td><td>اودنسه (+ شعبه‌ها)</td><td>سلامت، مهندسی، علوم انسانی</td><td>جزو ۴۰۰ دانشگاه برتر جهان</td></tr>
+  <tr><td><strong>AAU</strong></td><td>آلبورگ</td><td>یادگیری مبتنی بر حل مسئله، مهندسی</td><td>جزو ۴۰۰ دانشگاه برتر جهان</td></tr>
+</table>
+<p><strong>درخواست از طریق:</strong> <a href="https://www.optagelse.dk" target="_blank" rel="noopener">optagelse.dk</a> (برای برنامه‌های دانمارکی‌زبان) یا مستقیماً به خود دانشگاه‌ها برای برنامه‌های کارشناسی ارشد انگلیسی‌زبان. مهلت اصلی درخواست برای ورودی پاییز معمولاً <strong>۱۵ مارس (درخواست هماهنگ)</strong> یا <strong>۱۵ مه (درخواست‌های انفرادی)</strong> است.</p>` }
       },
       {
         icon: "💵",
@@ -4336,7 +4703,7 @@ de:`<p><strong>Studiengebühren nach Staatsangehörigkeit:</strong></p>
 <a href="https://www.su.dk/english/" target="_blank" rel="noopener">→ SU beantragen (offiziell, Englisch)</a>`,
           uk:`<p><strong>Плата за навчання залежно від громадянства:</strong></p>
 <ul>
-  <li><strong>Громадяни ЄС/ЄЕА/Скандинавії:</strong> Жодної плати за навчання в державних університетах. Усі бакалаврські та магістерські програми повністю фінансуються державою.</li>
+  <li><strong>Громадяни ЄС/ЄЕЗ/Скандинавії:</strong> Жодної плати за навчання в державних університетах. Усі бакалаврські та магістерські програми повністю фінансуються державою.</li>
   <li><strong>Громадяни країн поза ЄС:</strong> Плата за навчання застосовується — зазвичай 50 000–130 000 DKK на рік залежно від закладу та програми.</li>
 </ul>
 <p><strong>SU — Statens Uddannelsesstøtte (Державна освітня стипендія):</strong></p>
@@ -4486,16 +4853,28 @@ de:`<p>Dänemark bietet allen Einwohnern mit einer CPR-Nummer, die keine EU-Stud
 <p><strong>Jak zacząć:</strong> Zgłoś się do działu integracji gminy (integrationsafdelingen) lub zapisz bezpośrednio do centrum językowego (sprogcenter) w swoim rejonie.</p>
 <p><strong>Poziomy egzaminów ważne dla pobytu i obywatelstwa:</strong> Stały pobyt wymaga <strong>PD2 (≈ B1)</strong>. Obywatelstwo wymaga <strong>PD3 (≈ B2)</strong>. Studia na programach po duńsku zazwyczaj wymagają <strong>Studieprøven (≈ C1)</strong>.</p>
 <a href="https://www.nyidanmark.dk/en-GB/You-want-to-apply/Permanent-residence-permit/Language-requirement" target="_blank" rel="noopener">→ Wymagania językowe dla pobytu (nyidanmark.dk)</a>`,
-ur:`<p>ڈنمارک تمام CPR نمبر رکھنے والے باشندوں کو مفت ڈینش زبان کی تعلیم فراہم کرتا ہے۔ یہ ایک قانونی حق ہے — آپ کا آجر یا میونسپلٹی اسے یقینی بنانے کی پابند ہے۔</p>
-<p><strong>تعلیمی پس منظر کے مطابق تین ٹریک:</strong></p>
+ur:`<p>ڈنمارک CPR نمبر رکھنے والے تمام رہائشیوں کو ڈینش زبان کی مفت تعلیم فراہم کرتا ہے، سوائے EU طلبہ کے (جنہیں فیس ادا کرنی ہوتی ہے)۔ یہ ایک قانونی حق ہے، آپ کا آجر یا میونسپلٹی اس میں سہولت فراہم کرنے کا پابند ہے۔</p>
+<p><strong>تعلیمی پس منظر کی بنیاد پر تین ٹریک:</strong></p>
 <ul>
-  <li><strong>Danskuddannelse 1 (DU1):</strong> کم رسمی تعلیم والے افراد کے لیے۔ Prøve i Dansk 1 (PD1) تک لے جاتا ہے</li>
-  <li><strong>Danskuddannelse 2 (DU2):</strong> ثانوی تعلیم والے افراد کے لیے۔ PD2 تک لے جاتا ہے</li>
-  <li><strong>Danskuddannelse 3 (DU3):</strong> اعلیٰ تعلیم والے افراد (زیادہ تر پیشہ ور افراد) کے لیے۔ Studieprøven تک لے جاتا ہے</li>
+  <li><strong>Danskuddannelse 1 (DU1):</strong> کم رسمی تعلیم والے افراد کے لیے۔ اس کا اختتام Prøve i Dansk 1 (PD1) پر ہوتا ہے</li>
+  <li><strong>Danskuddannelse 2 (DU2):</strong> کچھ ثانوی تعلیم رکھنے والے افراد کے لیے۔ اس کا اختتام PD2 پر ہوتا ہے</li>
+  <li><strong>Danskuddannelse 3 (DU3):</strong> اعلیٰ تعلیم یافتہ افراد کے لیے (زیادہ تر پیشہ ور افراد)۔ اس کا اختتام Studieprøven (یونیورسٹی داخلے کی سطح) پر ہوتا ہے</li>
 </ul>
-<p><strong>اہم امتحانی سطحیں:</strong> مستقل اقامت کے لیے <strong>PD2 (≈ B1)</strong> درکار ہے۔ شہریت کے لیے <strong>PD3 (≈ B2)</strong> درکار ہے۔</p>
-<a href="https://www.nyidanmark.dk/en-GB/You-want-to-apply/Permanent-residence-permit/Language-requirement" target="_blank" rel="noopener">→ رہائش کے لیے زبان کی ضروریات (nyidanmark.dk)</a>`,
-          fa:`<p>دانمارک برای همه ساکنان دارای شماره CPR آموزش رایگان زبان دانمارکی فراهم می‌کند. این یک حق قانونی است — کارفرما یا شهرداری موظف به تضمین آن است.</p>` }
+<p><strong>مدت:</strong> جس وقت آپ پہلی بار اس حق کو استعمال کرنے کے اہل ہوئے، اس وقت سے زیادہ سے زیادہ 5 سال تک۔</p>
+<p><strong>شروع کیسے کریں:</strong> اپنی میونسپلٹی کے انٹیگریشن شعبے (integrationsafdelingen) سے رابطہ کریں یا اپنے علاقے کے کسی زبان کے اسکول (sprogcenter) میں براہ راست درخواست دیں۔</p>
+<p><strong>رہائش اور شہریت کے لیے اہم امتحانی سطحیں:</strong> مستقل رہائش کے لیے <strong>Prøve i Dansk 2 (PD2 ≈ B1)</strong> ضروری ہے۔ شہریت کے لیے <strong>Prøve i Dansk 3 (PD3 ≈ B2)</strong> ضروری ہے۔ ڈینش زبان کے پروگراموں میں یونیورسٹی داخلے کے لیے عموماً <strong>Studieprøven (≈ C1)</strong> درکار ہوتا ہے۔ (بچوں اور تعلیم کی وزارت نے سرکاری طور پر PD2 کو B1 کے برابر قرار دیا ہے۔)</p>
+<a href="https://www.nyidanmark.dk/en-GB/You-want-to-apply/Permanent-residence-permit/Language-requirement" target="_blank" rel="noopener">→ رہائش کے لیے زبان کی شرائط (nyidanmark.dk)</a>`,
+          fa:`<p>دانمارک به همه‌ی ساکنانی که شماره‌ی CPR دارند و دانشجوی اتحادیه‌ی اروپا نیستند (دانشجویان اتحادیه‌ی اروپا باید هزینه بپردازند) آموزش رایگان زبان دانمارکی ارائه می‌دهد. این یک حق قانونی است: کارفرما یا شهرداری شما باید امکان آن را فراهم کند.</p>
+<p><strong>سه مسیر بر اساس سابقه‌ی تحصیلی:</strong></p>
+<ul>
+  <li><strong>Danskuddannelse 1 (DU1):</strong> برای افرادی با تحصیلات رسمی اندک. به Prøve i Dansk 1 (PD1) می‌انجامد</li>
+  <li><strong>Danskuddannelse 2 (DU2):</strong> برای افرادی که تا حدی تحصیلات متوسطه دارند. به PD2 می‌انجامد</li>
+  <li><strong>Danskuddannelse 3 (DU3):</strong> برای افرادی با تحصیلات عالی (بیشتر متخصصان). به Studieprøven (سطح ورود به دانشگاه) می‌انجامد</li>
+</ul>
+<p><strong>مدت:</strong> تا ۵ سال از زمانی که برای نخستین بار واجد شرایط استفاده از این حق شدید.</p>
+<p><strong>چگونه شروع کنید:</strong> با بخش ادغام (integrationsafdelingen) شهرداری خود تماس بگیرید یا مستقیماً به یک مدرسه‌ی زبان (sprogcenter) در منطقه‌ی خود درخواست دهید.</p>
+<p><strong>سطوح آزمون که برای اقامت و تابعیت اهمیت دارند:</strong> اقامت دائم مستلزم <strong>Prøve i Dansk 2 (PD2 ≈ B1)</strong> است. تابعیت مستلزم <strong>Prøve i Dansk 3 (PD3 ≈ B2)</strong> است. پذیرش دانشگاهی در برنامه‌های دانمارکی‌زبان معمولاً مستلزم <strong>Studieprøven (≈ C1)</strong> است. (وزارت کودکان و آموزش، PD2 را به‌طور رسمی معادل B1 تعیین کرده است.)</p>
+<a href="https://www.nyidanmark.dk/en-GB/You-want-to-apply/Permanent-residence-permit/Language-requirement" target="_blank" rel="noopener">→ الزامات زبان برای اقامت (nyidanmark.dk)</a>` }
       },
       {
         icon: "🎒",
@@ -4563,22 +4942,33 @@ de:`<p>Das dänische Unileben wird sich von den meisten Ländern unterscheiden. 
   <li><strong>Studiekort</strong> дає ~50% знижки на весь громадський транспорт Данії. Незамінна річ.</li>
   <li><strong>Kollegium (студентський гуртожиток):</strong> Подавайте заявку якомога раніше. Черги можуть бути 6–12 місяців. Подавайте на <a href="https://www.kollegierneskontor.dk" target="_blank" rel="noopener">kollegierneskontor.dk</a></li>
 </ul>`,
-               pl:`<ul>
-  <li>Niektóre zawody regulowane (lekarze, pielęgniarki, prawnicy, architekci) wymagają uznania kwalifikacji przez duńskie organy regulacyjne</li>
-  <li><strong>SIRI</strong> (Styrelsen for International Rekruttering og Integration) obsługuje wiele procesów uznawania</li>
-  <li><strong>Styrelsen for Patientsikkerhed</strong> — dla pracowników służby zdrowia</li>
-  <li>Zawody nieregulowane (IT, marketing, finanse itp.): kwalifikacje są uznawane przez pracodawców na zasadzie rynkowej — nie wymagają formalnego zatwierdzenia</li>
-  <li>Dyplomy zagraniczne możesz porównać z duńskimi poziomami na <a href="https://www.ufm.dk" target="_blank" rel="noopener">ufm.dk</a></li>
-</ul>`,
-ur:`<p>ڈنمارکی یونیورسٹی کی ثقافت زیادہ تر ممالک سے مختلف محسوس ہوگی۔ کیا توقع رکھیں:</p>
+               pl:`<p>Duńska kultura akademicka będzie dla Ciebie inna niż w większości krajów. Oto czego się spodziewać:</p>
 <ul>
-  <li><strong>مکالمے کے بغیر لیکچر نہیں۔</strong> ڈنمارکی تدریسی ثقافت سقراطی ہے — پروفیسرز سوالات، چیلنج اور بحث کی توقع رکھتے ہیں۔</li>
-  <li><strong>پہلے نام سے خطاب۔</strong> آپ پروفیسرز کو ان کے پہلے نام سے پکارتے ہیں — یہ بے ادبی نہیں، یہ معمول ہے۔</li>
-  <li><strong>گروپ ورک غالب ہے۔</strong> زیادہ تر کورسز میں کافی گروپ پروجیکٹ شامل ہوتے ہیں۔</li>
-  <li><strong>Studiekort</strong> تمام ڈنمارکی پبلک ٹرانسپورٹ پر ~50% رعایت دیتا ہے۔</li>
-  <li><strong>Kollegium (طالب علم ہاؤسنگ):</strong> جتنی جلدی ممکن ہو درخواست دیں — ویٹنگ لسٹ 6–12 ماہ ہو سکتی ہے۔</li>
+  <li><strong>Żadnych wykładów bez dialogu.</strong> Duńska kultura nauczania jest głęboko sokratejska. Wykładowcy oczekują pytań, polemiki i dyskusji. Siedzenie w milczeniu jest tu czymś dziwnym: aktywny udział wlicza się do oceny.</li>
+  <li><strong>Mówi się po imieniu.</strong> Do wykładowców zwracasz się po imieniu. Nie jest to niegrzeczne, tylko normalne.</li>
+  <li><strong>Dominuje praca w grupach.</strong> Większość kursów obejmuje duże projekty grupowe. Spodziewaj się bezpośrednich i konstruktywnych informacji zwrotnych.</li>
+  <li><strong>Rustur / studenterhus:</strong> każda uczelnia ma klub studencki i obóz integracyjny dla nowych studentów (rustur). Skorzystaj z obu. Właśnie tak w Danii poznaje się przyjaciół.</li>
+  <li><strong>Studiekort</strong> daje ~50% zniżki na całą duńską komunikację publiczną. Niezbędna rzecz.</li>
+  <li><strong>Kollegium (mieszkanie studenckie):</strong> składaj wniosek jak najwcześniej. Listy oczekujących mogą sięgać 6–12 miesięcy. Wniosek złożysz na <a href="https://www.kollegierneskontor.dk" target="_blank" rel="noopener">kollegierneskontor.dk</a></li>
 </ul>`,
-          fa:`<p>فرهنگ دانشگاهی دانمارک با اکثر کشورها متفاوت خواهد بود. انتظار داشته باشید:</p>` }
+ur:`<p>ڈنمارکی یونیورسٹی کی ثقافت زیادہ تر ممالک سے مختلف محسوس ہوگی۔ یہ ہیں وہ باتیں جن کی آپ توقع رکھ سکتے ہیں:</p>
+<ul>
+  <li><strong>مکالمے کے بغیر کوئی لیکچر نہیں۔</strong> ڈنمارکی تدریسی ثقافت گہرائی سے سقراطی ہے۔ پروفیسر سوالات، اعتراض اور بحث کی توقع رکھتے ہیں۔ خاموش بیٹھے رہنا عجیب سمجھا جاتا ہے، شرکت گریڈ کا حصہ ہوتی ہے۔</li>
+  <li><strong>پہلے نام سے خطاب۔</strong> آپ پروفیسروں کو ان کے پہلے نام سے مخاطب کرتے ہیں۔ یہ بدتمیزی نہیں، یہی معمول ہے۔</li>
+  <li><strong>گروپ ورک غالب ہے۔</strong> زیادہ تر کورسز میں بڑے گروپ پروجیکٹ شامل ہوتے ہیں۔ براہ راست اور تعمیری فیڈ بیک کی توقع رکھیں۔</li>
+  <li><strong>Rustur / studenterhus:</strong> ہر یونیورسٹی میں ایک اسٹوڈنٹ ہاؤس اور ایک تعارفی کیمپ (rustur) ہوتا ہے، دونوں میں ضرور جائیں۔ ڈنمارک میں دوست اسی طرح بنتے ہیں۔</li>
+  <li><strong>Studiekort</strong> ڈنمارک کی تمام پبلک ٹرانسپورٹ پر ~50% رعایت دیتا ہے۔ یہ لازمی ہے۔</li>
+  <li><strong>Kollegium (طلبہ کی رہائش):</strong> جتنی جلدی ممکن ہو درخواست دیں۔ ویٹنگ لسٹ 6–12 ماہ کی ہو سکتی ہے۔ درخواست <a href="https://www.kollegierneskontor.dk" target="_blank" rel="noopener">kollegierneskontor.dk</a> پر دیں</li>
+</ul>`,
+          fa:`<p>فرهنگ دانشگاهی دانمارک با بیشتر کشورها متفاوت به نظر خواهد رسید. آنچه باید انتظارش را داشته باشید:</p>
+<ul>
+  <li><strong>هیچ کلاسی بدون گفت‌وگو نیست.</strong> فرهنگ آموزشی دانمارک عمیقاً سقراطی است. استادان انتظار پرسش، چالش و بحث دارند. ساکت نشستن عجیب است، زیرا مشارکت بخشی از نمره است.</li>
+  <li><strong>صدا زدن با نام کوچک.</strong> استادان را با نام کوچکشان صدا می‌زنید. این بی‌ادبی نیست، بلکه عرف است.</li>
+  <li><strong>کار گروهی غالب است.</strong> بیشتر درس‌ها پروژه‌های گروهی قابل‌توجهی دارند. انتظار بازخورد مستقیم و سازنده را داشته باشید.</li>
+  <li><strong>Rustur / studenterhus:</strong> هر دانشگاه یک خانه‌ی دانشجویی و یک اردوی آشنایی (rustur) دارد. در هر دو شرکت کنید. در دانمارک دوست‌یابی این‌گونه اتفاق می‌افتد.</li>
+  <li><strong>Studiekort</strong> حدود ۵۰٪ تخفیف برای همه‌ی وسایل حمل‌ونقل عمومی دانمارک می‌دهد. ضروری است.</li>
+  <li><strong>Kollegium (خوابگاه دانشجویی):</strong> هرچه زودتر درخواست دهید. فهرست‌های انتظار ممکن است ۶ تا ۱۲ ماه طول بکشد. برای درخواست به <a href="https://www.kollegierneskontor.dk" target="_blank" rel="noopener">kollegierneskontor.dk</a> مراجعه کنید</li>
+</ul>` }
       }
     ],
     checklist: [
@@ -4593,7 +4983,7 @@ ur:`<p>ڈنمارکی یونیورسٹی کی ثقافت زیادہ تر مما�
     id: 8, icon: "💼", color: "#C60C30",
     title: { en:"Employment", fr:"Emploi", ar:"التوظيف", es:"Empleo", da:"Beskæftigelse", de:"Beschäftigung", uk:"Працевлаштування", pl:"Zatrudnienie", ur:"روزگار", fa:"استخدام" },
     subtitle: { en:"The Danish Work World", fr:"Le Monde du Travail Danois", ar:"عالم العمل الدنماركي", es:"El Mundo Laboral Danés", da:"Den Danske Arbejdsverden", de:"Die dänische Arbeitswelt", uk:"Данський Світ Праці", pl:"Duński Świat Pracy", ur:"ڈنمارکی کام کی دنیا", fa:"دنیای کار دانمارکی" },
-    intro: { en:"Danish work culture will surprise you. Flat hierarchy, 37-hour weeks, and a culture where leaving at 4pm is not just acceptable — it's expected.", fr:"La culture de travail danoise vous surprendra.", ar:"ثقافة العمل الدنماركية ستفاجئك.", es:"La cultura de trabajo danesa te sorprenderá.", da:"Dansk arbejdskultur vil overraske dig.", de:"Die dänische Arbeitskultur wird Sie überraschen. Flache Hierarchien, 37-Stunden-Wochen und eine Kultur, in der das Büro um 16 Uhr zu verlassen nicht nur akzeptabel ist — sondern erwartet wird.", uk:"Данська робоча культура вас здивує. Горизонтальна ієрархія, 37-годинний робочий тиждень і культура, де піти о 16:00 — не просто прийнятно, а очікувано.", pl:"Duńska kultura pracy Cię zaskoczy. Płaska hierarchia, 37-godzinne tygodnie i kultura, gdzie wyjście o 16:00 jest nie tylko akceptowalne — jest oczekiwane.", ur:"ڈنمارکی کام کی ثقافت آپ کو حیران کر دے گی۔ سپاٹ درجہ بندی، 37 گھنٹے کے ہفتے، اور ایک ایسی ثقافت جہاں شام 4 بجے جانا نہ صرف قابل قبول ہے — بلکہ متوقع ہے۔" },
+    intro: { en:"Danish work culture will surprise you. Flat hierarchy, 37-hour weeks, and a culture where leaving at 4pm is not just acceptable — it's expected.", fr:"La culture de travail danoise vous surprendra. Hiérarchie horizontale, semaines de 37 heures et une culture où partir à 16 h n'est pas seulement accepté : c'est attendu.", ar:"ثقافة العمل الدنماركية ستفاجئك: تسلسل هرمي مسطّح، وأسبوع عمل من 37 ساعة، وثقافة لا يُعدّ فيها الخروج من العمل في الرابعة عصرًا أمرًا مقبولًا فحسب، بل أمرًا متوقعًا.", es:"La cultura de trabajo danesa te sorprenderá. Jerarquía plana, semanas de 37 horas y una cultura en la que salir a las 16:00 no solo es aceptable: es lo esperado.", da:"Dansk arbejdskultur vil overraske dig. Flad struktur, 37-timers arbejdsuge og en kultur, hvor det ikke bare er accepteret at gå hjem klokken 16, men forventet.", de:"Die dänische Arbeitskultur wird Sie überraschen. Flache Hierarchien, 37-Stunden-Wochen und eine Kultur, in der das Büro um 16 Uhr zu verlassen nicht nur akzeptabel ist — sondern erwartet wird.", uk:"Данська робоча культура вас здивує. Горизонтальна ієрархія, 37-годинний робочий тиждень і культура, де піти о 16:00 — не просто прийнятно, а очікувано.", pl:"Duńska kultura pracy Cię zaskoczy. Płaska hierarchia, 37-godzinne tygodnie i kultura, gdzie wyjście o 16:00 jest nie tylko akceptowalne — jest oczekiwane.", ur:"ڈنمارکی کام کی ثقافت آپ کو حیران کر دے گی۔ سپاٹ درجہ بندی، 37 گھنٹے کے ہفتے، اور ایک ایسی ثقافت جہاں شام 4 بجے جانا نہ صرف قابل قبول ہے — بلکہ متوقع ہے۔", fa:"فرهنگ کاری دانمارک شما را شگفت‌زده می‌کند: سلسله‌مراتب کم، هفته‌های ۳۷ ساعته، و فرهنگی که در آن رفتن از سر کار در ساعت ۴ بعدازظهر نه‌تنها پذیرفتنی است، بلکه از شما انتظار می‌رود." },
     readTime: "18 min",
     lastUpdated: "2026-12",
     sections: [
@@ -4666,7 +5056,7 @@ de:`<p>Wenn Sie Staatsangehöriger eines Nicht-EU/EWR-Landes sind, können Sie i
 </table>
 <p><strong>Die nützlichste Website:</strong> <a href="https://www.workindenmark.dk" target="_blank" rel="noopener">workindenmark.dk</a> — Dänemarks offizielles Portal für ausländische Jobsuchende, mit Stellenangeboten, Regelungsdetails und Lebenslaufvorlagen nach dänischen Normen.</p>
 <p><strong>Achtung bei Berufen mit Zulassungspflicht.</strong> Mehrere Berufe erfordern eine dänische Zulassung/Registrierung, bevor Sie legal arbeiten dürfen — darunter Krankenpfleger, Ärzte, Psychologen, Sozialarbeiter, Kindergärtner, Lehrer und bestimmte Rechtspositionen. Erkundigen Sie sich bei Ihrer Berufsorganisation, bevor Sie sich auf Stellen bewerben.</p>`,
-          uk:`<p>Якщо ви громадянин країни поза ЄС/ЄЕА, ви можете працювати в Данії лише з дозволом на проживання та роботу. П'ять основних шляхів:</p>
+          uk:`<p>Якщо ви громадянин країни поза ЄС/ЄЕЗ, ви можете працювати в Данії лише з дозволом на проживання та роботу. П'ять основних шляхів:</p>
 <table class="info-table">
   <tr><th>Схема</th><th>Умови</th><th>Подати через</th></tr>
   <tr><td><strong>Схема зарплатного ліміту (Beløbsordningen)</strong></td><td>Пропозиція роботи із зарплатою понад <strong>552 000 DKK/рік (2026)</strong>. Найгнучкіша. Дозволяє змінити роботу після 6 місяців.</td><td>Ваш роботодавець подає через SIRI</td></tr>
@@ -4677,25 +5067,39 @@ de:`<p>Wenn Sie Staatsangehöriger eines Nicht-EU/EWR-Landes sind, können Sie i
 </table>
 <p><strong>Найкорисніший сайт:</strong> <a href="https://www.workindenmark.dk" target="_blank" rel="noopener">workindenmark.dk</a> — офіційний данський портал для іноземних шукачів роботи, з вакансіями, деталями схем і шаблонами CV за данськими стандартами.</p>
 <p><strong>Зверніть увагу на професії, що вимагають авторизації.</strong> Кілька професій потребують данської авторизації/реєстрації перед легальною роботою — медсестри, лікарі, психологи, соціальні працівники, вихователі дитсадків, вчителі та окремі юридичні ролі. Проконсультуйтесь у своїй професійній організації перед пошуком роботи.</p>`,
-               pl:`<p>Duńska kultura pracy jest wyjątkowa. Kluczowe cechy:</p>
-<ul>
-  <li><strong>Płaska hierarchia:</strong> Przełożeni są dostępni i traktują się jak współpracownicy. "Szef" nie oznacza dystansu.</li>
-  <li><strong>37-godzinny tydzień pracy:</strong> Standard we wszystkich sektorach. Nadgodziny istnieją, ale są wyjątkiem.</li>
-  <li><strong>Autonomia:</strong> Pracownicy mają dużą swobodę w zarządzaniu własną pracą.</li>
-  <li><strong>Bezpośrednia komunikacja:</strong> Duńczycy mówią co myślą. Brak pośrednich aluzji.</li>
-  <li><strong>Work-life balance:</strong> Wyjście punktualnie jest normą. Rodzina i czas wolny są priorytetem.</li>
-  <li><strong>Konsensus:</strong> Decyzje często podejmowane są przez zespół, nie narzucane z góry.</li>
-</ul>
-<p class="callout-warning">Jeśli potrzebujesz pozwolenia na pracę, skonsultuj się ze swoją organizacją zawodową przed rozpoczęciem poszukiwań.</p>`,
-ur:`<p>اگر آپ EU/EEA کے شہری نہیں ہیں تو کام کرنے کے لیے رہائش اور کام کا پرمٹ ضروری ہے۔ پانچ اہم ذرائع:</p>
+               pl:`<p>Jeśli jesteś obywatelem kraju spoza UE/EOG, możesz pracować w Danii tylko na podstawie zezwolenia na pobyt i pracę. Pięć głównych ścieżek:</p>
 <table class="info-table">
-  <tr><th>اسکیم</th><th>اہلیت</th><th>درخواست</th></tr>
-  <tr><td><strong>تنخواہ کی حد (Beløbsordningen)</strong></td><td><strong>552,000 DKK/سال (2026)</strong> سے زیادہ تنخواہ والی نوکری۔ سب سے لچکدار۔</td><td>آپ کا آجر SIRI کے ذریعے</td></tr>
-  <tr><td><strong>مثبت فہرست (Positive List)</strong></td><td>آپ کا پیشہ <a href="https://www.nyidanmark.dk/en-GB/You-want-to-apply/Work/Positive-List-Higher-Education" target="_blank" rel="noopener">مثبت فہرست</a> میں (انجینئر، ڈاکٹر، IT، نرسیں وغیرہ)</td><td>SIRI</td></tr>
-  <tr><td><strong>Fast-track اسکیم</strong></td><td>آپ کا آجر SIRI سے تصدیق شدہ کمپنی ہے۔ ~1 ماہ میں منظوری</td><td>تصدیق شدہ آجر</td></tr>
+  <tr><th>Program</th><th>Kto się kwalifikuje</th><th>Gdzie złożyć wniosek</th></tr>
+  <tr><td><strong>Pay Limit Scheme (Beløbsordningen)</strong></td><td>Oferta pracy z wynagrodzeniem powyżej <strong>552 000 DKK/rok (2026)</strong>. Najbardziej elastyczny program. Pozwala zmienić pracę po 6 miesiącach.</td><td>Wniosek składa Twój pracodawca przez SIRI</td></tr>
+  <tr><td><strong>Supplementary Pay Limit Scheme</strong></td><td>Niższy próg (446 000 DKK/rok w 2026), ale tylko dla obywateli wybranych krajów o wysokich dochodach, przy zapotrzebowaniu na rynku pracy.</td><td>SIRI</td></tr>
+  <tr><td><strong>Positive List (wyższe wykształcenie / niedobór pracowników)</strong></td><td>Twój zawód znajduje się na liście <a href="https://www.nyidanmark.dk/en-GB/You-want-to-apply/Work/Positive-List-Higher-Education" target="_blank" rel="noopener">Positive List</a> (inżynierowie, lekarze, niektóre zawody IT, pielęgniarki itd.). Nie ma progu płacowego, wymagane jest tylko wynagrodzenie na poziomie rynkowym.</td><td>SIRI</td></tr>
+  <tr><td><strong>Fast-track Scheme</strong></td><td>Twój pracodawca jest firmą certyfikowaną przez SIRI. Decyzja w ok. 1 miesiąc zamiast 1–4 miesięcy. 4 ścieżki: płacowa, edukacyjna, dla naukowców i krótkoterminowa.</td><td>Wniosek składa certyfikowany pracodawca</td></tr>
+  <tr><td><strong>Naukowcy / szukanie pracy po studiach w Danii</strong></td><td>Dla naukowców oraz dla absolwentów duńskich studiów (zawodowych licencjackich, licencjackich, magisterskich lub doktoranckich), którzy po studiach szukają pracy: 3 lata, jeśli wniosek o zezwolenie na studia złożono przed 1 października 2026, w przeciwnym razie 1 rok (absolwenci studiów doktoranckich 3 lata). Rozwiązanie to zastąpiło Establishment Card, którą zamknięto dla nowych wnioskodawców 1 kwietnia 2023.</td><td>SIRI / Twoja uczelnia</td></tr>
 </table>
-<p><strong>سب سے مفید سائٹ:</strong> <a href="https://www.workindenmark.dk" target="_blank" rel="noopener">workindenmark.dk</a></p>`,
-          fa:`<p>اگر شهروند غیر اتحادیه اروپا/EEA هستید، برای کار کردن به مجوز اقامت و کار نیاز دارید. پنج مسیر اصلی:</p>` }
+<p><strong>Najbardziej przydatna strona:</strong> <a href="https://www.workindenmark.dk" target="_blank" rel="noopener">workindenmark.dk</a>, oficjalny duński portal dla zagranicznych osób szukających pracy, z ofertami pracy, szczegółami programów i wzorami CV dopasowanymi do duńskich standardów.</p>
+<p><strong>Uważaj na zawody wymagające autoryzacji.</strong> Kilka zawodów wymaga duńskiej autoryzacji lub rejestracji, zanim będzie można legalnie w nich pracować. Należą do nich: pielęgniarki (DR-godkendelse), lekarze (Sundhedsstyrelsen), psycholodzy, pracownicy socjalni (socialrådgiver), nauczyciele przedszkolni (pædagog), nauczyciele szkolni oraz niektóre zawody prawnicze. Zanim zaczniesz szukać pracy, sprawdź wymagania w swojej organizacji zawodowej.</p>`,
+ur:`<p>اگر آپ EU/EEA کے شہری نہیں ہیں تو آپ ڈنمارک میں صرف رہائش اور کام کے پرمٹ کے ساتھ ہی کام کر سکتے ہیں۔ پانچ اہم راستے یہ ہیں:</p>
+<table class="info-table">
+  <tr><th>اسکیم</th><th>اہلیت</th><th>درخواست کیسے</th></tr>
+  <tr><td><strong>تنخواہ کی حد کی اسکیم (Beløbsordningen)</strong></td><td>ایسی نوکری کی پیشکش جس میں تنخواہ <strong>552,000 DKK/سال (2026)</strong> سے زیادہ ہو۔ سب سے لچکدار۔ 6 ماہ کے بعد نوکری بدلنے کی اجازت دیتی ہے۔</td><td>آپ کا آجر SIRI کے ذریعے درخواست دیتا ہے</td></tr>
+  <tr><td><strong>اضافی تنخواہ کی حد کی اسکیم</strong></td><td>کم حد (2026 میں 446,000 DKK/سال)، لیکن صرف منتخب زیادہ آمدنی والے ممالک کے شہریوں کے لیے، جب لیبر مارکیٹ میں ان کی ضرورت ہو۔</td><td>SIRI</td></tr>
+  <tr><td><strong>مثبت فہرست (اعلیٰ تعلیم / افرادی قوت کی کمی)</strong></td><td>آپ کا پیشہ <a href="https://www.nyidanmark.dk/en-GB/You-want-to-apply/Work/Positive-List-Higher-Education" target="_blank" rel="noopener">مثبت فہرست (Positive List)</a> میں شامل ہے (انجینئر، ڈاکٹر، IT کے بعض شعبے، نرسیں وغیرہ)۔ مارکیٹ کی اجرت کے علاوہ تنخواہ کی کوئی حد نہیں۔</td><td>SIRI</td></tr>
+  <tr><td><strong>Fast-track اسکیم</strong></td><td>آپ کا آجر SIRI سے تصدیق شدہ کمپنی ہے۔ منظوری ~1 ماہ میں، بمقابلہ 1–4 ماہ۔ 4 ذیلی راستے: تنخواہ کی حد، تعلیمی، محقق، قلیل مدتی۔</td><td>تصدیق شدہ آجر درخواست دیتا ہے</td></tr>
+  <tr><td><strong>محقق / ڈینش ڈگری کے بعد ملازمت کی تلاش</strong></td><td>محققین کے لیے، اور ڈنمارک کے پروفیشنل بیچلر، بیچلر، ماسٹرز یا PhD پروگرام کے ان فارغ التحصیل افراد کے لیے جو تعلیم کے بعد کام تلاش کر رہے ہوں: اگر طالب علم پرمٹ کی درخواست 1 اکتوبر 2026 سے پہلے دی گئی تھی تو 3 سال، ورنہ 1 سال (PhD کے فارغ التحصیل افراد کے لیے 3 سال)۔ اس نے Establishment Card کی جگہ لی، جو 1 اپریل 2023 کو نئے درخواست دہندگان کے لیے بند ہو گیا تھا۔</td><td>SIRI / آپ کی یونیورسٹی</td></tr>
+</table>
+<p><strong>سب سے زیادہ مفید ویب سائٹ:</strong> <a href="https://www.workindenmark.dk" target="_blank" rel="noopener">workindenmark.dk</a>، غیر ملکی ملازمت کے متلاشیوں کے لیے ڈنمارک کا سرکاری پورٹل، جس میں خالی آسامیاں، اسکیموں کی تفصیلات اور ڈنمارکی معیار کے مطابق CV ٹیمپلیٹس موجود ہیں۔</p>
+<p><strong>ایسے عہدوں سے ہوشیار رہیں جن کے لیے پیشہ ورانہ منظوری درکار ہے۔</strong> کئی پیشوں میں قانونی طور پر کام کرنے سے پہلے ڈنمارکی منظوری/رجسٹریشن ضروری ہے، ان میں نرسیں (DR-godkendelse)، ڈاکٹر (Sundhedsstyrelsen)، ماہرین نفسیات، سماجی کارکن (socialrådgiver)، کنڈرگارٹن اساتذہ (pædagog)، اسکول اساتذہ اور بعض قانونی عہدے شامل ہیں۔ نوکریوں کے لیے درخواست دینے سے پہلے اپنے پیشہ ورانہ ادارے سے معلوم کر لیں۔</p>`,
+          fa:`<p>اگر شهروند کشوری خارج از اتحادیه‌ی اروپا/EEA هستید، فقط با مجوز اقامت و کار می‌توانید در دانمارک کار کنید. پنج مسیر اصلی:</p>
+<table class="info-table">
+  <tr><th>طرح</th><th>شرایط</th><th>درخواست از طریق</th></tr>
+  <tr><td><strong>Pay Limit Scheme (Beløbsordningen)</strong></td><td>پیشنهاد شغلی با حقوق بیش از <strong>۵۵۲٬۰۰۰ DKK در سال (۲۰۲۶)</strong>. انعطاف‌پذیرترین گزینه. تغییر شغل پس از ۶ ماه مجاز است.</td><td>کارفرمای شما از طریق SIRI درخواست می‌دهد</td></tr>
+  <tr><td><strong>Supplementary Pay Limit Scheme</strong></td><td>آستانه‌ی پایین‌تر (۴۴۶٬۰۰۰ DKK در سال در ۲۰۲۶)، اما فقط برای اتباع کشورهای منتخب پردرآمد و در صورت وجود نیاز در بازار کار.</td><td>SIRI</td></tr>
+  <tr><td><strong>Positive List (تحصیلات عالی / کمبود نیروی کار)</strong></td><td>حرفه‌ی شما در <a href="https://www.nyidanmark.dk/en-GB/You-want-to-apply/Work/Positive-List-Higher-Education" target="_blank" rel="noopener">Positive List</a> آمده است (مهندسان، پزشکان، برخی مشاغل فناوری اطلاعات، پرستاران و غیره). به‌جز دستمزد متعارف بازار، آستانه‌ی حقوقی دیگری وجود ندارد.</td><td>SIRI</td></tr>
+  <tr><td><strong>Fast-track Scheme</strong></td><td>کارفرمای شما شرکتی دارای گواهی SIRI است. تأیید در حدود ۱ ماه، در مقایسه با ۱ تا ۴ ماه. ۴ زیرمسیر: حداقل حقوق، آموزشی، پژوهشگر، کوتاه‌مدت.</td><td>کارفرمای دارای گواهی درخواست می‌دهد</td></tr>
+  <tr><td><strong>پژوهشگر / جست‌وجوی کار پس از مدرک دانمارکی</strong></td><td>برای پژوهشگران، و برای دانش‌آموختگان برنامه‌های کارشناسی حرفه‌ای، کارشناسی، کارشناسی ارشد یا دکتری دانمارکی که پس از تحصیل به دنبال کار هستند: ۳ سال اگر درخواست مجوز دانشجویی پیش از ۱ اکتبر ۲۰۲۶ ثبت شده باشد، در غیر این صورت ۱ سال (دانش‌آموختگان دکتری ۳ سال). این مجوز جایگزین Establishment Card شد که در ۱ آوریل ۲۰۲۳ به روی متقاضیان جدید بسته شد.</td><td>SIRI / دانشگاه شما</td></tr>
+</table>
+<p><strong>مفیدترین سایت:</strong> <a href="https://www.workindenmark.dk" target="_blank" rel="noopener">workindenmark.dk</a>، درگاه رسمی دانمارک برای جویندگان کار خارجی، با آگهی‌های شغلی، جزئیات طرح‌ها و قالب‌های رزومه مطابق با هنجارهای دانمارکی.</p>
+<p><strong>مراقب مشاغلی باشید که مجوز حرفه‌ای لازم دارند.</strong> چندین حرفه پیش از آنکه بتوانید به‌طور قانونی در آن‌ها کار کنید، مجوز/ثبت دانمارکی لازم دارند. از جمله: پرستاران (DR-godkendelse)، پزشکان (Sundhedsstyrelsen)، روان‌شناسان، مددکاران اجتماعی (socialrådgiver)، مربیان مهدکودک (pædagog)، معلمان مدرسه و برخی مشاغل حقوقی. پیش از درخواست برای شغل، موضوع را با نهاد صنفی حرفه‌ی خود بررسی کنید.</p>` }
       },
       {
         icon: "🏢",
@@ -4753,7 +5157,7 @@ es:`<p>Los lugares de trabajo daneses funcionan de manera muy diferente a la may
 de:`<p>Dänische Arbeitsplätze funktionieren sehr anders als in den meisten Kulturen. Das Verständnis dieser Normen macht Sie vom ersten Tag an effektiv:</p>
 <ul>
   <li><strong>Flache Hierarchie.</strong> Alle — einschließlich des Geschäftsführers — werden mit dem Vornamen angesprochen. Formelle Titel werden in Gesprächen fast nie verwendet.</li>
-  <li><strong>16 Uhr ist das Ende des Arbeitstages.</strong> Die dänische Arbeitskultur belohnt kein Präsentismus. Um 16 Uhr (oder früher für Eltern) das Büro zu verlassen ist normal und erwartet. Lange zu bleiben, um Einsatz zu demonstrieren, wird oft mit Argwohn betrachtet — als wären Sie ineffizient.</li>
+  <li><strong>16 Uhr ist das Ende des Arbeitstages.</strong> Die dänische Arbeitskultur belohnt keinen Präsentismus. Um 16 Uhr (oder früher für Eltern) das Büro zu verlassen ist normal und erwartet. Lange zu bleiben, um Einsatz zu demonstrieren, wird oft mit Argwohn betrachtet — als wären Sie ineffizient.</li>
   <li><strong>37-Stunden-Arbeitswoche.</strong> Das ist die Standardarbeitswoche in Dänemark, durch Tarifverträge (overenskomster) gesichert. Sehr wenige Berufe überschreiten dies regelmäßig.</li>
   <li><strong>Feedback ist direkt.</strong> Dänen sagen Ihnen klar, was sie denken, einschließlich Kritik. Das ist keine Aggression — es ist Respekt. Sie gehen davon aus, dass Sie ehrliches Feedback verarbeiten können.</li>
   <li><strong>Konsensbasierte Entscheidungen.</strong> Meetings dauern in Dänemark länger, weil der Beitrag aller echte Berücksichtigung findet. Ist eine Entscheidung einmal getroffen, hält sie — weil alle einbezogen waren.</li>
@@ -4780,16 +5184,26 @@ de:`<p>Dänische Arbeitsplätze funktionieren sehr anders als in den meisten Kul
   <li><strong>Obiad (frokost) się liczy.</strong> Wspólna przerwa obiadowa 12–13 to instytucja społeczna. Jedzenie samemu przy biurku jest niezwykłe i lekko antyspołeczne.</li>
   <li><strong>Piątkowe popołudnia latem:</strong> Wiele biur cichnie ok. 14:00 w piątki od czerwca do sierpnia. Nikt tego oficjalnie nie ogłasza — sam to wyczujesz.</li>
 </ul>`,
-ur:`<p>ڈنمارکی کام کی جگہ زیادہ تر ثقافتوں سے بالکل مختلف طریقے سے چلتی ہے۔ یہ اصول سمجھنا آپ کو پہلے دن سے موثر بنائے گا:</p>
+ur:`<p>ڈنمارک میں کام کی جگہیں زیادہ تر ثقافتوں سے بہت مختلف انداز میں چلتی ہیں۔ ان اصولوں کو سمجھنے سے آپ پہلے دن سے ہی مؤثر ہوں گے:</p>
 <ul>
-  <li><strong>سپاٹ درجہ بندی۔</strong> ہر کوئی — بشمول CEO — پہلے نام سے پکارتے ہیں۔ باضابطہ خطاب شاذ و نادر ہی استعمال ہوتے ہیں۔</li>
-  <li><strong>شام 4 بجے دن کا اختتام ہے۔</strong> 4 بجے (یا والدین کے لیے پہلے) جانا معمول اور متوقع ہے۔ دیر تک رکنا اکثر شکوک پیدا کرتا ہے۔</li>
-  <li><strong>37 گھنٹے کا کام کا ہفتہ۔</strong> یہ ڈنمارک میں معیاری ہفتہ ہے، اجتماعی معاہدوں سے نافذ۔</li>
-  <li><strong>فیڈ بیک براہ راست ہوتی ہے۔</strong> ڈنمارکی واضح طور پر رائے دیتے ہیں — یہ احترام ہے، جارحیت نہیں۔</li>
-  <li><strong>اتفاق رائے پر فیصلے۔</strong> میٹنگز لمبی ہوتی ہیں کیونکہ سب کی رائے واقعی لی جاتی ہے۔</li>
-  <li><strong>دوپہر کا کھانا (frokost) اہم ہے۔</strong> 12–1 بجے مشترکہ کھانے کا وقفہ ایک سماجی ادارہ ہے۔</li>
+  <li><strong>ہموار درجہ بندی۔</strong> ہر کسی کو، CEO سمیت، پہلے نام سے پکارا جاتا ہے۔ گفتگو میں رسمی القاب تقریباً کبھی استعمال نہیں ہوتے۔</li>
+  <li><strong>شام 4 بجے دن ختم ہو جاتا ہے۔</strong> ڈنمارکی کام کی ثقافت دفتر میں محض موجود رہنے کو نہیں سراہتی۔ 4 بجے (یا والدین کے لیے اس سے پہلے) چلے جانا معمول اور متوقع ہے۔ لگن ظاہر کرنے کے لیے دیر تک رکنا اکثر شک کی نگاہ سے دیکھا جاتا ہے، گویا آپ کام مؤثر طریقے سے نہیں کر پاتے۔</li>
+  <li><strong>37 گھنٹے کا کام کا ہفتہ۔</strong> یہ ڈنمارک میں معیاری کام کا ہفتہ ہے، جو اجتماعی معاہدوں (overenskomster) کے ذریعے نافذ ہے۔ بہت کم پیشہ ورانہ ملازمتوں میں معمول کے طور پر اس سے زیادہ کام ہوتا ہے۔</li>
+  <li><strong>فیڈ بیک براہ راست ہوتا ہے۔</strong> ڈنمارکی لوگ صاف بتا دیتے ہیں کہ وہ کیا سوچتے ہیں، تنقید سمیت۔ یہ جارحیت نہیں، احترام ہے۔ وہ سمجھتے ہیں کہ آپ دیانتدارانہ فیڈ بیک سن سکتے ہیں۔</li>
+  <li><strong>اتفاق رائے پر مبنی فیصلے۔</strong> ڈنمارک میں میٹنگز زیادہ لمبی ہوتی ہیں کیونکہ ہر ایک کی رائے پر واقعی غور کیا جاتا ہے۔ ایک بار فیصلہ ہو جائے تو وہ برقرار رہتا ہے، کیونکہ سب اس میں شامل تھے۔</li>
+  <li><strong>Frokost (دوپہر کا کھانا) اہم ہے۔</strong> دوپہر 12–1 بجے کا مشترکہ کھانے کا وقفہ ایک سماجی روایت ہے۔ اپنی میز پر اکیلے کھانا غیر معمولی اور کسی حد تک غیر ملنسار سمجھا جاتا ہے۔</li>
+  <li><strong>گرمیوں میں جمعہ کی سہ پہر:</strong> بہت سے دفاتر جون سے اگست کے دوران جمعہ کو دوپہر 2 بجے کے قریب خاموشی سے کام سمیٹ لیتے ہیں۔ کوئی اس کا باضابطہ اعلان نہیں کرتا، آپ سے توقع کی جاتی ہے کہ آپ خود سمجھ جائیں۔</li>
 </ul>`,
-          fa:`<p>محیط کار دانمارکی به روشی کاملاً متفاوت از اکثر فرهنگ‌ها عمل می‌کند. درک این اصول از همان روز اول شما را مؤثر می‌کند:</p>` }
+          fa:`<p>محیط‌های کاری دانمارک با بیشتر فرهنگ‌ها بسیار متفاوت عمل می‌کنند. شناخت این هنجارها از روز اول شما را کارآمد می‌کند:</p>
+<ul>
+  <li><strong>سلسله‌مراتب مسطح.</strong> همه (از جمله مدیرعامل) با نام کوچک خطاب می‌شوند. عنوان‌های رسمی تقریباً هرگز در گفت‌وگو به کار نمی‌روند.</li>
+  <li><strong>ساعت ۴ بعدازظهر پایان روز کاری است.</strong> فرهنگ کاری دانمارک حضور نمایشی در محل کار را ارزشمند نمی‌داند. رفتن در ساعت ۴ بعدازظهر (یا زودتر برای والدین) عادی و مورد انتظار است. دیر ماندن برای نشان دادن تعهد اغلب با بدگمانی نگریسته می‌شود، گویی کارآمد نیستید.</li>
+  <li><strong>هفته‌ی کاری ۳۷ ساعته.</strong> این هفته‌ی کاری استاندارد در دانمارک است که قراردادهای جمعی (overenskomster) آن را الزامی می‌کنند. شمار بسیار کمی از مشاغل تخصصی به‌طور معمول از این فراتر می‌روند.</li>
+  <li><strong>بازخورد مستقیم است.</strong> دانمارکی‌ها آنچه را فکر می‌کنند، از جمله انتقاد، به‌روشنی به شما می‌گویند. این پرخاشگری نیست، بلکه احترام است. آن‌ها فرض می‌کنند شما توان پذیرش بازخورد صادقانه را دارید.</li>
+  <li><strong>تصمیم‌گیری مبتنی بر اجماع.</strong> جلسات در دانمارک طولانی‌تر است، چون نظر همه واقعاً در نظر گرفته می‌شود. وقتی تصمیمی گرفته شد، پابرجا می‌ماند، چون همه در آن مشارکت داشته‌اند.</li>
+  <li><strong>Frokost (ناهار) مهم است.</strong> وقفه‌ی ناهار مشترک در ساعت ۱۲ تا ۱ بعدازظهر یک رسم اجتماعی جاافتاده است. تنها غذا خوردن پشت میز کار غیرعادی و کمی غیراجتماعی به شمار می‌آید.</li>
+  <li><strong>بعدازظهرهای جمعه در تابستان:</strong> بسیاری از دفترها از ژوئن تا اوت، روزهای جمعه حدود ساعت ۲ بعدازظهر بی‌سروصدا کار را جمع می‌کنند. هیچ‌کس این را رسماً اعلام نمی‌کند؛ از شما انتظار می‌رود خودتان متوجه شوید.</li>
+</ul>` }
       },
       {
         icon: "⚖️",
@@ -4878,26 +5292,42 @@ de:`<p>Dänemark hat keinen gesetzlichen Mindestlohn — Löhne werden stattdess
 </table>
 <p>При конфлікті з роботодавцем: спочатку зверніться до своєї профспілки (fagforening). Якщо ви не в профспілці, зверніться до <strong>Arbejdstilsynet</strong> (Данське управління охорони праці) або юридичного радника.</p>
 <a href="https://www.borger.dk/arbejde-dagpenge-og-orlov" target="_blank" rel="noopener">→ Права працівників (borger.dk)</a>`,
-               pl:`<p>Prawa pracownicze w Danii są silnie chronione — głównie przez umowy zbiorowe (overenskomst).</p>
-<p><strong>Kluczowe prawa:</strong></p>
-<ul>
-  <li><strong>Urlop wypoczynkowy:</strong> 5 tygodni płatnego urlopu rocznie</li>
-  <li><strong>Wypowiedzenie:</strong> 1–6 miesięcy zależnie od stażu i umowy zbiorowej</li>
-  <li><strong>Płatne zwolnienie lekarskie:</strong> Do 30 dni przez pracodawcę, następnie przez gminę</li>
-  <li><strong>Zakaz dyskryminacji:</strong> Ze względu na płeć, narodowość, wyznanie, wiek itd.</li>
-  <li><strong>Składki emerytalne:</strong> Zazwyczaj 12–17% wynagrodzenia brutto</li>
-</ul>
-<a href="https://www.borger.dk/arbejde-dagpenge-og-orlov" target="_blank" rel="noopener">→ Prawa pracownicze (borger.dk)</a>`,
-ur:`<p>ڈنمارک میں کوئی قانونی کم از کم اجرت نہیں ہے — اجرتیں <strong>اجتماعی معاہدوں (overenskomster)</strong> کے ذریعے طے ہوتی ہیں۔</p>
+               pl:`<p>W Danii nie ma ustawowej płacy minimalnej. Wynagrodzenia ustalają natomiast <strong>układy zbiorowe (overenskomster)</strong> zawierane między związkami zawodowymi a organizacjami pracodawców. Obejmują one około 84% pracowników i są prawnie wiążące.</p>
 <table class="info-table">
-  <tr><th>حق</th><th>آپ کو کیا ملتا ہے</th></tr>
-  <tr><td><strong>سالانہ چھٹی</strong></td><td>25 دن (5 ہفتے) ادا شدہ چھٹی فی سال</td></tr>
-  <tr><td><strong>بیماری کی تنخواہ</strong></td><td>بیماری کے دوران پوری تنخواہ (آجر پہلے 30 دن، پھر ریاست)</td></tr>
-  <tr><td><strong>پنشن</strong></td><td>آجر ~8–12% دیتا ہے، آپ ~4–6% دیتے ہیں</td></tr>
-  <tr><td><strong>والدین کی چھٹی</strong></td><td>dagpenge کے ساتھ 52 ہفتے</td></tr>
+  <tr><th>Prawo</th><th>Co Ci przysługuje</th><th>Źródło</th></tr>
+  <tr><td><strong>Urlop wypoczynkowy</strong></td><td>25 dni (5 tygodni) płatnego urlopu rocznie</td><td>Ferieloven (ustawa o urlopach)</td></tr>
+  <tr><td><strong>Dodatkowe dni wolne (feriefridage)</strong></td><td>5–6 dodatkowych płatnych dni (w wielu układach zbiorowych)</td><td>Układy zbiorowe</td></tr>
+  <tr><td><strong>Okres wypowiedzenia</strong></td><td>1–6 miesięcy zależnie od stażu pracy</td><td>Funktionærloven (dla pracowników umysłowych)</td></tr>
+  <tr><td><strong>Wynagrodzenie chorobowe (sygedagpenge)</strong></td><td>Pełne wynagrodzenie w czasie choroby (przez pierwsze 30 dni płaci pracodawca, potem państwo)</td><td>Sygedagpengeloven</td></tr>
+  <tr><td><strong>Emerytura</strong></td><td>Pracodawca wpłaca ok. 8–12%, Ty wpłacasz ok. 4–6%</td><td>Układ zbiorowy / umowa</td></tr>
+  <tr><td><strong>Urlop rodzicielski</strong></td><td>52 tygodnie ze świadczeniem dagpenge</td><td>Barselloven</td></tr>
 </table>
+<p>Jeśli masz spór z pracodawcą, najpierw skontaktuj się ze swoim związkiem zawodowym (fagforening). Jeśli nie należysz do związku, zwróć się do <strong>Arbejdstilsynet</strong> (duńskiego Urzędu ds. Środowiska Pracy) albo do doradcy prawnego.</p>
+<a href="https://www.borger.dk/arbejde-dagpenge-og-orlov" target="_blank" rel="noopener">→ Prawa pracownicze (borger.dk)</a>`,
+ur:`<p>ڈنمارک میں کوئی قانونی کم از کم اجرت نہیں ہے، اس کے بجائے اجرتیں یونینز اور آجروں کی تنظیموں کے درمیان <strong>اجتماعی معاہدوں (overenskomster)</strong> کے ذریعے طے ہوتی ہیں۔ یہ معاہدے تقریباً 84% افرادی قوت کا احاطہ کرتے ہیں اور قانونی طور پر لازم ہیں۔</p>
+<table class="info-table">
+  <tr><th>حق</th><th>آپ کو کیا ملتا ہے</th><th>ماخذ</th></tr>
+  <tr><td><strong>سالانہ چھٹی</strong></td><td>ہر سال 25 دن (5 ہفتے) تنخواہ کے ساتھ چھٹی</td><td>Ferieloven (چھٹیوں کا قانون)</td></tr>
+  <tr><td><strong>خصوصی چھٹی کے دن (feriefridage)</strong></td><td>5–6 اضافی تنخواہ والے دن (بہت سے معاہدوں میں)</td><td>اجتماعی معاہدے</td></tr>
+  <tr><td><strong>نوٹس کی مدت</strong></td><td>سینیارٹی کے لحاظ سے 1–6 ماہ</td><td>Funktionærloven (تنخواہ دار ملازمین کے لیے)</td></tr>
+  <tr><td><strong>بیماری کی تنخواہ (sygedagpenge)</strong></td><td>بیماری کے دوران پوری تنخواہ (پہلے 30 دن آجر ادا کرتا ہے، اس کے بعد ریاست)</td><td>Sygedagpengeloven</td></tr>
+  <tr><td><strong>پنشن</strong></td><td>آجر ~8–12% ادا کرتا ہے، آپ ~4–6% ادا کرتے ہیں</td><td>اجتماعی معاہدہ / ملازمت کا معاہدہ</td></tr>
+  <tr><td><strong>والدین کی چھٹی</strong></td><td>dagpenge کے ساتھ 52 ہفتے</td><td>Barselloven</td></tr>
+</table>
+<p>اگر آپ کا اپنے آجر سے کوئی تنازعہ ہو تو پہلے اپنی یونین (fagforening) سے رابطہ کریں۔ اگر آپ کسی یونین کے رکن نہیں ہیں تو <strong>Arbejdstilsynet</strong> (ڈنمارک کی ورکنگ انوائرنمنٹ اتھارٹی) یا کسی قانونی مشیر سے رابطہ کریں۔</p>
 <a href="https://www.borger.dk/arbejde-dagpenge-og-orlov" target="_blank" rel="noopener">→ ملازمت کے حقوق (borger.dk)</a>`,
-          fa:`<p>در دانمارک حداقل دستمزد قانونی وجود ندارد — دستمزدها از طریق <strong>قراردادهای جمعی (overenskomster)</strong> تعیین می‌شود.</p>` }
+          fa:`<p>دانمارک حداقل دستمزد قانونی ندارد. در عوض، دستمزدها با <strong>قراردادهای جمعی (overenskomster)</strong> میان اتحادیه‌ها و سازمان‌های کارفرمایی تعیین می‌شوند. این قراردادها حدود ۸۴٪ نیروی کار را پوشش می‌دهند و از نظر قانونی الزام‌آورند.</p>
+<table class="info-table">
+  <tr><th>حق</th><th>آنچه دریافت می‌کنید</th><th>منبع</th></tr>
+  <tr><td><strong>مرخصی سالانه</strong></td><td>۲۵ روز (۵ هفته) تعطیلات با حقوق در سال</td><td>Ferieloven (قانون تعطیلات)</td></tr>
+  <tr><td><strong>روزهای مرخصی ویژه (feriefridage)</strong></td><td>۵ تا ۶ روز اضافه با حقوق (در بسیاری از قراردادها)</td><td>قراردادهای جمعی</td></tr>
+  <tr><td><strong>مهلت اخطار</strong></td><td>۱ تا ۶ ماه بسته به سابقه‌ی کار</td><td>Funktionærloven (برای کارمندان حقوق‌بگیر)</td></tr>
+  <tr><td><strong>حقوق ایام بیماری (sygedagpenge)</strong></td><td>حقوق کامل در دوران بیماری (کارفرما ۳۰ روز اول را می‌پردازد و پس از آن دولت)</td><td>Sygedagpengeloven</td></tr>
+  <tr><td><strong>بازنشستگی</strong></td><td>سهم کارفرما حدود ۸ تا ۱۲٪ و سهم شما حدود ۴ تا ۶٪</td><td>قرارداد جمعی / قرارداد کار</td></tr>
+  <tr><td><strong>مرخصی والدین</strong></td><td>۵۲ هفته با dagpenge</td><td>Barselloven</td></tr>
+</table>
+<p>اگر با کارفرمای خود اختلاف دارید: ابتدا با اتحادیه‌ی خود (fagforening) تماس بگیرید. اگر عضو اتحادیه نیستید، با <strong>Arbejdstilsynet</strong> (سازمان محیط کار دانمارک) یا یک مشاور حقوقی تماس بگیرید.</p>
+<a href="https://www.borger.dk/arbejde-dagpenge-og-orlov" target="_blank" rel="noopener">→ حقوق کارکنان (borger.dk)</a>` }
       },
       {
         icon: "💸",
@@ -4910,7 +5340,7 @@ ur:`<p>ڈنمارک میں کوئی قانونی کم از کم اجرت نہی�
   <tr><td><strong>A-indkomst</strong></td><td>Gross after AM-bidrag — this is what income tax is calculated on</td></tr>
   <tr><td><strong>A-skat</strong></td><td>The actual income tax deducted (based on your trækprocent from skattekort)</td></tr>
   <tr><td><strong>Pension</strong></td><td>Your contribution to your occupational pension (typically 4–8% of gross)</td></tr>
-  <tr><td><strong>ATP</strong></td><td>Mandatory small pension contribution, ~DKK 94/month</td></tr>
+  <tr><td><strong>ATP</strong></td><td>Mandatory small pension contribution, ~DKK 99/month</td></tr>
   <tr><td><strong>Nettoløn / Udbetalt</strong></td><td>What actually lands in your bank account</td></tr>
 </table>
 <p><strong>Quick check:</strong> On a DKK 40,000/month gross salary in Copenhagen, you should take home approximately DKK 26,000–28,000 net, depending on deductions. Use our <strong>Salary Calculator tool</strong> to model your exact situation.</p>`,
@@ -4922,7 +5352,7 @@ da:`<p>Din danske lønseddel kan være forvirrende i starten. Her er hvad hver l
   <tr><td><strong>A-indkomst</strong></td><td>Bruttoløn efter AM-bidrag — det er dette, indkomstskatten beregnes af</td></tr>
   <tr><td><strong>A-skat</strong></td><td>Den faktiske indkomstskat (baseret på din trækprocent fra skattekort)</td></tr>
   <tr><td><strong>Pension</strong></td><td>Dit bidrag til din arbejdsmarkedspension (typisk 4–8% af bruttoløn)</td></tr>
-  <tr><td><strong>ATP</strong></td><td>Obligatorisk lille pensionsbidrag, ~94 kr./måned</td></tr>
+  <tr><td><strong>ATP</strong></td><td>Obligatorisk lille pensionsbidrag, ~99 kr./måned</td></tr>
   <tr><td><strong>Nettoløn / Udbetalt</strong></td><td>Hvad der faktisk lander på din bankkonto</td></tr>
 </table>
 <p><strong>Hurtig kontrol:</strong> Med en bruttoløn på 40.000 kr./måned i København bør du netto modtage ca. 26.000–28.000 kr., afhængigt af fradrag. Brug vores <strong>Lommeregner</strong> til at beregne din præcise situation.</p>`,
@@ -4934,7 +5364,7 @@ fr:`<p>Votre fiche de paie danoise peut être déroutante au début. Voici ce qu
   <tr><td><strong>A-indkomst</strong></td><td>Brut après AM-bidrag — c'est sur cette base que l'impôt sur le revenu est calculé</td></tr>
   <tr><td><strong>A-skat</strong></td><td>L'impôt sur le revenu effectivement déduit (basé sur votre trækprocent du skattekort)</td></tr>
   <tr><td><strong>Pension</strong></td><td>Votre contribution à votre pension professionnelle (généralement 4–8% du brut)</td></tr>
-  <tr><td><strong>ATP</strong></td><td>Petite cotisation retraite obligatoire, ~94 DKK/mois</td></tr>
+  <tr><td><strong>ATP</strong></td><td>Petite cotisation retraite obligatoire, ~99 DKK/mois</td></tr>
   <tr><td><strong>Nettoløn / Udbetalt</strong></td><td>Ce qui arrive réellement sur votre compte bancaire</td></tr>
 </table>
 <p><strong>Vérification rapide :</strong> Pour un salaire brut de 40 000 DKK/mois à Copenhague, vous devriez toucher environ 26 000–28 000 DKK net, selon les déductions. Utilisez notre outil <strong>Calculatrice salariale</strong> pour modéliser votre situation exacte.</p>`,
@@ -4946,7 +5376,7 @@ ar:`<p>قسيمة راتبك الدنماركية قد تبدو مربكة في 
   <tr><td><strong>A-indkomst</strong></td><td>الإجمالي بعد AM-bidrag — هذا ما تُحسب عليه ضريبة الدخل</td></tr>
   <tr><td><strong>A-skat</strong></td><td>ضريبة الدخل المخصومة فعلياً (بناءً على trækprocent من skattekort)</td></tr>
   <tr><td><strong>Pension</strong></td><td>مساهمتك في معاشك المهني (عادةً 4–8% من الإجمالي)</td></tr>
-  <tr><td><strong>ATP</strong></td><td>مساهمة معاش صغيرة إلزامية، ~94 DKK/شهر</td></tr>
+  <tr><td><strong>ATP</strong></td><td>مساهمة معاش صغيرة إلزامية، ~99 DKK/شهر</td></tr>
   <tr><td><strong>Nettoløn / Udbetalt</strong></td><td>ما يصل فعلاً إلى حسابك المصرفي</td></tr>
 </table>
 <p><strong>فحص سريع:</strong> لراتب إجمالي 40,000 DKK/شهر في كوبنهاغن، ينبغي أن يكون صافي راتبك نحو 26,000–28,000 DKK، حسب الخصومات. استخدم أداة <strong>حاسبة الراتب</strong> لحساب وضعك الدقيق.</p>`,
@@ -4958,7 +5388,7 @@ es:`<p>Tu nómina danesa (lønseddel) puede resultar confusa al principio. Aquí
   <tr><td><strong>A-indkomst</strong></td><td>Bruto después del AM-bidrag — sobre esto se calcula el impuesto sobre la renta</td></tr>
   <tr><td><strong>A-skat</strong></td><td>El impuesto sobre la renta efectivamente deducido (basado en tu trækprocent del skattekort)</td></tr>
   <tr><td><strong>Pension</strong></td><td>Tu contribución a la pensión de empleo (generalmente 4–8% del bruto)</td></tr>
-  <tr><td><strong>ATP</strong></td><td>Contribución obligatoria pequeña a la pensión, ~94 DKK/mes</td></tr>
+  <tr><td><strong>ATP</strong></td><td>Contribución obligatoria pequeña a la pensión, ~99 DKK/mes</td></tr>
   <tr><td><strong>Nettoløn / Udbetalt</strong></td><td>Lo que realmente llega a tu cuenta bancaria</td></tr>
 </table>
 <p><strong>Comprobación rápida:</strong> Con un salario bruto de 40.000 DKK/mes en Copenhague, deberías llevarte aproximadamente 26.000–28.000 DKK netos, según las deducciones. Usa nuestra <strong>Calculadora de Salario</strong> para calcular tu situación exacta.</p>`,
@@ -4969,8 +5399,8 @@ de:`<p>Ihre dänische Gehaltsabrechnung (lønseddel) kann zunächst verwirrend w
   <tr><td><strong>AM-bidrag (8%)</strong></td><td>Arbeitsmarktbeitrag — wird vom Brutto abgezogen, bevor die Einkommensteuer berechnet wird</td></tr>
   <tr><td><strong>A-indkomst</strong></td><td>Brutto nach AM-bidrag — darauf wird die Einkommensteuer berechnet</td></tr>
   <tr><td><strong>A-skat</strong></td><td>Die tatsächlich einbehaltene Einkommensteuer (basierend auf Ihrem trækprocent vom skattekort)</td></tr>
-  <tr><td><strong>Pension</strong></td><td>Ihr Beitrag zur betrieblichen Altersvorsorge (in der Regel 4–8 % des Brutto)</td></tr>
-  <tr><td><strong>ATP</strong></td><td>Obligatorischer kleiner Rentenbeitrag, ~94 DKK/Monat</td></tr>
+  <tr><td><strong>Pension</strong></td><td>Ihr Beitrag zur betrieblichen Altersvorsorge (in der Regel 4–8 % des Bruttos)</td></tr>
+  <tr><td><strong>ATP</strong></td><td>Obligatorischer kleiner Rentenbeitrag, ~99 DKK/Monat</td></tr>
   <tr><td><strong>Nettoløn / Udbetalt</strong></td><td>Was tatsächlich auf Ihrem Bankkonto landet</td></tr>
 </table>
 <p><strong>Schnellcheck:</strong> Bei einem Bruttogehalt von 40.000 DKK/Monat in Kopenhagen sollten Sie je nach Abzügen netto ca. 26.000–28.000 DKK erhalten. Nutzen Sie unseren <strong>Gehaltsrechner</strong>, um Ihre genaue Situation zu berechnen.</p>`,
@@ -4982,32 +5412,46 @@ de:`<p>Ihre dänische Gehaltsabrechnung (lønseddel) kann zunächst verwirrend w
   <tr><td><strong>A-indkomst</strong></td><td>Брутто після AM-bidrag — саме на це нараховується прибутковий податок</td></tr>
   <tr><td><strong>A-skat</strong></td><td>Фактично утриманий прибутковий податок (на основі вашого trækprocent з skattekort)</td></tr>
   <tr><td><strong>Pension</strong></td><td>Ваш внесок до виробничої пенсії (зазвичай 4–8% від брутто)</td></tr>
-  <tr><td><strong>ATP</strong></td><td>Обов'язковий невеликий пенсійний внесок, ~94 DKK/місяць</td></tr>
+  <tr><td><strong>ATP</strong></td><td>Обов'язковий невеликий пенсійний внесок, ~99 DKK/місяць</td></tr>
   <tr><td><strong>Nettoløn / Udbetalt</strong></td><td>Що фактично надходить на ваш банківський рахунок</td></tr>
 </table>
 <p><strong>Швидка перевірка:</strong> При валовій зарплаті 40 000 DKK/місяць у Копенгагені ваш нетто-заробіток має становити близько 26 000–28 000 DKK залежно від відрахувань. Використовуйте наш <strong>калькулятор зарплати</strong> для точного розрахунку.</p>`,
-               pl:`<p>Rozumienie duńskiej pensji wymaga znajomości kilku pojęć:</p>
-<ul>
-  <li><strong>Bruttoløn</strong>: pensja brutto — kwota przed podatkiem</li>
-  <li><strong>Nettoløn</strong>: pensja netto — kwota po potrąceniu podatku</li>
-  <li><strong>Skat (podatek)</strong>: ok. 37–52% w zależności od dochodu i gminy</li>
-  <li><strong>AM-bidrag</strong>: składka na rynek pracy — 8% od brutto (potrącane przed obliczeniem podatku)</li>
-  <li><strong>ATP</strong>: obowiązkowa emerytura pracownicza — ok. 99 DKK/mies. od pracownika</li>
-  <li><strong>Pension</strong>: zazwyczaj 12–17% (pracodawca + pracownik łącznie)</li>
-</ul>
-<p>Przeciętna duńska pensja: ok. 45 000 DKK brutto/mies. Netto po podatkach: ok. 28 000–32 000 DKK.</p>
-<p>Skorzystaj z naszego <strong>kalkulatora pensji</strong>, by obliczyć dokładną kwotę.</p>`,
-ur:`<p>آپ کی ڈینش تنخواہ کی پرچی (lønseddel) پہلے گیج کر سکتی ہے۔ ہر سطر کا مطلب:</p>
+               pl:`<p>Duński pasek wypłaty może na początku być niezrozumiały. Oto co oznacza każda pozycja:</p>
 <table class="info-table">
-  <tr><th>سطر</th><th>کیا ہے</th></tr>
-  <tr><td><strong>Bruttoløn</strong></td><td>آپ کی ماہانہ مجموعی تنخواہ — جو آپ نے معاہدے میں طے کی</td></tr>
-  <tr><td><strong>AM-bidrag (8%)</strong></td><td>لیبر مارکیٹ کنٹریبیوشن — ٹیکس سے پہلے مجموعی سے کاٹا جاتا ہے</td></tr>
-  <tr><td><strong>A-skat</strong></td><td>اصل انکم ٹیکس کٹوتی (آپ کے skattekort کی بنیاد پر)</td></tr>
-  <tr><td><strong>Pension</strong></td><td>آپ کا حصہ (عموماً 4–8%)</td></tr>
-  <tr><td><strong>Nettoløn / Udbetalt</strong></td><td>جو آپ کے بینک اکاؤنٹ میں آتا ہے</td></tr>
+  <tr><th>Pozycja</th><th>Co oznacza</th></tr>
+  <tr><td><strong>Bruttoløn</strong></td><td>Twoje miesięczne wynagrodzenie brutto, czyli kwota uzgodniona w umowie</td></tr>
+  <tr><td><strong>AM-bidrag (8%)</strong></td><td>Składka na rynek pracy, potrącana od kwoty brutto przed obliczeniem podatku dochodowego</td></tr>
+  <tr><td><strong>A-indkomst</strong></td><td>Kwota brutto po potrąceniu AM-bidrag; od niej oblicza się podatek dochodowy</td></tr>
+  <tr><td><strong>A-skat</strong></td><td>Faktycznie potrącony podatek dochodowy (na podstawie Twojego trækprocent ze skattekort)</td></tr>
+  <tr><td><strong>Pension</strong></td><td>Twoja składka na emeryturę pracowniczą (zwykle 4–8% kwoty brutto)</td></tr>
+  <tr><td><strong>ATP</strong></td><td>Obowiązkowa, niewielka składka emerytalna, ok. 99 DKK/mies.</td></tr>
+  <tr><td><strong>Nettoløn / Udbetalt</strong></td><td>Kwota, która faktycznie trafia na Twoje konto bankowe</td></tr>
 </table>
-<p><strong>فوری چیک:</strong> کوپن ہیگن میں 40,000 DKK/ماہ مجموعی تنخواہ پر آپ کو تقریباً 26,000–28,000 DKK نیٹ ملتا ہے۔</p>`,
-          fa:`<p>فیش حقوق دانمارکی شما (lønseddel) در ابتدا ممکن است گیج‌کننده باشد. معنای هر ردیف:</p>` }
+<p><strong>Szybkie sprawdzenie:</strong> Przy wynagrodzeniu 40 000 DKK brutto miesięcznie w Kopenhadze na rękę otrzymasz mniej więcej 26 000–28 000 DKK netto, zależnie od potrąceń. Skorzystaj z naszego <strong>kalkulatora pensji</strong>, aby przeliczyć swoją dokładną sytuację.</p>`,
+ur:`<p>آپ کی ڈینش تنخواہ کی پرچی شروع میں الجھن پیدا کر سکتی ہے۔ ہر سطر کا مطلب یہ ہے:</p>
+<table class="info-table">
+  <tr><th>سطر</th><th>یہ کیا ہے</th></tr>
+  <tr><td><strong>Bruttoløn</strong></td><td>آپ کی مجموعی ماہانہ تنخواہ، جو آپ نے اپنے معاہدے میں طے کی تھی</td></tr>
+  <tr><td><strong>AM-bidrag (8%)</strong></td><td>لیبر مارکیٹ کنٹری بیوشن، انکم ٹیکس کا حساب لگانے سے پہلے مجموعی تنخواہ سے کاٹا جاتا ہے</td></tr>
+  <tr><td><strong>A-indkomst</strong></td><td>AM-bidrag کے بعد کی مجموعی رقم، اسی پر انکم ٹیکس کا حساب لگایا جاتا ہے</td></tr>
+  <tr><td><strong>A-skat</strong></td><td>اصل کاٹا گیا انکم ٹیکس (skattekort میں درج آپ کے trækprocent کی بنیاد پر)</td></tr>
+  <tr><td><strong>Pension</strong></td><td>آپ کی پیشہ ورانہ پنشن میں آپ کا حصہ (عموماً مجموعی تنخواہ کا 4–8%)</td></tr>
+  <tr><td><strong>ATP</strong></td><td>لازمی چھوٹی پنشن کی ادائیگی، ~99 DKK/ماہ</td></tr>
+  <tr><td><strong>Nettoløn / Udbetalt</strong></td><td>جو رقم اصل میں آپ کے بینک اکاؤنٹ میں آتی ہے</td></tr>
+</table>
+<p><strong>فوری جانچ:</strong> کوپن ہیگن میں 40,000 DKK/ماہ مجموعی تنخواہ پر، کٹوتیوں کے لحاظ سے، آپ کو تقریباً 26,000–28,000 DKK خالص ملنے چاہئیں۔ اپنی صحیح صورتحال کا اندازہ لگانے کے لیے ہمارا <strong>تنخواہ کیلکولیٹر ٹول</strong> استعمال کریں۔</p>`,
+          fa:`<p>فیش حقوقی دانمارکی شما ممکن است در ابتدا گیج‌کننده باشد. معنای هر ردیف آن:</p>
+<table class="info-table">
+  <tr><th>ردیف</th><th>معنا</th></tr>
+  <tr><td><strong>Bruttoløn</strong></td><td>حقوق ناخالص ماهانه‌ی شما، یعنی مبلغی که در قرارداد خود توافق کرده‌اید</td></tr>
+  <tr><td><strong>AM-bidrag (۸٪)</strong></td><td>سهم بازار کار، که پیش از محاسبه‌ی مالیات بر درآمد از حقوق ناخالص کسر می‌شود</td></tr>
+  <tr><td><strong>A-indkomst</strong></td><td>حقوق ناخالص پس از کسر AM-bidrag؛ مالیات بر درآمد بر همین مبلغ محاسبه می‌شود</td></tr>
+  <tr><td><strong>A-skat</strong></td><td>مالیات بر درآمدی که واقعاً کسر می‌شود (بر اساس trækprocent شما در skattekort)</td></tr>
+  <tr><td><strong>Pension</strong></td><td>سهم شما در صندوق بازنشستگی شغلی‌تان (معمولاً ۴ تا ۸٪ حقوق ناخالص)</td></tr>
+  <tr><td><strong>ATP</strong></td><td>سهم کوچک و اجباری بازنشستگی، حدود ۹۹ DKK در ماه</td></tr>
+  <tr><td><strong>Nettoløn / Udbetalt</strong></td><td>مبلغی که واقعاً به حساب بانکی شما واریز می‌شود</td></tr>
+</table>
+<p><strong>بررسی سریع:</strong> با حقوق ناخالص ۴۰٬۰۰۰ DKK در ماه در کپنهاگ، باید بسته به کسورات، حدود ۲۶٬۰۰۰ تا ۲۸٬۰۰۰ DKK خالص دریافت کنید. برای محاسبه‌ی وضعیت دقیق خود از <strong>ابزار محاسبه‌گر حقوق</strong> ما استفاده کنید.</p>` }
       },
       {
         icon: "🛡️",
@@ -5138,26 +5582,60 @@ de:`<p>Die <strong>A-kasse</strong> (arbejdsløshedskasse) ist das dänische Arb
   <li><strong>ASE</strong> — для самозайнятих і гнучких працівників</li>
 </ul>
 <a href="https://www.ase.dk/eng" target="_blank" rel="noopener">→ ASE a-kasse (англійська)</a>`,
-               pl:`<p><strong>A-kasse</strong> (Arbejdsløshedskasse — kasa bezrobotnych) to dobrowolne ubezpieczenie na wypadek bezrobocia w Danii. Jeśli stracisz pracę i jesteś członkiem A-kasse, możesz otrzymać zasiłek — nawet 90% poprzedniego wynagrodzenia przez pierwsze 3 miesiące (do max. 22 041 DKK/mies. brutto, 2026).</p>
-<p><strong>Jak działa:</strong></p>
+               pl:`<p><strong>A-kasse</strong> (arbejdsløshedskasse) to duński system ubezpieczenia od bezrobocia. Jest <strong>dobrowolny, a nie automatyczny</strong>: musisz się zapisać i opłacać składki, aby dostać świadczenia, jeśli stracisz pracę.</p>
+<p><strong>Najważniejsze informacje (2026):</strong></p>
 <ul>
-  <li>Wstąp do A-kasse odpowiedniej dla swojej branży lub wybierz ogólną (np. ASE, Krifa)</li>
-  <li>Płać miesięczną składkę: ok. 400–600 DKK/mies.</li>
-  <li>Kwalifikujesz się do zasiłku po 12 miesiącach członkostwa i przepracowaniu min. 1 924 godz. w ciągu ostatnich 3 lat</li>
+  <li><strong>Maksymalny zasiłek:</strong> 22 041 DKK/mies. (2026), i jest to górny limit. Zasada "90% wynagrodzenia" obowiązuje tylko do tego pułapu, więc większość osób pracujących na pełen etat dostaje 50–60% poprzedniego wynagrodzenia, a nie 90%.</li>
+  <li><strong>Okres wypłaty:</strong> Do 2 lat świadczeń w ciągu 3 lat</li>
+  <li><strong>Koszt członkostwa:</strong> Zwykle 400–600 DKK/mies., zależnie od a-kasse</li>
+  <li><strong>Okres oczekiwania:</strong> Zanim złożysz wniosek o zasiłek, musisz być członkiem przez co najmniej 12 miesięcy ORAZ przepracować co najmniej 1 924 godziny w ciągu ostatnich 3 lat</li>
+  <li><strong>Odliczenie od podatku:</strong> Tak, składki do a-kasse w całości odliczasz od dochodu do opodatkowania</li>
 </ul>
-<p class="callout-warning">Zapisz się od razu po przyjeździe — okres oczekiwania wynosi 1 rok. Większość nowo przybyłych czeka zbyt długo.</p>
-<a href="https://www.ase.dk/eng" target="_blank" rel="noopener">→ ASE A-kasse (angielski)</a>`,
-ur:`<p><strong>A-kasse</strong> (بے روزگاری انشورنس فنڈ) ڈنمارک کا بے روزگاری بیمہ نظام ہے۔ یہ <strong>رضاکارانہ، خودکار نہیں</strong> — آپ کو شامل ہونا اور ادائیگی کرنی ہوگی۔</p>
+<p class="callout-warning"><strong>Zapisz się do a-kasse w pierwszym miesiącu zatrudnienia.</strong> Z powodu 12-miesięcznego okresu oczekiwania późne zapisanie się dużo kosztuje: jeśli stracisz pracę po 11 miesiącach bez a-kasse, nie dostaniesz z systemu nic.</p>
+<p>Istnieje około 25 a-kasser. Większość z nich obsługuje konkretne branże. Popularne wśród zagranicznych specjalistów:</p>
+<ul>
+  <li><strong>CA a-kasse</strong>: dla osób z wykształceniem akademickim i absolwentów (ca.dk)</li>
+  <li><strong>MA</strong>: dla inżynierów i specjalistów IT</li>
+  <li><strong>Krifa</strong>: niezwiązana z konkretną branżą, obsługa po angielsku</li>
+  <li><strong>ASE</strong>: dla samozatrudnionych i osób pracujących elastycznie</li>
+</ul>
+<a href="https://www.ase.dk/eng" target="_blank" rel="noopener">→ ASE a-kasse (po angielsku)</a>`,
+ur:`<p><strong>A-kasse</strong> (arbejdsløshedskasse) ڈنمارک کا بے روزگاری انشورنس کا نظام ہے۔ یہ <strong>رضاکارانہ ہے، خودکار نہیں</strong>: اگر آپ کی ملازمت ختم ہو جائے تو فوائد حاصل کرنے کے لیے ضروری ہے کہ آپ اس میں شامل ہوں اور باقاعدہ ادائیگیاں کریں۔</p>
 <p><strong>اہم حقائق (2026):</strong></p>
 <ul>
-  <li><strong>زیادہ سے زیادہ فائدہ:</strong> 22,041 DKK/ماہ (2026)</li>
-  <li><strong>مدت:</strong> 3 سال کی مدت میں 2 سال تک</li>
-  <li><strong>رکنیت کی لاگت:</strong> عموماً 400–600 DKK/ماہ</li>
-  <li><strong>انتظار کی مدت:</strong> کم از کم 12 ماہ رکنیت اور پچھلے 3 سالوں میں کم از کم 1,924 گھنٹے کام</li>
+  <li><strong>زیادہ سے زیادہ فائدہ:</strong> 22,041 DKK/ماہ (2026)، یہی اس کی بالائی حد ہے۔ "تنخواہ کا 90%" والا اصول صرف اسی حد تک لاگو ہوتا ہے، اس لیے کل وقتی کام کرنے والے زیادہ تر افراد کو اپنی پچھلی تنخواہ کا 50–60% ملتا ہے، 90% نہیں۔</li>
+  <li><strong>مدت:</strong> 3 سال کے عرصے میں زیادہ سے زیادہ 2 سال تک فوائد</li>
+  <li><strong>رکنیت کی لاگت:</strong> a-kasse کے لحاظ سے عموماً 400–600 DKK/ماہ</li>
+  <li><strong>انتظار کی مدت:</strong> دعویٰ کرنے سے پہلے ضروری ہے کہ آپ کم از کم 12 ماہ سے رکن ہوں اور ساتھ ہی پچھلے 3 سالوں میں کم از کم 1,924 گھنٹے کام کر چکے ہوں</li>
+  <li><strong>ٹیکس میں کٹوتی کے قابل:</strong> ہاں، a-kasse کی ادائیگیاں آپ کی قابلِ ٹیکس آمدنی سے مکمل طور پر منہا کی جا سکتی ہیں</li>
 </ul>
-<p class="callout-warning"><strong>ملازمت کے پہلے مہینے میں A-kasse میں شامل ہوں۔</strong> 12 ماہ کی انتظار کی مدت کا مطلب ہے کہ دیر سے شامل ہونا مہنگا پڑتا ہے۔</p>
+<p class="callout-warning"><strong>ملازمت کے پہلے مہینے کے اندر کسی a-kasse میں شامل ہو جائیں۔</strong> 12 ماہ کی انتظار کی مدت کی وجہ سے دیر سے شامل ہونا مہنگا پڑتا ہے: اگر a-kasse کے بغیر 11 ماہ بعد آپ کی ملازمت ختم ہو جائے تو آپ کو اس نظام سے کچھ نہیں ملے گا۔</p>
+<p>تقریباً 25 a-kasser ہیں۔ ان میں سے زیادہ تر کسی مخصوص شعبے کے لیے ہیں۔ بین الاقوامی پیشہ ور افراد کے لیے عام a-kasser یہ ہیں:</p>
+<ul>
+  <li><strong>CA a-kasse</strong>: اعلیٰ تعلیم یافتہ افراد اور گریجویٹس کے لیے (ca.dk)</li>
+  <li><strong>MA</strong>: انجینئرز اور IT پیشہ ور افراد کے لیے</li>
+  <li><strong>Krifa</strong>: کسی مخصوص شعبے تک محدود نہیں، انگریزی میں مدد دستیاب ہے</li>
+  <li><strong>ASE</strong>: خود روزگار افراد اور لچکدار انداز میں کام کرنے والوں کے لیے</li>
+</ul>
 <a href="https://www.ase.dk/eng" target="_blank" rel="noopener">→ ASE a-kasse (انگریزی)</a>`,
-          fa:`<p><strong>A-kasse</strong> (صندوق بیمه بیکاری) سیستم بیمه بیکاری دانمارک است. <strong>داوطلبانه است، نه خودکار</strong> — باید عضو شوید و حق عضویت بپردازید.</p>` }
+          fa:`<p><strong>A-kasse</strong> (arbejdsløshedskasse) نظام بیمه‌ی بیکاری دانمارک است. این بیمه <strong>داوطلبانه است، نه خودکار</strong>: برای دریافت مزایا در صورت از دست دادن شغل، باید عضو شوید و حق عضویت بپردازید.</p>
+<p><strong>نکات کلیدی (۲۰۲۶):</strong></p>
+<ul>
+  <li><strong>حداکثر مزایا:</strong> ۲۲٬۰۴۱ DKK در ماه (۲۰۲۶)، که سقف آن است. قاعده‌ی «۹۰٪ حقوق» فقط تا همین سقف اعمال می‌شود، بنابراین بیشتر شاغلان تمام‌وقت ۵۰ تا ۶۰٪ حقوق قبلی خود را دریافت می‌کنند، نه ۹۰٪.</li>
+  <li><strong>مدت:</strong> حداکثر ۲ سال مزایا در یک دوره‌ی ۳ ساله</li>
+  <li><strong>هزینه‌ی عضویت:</strong> معمولاً ۴۰۰ تا ۶۰۰ DKK در ماه، بسته به a-kasse</li>
+  <li><strong>دوره‌ی انتظار:</strong> پیش از آنکه بتوانید درخواست مزایا بدهید، باید دست‌کم ۱۲ ماه عضو بوده باشید و افزون بر آن، در ۳ سال گذشته دست‌کم ۱٬۹۲۴ ساعت کار کرده باشید</li>
+  <li><strong>قابل کسر از مالیات:</strong> بله، حق عضویت a-kasse به‌طور کامل از درآمد مشمول مالیات شما کسر می‌شود</li>
+</ul>
+<p class="callout-warning"><strong>در نخستین ماه اشتغال خود به یک a-kasse بپیوندید.</strong> دوره‌ی انتظار ۱۲ ماهه یعنی دیر پیوستن پرهزینه است: اگر پس از ۱۱ ماه بدون a-kasse شغل خود را از دست بدهید، هیچ مبلغی از این نظام دریافت نمی‌کنید.</p>
+<p>حدود ۲۵ a-kasse وجود دارد. بیشتر آن‌ها مختص یک بخش شغلی هستند. موارد رایج برای متخصصان بین‌المللی:</p>
+<ul>
+  <li><strong>CA a-kasse</strong>: برای دانشگاهیان و دانش‌آموختگان (ca.dk)</li>
+  <li><strong>MA</strong>: برای مهندسان و متخصصان فناوری اطلاعات</li>
+  <li><strong>Krifa</strong>: بدون محدودیت به بخش شغلی خاص، با پشتیبانی به زبان انگلیسی</li>
+  <li><strong>ASE</strong>: برای خویش‌فرمایان و کسانی که کار منعطف دارند</li>
+</ul>
+<a href="https://www.ase.dk/eng" target="_blank" rel="noopener">→ ASE a-kasse (به انگلیسی)</a>` }
       },
       {
         icon: "🤝",
@@ -5246,32 +5724,42 @@ de:`<p>Dänemark hat eine der höchsten Gewerkschaftsquoten weltweit — rund 67
 <p><strong>Вартість:</strong> 300–600 DKK/місяць (повністю вираховується з оподатковуваного доходу)</p>
 <p>Зверніть увагу: a-kasse і профспілка (fagforening) — це <strong>окремі членства</strong>. В ідеалі варто мати обидва. Багато профспілок мають угоди з конкретними a-kasser, але вони є незалежними організаціями.</p>
 <p>Для міжнародних фахівців: <strong>IDA</strong> (інженери/IT), <strong>Djøf</strong> (юристи/економісти/соціологи), <strong>HK</strong> (офісні працівники), <strong>3F</strong> (некваліфіковані робітники) — найпоширеніші варіанти.</p>`,
-               pl:`<p>Związki zawodowe (fagforeninger) odgrywają centralną rolę w duńskim rynku pracy. Warunki zatrudnienia są negocjowane zbiorowo, a nie ustalane ustawowo.</p>
-<p><strong>Dlaczego warto dołączyć:</strong></p>
+               pl:`<p>Dania ma jeden z najwyższych na świecie wskaźników przynależności do związków zawodowych: należy do nich około 67% pracowników. Związki nie zajmują się tu przede wszystkim strajkami, lecz bezpieczeństwem umów, ochroną prawną i rozwojem zawodowym.</p>
+<p><strong>Co daje Ci związek zawodowy:</strong></p>
 <ul>
-  <li>Ochrona prawna w sporach z pracodawcą</li>
-  <li>Negocjacje płacowe i warunków pracy</li>
-  <li>Dostęp do szkoleń i zasobów zawodowych</li>
-  <li>Ubezpieczenie A-kasse często powiązane</li>
+  <li>Sprawdzenie umowy o pracę, zanim ją podpiszesz</li>
+  <li>Porady prawne w razie sporu z pracodawcą</li>
+  <li>Reprezentacja w negocjacjach płacowych</li>
+  <li>Możliwości rozwoju zawodowego</li>
+  <li>Sieć kontaktów w Twojej branży</li>
 </ul>
-<p><strong>Główne centrale:</strong></p>
-<ul>
-  <li><strong>LO/FH</strong> — federacja związków pracowniczych (zrzesza m.in. 3F, HK)</li>
-  <li><strong>IDA</strong> — inżynierowie i pracownicy techniczni</li>
-  <li><strong>Djøf</strong> — prawnicy, ekonomiści, nauki społeczne</li>
-  <li><strong>DM</strong> — magistrowie różnych kierunków</li>
-  <li><strong>3F</strong> — pracownicy bez kwalifikacji i produkcja</li>
-</ul>`,
-ur:`<p>ڈنمارک میں یونین رکنیت کی شرح دنیا کی سب سے زیادہ ہے — تقریباً 67%۔ یہاں یونینیں ہڑتالوں کے بارے میں کم اور معاہدے کی سلامتی اور قانونی تحفظ کے بارے میں زیادہ ہیں۔</p>
+<p><strong>Koszt:</strong> 300–600 DKK/mies. (w całości odliczane od podatku)</p>
+<p>Uwaga: a-kasse i związek zawodowy to <strong>osobne członkostwa</strong>. Najlepiej mieć oba. Wiele związków ma umowy z konkretnymi a-kasser, ale są to niezależne organizacje.</p>
+<p>Wśród zagranicznych specjalistów najpopularniejsze są: <strong>IDA</strong> (inżynierowie/IT), <strong>Djøf</strong> (prawnicy/ekonomiści/przedstawiciele nauk społecznych), <strong>HK</strong> (pracownicy biurowi), <strong>3F</strong> (pracownicy niewykwalifikowani).</p>`,
+ur:`<p>ڈنمارک میں یونین رکنیت کی شرح دنیا کی بلند ترین شرحوں میں سے ایک ہے، یعنی افرادی قوت کا تقریباً 67%۔ یہاں یونینوں کا بنیادی مقصد ہڑتالیں نہیں، بلکہ ملازمت کے معاہدے کی سلامتی، قانونی تحفظ اور پیشہ ورانہ ترقی ہے۔</p>
 <p><strong>یونین آپ کو کیا دیتی ہے:</strong></p>
 <ul>
-  <li>دستخط سے پہلے ملازمت کے معاہدے کا جائزہ</li>
-  <li>آجر سے تنازعے پر قانونی مشورہ</li>
-  <li>تنخواہ مذاکرات میں نمائندگی</li>
-  <li>اپنے شعبے میں نیٹ ورک</li>
+  <li>دستخط کرنے سے پہلے آپ کے ملازمت کے معاہدے کا جائزہ</li>
+  <li>آجر کے ساتھ تنازع کی صورت میں قانونی مشورہ</li>
+  <li>تنخواہ کے مذاکرات میں نمائندگی</li>
+  <li>پیشہ ورانہ ترقی کے مواقع</li>
+  <li>اپنے شعبے کے اندر رابطوں کا نیٹ ورک</li>
 </ul>
-<p><strong>بین الاقوامی پیشہ وروں کے لیے عام یونینیں:</strong> <strong>IDA</strong> (انجینئر/IT)، <strong>Djøf</strong> (وکلاء/ماہرین)، <strong>3F</strong> (غیر ہنر مند)</p>`,
-          fa:`<p>نرخ عضویت اتحادیه در دانمارک از بالاترین‌های جهان است — حدود ۶۷٪. اینجا اتحادیه‌ها کمتر درباره اعتصاب و بیشتر درباره امنیت قرارداد و حمایت قانونی هستند.</p>` }
+<p><strong>لاگت:</strong> 300–600 DKK/ماہ (ٹیکس میں مکمل طور پر کٹوتی کے قابل)</p>
+<p>نوٹ: a-kasse اور یونین <strong>دو الگ الگ رکنیتیں</strong> ہیں۔ بہتر یہ ہے کہ آپ کے پاس دونوں ہوں۔ بہت سی یونینوں کے مخصوص a-kasser کے ساتھ معاہدے ہوتے ہیں، لیکن یہ آزاد تنظیمیں ہیں۔</p>
+<p>بین الاقوامی پیشہ ور افراد کے لیے سب سے عام یونینیں یہ ہیں: <strong>IDA</strong> (انجینئرز/IT)، <strong>Djøf</strong> (وکلاء/ماہرینِ معاشیات/سماجی علوم کے ماہرین)، <strong>HK</strong> (دفتری کارکن)، <strong>3F</strong> (غیر ہنر مند کارکن)۔</p>`,
+          fa:`<p>دانمارک با عضویت حدود ۶۷٪ نیروی کار در اتحادیه‌ها، یکی از بالاترین نرخ‌های عضویت اتحادیه‌ای در جهان را دارد. اتحادیه‌ها در اینجا اساساً برای اعتصاب نیستند؛ کار اصلی آن‌ها امنیت قرارداد، حمایت حقوقی و توسعه‌ی حرفه‌ای است.</p>
+<p><strong>آنچه اتحادیه به شما می‌دهد:</strong></p>
+<ul>
+  <li>بررسی قرارداد کار شما پیش از امضا</li>
+  <li>مشاوره‌ی حقوقی در صورت اختلاف با کارفرما</li>
+  <li>نمایندگی در مذاکرات حقوق و دستمزد</li>
+  <li>فرصت‌های توسعه‌ی حرفه‌ای</li>
+  <li>شبکه‌ی ارتباطی در بخش کاری شما</li>
+</ul>
+<p><strong>هزینه:</strong> ۳۰۰ تا ۶۰۰ DKK در ماه (به‌طور کامل قابل کسر از مالیات)</p>
+<p>توجه: a-kasse و اتحادیه <strong>دو عضویت جداگانه</strong> هستند. بهتر است هر دو را داشته باشید. بسیاری از اتحادیه‌ها با a-kasser مشخصی توافق دارند، اما این‌ها سازمان‌هایی مستقل‌اند.</p>
+<p>برای متخصصان بین‌المللی، <strong>IDA</strong> (مهندسان/فناوری اطلاعات)، <strong>Djøf</strong> (حقوق‌دانان/اقتصاددانان/پژوهشگران علوم اجتماعی)، <strong>HK</strong> (کارمندان اداری) و <strong>3F</strong> (کارگران غیرماهر) رایج‌ترین اتحادیه‌ها هستند.</p>` }
       },
       {
         icon: "🔍",
@@ -5311,21 +5799,21 @@ de:`<p>Dies ist eine der häufigsten Fragen — und die Antwort hängt von Ihrer
 <p><strong>Громадяни не-ЄС з дозволом на роботу:</strong> Ви можете працювати після затвердження та активації дозволу. Деякі типи дозволів дозволяють роботу під час розгляду — перевірте конкретні умови свого дозволу на <a href="https://www.nyidanmark.dk" target="_blank" rel="noopener">nyidanmark.dk</a>.</p>
 <p><strong>Студенти:</strong> Власники студентського дозволу можуть працювати до <strong>90 годин на місяць</strong> під час семестру і на повний робочий день у червні/липні/серпні.</p>
 <p class="callout-warning">Робота без права на працю в Данії є серйозним порушенням, яке може призвести до депортації та заборони в'їзду в майбутньому. Якщо ви не впевнені у своєму статусі, зверніться на <a href="https://www.nyidanmark.dk" target="_blank" rel="noopener">nyidanmark.dk</a> перед початком роботи.</p>`,
-               pl:`<p>Obywatele spoza UE/EOG zazwyczaj potrzebują pozwolenia na pracę w Danii. Główne ścieżki:</p>
-<ul>
-  <li><strong>Pay Limit Scheme</strong>: dla osób z ofertą pracy powyżej progu wynagrodzenia (~552 000 DKK brutto/rok, 2026)</li>
-  <li><strong>Positive List</strong>: dla zawodów deficytowych — lista aktualizowana co 6 miesięcy</li>
-  <li><strong>Fast-track Certification</strong>: dla pracodawców certyfikowanych przez SIRI — szybsze i prostsze</li>
-  <li><strong>EU Blue Card</strong>: dla wysoko wykwalifikowanych pracowników</li>
-  <li><strong>Researcher</strong>: dla naukowców i akademików</li>
-</ul>
-<p>Złóż wniosek przez <a href="https://www.nyidanmark.dk" target="_blank" rel="noopener">nyidanmark.dk</a> przed rozpoczęciem pracy.</p>`,
-ur:`<p>یہ سب سے عام سوالات میں سے ایک ہے — اور جواب آپ کی شہریت پر منحصر ہے:</p>
-<p><strong>EU/EEA شہری:</strong> ہاں۔ آپ کو فوری طور پر ڈنمارک میں کام کرنے کا حق ہے۔ آپ CPR رجسٹریشن کی پروسیسنگ کے دوران نوکری شروع کر سکتے ہیں۔</p>
-<p><strong>غیر EU شہری ورک پرمٹ کے ساتھ:</strong> آپ پرمٹ منظور اور فعال ہونے کے بعد کام کر سکتے ہیں۔</p>
-<p><strong>طلبہ:</strong> سٹوڈنٹ پرمٹ ہولڈر سیمسٹر کے دوران <strong>90 گھنٹے/ماہ</strong> کام کر سکتے ہیں، جون/جولائی/اگست میں پوری بنیاد پر۔</p>
-<p class="callout-warning">ڈنمارک میں کام کے حق کے بغیر کام کرنا سنگین خلاف ورزی ہے جس سے ملک بدری اور مستقبل میں داخلے پر پابندی ہو سکتی ہے۔</p>`,
-          fa:`<p>این یکی از رایج‌ترین سؤالات است — و پاسخ به تابعیت شما بستگی دارد:</p>` }
+               pl:`<p>To jedno z najczęstszych pytań, a odpowiedź zależy od Twojego obywatelstwa:</p>
+<p><strong>Obywatele UE/EOG:</strong> Tak. Masz prawo do pracy w Danii od razu. Możesz zacząć pracę, gdy Twoja rejestracja w CPR jest jeszcze w toku. Twój pracodawca może zastosować awaryjne potrącenie podatku. Jednak bez numeru CPR pracodawca może tymczasowo domyślnie stosować awaryjną stawkę podatku 55%.</p>
+<p><strong>Obywatele spoza UE z zezwoleniem na pracę:</strong> Możesz pracować, gdy Twoje zezwolenie zostanie przyznane i zacznie obowiązywać. Niektóre rodzaje zezwoleń pozwalają pracować już w trakcie rozpatrywania wniosku: sprawdź warunki swojego zezwolenia na <a href="https://www.nyidanmark.dk" target="_blank" rel="noopener">nyidanmark.dk</a>.</p>
+<p><strong>Studenci:</strong> Osoby z zezwoleniem na pobyt w celu studiów mogą pracować do <strong>90 godzin miesięcznie</strong> w trakcie roku akademickiego oraz na pełen etat w czerwcu, lipcu i sierpniu.</p>
+<p class="callout-warning">Praca bez prawa do pracy w Danii to poważne naruszenie przepisów, które może skończyć się deportacją i zakazem ponownego wjazdu. Jeśli nie masz pewności co do swojego statusu, skontaktuj się z <a href="https://www.nyidanmark.dk" target="_blank" rel="noopener">nyidanmark.dk</a>, zanim zaczniesz pracę.</p>`,
+ur:`<p>یہ سب سے عام سوالات میں سے ایک ہے، اور اس کا جواب آپ کی شہریت پر منحصر ہے:</p>
+<p><strong>EU/EEA شہری:</strong> ہاں۔ آپ کو ڈنمارک میں فوری طور پر کام کرنے کا حق حاصل ہے۔ آپ اپنی CPR رجسٹریشن کی کارروائی کے دوران ہی ملازمت شروع کر سکتے ہیں۔ آپ کا آجر ہنگامی ٹیکس کٹوتی درج کروا سکتا ہے۔ تاہم CPR نمبر کے بغیر آپ کا آجر عارضی طور پر خودبخود 55% کی ہنگامی ٹیکس شرح لاگو کر سکتا ہے۔</p>
+<p><strong>ورک پرمٹ رکھنے والے غیر EU شہری:</strong> جب آپ کا پرمٹ منظور اور فعال ہو جائے تو آپ کام کر سکتے ہیں۔ کچھ اقسام کے پرمٹ کارروائی کے دوران بھی کام کی اجازت دیتے ہیں، اپنے مخصوص پرمٹ کی شرائط <a href="https://www.nyidanmark.dk" target="_blank" rel="noopener">nyidanmark.dk</a> پر دیکھیں۔</p>
+<p><strong>طلبہ:</strong> سٹوڈنٹ پرمٹ رکھنے والے تعلیمی سیشن کے دوران <strong>ماہانہ 90 گھنٹے</strong> تک کام کر سکتے ہیں، اور جون/جولائی/اگست میں کل وقتی کام کر سکتے ہیں۔</p>
+<p class="callout-warning">ڈنمارک میں کام کا حق نہ ہونے کے باوجود کام کرنا ایک سنگین خلاف ورزی ہے جس کے نتیجے میں ملک بدری اور مستقبل میں داخلے پر پابندی ہو سکتی ہے۔ اگر آپ کو اپنی حیثیت کے بارے میں یقین نہ ہو تو کام شروع کرنے سے پہلے <a href="https://www.nyidanmark.dk" target="_blank" rel="noopener">nyidanmark.dk</a> سے رابطہ کریں۔</p>`,
+          fa:`<p>این یکی از رایج‌ترین پرسش‌هاست و پاسخ آن به تابعیت شما بستگی دارد:</p>
+<p><strong>شهروندان اتحادیه‌ی اروپا/EEA:</strong> بله. شما حق دارید بی‌درنگ در دانمارک کار کنید. می‌توانید در حالی که ثبت CPR شما در دست بررسی است، کار را شروع کنید. کارفرمای شما می‌تواند کسر مالیات اضطراری را اعمال کند. با این حال، بدون شماره‌ی CPR، کارفرمای شما ممکن است موقتاً نرخ مالیات اضطراری ۵۵٪ را به‌طور پیش‌فرض اعمال کند.</p>
+<p><strong>شهروندان غیر اتحادیه‌ی اروپا دارای مجوز کار:</strong> پس از تأیید و فعال شدن مجوزتان می‌توانید کار کنید. برخی انواع مجوز اجازه‌ی کار در دوران بررسی درخواست را می‌دهند. شرایط مجوز خاص خود را در <a href="https://www.nyidanmark.dk" target="_blank" rel="noopener">nyidanmark.dk</a> بررسی کنید.</p>
+<p><strong>دانشجویان:</strong> دارندگان مجوز دانشجویی می‌توانند در طول ترم تا <strong>۹۰ ساعت در ماه</strong> و در ژوئن/ژوئیه/اوت به‌صورت تمام‌وقت کار کنند.</p>
+<p class="callout-warning">کار کردن بدون داشتن حق کار در دانمارک تخلفی جدی است که می‌تواند به اخراج از کشور و ممنوعیت ورود در آینده بینجامد. اگر از وضعیت خود مطمئن نیستید، پیش از شروع کار با <a href="https://www.nyidanmark.dk" target="_blank" rel="noopener">nyidanmark.dk</a> تماس بگیرید.</p>` }
       }
     ],
     checklist: [
@@ -5341,7 +5829,7 @@ ur:`<p>یہ سب سے عام سوالات میں سے ایک ہے — اور ج�
     id: 9, icon: "🚀", color: "#E8A020",
     title: { en:"Startups & Business", fr:"Startups et Affaires", ar:"الشركات الناشئة والأعمال", es:"Startups y Negocios", da:"Startups og Erhverv", de:"Startups und Unternehmen", uk:"Стартапи та Бізнес", pl:"Startupy i Biznes", ur:"اسٹارٹ اپس اور کاروبار", fa:"استارتاپ‌ها و کسب‌وکار" },
     subtitle: { en:"Building Something Here", fr:"Construire Quelque Chose Ici", ar:"بناء شيء هنا", es:"Construyendo Algo Aquí", da:"At bygge noget her", de:"Hier etwas aufbauen", uk:"Будуємо Тут", pl:"Budujemy Tutaj", ur:"یہاں کچھ بنانا", fa:"ساختن چیزی اینجا" },
-    intro: { en:"Denmark is secretly one of Europe's best places to start a company. Low bureaucracy, high trust, excellent talent.", fr:"Le Danemark est l'un des meilleurs endroits en Europe pour créer une entreprise.", ar:"الدنمارك سراً من أفضل الأماكن في أوروبا لبدء شركة.", es:"Dinamarca es en secreto uno de los mejores lugares de Europa para emprender.", da:"Danmark er hemmeligt et af Europas bedste steder at starte virksomhed.", de:"Dänemark ist im Verborgenen eines der besten Länder Europas für Unternehmensgründungen. Wenig Bürokratie, hohes Vertrauen, exzellente Talente.", uk:"Данія — таємно один із найкращих місць в Європі для заснування компанії. Мінімум бюрократії, висока довіра, чудові таланти.", pl:"Dania jest skrycie jednym z najlepszych miejsc w Europie do zakładania firmy. Minimalna biurokracja, wysokie zaufanie, świetne talenty.", ur:"ڈنمارک خفیہ طور پر یورپ میں کمپنی شروع کرنے کے بہترین مقامات میں سے ایک ہے۔ کم بیوروکریسی، اعلیٰ اعتماد، بہترین ہنر۔" },
+    intro: { en:"Denmark is secretly one of Europe's best places to start a company. Low bureaucracy, high trust, excellent talent.", fr:"Le Danemark est l'un des meilleurs endroits en Europe pour créer une entreprise.", ar:"الدنمارك سراً من أفضل الأماكن في أوروبا لبدء شركة.", es:"Dinamarca es en secreto uno de los mejores lugares de Europa para emprender.", da:"Danmark er hemmeligt et af Europas bedste steder at starte virksomhed.", de:"Dänemark ist im Verborgenen eines der besten Länder Europas für Unternehmensgründungen. Wenig Bürokratie, hohes Vertrauen, exzellente Talente.", uk:"Данія — таємно один із найкращих місць в Європі для заснування компанії. Мінімум бюрократії, висока довіра, чудові таланти.", pl:"Dania jest skrycie jednym z najlepszych miejsc w Europie do zakładania firmy. Minimalna biurokracja, wysokie zaufanie, świetne talenty.", ur:"ڈنمارک خفیہ طور پر یورپ میں کمپنی شروع کرنے کے بہترین مقامات میں سے ایک ہے۔ کم بیوروکریسی، اعلیٰ اعتماد، بہترین ہنر۔", fa:"دانمارک بی‌سروصدا یکی از بهترین جاهای اروپا برای راه‌اندازی کسب‌وکار است. بوروکراسی کم، اعتماد بالا، نیروی کار عالی." },
     readTime: "15 min",
     lastUpdated: "2026-12",
     sections: [
@@ -5411,15 +5899,15 @@ de:`<p>Dänemark bietet verschiedene Unternehmensformen an. Die richtige Wahl h�
   <tr><td><strong>Партнерство</strong></td><td>Interessentskab (I/S)</td><td>Немає</td><td>Спільна особиста</td><td>Двоє і більше партнерів, прості структури</td></tr>
 </table>
 <p>Для більшості новоприбулих, хто відкриває бізнес: <strong>Enkeltmandsvirksomhed</strong> реєструється безкоштовно і може бути оформлена за 10 хвилин. <strong>ApS</strong> обмежує відповідальність і тепер вимагає лише 20 000 DKK капіталу (знижено з 40 000 DKK з 27 лют. 2025) плюс ~670 DKK за реєстрацію.</p>`,
-               pl:`<p>Główne formy prawne dla przedsiębiorców w Danii:</p>
+               pl:`<p>W Danii możesz wybrać jedną z kilku form prowadzenia działalności. Właściwy wybór zależy od tego, jakie ryzyko odpowiedzialności jesteś gotów ponieść, oraz od Twoich planów rozwoju:</p>
 <table class="info-table">
-  <tr><th>Forma</th><th>Opis</th><th>Minimalne wymagania</th></tr>
-  <tr><td><strong>Enkeltmandsvirksomhed</strong></td><td>Jednoosobowa działalność gospodarcza</td><td>Brak min. kapitału; właściciel odpowiada całym majątkiem</td></tr>
-  <tr><td><strong>ApS</strong></td><td>Spółka z o.o. (odpowiednik polskiej sp. z o.o.)</td><td>Min. 20 000 DKK kapitału (od 27 lut. 2025, wcześniej 40 000 DKK) + ok. 670 DKK rejestracji</td></tr>
-  <tr><td><strong>A/S</strong></td><td>Spółka akcyjna</td><td>Min. 400 000 DKK kapitału</td></tr>
-  <tr><td><strong>I/S</strong></td><td>Spółka jawna</td><td>Brak min. kapitału; wspólnicy odpowiadają solidarnie</td></tr>
+  <tr><th>Forma</th><th>Nazwa duńska</th><th>Min. kapitał</th><th>Odpowiedzialność</th><th>Najlepsza dla</th></tr>
+  <tr><td><strong>Jednoosobowa działalność gospodarcza</strong></td><td>Enkeltmandsvirksomhed</td><td>Brak</td><td>Osobista (nieograniczona)</td><td>Freelancerzy, konsultanci, jednoosobowi przedsiębiorcy</td></tr>
+  <tr><td><strong>Spółka z ograniczoną odpowiedzialnością</strong></td><td>Anpartsselskab (ApS)</td><td>20 000 DKK (od 27 lutego 2025)</td><td>Ograniczona do kapitału</td><td>Małe firmy, startupy</td></tr>
+  <tr><td><strong>Spółka akcyjna</strong></td><td>Aktieselskab (A/S)</td><td>400 000 DKK</td><td>Ograniczona do kapitału</td><td>Większe firmy, inwestycje zewnętrzne</td></tr>
+  <tr><td><strong>Spółka jawna</strong></td><td>Interessentskab (I/S)</td><td>Brak</td><td>Wspólna osobista</td><td>Dwie lub więcej osób, proste struktury</td></tr>
 </table>
-<p>Dla większości startupów: ApS to najlepsza opcja — ograniczona odpowiedzialność przy rozsądnym koszcie startu.</p>`,
+<p>Dla większości nowo przybyłych, którzy zakładają firmę: <strong>Enkeltmandsvirksomhed</strong> zarejestrujesz bezpłatnie i założysz w 10 minut. <strong>ApS</strong> chroni przed osobistą odpowiedzialnością i wymaga teraz tylko 20 000 DKK kapitału (obniżonego z 40 000 DKK 27 lutego 2025) oraz ok. 670 DKK opłaty rejestracyjnej.</p>`,
 ur:`<p>ڈنمارک کاروبار کے لیے کئی قانونی ڈھانچے پیش کرتا ہے۔ صحیح انتخاب آپ کی خطرے کی برداشت اور ترقی کے منصوبوں پر منحصر ہے:</p>
 <table class="info-table">
   <tr><th>ڈھانچہ</th><th>ڈینش نام</th><th>کم از کم سرمایہ</th><th>ذمہ داری</th><th>بہترین کے لیے</th></tr>
@@ -5429,7 +5917,15 @@ ur:`<p>ڈنمارک کاروبار کے لیے کئی قانونی ڈھانچے 
   <tr><td><strong>شراکت داری</strong></td><td>Interessentskab (I/S)</td><td>کوئی نہیں</td><td>مشترکہ ذاتی</td><td>دو یا زیادہ افراد، سادہ ڈھانچے</td></tr>
 </table>
 <p>زیادہ تر نئے آنے والوں کے لیے: <strong>Enkeltmandsvirksomhed</strong> رجسٹر کرنا مفت ہے اور 10 منٹ میں ہو جاتا ہے۔ <strong>ApS</strong> ذمہ داری کا تحفظ دیتا ہے اور اب صرف 20,000 DKK سرمایہ (27 فروری 2025 کو 40,000 DKK سے کم کیا گیا) اور رجسٹریشن کے لیے ~670 DKK درکار ہے۔</p>`,
-          fa:`<p>دانمارک چندین ساختار حقوقی برای کسب‌وکار ارائه می‌دهد. انتخاب درست به تحمل ریسک و برنامه‌های رشد شما بستگی دارد:</p>` }
+          fa:`<p>دانمارک چند ساختار حقوقی برای کسب‌وکار ارائه می‌دهد. انتخاب درست به میزان پذیرش مسئولیت حقوقی از سوی شما و برنامه‌های رشدتان بستگی دارد:</p>
+<table class="info-table">
+  <tr><th>ساختار</th><th>نام دانمارکی</th><th>حداقل سرمایه</th><th>مسئولیت</th><th>مناسب برای</th></tr>
+  <tr><td><strong>شرکت تک‌مالکی</strong></td><td>Enkeltmandsvirksomhed</td><td>ندارد</td><td>شخصی (نامحدود)</td><td>فریلنسرها، مشاوران، کسب‌وکارهای انفرادی</td></tr>
+  <tr><td><strong>شرکت با مسئولیت محدود خصوصی</strong></td><td>Anpartsselskab (ApS)</td><td>۲۰٬۰۰۰ DKK (از ۲۷ فوریه ۲۰۲۵)</td><td>محدود به سرمایه</td><td>شرکت‌های کوچک، استارتاپ‌ها</td></tr>
+  <tr><td><strong>شرکت سهامی عام</strong></td><td>Aktieselskab (A/S)</td><td>۴۰۰٬۰۰۰ DKK</td><td>محدود به سرمایه</td><td>شرکت‌های بزرگ‌تر، جذب سرمایه‌گذار بیرونی</td></tr>
+  <tr><td><strong>شرکت تضامنی</strong></td><td>Interessentskab (I/S)</td><td>ندارد</td><td>شخصی و مشترک</td><td>دو نفر یا بیشتر، ساختارهای ساده</td></tr>
+</table>
+<p>برای بیشتر تازه‌واردانی که کسب‌وکاری راه می‌اندازند: ثبت یک <strong>Enkeltmandsvirksomhed</strong> رایگان است و در ۱۰ دقیقه انجام می‌شود. <strong>ApS</strong> شما را در برابر مسئولیت حقوقی محافظت می‌کند و اکنون فقط به ۲۰٬۰۰۰ DKK سرمایه (کاهش‌یافته از ۴۰٬۰۰۰ DKK در ۲۷ فوریه ۲۰۲۵) به‌علاوه‌ی حدود ۶۷۰ DKK هزینه‌ی ثبت نیاز دارد.</p>` }
       },
       {
         icon: "📋",
@@ -5438,7 +5934,7 @@ ur:`<p>ڈنمارک کاروبار کے لیے کئی قانونی ڈھانچے 
 <p><strong>Register at virk.dk (10 minutes, mostly free):</strong></p>
 <ol class="step-list">
   <li><span class="step-num">1</span>Go to <a href="https://www.virk.dk" target="_blank" rel="noopener">virk.dk</a> and log in with MitID</li>
-  <li><span class="step-num">2</span>Choose "Register ny virksomhed"</li>
+  <li><span class="step-num">2</span>Choose "Registrer ny virksomhed"</li>
   <li><span class="step-num">3</span>Select your business structure (enkeltmandsvirksomhed is free; ApS costs ~DKK 670)</li>
   <li><span class="step-num">4</span>Enter your business name, address, and industry code (branchekode)</li>
   <li><span class="step-num">5</span>Your CVR number is issued within 1–2 working days</li>
@@ -5518,29 +6014,42 @@ de:`<p>Jedes Unternehmen in Dänemark wird mit einer eindeutigen <strong>CVR-Num
 <p><strong>Реєстрація ПДВ (momsregistrering):</strong> Обов'язкова, коли річний оборот перевищує <strong>50 000 DKK</strong>. Данський ПДВ (moms) становить 25% — один із найвищих у світі, але здебільшого перекладається на споживачів. Зареєструйтеся на virk.dk одразу або коли перетнете поріг.</p>
 <p class="callout-warning">Щоб зареєструвати данську компанію, ви повинні бути законним резидентом Данії (мати CPR-номер і дійсний статус проживання). Засновники не-ЄС із туристичною візою не можуть легально керувати данською компанією.</p>
 <a href="https://virk.dk/myndigheder/stat/ERST/" target="_blank" rel="noopener">→ Зареєструйте свій бізнес на virk.dk</a>`,
-               pl:`<p>Rejestracja firmy w Danii odbywa się przez <a href="https://virk.dk" target="_blank" rel="noopener">virk.dk</a>.</p>
-<p><strong>Kroki rejestracji (enkeltmand lub ApS):</strong></p>
+               pl:`<p>Każda firma w Danii jest zarejestrowana pod unikalnym <strong>numerem CVR</strong> (Centralny Rejestr Przedsiębiorstw). To numer identyfikacyjny Twojej firmy, odpowiednik osobistego numeru CPR.</p>
+<p><strong>Zarejestruj firmę na virk.dk (10 minut, przeważnie bezpłatnie):</strong></p>
 <ol class="step-list">
-  <li><span class="step-num">1</span>Zaloguj się na virk.dk przez MitID</li>
-  <li><span class="step-num">2</span>Wybierz "Registrer ny virksomhed" i typ firmy</li>
-  <li><span class="step-num">3</span>Wpisz nazwę firmy, adres i kod branżowy (branchekode)</li>
-  <li><span class="step-num">4</span>Numer CVR wydawany w ciągu 1–2 dni roboczych</li>
-  <li><span class="step-num">5</span>Zarejestruj VAT (moms) przy przekroczeniu 50 000 DKK obrotu rocznie</li>
+  <li><span class="step-num">1</span>Wejdź na <a href="https://www.virk.dk" target="_blank" rel="noopener">virk.dk</a> i zaloguj się przez MitID</li>
+  <li><span class="step-num">2</span>Wybierz "Registrer ny virksomhed"</li>
+  <li><span class="step-num">3</span>Wybierz formę działalności (enkeltmandsvirksomhed jest bezpłatna; ApS kosztuje ok. 670 DKK)</li>
+  <li><span class="step-num">4</span>Wpisz nazwę firmy, adres i kod branżowy (branchekode)</li>
+  <li><span class="step-num">5</span>Numer CVR otrzymasz w ciągu 1–2 dni roboczych</li>
 </ol>
-<a href="https://virk.dk" target="_blank" rel="noopener">→ Zarejestruj firmę na virk.dk</a>`,
-ur:`<p>ڈنمارک کا ہر کاروبار منفرد <strong>CVR نمبر</strong> (Centralt Virksomhedsregister) کے ساتھ رجسٹر ہوتا ہے۔ یہ آپ کے کاروبار کا شناختی نمبر ہے — ذاتی CPR نمبر کے مترادف۔</p>
+<p><strong>Rejestracja VAT (momsregistrering):</strong> Obowiązkowa, gdy Twój roczny obrót przekroczy <strong>50 000 DKK</strong>. Duński VAT (moms) wynosi 25% i należy do najwyższych na świecie, ale w dużej mierze przerzuca się go na konsumentów. Zarejestruj się na virk.dk od razu przy zakładaniu firmy albo gdy przekroczysz próg.</p>
+<p class="callout-warning">Aby zarejestrować duńską firmę, musisz legalnie mieszkać w Danii (mieć numer CPR i ważny status pobytowy). Założyciele spoza UE przebywający w Danii na wizie turystycznej nie mogą legalnie prowadzić duńskiej firmy.</p>
+<a href="https://virk.dk/myndigheder/stat/ERST/" target="_blank" rel="noopener">→ Zarejestruj firmę na virk.dk</a>`,
+ur:`<p>ڈنمارک میں ہر کاروبار ایک منفرد <strong>CVR نمبر</strong> (مرکزی کاروباری رجسٹر) کے ساتھ رجسٹر ہوتا ہے۔ یہ آپ کے کاروبار کا شناختی نمبر ہے، بالکل اسی طرح جیسے کسی فرد کا CPR نمبر ہوتا ہے۔</p>
 <p><strong>virk.dk پر رجسٹر کریں (10 منٹ، زیادہ تر مفت):</strong></p>
 <ol class="step-list">
   <li><span class="step-num">1</span><a href="https://www.virk.dk" target="_blank" rel="noopener">virk.dk</a> پر جائیں اور MitID سے لاگ ان کریں</li>
   <li><span class="step-num">2</span>"Registrer ny virksomhed" منتخب کریں</li>
-  <li><span class="step-num">3</span>اپنا کاروباری ڈھانچہ منتخب کریں (enkeltmandsvirksomhed مفت ہے؛ ApS ~670 DKK)</li>
-  <li><span class="step-num">4</span>کاروبار کا نام، پتہ، اور صنعتی کوڈ (branchekode) درج کریں</li>
-  <li><span class="step-num">5</span>CVR نمبر 1–2 کاری دنوں میں جاری ہوتا ہے</li>
+  <li><span class="step-num">3</span>اپنے کاروبار کا ڈھانچہ منتخب کریں (enkeltmandsvirksomhed مفت ہے؛ ApS پر تقریباً 670 DKK لاگت آتی ہے)</li>
+  <li><span class="step-num">4</span>اپنے کاروبار کا نام، پتہ اور صنعتی کوڈ (branchekode) درج کریں</li>
+  <li><span class="step-num">5</span>آپ کا CVR نمبر 1–2 کاروباری دنوں کے اندر جاری کر دیا جاتا ہے</li>
 </ol>
-<p><strong>VAT رجسٹریشن (momsregistrering):</strong> جب سالانہ ٹرن اوور <strong>50,000 DKK</strong> سے تجاوز کرے تو لازمی ہے۔ ڈینش VAT (moms) 25% ہے۔</p>
-<p class="callout-warning">ڈینش کاروبار رجسٹر کرنے کے لیے آپ کو ڈنمارک میں قانونی رہائشی ہونا ضروری ہے (CPR نمبر اور درست رہائشی حیثیت)۔</p>
+<p><strong>VAT رجسٹریشن (momsregistrering):</strong> جب آپ کا سالانہ ٹرن اوور <strong>50,000 DKK</strong> سے بڑھ جائے تو یہ لازمی ہے۔ ڈنمارک میں VAT (moms) کی شرح 25% ہے، جو دنیا کی بلند ترین شرحوں میں سے ایک ہے، لیکن اس کا زیادہ تر بوجھ صارفین پر منتقل ہو جاتا ہے۔ virk.dk پر رجسٹریشن کاروبار کی رجسٹریشن کے ساتھ ہی کروا لیں، یا اس وقت جب آپ یہ حد پار کریں۔</p>
+<p class="callout-warning">ڈنمارک میں کاروبار رجسٹر کرنے کے لیے آپ کا ڈنمارک کا قانونی رہائشی ہونا ضروری ہے (یعنی آپ کے پاس CPR نمبر اور درست رہائشی حیثیت ہو)۔ سیاحتی ویزے پر موجود غیر EU بانی قانونی طور پر ڈنمارک کی کمپنی نہیں چلا سکتے۔</p>
 <a href="https://virk.dk/myndigheder/stat/ERST/" target="_blank" rel="noopener">→ virk.dk پر اپنا کاروبار رجسٹر کریں</a>`,
-          fa:`<p>هر کسب‌وکاری در دانمارک با یک <strong>شماره CVR</strong> منحصربه‌فرد (Centralt Virksomhedsregister — ثبت مرکزی شرکت‌ها) ثبت می‌شود. این شناسه کسب‌وکار شماست — معادل شماره CPR شخصی.</p>` }
+          fa:`<p>هر کسب‌وکاری در دانمارک با یک <strong>شماره‌ی CVR</strong> منحصربه‌فرد (ثبت مرکزی کسب‌وکارها) ثبت می‌شود. این شماره‌ی شناسایی کسب‌وکار شماست، معادل شماره‌ی CPR شخصی.</p>
+<p><strong>ثبت در virk.dk (۱۰ دقیقه، در بیشتر موارد رایگان):</strong></p>
+<ol class="step-list">
+  <li><span class="step-num">1</span>به <a href="https://www.virk.dk" target="_blank" rel="noopener">virk.dk</a> بروید و با MitID وارد شوید</li>
+  <li><span class="step-num">2</span>گزینه‌ی «Registrer ny virksomhed» را انتخاب کنید</li>
+  <li><span class="step-num">3</span>ساختار کسب‌وکار خود را انتخاب کنید (ثبت enkeltmandsvirksomhed رایگان است؛ ApS حدود ۶۷۰ DKK هزینه دارد)</li>
+  <li><span class="step-num">4</span>نام کسب‌وکار، نشانی و کد صنعت (branchekode) را وارد کنید</li>
+  <li><span class="step-num">5</span>شماره‌ی CVR شما ظرف ۱ تا ۲ روز کاری صادر می‌شود</li>
+</ol>
+<p><strong>ثبت‌نام مالیات بر ارزش افزوده (momsregistrering):</strong> وقتی گردش مالی سالانه‌ی شما از <strong>۵۰٬۰۰۰ DKK</strong> بیشتر شود، الزامی است. مالیات بر ارزش افزوده‌ی دانمارک (moms) ۲۵٪ است که از بالاترین نرخ‌ها در جهان است، اما عمدتاً به مصرف‌کنندگان منتقل می‌شود. این ثبت‌نام را در virk.dk هم‌زمان با ثبت کسب‌وکار یا هنگامی که از این آستانه عبور کردید انجام دهید.</p>
+<p class="callout-warning">برای ثبت یک کسب‌وکار دانمارکی باید ساکن قانونی دانمارک باشید (شماره‌ی CPR و وضعیت اقامت معتبر داشته باشید). بنیان‌گذاران غیر اتحادیه‌ی اروپایی که ویزای توریستی دارند نمی‌توانند به‌طور قانونی یک شرکت دانمارکی را اداره کنند.</p>
+<a href="https://virk.dk/myndigheder/stat/ERST/" target="_blank" rel="noopener">→ کسب‌وکار خود را در virk.dk ثبت کنید</a>` }
       },
       {
         icon: "💰",
@@ -5622,27 +6131,39 @@ de:`<p>Als Selbstständiger in Dänemark ist Ihre Steuersituation komplexer als 
 <p><strong>Вираховувані витрати на бізнес:</strong> Обладнання, програмне забезпечення, домашній офіс (якщо використовується переважно для роботи), підвищення кваліфікації, бухгалтерські послуги, відрядження тощо. Зберігайте квитанції на все.</p>
 <p>Розгляньте можливість найняти бухгалтера (revisor) в перший рік — зазвичай 3 000–8 000 DKK/рік, але це вбереже від серйозних помилок і максимізує вирахування.</p>
 <a href="https://skat.dk/en-us/business/starting-a-business/" target="_blank" rel="noopener">→ Відкриття бізнесу — посібник SKAT (англійська)</a>`,
-               pl:`<p>Podatki dla firm w Danii (2026):</p>
+               pl:`<p>Jako osoba samozatrudniona w Danii masz bardziej złożoną sytuację podatkową niż pracownik etatowy. Oto najważniejsze informacje:</p>
+<p><strong>Główne podatki dla samozatrudnionych (2026):</strong></p>
 <ul>
-  <li><strong>Podatek od dochodów spółki (selskabsskat):</strong> 22% od zysku netto</li>
-  <li><strong>VAT (moms):</strong> 25% — jeden z najwyższych w Europie. Obowiązkowy przy obrocie powyżej 50 000 DKK rocznie</li>
-  <li><strong>Podatek dywidendowy:</strong> 27% do 79 400 DKK; 42% powyżej tego progu (2026)</li>
-  <li><strong>A-skat i AM-bidrag:</strong> Obowiązek potrącania podatku od wynagrodzeń pracowników</li>
+  <li><strong>AM-bidrag:</strong> 8% od dochodu brutto z działalności (potrącane przed podatkiem dochodowym)</li>
+  <li><strong>Podatek dochodowy:</strong> Te same stawki co dla pracowników: kwota wolna od podatku 54 100 DKK (2026), a następnie podatek gminny + państwowy</li>
+  <li><strong>B-skat:</strong> Samozatrudnieni płacą podatek z góry w formie <strong>B-skat</strong>, w 10 miesięcznych ratach w ciągu roku. Zaktualizuj swoją forskudsopgørelse na skat.dk, aby ustalić właściwą kwotę.</li>
+  <li><strong>Moms (VAT):</strong> 25% od całej sprzedaży powyżej 50 000 DKK/rok. Deklarację składasz i podatek płacisz co kwartał przez virk.dk.</li>
 </ul>
-<p>Jako właściciel ApS: Twoja osobista pensja jako dyrektor jest opodatkowana jak wynagrodzenie pracownicze. Zyski firmy opodatkowane stawką 22%.</p>
-<a href="https://skat.dk/en-us/business/starting-a-business/" target="_blank" rel="noopener">→ Zakładanie firmy — przewodnik SKAT (angielski)</a>`,
-ur:`<p>ڈنمارک میں خود روزگار ہونے کی صورت میں آپ کی ٹیکس کی صورتحال ملازم سے زیادہ پیچیدہ ہے۔ یہاں ضروری باتیں ہیں:</p>
+<p><strong>Koszty działalności, które możesz odliczyć:</strong> Sprzęt, oprogramowanie, biuro w domu (jeśli służy głównie działalności), rozwój zawodowy, opłaty za księgowość, podróże służbowe i inne. Zachowuj wszystkie rachunki.</p>
+<p>Rozważ skorzystanie z usług księgowego (revisor) w pierwszym roku. Kosztuje to zwykle 3 000–8 000 DKK/rok, ale pozwala sporo zaoszczędzić dzięki uniknięciu błędów i pełnemu wykorzystaniu odliczeń.</p>
+<a href="https://skat.dk/en-us/business/starting-a-business/" target="_blank" rel="noopener">→ Zakładanie firmy: przewodnik SKAT (po angielsku)</a>`,
+ur:`<p>ڈنمارک میں خود روزگار فرد کے طور پر آپ کی ٹیکس کی صورتحال ایک ملازم کے مقابلے میں زیادہ پیچیدہ ہوتی ہے۔ بنیادی باتیں یہ ہیں:</p>
 <p><strong>خود روزگار افراد کے لیے اہم ٹیکس (2026):</strong></p>
 <ul>
-  <li><strong>AM-bidrag:</strong> کاروباری آمدنی پر 8% (انکم ٹیکس سے پہلے کاٹا جاتا ہے)</li>
-  <li><strong>انکم ٹیکس:</strong> ملازمین جیسی شرحیں — ذاتی الاؤنس 54,100 DKK (2026)</li>
-  <li><strong>B-skat:</strong> خود روزگار افراد <strong>B-skat</strong> کے ذریعے پیشگی ٹیکس ادا کرتے ہیں — سال بھر 10 ماہانہ قسطیں</li>
-  <li><strong>Moms (VAT):</strong> 50,000 DKK/سال سے زیادہ فروخت پر 25%۔ virk.dk کے ذریعے سہ ماہی جمع کروائیں</li>
+  <li><strong>AM-bidrag:</strong> مجموعی کاروباری آمدنی پر 8% (انکم ٹیکس سے پہلے کاٹا جاتا ہے)</li>
+  <li><strong>انکم ٹیکس:</strong> وہی شرحیں جو ملازمین پر لاگو ہوتی ہیں: 54,100 DKK (2026) کا ذاتی الاؤنس، اس کے بعد بلدیاتی ٹیکس اور ریاستی ٹیکس</li>
+  <li><strong>B-skat:</strong> خود روزگار افراد <strong>B-skat</strong> کے ذریعے پیشگی ٹیکس ادا کرتے ہیں، یعنی سال بھر میں 10 ماہانہ اقساط۔ درست رقم مقرر کرنے کے لیے skat.dk پر اپنا forskudsopgørelse اپ ڈیٹ کریں۔</li>
+  <li><strong>Moms (VAT):</strong> 50,000 DKK/سال سے زیادہ کی تمام فروخت پر 25%۔ اس کا گوشوارہ اور ادائیگی ہر سہ ماہی virk.dk کے ذریعے کریں۔</li>
 </ul>
-<p><strong>کٹوتی کے قابل کاروباری اخراجات:</strong> آلات، سافٹ ویئر، ہوم آفس، پیشہ ورانہ ترقی، اکاؤنٹنگ فیس، کاروباری سفر۔ ہر چیز کی رسیدیں رکھیں۔</p>
-<p>پہلے سال محاسب (revisor) سے مدد لینے پر غور کریں — عام طور پر 3,000–8,000 DKK/سال لیکن غلطیوں سے بچاتا ہے۔</p>
-<a href="https://skat.dk/en-us/business/starting-a-business/" target="_blank" rel="noopener">→ کاروبار شروع کرنا — SKAT گائیڈ (انگریزی)</a>`,
-          fa:`<p>به‌عنوان خوداشتغال در دانمارک، وضعیت مالیاتی شما پیچیده‌تر از یک کارمند است. اینجا موارد ضروری آمده است:</p>` }
+<p><strong>کٹوتی کے قابل کاروباری اخراجات:</strong> آلات، سافٹ ویئر، گھر کا دفتر (اگر بنیادی طور پر کاروبار کے لیے استعمال ہو)، پیشہ ورانہ ترقی، اکاؤنٹنگ فیس، کاروباری سفر، اور بہت کچھ۔ ہر چیز کی رسیدیں سنبھال کر رکھیں۔</p>
+<p>پہلے سال کے لیے کسی اکاؤنٹنٹ (revisor) کی خدمات لینے پر غور کریں۔ اس کی فیس عموماً 3,000–8,000 DKK/سال ہوتی ہے، لیکن غلطیوں سے بچاؤ اور زیادہ سے زیادہ کٹوتیوں کی بدولت یہ آپ کی خاصی بچت کرواتا ہے۔</p>
+<a href="https://skat.dk/en-us/business/starting-a-business/" target="_blank" rel="noopener">→ کاروبار شروع کرنا: SKAT کی گائیڈ (انگریزی)</a>`,
+          fa:`<p>به‌عنوان یک خویش‌فرما در دانمارک، وضعیت مالیاتی شما پیچیده‌تر از یک کارمند است. نکات اساسی:</p>
+<p><strong>مالیات‌های کلیدی برای خویش‌فرمایان (۲۰۲۶):</strong></p>
+<ul>
+  <li><strong>AM-bidrag:</strong> ۸٪ از درآمد ناخالص کسب‌وکار (پیش از مالیات بر درآمد کسر می‌شود)</li>
+  <li><strong>مالیات بر درآمد:</strong> همان نرخ‌های کارمندان؛ معافیت شخصی ۵۴٬۱۰۰ DKK (۲۰۲۶)، سپس مالیات شهرداری و مالیات دولتی</li>
+  <li><strong>B-skat:</strong> خویش‌فرمایان مالیات را از طریق <strong>B-skat</strong> به‌صورت پیش‌پرداخت می‌پردازند، در ۱۰ قسط ماهانه در طول سال. forskudsopgørelse خود را در skat.dk به‌روز کنید تا مبلغ درست تعیین شود.</li>
+  <li><strong>Moms (مالیات بر ارزش افزوده):</strong> ۲۵٪ بر همه‌ی فروش‌ها در صورتی که فروش شما بیش از ۵۰٬۰۰۰ DKK در سال باشد. اظهارنامه و پرداخت آن به‌صورت فصلی از طریق virk.dk انجام می‌شود.</li>
+</ul>
+<p><strong>هزینه‌های قابل کسر کسب‌وکار:</strong> تجهیزات، نرم‌افزار، دفتر کار در خانه (اگر عمدتاً برای کسب‌وکار استفاده شود)، توسعه‌ی حرفه‌ای، هزینه‌های حسابداری، سفرهای کاری و موارد دیگر. همه‌ی رسیدها را نگه دارید.</p>
+<p>برای سال اول، استفاده از یک حسابدار (revisor) را در نظر بگیرید. هزینه‌ی آن معمولاً ۳٬۰۰۰ تا ۸٬۰۰۰ DKK در سال است، اما با جلوگیری از اشتباه‌ها و بیشینه کردن کسورات، صرفه‌جویی قابل‌توجهی برایتان به همراه دارد.</p>
+<a href="https://skat.dk/en-us/business/starting-a-business/" target="_blank" rel="noopener">→ راه‌اندازی کسب‌وکار: راهنمای SKAT (به انگلیسی)</a>` }
       },
       {
         icon: "🌐",
@@ -5756,7 +6277,7 @@ de:`<p>Kopenhagen hat sich still und leise zu einem der stärksten Startup-Zentr
 <ul>
   <li>Hohes Vertrauen zwischen Unternehmen und Behörden</li>
   <li>Gut ausgebildeter, englischsprachiger Talentpool</li>
-  <li>Starker IP-Schutz und Rechtstaatlichkeit</li>
+  <li>Starker IP-Schutz und Rechtsstaatlichkeit</li>
   <li>Vernünftiger Körperschaftsteuersatz (22 % Unternehmenssteuer)</li>
   <li>Zugang zum EU-Markt</li>
   <li>Work-Life-Balance erleichtert die Talentgewinnung gegenüber Burnout-Kulturen</li>
@@ -5780,22 +6301,24 @@ de:`<p>Kopenhagen hat sich still und leise zu einem der stärksten Startup-Zentr
   <li>Доступ до ринку ЄС</li>
   <li>Баланс між роботою та особистим життям полегшує залучення талантів порівняно з культурою вигорання</li>
 </ul>`,
-               pl:`<ul>
-  <li><strong>The Hub Copenhagen</strong> — największa duńska społeczność startupowa. Koworking, networking, wydarzenia. <a href="https://www.thehub.dk" target="_blank" rel="noopener">thehub.dk</a></li>
-  <li><strong>Copenhagen Fintech</strong> — centrum fintech</li>
-  <li><strong>DTU Science Park</strong> — głęboka technologia i research startupy</li>
-  <li><strong>Symbion</strong> — inkubator i koworking w Kopenhadze</li>
-  <li><strong>Accelerace</strong> — wiodący skandynawski program akceleracji</li>
-  <li><strong>Innovation Fund Denmark</strong> — państwowe finansowanie dla projektów B+R i innowacji</li>
-</ul>
-<p><strong>Dlaczego Dania jest dobra dla startupów:</strong></p>
+               pl:`<p>Kopenhaga po cichu stała się jednym z najsilniejszych ośrodków startupowych w Europie i regularnie trafia do top 10 europejskich miast startupowych.</p>
+<p><strong>Najważniejsze ośrodki i organizacje:</strong></p>
 <ul>
-  <li>Wysokie zaufanie między biznesem a władzami</li>
-  <li>Dobrze wykształcony, anglojęzyczny rynek talentów</li>
-  <li>Silna ochrona własności intelektualnej</li>
-  <li>Umiarkowana stawka podatku korporacyjnego (22%)</li>
+  <li><strong>The Hub Copenhagen</strong>: największa społeczność startupów technologicznych w Danii. Wydarzenia, coworking, nawiązywanie kontaktów. <a href="https://www.thehub.dk" target="_blank" rel="noopener">thehub.dk</a></li>
+  <li><strong>Copenhagen Fintech</strong>: koncentruje się na technologiach finansowych</li>
+  <li><strong>DTU Science Park</strong>: deep tech i startupy oparte na badaniach naukowych, niedaleko Kopenhagi</li>
+  <li><strong>Symbion</strong>: inkubator startupów i przestrzeń coworkingowa w Kopenhadze</li>
+  <li><strong>Accelerace</strong>: wiodący nordycki program akceleracyjny</li>
+  <li><strong>Innovation Fund Denmark</strong>: publiczne finansowanie projektów badawczo-rozwojowych (B+R) i innowacyjnych</li>
+</ul>
+<p><strong>Dlaczego Dania naprawdę sprzyja startupom:</strong></p>
+<ul>
+  <li>Wysokie zaufanie między firmami a państwem</li>
+  <li>Dobrze wykształceni, anglojęzyczni specjaliści</li>
+  <li>Silna ochrona własności intelektualnej i praworządność</li>
+  <li>Rozsądna stawka podatku od firm (22% podatku od osób prawnych)</li>
   <li>Dostęp do rynku UE</li>
-  <li>Work-life balance ułatwia rekrutację talentów</li>
+  <li>Równowaga między pracą a życiem prywatnym ułatwia przyciąganie talentów w porównaniu z kulturami pracy prowadzącymi do wypalenia</li>
 </ul>`,
 ur:`<p>کوپن ہیگن آہستہ آہستہ یورپ کے مضبوط ترین اسٹارٹ اپ مراکز میں سے ایک بن گیا ہے اور مستقل طور پر یورپ کے اعلیٰ 10 اسٹارٹ اپ شہروں میں شامل ہے۔</p>
 <p><strong>اہم مراکز اور تنظیمیں:</strong></p>
@@ -5816,7 +6339,25 @@ ur:`<p>کوپن ہیگن آہستہ آہستہ یورپ کے مضبوط ترین
   <li>EU مارکیٹ تک رسائی</li>
   <li>ورک-لائف بیلنس ٹیلنٹ کو راغب کرنا آسان بناتا ہے</li>
 </ul>`,
-          fa:`<p>کپنهاگ آرام‌آرام به یکی از قوی‌ترین مراکز استارتاپی اروپا تبدیل شده و به‌طور مداوم در ۱۰ شهر برتر استارتاپی اروپا قرار دارد.</p>` }
+          fa:`<p>کپنهاگ بی‌سروصدا به یکی از قوی‌ترین مراکز استارتاپی اروپا تبدیل شده و همواره در میان ۱۰ شهر برتر استارتاپی اروپا قرار می‌گیرد.</p>
+<p><strong>مراکز و سازمان‌های اصلی:</strong></p>
+<ul>
+  <li><strong>The Hub Copenhagen</strong>: بزرگ‌ترین جامعه‌ی استارتاپ‌های فناوری در دانمارک. رویدادها، فضای کار اشتراکی، معرفی و ارتباط‌گیری. <a href="https://www.thehub.dk" target="_blank" rel="noopener">thehub.dk</a></li>
+  <li><strong>Copenhagen Fintech</strong>: با تمرکز بر فناوری مالی</li>
+  <li><strong>DTU Science Park</strong>: فناوری‌های عمیق و استارتاپ‌های پژوهش‌محور در نزدیکی کپنهاگ</li>
+  <li><strong>Symbion</strong>: مرکز رشد استارتاپی و فضای کار اشتراکی در کپنهاگ</li>
+  <li><strong>Accelerace</strong>: برنامه‌ی شتاب‌دهنده‌ی پیشرو در کشورهای نوردیک</li>
+  <li><strong>Innovation Fund Denmark</strong>: تأمین مالی دولتی برای پروژه‌های تحقیق و توسعه و نوآوری</li>
+</ul>
+<p><strong>چرا دانمارک واقعاً برای استارتاپ‌ها مناسب است:</strong></p>
+<ul>
+  <li>اعتماد بالا میان کسب‌وکارها و دولت</li>
+  <li>نیروی کار تحصیل‌کرده و مسلط به زبان انگلیسی</li>
+  <li>حمایت قوی از مالکیت فکری و حاکمیت قانون</li>
+  <li>نرخ معقول مالیات بر شرکت‌ها (۲۲٪ مالیات بر شرکت)</li>
+  <li>دسترسی به بازار اتحادیه اروپا</li>
+  <li>تعادل میان کار و زندگی، جذب استعدادها را در مقایسه با فرهنگ‌های فرسودگی شغلی آسان‌تر می‌کند</li>
+</ul>` }
       },
       {
         icon: "🛂",
@@ -5898,14 +6439,16 @@ de:`<p>Das <strong>Startup Denmark Visum</strong> ermöglicht es Nicht-EU/EWR-B�
 <p><strong>Час розгляду:</strong> Приблизно 1–3 місяці після схвалення бізнес-плану.</p>
 <p class="callout-warning">Віза вимагає справжніх інновацій — заявки на стандартну роздрібну торгівлю, ресторани або послуги зазвичай відхиляються. Комісія шукає масштабовані бізнеси з міжнародним потенціалом.</p>
 <a href="https://www.startupdenmark.info" target="_blank" rel="noopener">→ Офіційна програма Startup Denmark</a>`,
-               pl:`<p><strong>Startup Denmark</strong> to specjalna wiza dla założycieli spoza UE chcących uruchomić firmę w Danii. Plan biznesowy musi zostać zatwierdzony przez panel ekspertów.</p>
+               pl:`<p><strong>Wiza Startup Denmark</strong> pozwala obywatelom spoza UE/EOG przyjechać do Danii specjalnie po to, aby założyć firmę. Wymaga oceny biznesplanu przez panel ekspertów.</p>
 <p><strong>Wymagania:</strong></p>
 <ul>
-  <li>Innowacyjny pomysł z potencjałem wzrostu i internacjonalizacji</li>
-  <li>Wystarczające środki finansowe (zazwyczaj min. 100 000 DKK)</li>
-  <li>Zatwierdzenie przez panel branżowych ekspertów</li>
+  <li>Zatwierdzony, innowacyjny i skalowalny pomysł na biznes</li>
+  <li>Wystarczające środki na utrzymanie (zwykle 130 000 DKK lub więcej na pierwszy rok)</li>
+  <li>Biznesplan złożony w duńskim Urzędzie ds. Przedsiębiorczości (Erhvervsstyrelsen)</li>
 </ul>
-<p><strong>Ekosystem Kopenhagi:</strong> top 20 europejskich ekosystemów startupowych. Mocne sektory: cleantech, healthtech, foodtech, fintech, gaming.</p>
+<p><strong>Okres ważności:</strong> Początkowo 2 lata, z możliwością przedłużenia.</p>
+<p><strong>Czas rozpatrywania:</strong> Około 1–3 miesięcy od zatwierdzenia biznesplanu.</p>
+<p class="callout-warning">Wiza wymaga prawdziwej innowacyjności: wnioski dotyczące zwykłego handlu detalicznego, restauracji czy firm usługowych są zazwyczaj odrzucane. Panel szuka skalowalnych firm z potencjałem międzynarodowym.</p>
 <a href="https://www.startupdenmark.info" target="_blank" rel="noopener">→ Oficjalny program Startup Denmark</a>`,
 ur:`<p><strong>Startup Denmark ویزا</strong> غیر EU/EEA شہریوں کو کمپنی قائم کرنے کے خصوصی مقصد سے ڈنمارک آنے کی اجازت دیتا ہے۔ اس کے لیے ماہرین کے پینل کی طرف سے کاروباری منصوبے کی جانچ ضروری ہے۔</p>
 <p><strong>ضروریات:</strong></p>
@@ -5918,7 +6461,17 @@ ur:`<p><strong>Startup Denmark ویزا</strong> غیر EU/EEA شہریوں کو
 <p><strong>پروسیسنگ ٹائم:</strong> کاروباری منصوبہ منظور ہونے کے بعد تقریباً 1–3 ماہ۔</p>
 <p class="callout-warning">ویزا کے لیے حقیقی اختراع ضروری ہے — معیاری ریٹیل، ریستوران، یا سروس کاروباروں کی درخواستیں عموماً مسترد ہو جاتی ہیں۔ پینل قابل توسیع، بین الاقوامی صلاحیت والے کاروبار تلاش کرتا ہے۔</p>
 <a href="https://www.startupdenmark.info" target="_blank" rel="noopener">→ Startup Denmark سرکاری پروگرام</a>`,
-          fa:`<p><strong>ویزای Startup Denmark</strong> به شهروندان غیر اتحادیه اروپا/EEA اجازه می‌دهد به دانمارک بیایند تا به‌طور خاص شرکت تأسیس کنند. این مستلزم ارزیابی طرح کسب‌وکار توسط هیئتی از کارشناسان است.</p>` }
+          fa:`<p><strong>ویزای Startup Denmark</strong> به شهروندان کشورهای خارج از اتحادیه‌ی اروپا/EEA اجازه می‌دهد مشخصاً برای راه‌اندازی شرکت به دانمارک بیایند. شرط دریافت این ویزا، ارزیابی طرح کسب‌وکار توسط هیئتی از کارشناسان است.</p>
+<p><strong>شرایط:</strong></p>
+<ul>
+  <li>یک ایده‌ی کسب‌وکار تأییدشده، نوآورانه و مقیاس‌پذیر</li>
+  <li>منابع مالی کافی برای تأمین هزینه‌های زندگی خود (معمولاً ۱۳۰٬۰۰۰ DKK یا بیشتر برای سال اول)</li>
+  <li>ارائه‌ی طرح کسب‌وکار به سازمان کسب‌وکار دانمارک (Erhvervsstyrelsen)</li>
+</ul>
+<p><strong>مدت اعتبار:</strong> در ابتدا ۲ سال، با امکان تمدید.</p>
+<p><strong>مدت رسیدگی:</strong> حدود ۱ تا ۳ ماه پس از تأیید طرح کسب‌وکار.</p>
+<p class="callout-warning">این ویزا نوآوری واقعی می‌خواهد؛ درخواست‌های مربوط به کسب‌وکارهای متعارف خرده‌فروشی، رستوران یا خدماتی معمولاً رد می‌شوند. هیئت به دنبال کسب‌وکارهای مقیاس‌پذیری است که ظرفیت فعالیت بین‌المللی داشته باشند.</p>
+<a href="https://www.startupdenmark.info" target="_blank" rel="noopener">→ برنامه‌ی رسمی Startup Denmark</a>` }
       }
     ],
     checklist: [
@@ -5933,7 +6486,7 @@ ur:`<p><strong>Startup Denmark ویزا</strong> غیر EU/EEA شہریوں کو
     id: 10, icon: "🚲", color: "#6A9E6A",
     title: { en:"Transport", fr:"Transport", ar:"المواصلات", es:"Transporte", da:"Transport", de:"Verkehr und Transport", uk:"Транспорт", pl:"Transport", ur:"نقل و حمل", fa:"حمل‌ونقل" },
     subtitle: { en:"Cycling or Standing in Line", fr:"Vélo ou File d'Attente", ar:"ركوب الدراجة أو الانتظار", es:"Bicicleta o Cola", da:"Cyklende eller i kø", de:"Fahrrad oder Warteschlange", uk:"На Велосипеді чи в Черзі", pl:"Rowerem lub w Kolejce", ur:"سائیکل سواری یا قطار میں کھڑے رہنا", fa:"دوچرخه‌سواری یا ایستادن در قطار" },
-    intro: { en:"Denmark runs on bicycles. Literally. Here's how to navigate a country where cycling is faster than driving.", fr:"Le Danemark fonctionne à vélo.", ar:"الدنمارك تعمل بالدراجات الهوائية.", es:"Dinamarca funciona en bicicleta.", da:"Danmark kører på cykel.", de:"Dänemark läuft mit Fahrrädern. Buchstäblich. So navigieren Sie in einem Land, in dem das Fahrrad schneller ist als das Auto.", uk:"Данія їздить на велосипедах. Буквально. Ось як орієнтуватися в країні, де велосипед швидший за автомобіль.", pl:"Dania jeździ na rowerach. Dosłownie. Oto jak poruszać się w kraju, gdzie rower jest szybszy od samochodu.", ur:"ڈنمارک سائیکلوں پر چلتا ہے۔ لفظی طور پر۔ یہاں جانیں ایک ایسے ملک میں کیسے گھومیں جہاں سائیکل چلانا گاڑی چلانے سے تیز ہے۔" },
+    intro: { en:"Denmark runs on bicycles. Literally. Here's how to navigate a country where cycling is faster than driving.", fr:"Le Danemark fonctionne à vélo.", ar:"الدنمارك تعمل بالدراجات الهوائية.", es:"Dinamarca funciona en bicicleta.", da:"Danmark kører på cykel. Bogstaveligt talt. Sådan kommer du rundt i et land, hvor cyklen er hurtigere end bilen.", de:"Dänemark läuft mit Fahrrädern. Buchstäblich. So navigieren Sie in einem Land, in dem das Fahrrad schneller ist als das Auto.", uk:"Данія їздить на велосипедах. Буквально. Ось як орієнтуватися в країні, де велосипед швидший за автомобіль.", pl:"Dania jeździ na rowerach. Dosłownie. Oto jak poruszać się w kraju, gdzie rower jest szybszy od samochodu.", ur:"ڈنمارک سائیکلوں پر چلتا ہے۔ لفظی طور پر۔ یہاں جانیں ایک ایسے ملک میں کیسے گھومیں جہاں سائیکل چلانا گاڑی چلانے سے تیز ہے۔", fa:"دانمارک روی دوچرخه می‌چرخد، به معنای واقعی کلمه. در کشوری که دوچرخه از ماشین سریع‌تر است، این‌طور رفت‌وآمد کنید." },
     readTime: "10 min",
     lastUpdated: "2025-01",
     sections: [
@@ -6052,33 +6605,54 @@ de:`<p>Dänemark hat rund 4,2 Millionen Fahrräder für 5,9 Millionen Menschen, 
   <li>Шолом НЕ є законодавчо обов'язковим (але рекомендований для дітей)</li>
 </ul>
 <p>Штраф за їзду без ліхтарів: 700 DKK. Датчани серйозно ставляться до правил велосипедного руху.</p>`,
-               pl:`<p>Rower jest podstawowym środkiem transportu w Danii — szczególnie w Kopenhadze. Miasto ma ponad 400 km dedykowanych ścieżek rowerowych.</p>
-<p><strong>Zasady ruchu rowerowego:</strong></p>
+               pl:`<p>W Danii jest około 4,2 miliona rowerów na 5,9 miliona mieszkańców, a w Kopenhadze rowerów jest ponad pięć razy więcej niż samochodów. W Kopenhadze <strong>62% mieszkańców codziennie dojeżdża rowerem do pracy lub na naukę</strong>, także zimą i także w deszczu. To nie hobby. To infrastruktura.</p>
+<p><strong>Zakup roweru:</strong></p>
 <ul>
-  <li>Jedź po prawej stronie ścieżki rowerowej</li>
-  <li>Dawaj sygnał ręką przed skrętem</li>
-  <li>Rowerzyści mają pierwszeństwo na ścieżkach rowerowych</li>
-  <li>Kask nie jest obowiązkowy dla dorosłych, ale zalecany</li>
-  <li>Obowiązkowe oświetlenie w nocy i przy złej widoczności</li>
+  <li><strong>Nowy rower (cykelbutik):</strong> 1 500–5 000 DKK za niezawodny rower do codziennych dojazdów</li>
+  <li><strong>Używany:</strong> Facebook Marketplace, DBA.dk, Loppemarked (pchle targi): 300–1 500 DKK. Dokładnie go obejrzyj, bo kradzione rowery są częstym zjawiskiem.</li>
+  <li><strong>Sklepy rowerowe:</strong> Cykelexperten, Bike Brothers oraz Christiania Cykler, jeśli szukasz roweru cargo</li>
 </ul>
-<p><strong>Zakup roweru:</strong> Dobry używany rower kosztuje 500–2 000 DKK (Den Blå Avis, Facebook Marketplace). Nowy: 1 500–8 000 DKK. Rowery elektryczne: od 8 000 DKK.</p>
-<p><strong>Mandaty za wykroczenia rowerowe:</strong> Korzystanie z telefonu podczas jazdy: 700 DKK. Duńczycy poważnie traktują przepisy ruchu rowerowego.</p>`,
-ur:`<p>ڈنمارک میں تقریباً 4.2 ملین سائیکلیں 5.9 ملین لوگوں کے لیے ہیں، اور کوپن ہیگن میں سائیکلیں گاڑیوں سے پانچ گنا سے زیادہ ہیں۔ کوپن ہیگن میں <strong>62% باشندے روزانہ کام یا تعلیم کے لیے سائیکل چلاتے ہیں</strong> — سردیوں میں بھی، بارش میں بھی۔ یہ شوق نہیں بلکہ بنیادی ڈھانچہ ہے۔</p>
+<p><strong>Przepisy ruchu drogowego (cyklister):</strong></p>
+<ul>
+  <li>Zawsze jedź drogą rowerową (cykelsti), jeśli jest dostępna; jazda po chodniku jest nielegalna</li>
+  <li>Sygnalizuj skręt ręką</li>
+  <li>Po zmroku oświetlenie jest prawnie obowiązkowe</li>
+  <li>Dzwonek (ringeklokke) jest wymagany przez prawo</li>
+  <li>Kask NIE jest wymagany przez prawo (ale zalecany dla dzieci)</li>
+</ul>
+<p>Mandat za jazdę bez oświetlenia: 700 DKK. Duńczycy poważnie traktują przepisy dla rowerzystów.</p>`,
+ur:`<p>ڈنمارک میں 5.9 ملین لوگوں کے لیے تقریباً 4.2 ملین سائیکلیں ہیں، اور کوپن ہیگن میں سائیکلوں کی تعداد کاروں سے پانچ گنا سے بھی زیادہ ہے۔ کوپن ہیگن میں <strong>62% باشندے ہر روز سائیکل پر کام یا تعلیم کے لیے جاتے ہیں</strong>، سردیوں میں بھی اور بارش میں بھی۔ یہ کوئی مشغلہ نہیں، یہ بنیادی ڈھانچہ ہے۔</p>
 <p><strong>سائیکل خریدنا:</strong></p>
 <ul>
-  <li><strong>نئی سائیکل (cykelbutik):</strong> قابل اعتماد کمیوٹر سائیکل کے لیے 1,500–5,000 DKK</li>
-  <li><strong>سیکنڈ ہینڈ:</strong> Facebook Marketplace، DBA.dk، Loppemarked — 300–1,500 DKK۔ احتیاط سے جانچیں؛ چوری کی سائیکلیں عام ہیں۔</li>
+  <li><strong>نئی سائیکل (cykelbutik):</strong> روزانہ آمد و رفت کے لیے ایک قابلِ اعتماد سائیکل کی قیمت 1,500–5,000 DKK</li>
+  <li><strong>استعمال شدہ:</strong> Facebook Marketplace، DBA.dk، Loppemarked (پرانی اشیا کے بازار): 300–1,500 DKK۔ اچھی طرح جانچ کر خریدیں؛ چوری شدہ سائیکلیں عام ہیں۔</li>
+  <li><strong>سائیکل کی دکانیں:</strong> Cykelexperten، Bike Brothers، اور کارگو سائیکلوں کے لیے Christiania Cykler</li>
 </ul>
-<p><strong>ٹریفک قوانین (سائیکل سوار):</strong></p>
+<p><strong>سڑک کے قوانین (cyklister):</strong></p>
 <ul>
-  <li>جہاں سائیکل لین (cykelsti) دستیاب ہو وہاں ہمیشہ اس میں چلیں</li>
-  <li>موڑ کے اشارے ہاتھ سے دیں</li>
-  <li>اندھیرے کے بعد لائٹس قانونی طور پر لازمی ہیں</li>
+  <li>جہاں سائیکل لین (cykelsti) موجود ہو، ہمیشہ اسی میں سائیکل چلائیں؛ فٹ پاتھ پر سائیکل چلانا غیر قانونی ہے</li>
+  <li>مڑتے وقت ہاتھ سے اشارہ کریں</li>
+  <li>اندھیرا ہونے کے بعد لائٹس قانونی طور پر لازمی ہیں</li>
   <li>گھنٹی (ringeklokke) قانونی طور پر ضروری ہے</li>
-  <li>ہیلمٹ قانونی طور پر ضروری نہیں (لیکن بچوں کے لیے تجویز کیا جاتا ہے)</li>
+  <li>ہیلمٹ قانونی طور پر ضروری نہیں ہے (لیکن بچوں کے لیے اس کی سفارش کی جاتی ہے)</li>
 </ul>
-<p>لائٹس کے بغیر سائیکل چلانے پر جرمانہ: 700 DKK۔</p>`,
-          fa:`<p>دانمارک حدود ۴٫۲ میلیون دوچرخه برای ۵٫۹ میلیون نفر دارد، و در کپنهاگ تعداد دوچرخه‌ها بیش از پنج برابر خودروهاست. در کپنهاگ <strong>۶۲٪ ساکنان روزانه برای کار یا تحصیل دوچرخه می‌رانند</strong> — حتی در زمستان، حتی در باران. این سرگرمی نیست، بلکه زیرساخت است.</p>` }
+<p>لائٹس کے بغیر سائیکل چلانے پر جرمانہ: 700 DKK۔ ڈنمارک کے لوگ سائیکلنگ کے قوانین کو سنجیدگی سے لیتے ہیں۔</p>`,
+          fa:`<p>دانمارک حدود ۴٫۲ میلیون دوچرخه برای ۵٫۹ میلیون نفر جمعیت دارد و در کپنهاگ تعداد دوچرخه‌ها بیش از پنج برابر خودروهاست. در کپنهاگ <strong>۶۲٪ ساکنان هر روز با دوچرخه به محل کار یا تحصیل می‌روند</strong>، حتی در زمستان و حتی در باران. این یک سرگرمی نیست؛ زیرساخت است.</p>
+<p><strong>خرید دوچرخه:</strong></p>
+<ul>
+  <li><strong>دوچرخه‌ی نو (cykelbutik):</strong> ۱٬۵۰۰ تا ۵٬۰۰۰ DKK برای یک دوچرخه‌ی مطمئن برای رفت‌وآمد روزانه</li>
+  <li><strong>دست‌دوم:</strong> Facebook Marketplace، DBA.dk و Loppemarked (بازارچه‌های دست‌دوم)، ۳۰۰ تا ۱٬۵۰۰ DKK. با دقت بررسی کنید؛ دوچرخه‌ی دزدی زیاد پیدا می‌شود.</li>
+  <li><strong>فروشگاه‌های دوچرخه:</strong> Cykelexperten، Bike Brothers، و Christiania Cykler برای دوچرخه‌های باری</li>
+</ul>
+<p><strong>قوانین تردد دوچرخه‌سواران (cyklister):</strong></p>
+<ul>
+  <li>هر جا مسیر دوچرخه (cykelsti) وجود دارد، همیشه در آن رکاب بزنید؛ دوچرخه‌سواری در پیاده‌رو غیرقانونی است</li>
+  <li>هنگام پیچیدن، با دست خود علامت بدهید</li>
+  <li>استفاده از چراغ پس از تاریک شدن هوا قانوناً الزامی است</li>
+  <li>داشتن زنگ (ringeklokke) قانوناً الزامی است</li>
+  <li>کلاه ایمنی قانوناً الزامی نیست (اما برای کودکان توصیه می‌شود)</li>
+</ul>
+<p>جریمه‌ی دوچرخه‌سواری بدون چراغ: ۷۰۰ DKK. دانمارکی‌ها قوانین دوچرخه‌سواری را جدی می‌گیرند.</p>` }
       },
       {
         icon: "🚌",
@@ -6167,27 +6741,42 @@ de:`<p>Der dänische öffentliche Nahverkehr ist in den Städten ausgezeichnet u
 <p><strong>Місячні проїзні:</strong> Якщо ви щодня їздите одним маршрутом, проїзний на певний термін (periodekort) для конкретних зон зазвичай дешевший, ніж Rejsekort. Розрахуйте на rejseplanen.dk.</p>
 <p><strong>Метро Копенгагена:</strong> Працює 24/7, 365 днів на рік. Інтервал: кожні 2–4 хвилини в години пік. Зараз 4 лінії (M1–M4).</p>
 <p><strong>Поїзди DSB:</strong> Міжміські поїзди між Копенгагеном, Оденсе, Орхусом і Олборгом. Бронюйте заздалегідь онлайн для суттєвої економії, особливо квитки Offpeak.</p>`,
-               pl:`<p>Duński transport publiczny jest zintegrowany i niezawodny — i drogi jak na europejskie standardy.</p>
-<p><strong>Rejsekort</strong> (karta podróżna, jak Oyster): Kluczowy instrument. Kupujesz online lub na stacjach. Tańszy od biletów papierowych. Melduj się przy wsiadaniu i wysiadaniu.</p>
-<p><strong>Typy biletów:</strong></p>
+               pl:`<p>Duński transport publiczny jest świetny w miastach i bardzo dobry na trasach międzymiastowych. Działa w <strong>systemie stref</strong>: im więcej stref przejeżdżasz, tym więcej płacisz.</p>
+<p><strong>Rejsekort (karta podróżna) to podstawa:</strong></p>
 <ul>
-  <li><strong>Pendlerkort</strong> (karta miesięczna pendlera): dla codziennych dojazdów jedną trasą — znaczna oszczędność</li>
-  <li><strong>DSB Offpeak</strong>: pociągi dalekobieżne poza godzinami szczytu — do 50% taniej</li>
-  <li><strong>Rejseplan.dk</strong>: oficjalny planer podróży publicznym transportem</li>
+  <li>Działa we wszystkich autobusach, metrze, S-tog (kolejce miejskiej) i pociągach regionalnych</li>
+  <li>Za przejazd płacisz ok. 15–20% mniej niż przy zakupie biletów jednorazowych</li>
+  <li>Kaucja: 80 DKK za kartę + minimalne doładowanie 70 DKK</li>
+  <li>Kupisz ją na stacjach, w 7-Eleven lub na <a href="https://www.rejsekort.dk/en-us" target="_blank" rel="noopener">rejsekort.dk</a></li>
+  <li>Zawsze melduj się przy wsiadaniu ORAZ wymeldowuj przy wysiadaniu: jeśli się nie wymeldujesz, zapłacisz za dużo</li>
 </ul>
-<p>Kupuj z wyprzedzeniem online, by zaoszczędzić — szczególnie bilety Offpeak.</p>`,
-ur:`<p>ڈنمارکی پبلک ٹرانسپورٹ شہروں میں بہترین اور بین الشہری راستوں پر بہت اچھا ہے۔ یہ <strong>زون سسٹم</strong> پر کام کرتا ہے — جتنے زیادہ زون عبور کریں گے، اتنا زیادہ ادا کریں گے۔</p>
-<p><strong>Rejsekort (سفری کارڈ) — ضروری:</strong></p>
+<p><strong>Bilety miesięczne:</strong> Jeśli codziennie dojeżdżasz tą samą trasą, bilet okresowy (periodekort) na określone strefy jest zwykle tańszy niż Rejsekort. Policz to na rejseplanen.dk.</p>
+<p><strong>Metro w Kopenhadze:</strong> Kursuje 24/7, 365 dni w roku. Częstotliwość: co 2–4 minuty w godzinach szczytu. Obecnie 4 linie (od M1 do M4).</p>
+<p><strong>Pociągi DSB:</strong> Pociągi międzymiastowe między Kopenhagą, Odense, Aarhus i Aalborgiem. Rezerwuj z wyprzedzeniem online, aby sporo zaoszczędzić, zwłaszcza na biletach Offpeak.</p>`,
+ur:`<p>ڈنمارک کی پبلک ٹرانسپورٹ شہروں میں بہترین اور بین الشہری راستوں پر بہت اچھی ہے۔ یہ <strong>زون سسٹم</strong> پر چلتی ہے: آپ جتنے زیادہ زون عبور کریں گے، اتنی ہی زیادہ ادائیگی کریں گے۔</p>
+<p><strong>Rejsekort (سفری کارڈ)، لازمی:</strong></p>
 <ul>
-  <li>تمام بسوں، میٹرو، S-tog (شہری ٹرینیں)، اور علاقائی ٹرینوں پر کام کرتا ہے</li>
-  <li>سنگل ٹکٹوں سے ~15–20% سستا</li>
-  <li>ڈپازٹ: کارڈ کے لیے 80 DKK + کم از کم 70 DKK ٹاپ اپ</li>
-  <li>سٹیشنوں، 7-Eleven، یا <a href="https://www.rejsekort.dk/en-us" target="_blank" rel="noopener">rejsekort.dk</a> پر خریدیں</li>
-  <li>ہمیشہ چیک ان اور چیک آؤٹ کریں — چیک آؤٹ نہ کرنے پر زیادہ چارج ہوتا ہے</li>
+  <li>تمام بسوں، میٹرو، S-tog (شہری ٹرینوں) اور علاقائی ٹرینوں پر کام کرتا ہے</li>
+  <li>سنگل ٹکٹ خریدنے کے مقابلے میں فی سفر تقریباً 15–20% کم لاگت</li>
+  <li>ڈپازٹ: کارڈ کے لیے 80 DKK، اور ٹاپ اپ کے لیے کم از کم 70 DKK</li>
+  <li>سٹیشنوں، 7-Eleven یا <a href="https://www.rejsekort.dk/en-us" target="_blank" rel="noopener">rejsekort.dk</a> سے خریدیں</li>
+  <li>ہمیشہ چیک ان اور چیک آؤٹ دونوں کریں، چیک آؤٹ نہ کرنے پر آپ سے زیادہ رقم کٹ جاتی ہے</li>
 </ul>
-<p><strong>ماہانہ پاس:</strong> اگر آپ روزانہ ایک ہی راستے سے آتے جاتے ہیں تو مخصوص زونوں کے لیے پیریڈ کارڈ (periodekort) عام طور پر سستا پڑتا ہے۔</p>
-<p><strong>کوپن ہیگن میٹرو:</strong> سال کے 365 دن، دن رات چلتی ہے۔ رش آور میں ہر 2–4 منٹ پر۔</p>`,
-          fa:`<p>حمل‌ونقل عمومی دانمارکی در شهرها عالی و بین شهرها بسیار خوب است. بر اساس <strong>سیستم منطقه‌ای</strong> کار می‌کند — هرچه مناطق بیشتری رد کنید، بیشتر می‌پردازید.</p>` }
+<p><strong>ماہانہ پاس:</strong> اگر آپ روزانہ ایک ہی راستے پر آتے جاتے ہیں تو مخصوص زونوں کے لیے پیریڈ کارڈ (periodekort) عام طور پر Rejsekort استعمال کرنے سے سستا پڑتا ہے۔ اس کا حساب rejseplanen.dk پر لگائیں۔</p>
+<p><strong>کوپن ہیگن میٹرو:</strong> سال کے 365 دن، 24/7 چلتی ہے۔ رش کے اوقات میں ہر 2–4 منٹ بعد۔ اس وقت اس کی 4 لائنیں ہیں (M1 سے M4)۔</p>
+<p><strong>DSB ٹرینیں:</strong> کوپن ہیگن، Odense، Aarhus اور Aalborg کے درمیان بین الشہری ٹرینیں۔ پہلے سے آن لائن بکنگ کر کے نمایاں بچت کریں، خاص طور پر Offpeak ٹکٹوں پر۔</p>`,
+          fa:`<p>حمل‌ونقل عمومی دانمارک در شهرها عالی است و در مسیرهای بین‌شهری نیز بسیار خوب. این حمل‌ونقل بر اساس <strong>سیستم منطقه‌ای</strong> کار می‌کند: هرچه از مناطق بیشتری عبور کنید، بیشتر می‌پردازید.</p>
+<p><strong>Rejsekort (کارت سفر)، یک ضرورت:</strong></p>
+<ul>
+  <li>در همه‌ی اتوبوس‌ها، مترو، S-tog (قطارهای شهری) و قطارهای منطقه‌ای کار می‌کند</li>
+  <li>هزینه‌ی هر سفر با آن حدود ۱۵ تا ۲۰٪ کمتر از خرید بلیت تکی است</li>
+  <li>ودیعه: ۸۰ DKK برای کارت + حداقل ۷۰ DKK برای شارژ</li>
+  <li>خرید از ایستگاه‌ها، 7-Eleven یا <a href="https://www.rejsekort.dk/en-us" target="_blank" rel="noopener">rejsekort.dk</a></li>
+  <li>همیشه هم ورود و هم خروج خود را ثبت کنید (check in و check out)؛ اگر خروج را ثبت نکنید، هزینه‌ی اضافی از شما کسر می‌شود</li>
+</ul>
+<p><strong>کارت‌های ماهانه:</strong> اگر هر روز در یک مسیر ثابت رفت‌وآمد می‌کنید، کارت دوره‌ای (periodekort) برای مناطق مشخص معمولاً از استفاده از Rejsekort ارزان‌تر است. هزینه را در rejseplanen.dk محاسبه کنید.</p>
+<p><strong>متروی کپنهاگ:</strong> ۲۴ ساعت شبانه‌روز و ۷ روز هفته، ۳۶۵ روز سال کار می‌کند. فاصله‌ی حرکت قطارها: هر ۲ تا ۴ دقیقه در ساعات شلوغی. در حال حاضر ۴ خط دارد (M1 تا M4).</p>
+<p><strong>قطارهای DSB:</strong> قطارهای بین‌شهری میان کپنهاگ، اودنسه، آرهوس و آلبورگ. برای صرفه‌جویی قابل‌توجه، از قبل به‌صورت آنلاین بلیت رزرو کنید، به‌ویژه بلیت‌های Offpeak.</p>` }
       },
       {
         icon: "🚗",
@@ -6290,32 +6879,48 @@ de:`<p>Dänemark hat einige der höchsten Kfz-Kaufsteuern der Welt — die <stro
   <li><strong>DriveNow</strong> — спільне використання електромобілів у Копенгагені</li>
 </ul>
 <p>Обмеження швидкості: 50 км/год у населених пунктах, 80 км/год на сільських дорогах, 110/130 км/год на автострадах. Радари швидкості зустрічаються часто.</p>`,
-               pl:`<p>Jazda samochodem w Danii jest możliwa, ale droga i mniej konieczna niż w innych krajach.</p>
-<p><strong>Prawo jazdy:</strong></p>
+               pl:`<p>Dania ma jedne z najwyższych podatków od zakupu samochodu na świecie: <strong>registreringsafgift</strong> (podatek rejestracyjny) wynosi do 150% wartości auta. Samochód wart 200 000 DKK po doliczeniu podatku może z łatwością kosztować ponad 400 000 DKK. To celowa polityka, która ma promować jazdę na rowerze i transport publiczny.</p>
+<p><strong>Jeśli przywozisz własny samochód z zagranicy:</strong></p>
 <ul>
-  <li>Obywatele UE/EOG: możesz używać prawa jazdy przez cały pobyt, ale przy stałym zameldowaniu musisz je wymienić na duńskie</li>
-  <li>Spoza UE: musisz wymienić lub zdać egzamin w Danii (kosztowne: 8 000–15 000 DKK)</li>
+  <li>Musisz zapłacić duński podatek rejestracyjny, jeśli zamieszkasz w Danii na stałe</li>
+  <li>Obywatele UE: w ciągu 30 dni od zarejestrowania adresu</li>
+  <li>Wniosek o rejestrację złóż na <a href="https://motorst.dk" target="_blank" rel="noopener">motorst.dk</a></li>
 </ul>
-<p><strong>Koszty prowadzenia samochodu:</strong></p>
+<p><strong>Alternatywy dla posiadania samochodu:</strong></p>
 <ul>
-  <li>Rejestracyjny podatek samochodowy: 85–150% wartości pojazdu (jeden z najwyższych w Europie!)</li>
-  <li>Paliwo: ok. 13–15 DKK/litr</li>
-  <li>Obowiązkowe ubezpieczenie OC</li>
+  <li><strong>GoMore</strong>: społeczność współdzielenia samochodów (coś jak Airbnb dla aut)</li>
+  <li><strong>Hertz DriveNow / Flinkster</strong>: wynajem samochodów na minuty w miastach</li>
+  <li><strong>DriveNow</strong>: współdzielenie samochodów elektrycznych w Kopenhadze</li>
 </ul>
-<p><strong>Ograniczenia prędkości:</strong> 50 km/h w terenie zabudowanym, 80 km/h poza nim, 110/130 km/h na autostradach. Fotoradary spotykane są często.</p>`,
-ur:`<p>ڈنمارک میں کار کی خریداری کا ٹیکس دنیا کے سب سے زیادہ ہے — <strong>registreringsafgift</strong> (رجسٹریشن ٹیکس) کار کی قیمت کا 150% تک ہو سکتا ہے۔ یہ جان بوجھ کر سائیکل سواری اور پبلک ٹرانسپورٹ کو فروغ دینے کی پالیسی ہے۔</p>
-<p><strong>ڈرائیونگ لائسنس:</strong></p>
+<p>Ograniczenia prędkości: 50 km/h w terenie zabudowanym, 80 km/h na drogach poza miastami, 110/130 km/h na autostradach. Fotoradarów jest dużo.</p>`,
+ur:`<p>ڈنمارک میں کار کی خریداری پر لگنے والے ٹیکس دنیا کے سب سے زیادہ ٹیکسوں میں سے ہیں: <strong>registreringsafgift</strong> (رجسٹریشن ٹیکس) کار کی قیمت کے 150% تک ہوتا ہے۔ 200,000 DKK مالیت کی کار ٹیکس کے بعد آسانی سے 400,000+ DKK کی پڑ سکتی ہے۔ یہ سائیکلنگ اور پبلک ٹرانسپورٹ کو فروغ دینے کی سوچی سمجھی پالیسی ہے۔</p>
+<p><strong>اگر آپ بیرون ملک سے اپنی کار لاتے ہیں:</strong></p>
 <ul>
-  <li>EU/EEA شہری: پورے قیام کے دوران اپنا لائسنس استعمال کر سکتے ہیں، لیکن مستقل رہائشی رجسٹریشن کے بعد تبدیل کروانا ضروری ہے</li>
-  <li>غیر EU: ڈنمارک میں تبدیل کروانا یا امتحان دینا ضروری ہے (مہنگا: 8,000–15,000 DKK)</li>
+  <li>اگر آپ مستقل رہائشی بن جاتے ہیں تو آپ کو ڈنمارک کا رجسٹریشن ٹیکس ادا کرنا ہوگا</li>
+  <li>EU شہری: اپنا پتہ رجسٹر کرانے کے 30 دن کے اندر</li>
+  <li>رجسٹریشن کے لیے <a href="https://motorst.dk" target="_blank" rel="noopener">motorst.dk</a> پر درخواست دیں</li>
 </ul>
-<p><strong>کار چلانے کے اخراجات:</strong></p>
+<p><strong>کار رکھنے کے متبادل:</strong></p>
 <ul>
-  <li>رجسٹریشن ٹیکس: گاڑی کی قیمت کا 85–150% (یورپ میں سب سے زیادہ!)</li>
-  <li>ایندھن: ~13–15 DKK/لیٹر</li>
+  <li><strong>GoMore</strong>: کار شیئرنگ کمیونٹی (کاروں کے لیے Airbnb جیسی)</li>
+  <li><strong>Hertz DriveNow / Flinkster</strong>: شہروں میں منٹ کے حساب سے کار کرائے پر</li>
+  <li><strong>DriveNow</strong>: کوپن ہیگن میں الیکٹرک کار شیئرنگ</li>
 </ul>
-<p><strong>رفتار کی حدود:</strong> آبادی والے علاقوں میں 50 km/h، دیہی سڑکوں پر 80 km/h، موٹروے پر 110/130 km/h۔</p>`,
-          fa:`<p>مالیات خرید خودرو در دانمارک از بالاترین‌های جهان است — <strong>registreringsafgift</strong> (مالیات ثبت) می‌تواند تا ۱۵۰٪ قیمت خودرو برسد. این سیاستی عمدی برای ترویج دوچرخه‌سواری و حمل‌ونقل عمومی است.</p>` }
+<p>رفتار کی حدیں: آبادی والے علاقوں میں 50 km/h، دیہی سڑکوں پر 80 km/h، موٹروے پر 110/130 km/h۔ سپیڈ کیمرے کثرت سے نصب ہیں۔</p>`,
+          fa:`<p>مالیات خرید خودرو در دانمارک از بالاترین‌ها در جهان است: <strong>registreringsafgift</strong> (مالیات ثبت) تا ۱۵۰٪ ارزش خودرو است. خودرویی به ارزش ۲۰۰٬۰۰۰ DKK پس از مالیات به‌راحتی ممکن است ۴۰۰٬۰۰۰ DKK یا بیشتر تمام شود. این سیاستی عمدی برای تشویق دوچرخه‌سواری و حمل‌ونقل عمومی است.</p>
+<p><strong>اگر خودروی خود را از خارج می‌آورید:</strong></p>
+<ul>
+  <li>اگر مقیم دائم شوید، باید مالیات ثبت دانمارک را بپردازید</li>
+  <li>شهروندان اتحادیه‌ی اروپا: ظرف ۳۰ روز پس از ثبت نشانی</li>
+  <li>برای ثبت خودرو از طریق <a href="https://motorst.dk" target="_blank" rel="noopener">motorst.dk</a> اقدام کنید</li>
+</ul>
+<p><strong>جایگزین‌هایی برای داشتن خودرو:</strong></p>
+<ul>
+  <li><strong>GoMore</strong>: جامعه‌ی اشتراک خودرو (مانند Airbnb برای خودرو)</li>
+  <li><strong>Hertz DriveNow / Flinkster</strong>: اجاره‌ی دقیقه‌ای خودرو در شهرها</li>
+  <li><strong>DriveNow</strong>: اشتراک خودروی برقی در کپنهاگ</li>
+</ul>
+<p>محدودیت‌های سرعت: ۵۰ کیلومتر بر ساعت در مناطق شهری، ۸۰ کیلومتر بر ساعت در جاده‌های برون‌شهری و ۱۱۰/۱۳۰ کیلومتر بر ساعت در آزادراه‌ها. دوربین‌های کنترل سرعت فراوان‌اند.</p>` }
       }
     ],
     checklist: [
@@ -6329,7 +6934,7 @@ ur:`<p>ڈنمارک میں کار کی خریداری کا ٹیکس دنیا ک�
     id: 11, icon: "🗣️", color: "#B87333",
     title: { en:"Language", fr:"Langue", ar:"اللغة", es:"Idioma", da:"Sprog", de:"Sprache", uk:"Мова", pl:"Język", ur:"زبان", fa:"زبان" },
     subtitle: { en:"Danish Is Impossible. Do It Anyway.", fr:"Le Danois Est Impossible. Faites-le Quand Même.", ar:"الدنماركية مستحيلة. افعلها على أي حال.", es:"El Danés Es Imposible. Hazlo de Todos Modos.", da:"Dansk er umuligt. Gør det alligevel.", de:"Dänisch ist unmöglich. Trotzdem lernen.", uk:"Данська — Неможлива. Вчіть Її Однаково.", pl:"Duński — Niemożliwy. I tak się go ucz.", ur:"ڈینش ناممکن ہے۔ پھر بھی سیکھیں۔", fa:"دانمارکی غیرممکن است. باز هم یاد بگیر." },
-    intro: { en:"Danish pronunciation is uniquely difficult. Every Dane speaks English. Neither of these facts changes that learning Danish will transform your life here.", fr:"La prononciation danoise est particulièrement difficile. Chaque Danois parle anglais.", ar:"النطق الدنماركي صعب بشكل فريد. كل دنماركي يتكلم الإنجليزية.", es:"La pronunciación danesa es excepcionalmente difícil. Cada danés habla inglés.", da:"Dansk udtale er unikt svær. Alle danskere taler engelsk.", de:"Die dänische Aussprache ist einzigartig schwierig. Jeder Däne spricht Englisch. Keiner dieser Umstände ändert etwas daran, dass das Erlernen von Dänisch Ihr Leben hier grundlegend verändern wird.", uk:"Вимова данської мови є унікально складною. Кожен датчанин розмовляє англійською. Жоден із цих фактів не змінює того, що вивчення данської перетворить ваше життя тут.", pl:"Wymowa duńskiego jest wyjątkowo trudna. Każdy Duńczyk mówi po angielsku. Żaden z tych faktów nie zmienia tego, że nauka duńskiego odmieni Twoje życie tutaj.", ur:"ڈینش تلفظ منفرد طور پر مشکل ہے۔ ہر ڈینش شہری انگریزی بولتا ہے۔ لیکن یہ دونوں حقائق اس بات کو نہیں بدلتے کہ ڈینش سیکھنا یہاں آپ کی زندگی بدل دے گا۔" },
+    intro: { en:"Danish pronunciation is uniquely difficult. Every Dane speaks English. Neither of these facts changes that learning Danish will transform your life here.", fr:"La prononciation danoise est particulièrement difficile. Chaque Danois parle anglais. Aucun de ces deux faits ne change une chose : apprendre le danois transformera votre vie ici.", ar:"النطق الدنماركي صعب بشكل فريد. كل دنماركي يتكلم الإنجليزية. ومع ذلك، لا يغيّر أيٌّ من الأمرين أن تعلّم الدنماركية سيغيّر حياتك هنا.", es:"La pronunciación danesa es excepcionalmente difícil. Cada danés habla inglés. Ninguno de los dos hechos cambia algo: aprender danés transformará tu vida aquí.", da:"Dansk udtale er unikt svær. Alle danskere taler engelsk. Ingen af delene ændrer ved, at det vil forandre dit liv her at lære dansk.", de:"Die dänische Aussprache ist einzigartig schwierig. Jeder Däne spricht Englisch. Keiner dieser Umstände ändert etwas daran, dass das Erlernen von Dänisch Ihr Leben hier grundlegend verändern wird.", uk:"Вимова данської мови є унікально складною. Кожен датчанин розмовляє англійською. Жоден із цих фактів не змінює того, що вивчення данської перетворить ваше життя тут.", pl:"Wymowa duńskiego jest wyjątkowo trudna. Każdy Duńczyk mówi po angielsku. Żaden z tych faktów nie zmienia tego, że nauka duńskiego odmieni Twoje życie tutaj.", ur:"ڈینش تلفظ منفرد طور پر مشکل ہے۔ ہر ڈینش شہری انگریزی بولتا ہے۔ لیکن یہ دونوں حقائق اس بات کو نہیں بدلتے کہ ڈینش سیکھنا یہاں آپ کی زندگی بدل دے گا۔", fa:"تلفظ دانمارکی به‌طرز خاصی دشوار است. همه دانمارکی‌ها انگلیسی حرف می‌زنند. هیچ‌کدام از این دو، این واقعیت را تغییر نمی‌دهد که یادگیری دانمارکی زندگی شما را در اینجا دگرگون می‌کند." },
     readTime: "12 min",
     lastUpdated: "2025-01",
     sections: [
@@ -6399,23 +7004,33 @@ de:`<p>Die ehrliche Wahrheit: Sie können jahrelang in Dänemark leben, nur Engl
   <li>Після 3–4 років ви можете почуватися скоріше гостем, аніж мешканцем</li>
 </ul>
 <p>Вивчення данської — навіть погано — сигналізує щось, що датчани глибоко поважають: що ви <em>намагаєтеся</em> стати частиною чогось. Вони перейдуть на англійську, щоб допомогти вам, але помітять зусилля, і це відкриє двері, які ніщо інше не відкриє.</p>`,
-               pl:`<p>Praktycznie każdy Duńczyk mówi po angielsku — więc po co się uczyć duńskiego?</p>
+               pl:`<p>Szczera prawda: możesz latami mieszkać w Danii, mówiąc tylko po angielsku, i całkiem dobrze sobie radzić. Większość miejsc pracy, zwłaszcza w branży technologicznej i w międzynarodowych firmach, funkcjonuje po angielsku. Lekarze, banki i urzędy często zapewniają obsługę po angielsku.</p>
+<p>Ale oto co się dzieje, gdy nie uczysz się duńskiego:</p>
 <ul>
-  <li>Rynek pracy: wiele stanowisk wymaga duńskiego, szczególnie w sektorze publicznym</li>
-  <li>Integracja społeczna: głębsze relacje z Duńczykami wymagają ich języka</li>
-  <li>Wymagania pobytowe: stały pobyt wymaga zdania egzaminu Prøve i Dansk 2 lub wyższego</li>
-  <li>Codzienne życie: listy urzędowe, etykiety produktów, ogłoszenia — wszystko po duńsku</li>
-  <li>Szacunek: Duńczycy nie powiedzą Ci tego wprost, ale docenią Twój wysiłek i to otworzy drzwi, których nic innego nie otworzy</li>
-</ul>`,
-ur:`<p>تقریباً ہر ڈینش شہری انگریزی بولتا ہے — تو پھر ڈینش کیوں سیکھیں؟</p>
+  <li>Duńscy koledzy przechodzą dla Ciebie na angielski, co w subtelny sposób wyklucza Cię ze swobodnych rozmów</li>
+  <li>Grupy towarzyskie, które tworzą się naturalnie (przy frokost, po pracy, w klubach sportowych), pozostają częściowo zamknięte</li>
+  <li>Omijają Cię ciche, ważne chwile, w których rodzi się poczucie przynależności</li>
+  <li>Po 3–4 latach możesz czuć się bardziej gościem niż mieszkańcem</li>
+</ul>
+<p>Nauka duńskiego, nawet nieudolna, pokazuje coś, co Duńczycy głęboko szanują: że <em>próbujesz</em> stać się częścią czegoś. Przejdą na angielski, żeby Ci pomóc, ale zauważają ten wysiłek, a on otwiera drzwi, których nic innego nie otworzy.</p>`,
+ur:`<p>سچی بات یہ ہے کہ آپ ڈنمارک میں برسوں صرف انگریزی بول کر رہ سکتے ہیں اور آپ کے روزمرہ کے کام ٹھیک چلتے رہیں گے۔ زیادہ تر دفاتر، خاص طور پر ٹیک اور بین الاقوامی کمپنیوں میں، انگریزی میں کام کرتے ہیں۔ ڈاکٹروں، بینکوں اور سرکاری خدمات میں اکثر انگریزی میں مدد دستیاب ہوتی ہے۔</p>
+<p>لیکن جب آپ ڈینش نہیں سیکھتے تو یہ ہوتا ہے:</p>
 <ul>
-  <li>جاب مارکیٹ: بہت سی نوکریاں ڈینش زبان مانگتی ہیں، خاص طور پر سرکاری شعبے میں</li>
-  <li>سماجی انضمام: ڈینش شہریوں کے ساتھ گہرے تعلقات ان کی زبان مانگتے ہیں</li>
-  <li>رہائشی تقاضے: مستقل رہائش کے لیے Prøve i Dansk 2 یا اس سے اوپر پاس کرنا ضروری ہے</li>
-  <li>روزمرہ زندگی: سرکاری خطوط، پروڈکٹ لیبل، اعلانات — سب ڈینش میں</li>
-  <li>احترام: ڈینش آپ کو یہ سیدھا نہیں بتائیں گے، لیکن آپ کی کوشش کی قدر کریں گے اور یہ ایسے دروازے کھولے گا جو کوئی اور چیز نہیں کھول سکتی</li>
-</ul>`,
-          fa:`<p>تقریباً هر شهروند دانمارکی انگلیسی صحبت می‌کند — پس چرا دانمارکی یاد بگیریم؟</p>` }
+  <li>ڈینش ساتھی آپ کی خاطر انگریزی بولنے لگتے ہیں، جو غیر محسوس طریقے سے آپ کو غیر رسمی گفتگو سے باہر کر دیتا ہے</li>
+  <li>قدرتی طور پر بننے والے سماجی حلقے (frokost کے وقت، کام کے بعد، کھیلوں کے کلبوں میں) جزوی طور پر آپ کے لیے بند رہتے ہیں</li>
+  <li>آپ وہ خاموش مگر اہم لمحات کھو دیتے ہیں جن میں اپنائیت کا احساس پیدا ہوتا ہے</li>
+  <li>3–4 سال بعد آپ خود کو یہاں کے رہائشی سے زیادہ ایک مہمان محسوس کر سکتے ہیں</li>
+</ul>
+<p>ڈینش سیکھنا، چاہے ٹوٹی پھوٹی ہی کیوں نہ ہو، ایک ایسی بات کا اشارہ دیتا ہے جس کا ڈینش لوگ دل سے احترام کرتے ہیں: یہ کہ آپ کسی چیز کا حصہ بننے کی <em>کوشش</em> کر رہے ہیں۔ وہ آپ کی مدد کے لیے انگریزی بول لیں گے، لیکن وہ آپ کی کوشش کو محسوس کرتے ہیں اور یہ کوشش وہ دروازے کھولتی ہے جو کوئی اور چیز نہیں کھول سکتی۔</p>`,
+          fa:`<p>حقیقت این است که می‌توانید سال‌ها در دانمارک فقط با زبان انگلیسی زندگی کنید و در کارهای روزمره مشکلی نداشته باشید. بیشتر محیط‌های کاری، به‌ویژه در شرکت‌های فناوری و بین‌المللی، به زبان انگلیسی کار می‌کنند. پزشکان، بانک‌ها و خدمات دولتی هم اغلب به زبان انگلیسی پاسخگو هستند.</p>
+<p>اما وقتی دانمارکی یاد نمی‌گیرید، این اتفاق‌ها می‌افتد:</p>
+<ul>
+  <li>همکاران دانمارکی به خاطر شما به انگلیسی صحبت می‌کنند، و همین به‌طور نامحسوس شما را از گفت‌وگوهای خودمانی کنار می‌گذارد</li>
+  <li>گروه‌های اجتماعی که به‌طور طبیعی شکل می‌گیرند (سر frokost، بعد از کار، در باشگاه‌های ورزشی) تا حدی به روی شما بسته می‌مانند</li>
+  <li>لحظه‌های آرام و مهمی را که حس تعلق در آن‌ها شکل می‌گیرد از دست می‌دهید</li>
+  <li>پس از ۳ تا ۴ سال، ممکن است بیشتر حس یک مهمان را داشته باشید تا یک ساکن</li>
+</ul>
+<p>یادگرفتن دانمارکی، حتی اگر ضعیف باشد، پیامی می‌فرستد که دانمارکی‌ها عمیقاً به آن احترام می‌گذارند: این‌که شما <em>تلاش می‌کنید</em> بخشی از چیزی شوید. آن‌ها برای کمک به شما به انگلیسی صحبت می‌کنند، اما تلاشتان را می‌بینند و این تلاش درهایی را باز می‌کند که هیچ چیز دیگری باز نمی‌کند.</p>` }
       },
       {
         icon: "📚",
@@ -6497,18 +7112,17 @@ de:`<p>Wenn Sie Nicht-EU-Einwohner mit CPR-Nummer sind, haben Sie das gesetzlich
   <tr><td>C1</td><td>Studieprøven</td><td>Вступ до університету на данськомовні програми</td></tr>
 </table>
 <p>Реальні терміни: при 2–3 годинах занять на день більшість досягає A2 за 6–9 місяців, B2 за 2–3 роки. Це вимагає регулярного навчання поза уроками — пасивна присутність не достатня.</p>`,
-               pl:`<p>Bezpłatne kursy duńskiego są dostępne dla uprawnionych rezydentów:</p>
-<ul>
-  <li><strong>Danskuddannelse (DU1/DU2/DU3)</strong>: bezpłatne kursy państwowe przez sprogcenter Twojej gminy</li>
-  <li><strong>Kto się kwalifikuje:</strong> Osoby z pozwoleniem na pracę lub pobyt, uchodźcy i osoby łączące rodzinę</li>
-  <li><strong>Czas trwania:</strong> 3–5 lat do egzaminu końcowego (PD3 lub SD)</li>
-</ul>
-<p><strong>Płatne alternatywy:</strong></p>
-<ul>
-  <li>Sprogskolen (szkoły językowe): 1 000–3 000 DKK/mies.</li>
-  <li>Online: Duolingo (podstawy), Babbel (pośredni), Dreaming Spanish metodą dla duńskiego</li>
-</ul>
-<p>Pamiętaj: nauka wymaga regularnej pracy poza lekcjami — bierna obecność na zajęciach nie wystarczy.</p>`,
+               pl:`<p>Jeśli jesteś mieszkańcem spoza UE i masz numer CPR, przysługuje Ci ustawowe prawo do bezpłatnej nauki duńskiego (Danskuddannelse) przez maksymalnie 5 lat. Obywatele UE mogą z niej korzystać po dotowanej cenie.</p>
+<p>Program prowadzi Twoja gmina. Aby się zapisać, skontaktuj się z biurem <strong>International Community</strong> (ICS) albo z działem integracji w swojej gminie.</p>
+<p><strong>Poziomy językowe i co dzięki nim zyskujesz:</strong></p>
+<table class="info-table">
+  <tr><th>Poziom CEFR</th><th>Duński egzamin</th><th>Do czego jest wymagany</th></tr>
+  <tr><td>A1</td><td>PD1 (Prøve i Dansk 1)</td><td>-</td></tr>
+  <tr><td>B1</td><td>PD2 (Prøve i Dansk 2)</td><td>Stały pobyt</td></tr>
+  <tr><td>B2</td><td>PD3 (Prøve i Dansk 3)</td><td>Obywatelstwo + indfødsretsprøven</td></tr>
+  <tr><td>C1</td><td>Studieprøven</td><td>Przyjęcie na studia prowadzone po duńsku</td></tr>
+</table>
+<p>Realny czas nauki: przy 2–3 godzinach zajęć dziennie większość osób osiąga poziom A2 w 6–9 miesięcy, a B2 w 2–3 lata. Wymaga to regularnej nauki poza zajęciami, bo sama bierna obecność nie wystarczy.</p>`,
 ur:`<p>اگر آپ CPR نمبر والے غیر EU مقیم ہیں، تو آپ کو 5 سال تک مفت ڈینش زبان کی تعلیم (Danskuddannelse) کا قانونی حق حاصل ہے۔ EU شہری سبسڈی شدہ قیمت پر رسائی حاصل کر سکتے ہیں۔</p>
 <p>یہ پروگرام آپ کے میونسپلٹی کے ذریعے چلایا جاتا ہے۔ داخلے کے لیے <strong>International Community</strong> (ICS) دفتر یا اپنے میونسپلٹی کے انٹیگریشن ڈیپارٹمنٹ سے رابطہ کریں۔</p>
 <p><strong>زبانی درجات اور یہ کیا کھولتے ہیں:</strong></p>
@@ -6520,7 +7134,17 @@ ur:`<p>اگر آپ CPR نمبر والے غیر EU مقیم ہیں، تو آپ �
   <tr><td>C1</td><td>Studieprøven</td><td>ڈینش زبان کے پروگراموں میں یونیورسٹی داخلہ</td></tr>
 </table>
 <p>حقیقت پسندانہ ٹائم لائن: روزانہ 2–3 گھنٹے کی کلاس کے ساتھ، زیادہ تر لوگ 6–9 ماہ میں A2 اور 2–3 سال میں B2 تک پہنچتے ہیں۔</p>`,
-          fa:`<p>اگر مقیم غیر اتحادیه اروپا با شماره CPR هستید، تا ۵ سال حق قانونی برای آموزش رایگان زبان دانمارکی (Danskuddannelse) دارید. شهروندان اتحادیه اروپا می‌توانند با قیمت یارانه‌ای دسترسی داشته باشند.</p>` }
+          fa:`<p>اگر شهروند کشوری خارج از اتحادیه‌ی اروپا هستید و با شماره‌ی CPR در دانمارک اقامت دارید، حق قانونی دارید تا ۵ سال به‌طور رایگان از آموزش زبان دانمارکی (Danskuddannelse) استفاده کنید. شهروندان اتحادیه‌ی اروپا می‌توانند با هزینه‌ی یارانه‌ای از آن بهره‌مند شوند.</p>
+<p>این برنامه را شهرداری محل زندگی شما اداره می‌کند. برای ثبت‌نام با دفتر <strong>International Community</strong> (ICS) یا بخش امور ادغام مهاجران در شهرداری خود تماس بگیرید.</p>
+<p><strong>سطوح زبان و امکاناتی که برای شما فراهم می‌کنند:</strong></p>
+<table class="info-table">
+  <tr><th>سطح CEFR</th><th>آزمون زبان دانمارکی</th><th>لازم برای</th></tr>
+  <tr><td>A1</td><td>PD1 (Prøve i Dansk 1)</td><td>-</td></tr>
+  <tr><td>B1</td><td>PD2 (Prøve i Dansk 2)</td><td>اقامت دائم</td></tr>
+  <tr><td>B2</td><td>PD3 (Prøve i Dansk 3)</td><td>تابعیت + indfødsretsprøven</td></tr>
+  <tr><td>C1</td><td>Studieprøven</td><td>پذیرش در برنامه‌های دانشگاهی به زبان دانمارکی</td></tr>
+</table>
+<p>واقعیت زمان‌بندی: با ۲ تا ۳ ساعت کلاس در روز، بیشتر افراد در ۶ تا ۹ ماه به سطح A2 و در ۲ تا ۳ سال به سطح B2 می‌رسند. این کار به مطالعه‌ی منظم خارج از کلاس نیاز دارد؛ صرفاً حاضر شدن در کلاس کافی نیست.</p>` }
       },
       {
         icon: "🔊",
@@ -6623,19 +7247,19 @@ de:`<p>Dänisch hat seinen Ruf als schwierige Sprache zu Recht erworben. Das mac
   <li>Розмовляйте з датчанами данською — вони м'яко виправлять і допоможуть</li>
   <li>Співайте данські пісні — ритм закріплює моделі вимови</li>
 </ul>`,
-               pl:`<p>Duńska wymowa jest wśród najtrudniejszych w Europie. Kluczowe wyzwania:</p>
+               pl:`<p>Duński nie bez powodu uchodzi za trudny język. Oto co sprawia, że naprawdę jest trudny:</p>
 <ul>
-  <li><strong>Stød</strong>: charakterystyczne napięcie krtaniowe — bez odpowiednika w polskim</li>
-  <li><strong>Połykanie głosek:</strong> Duńczycy nie wymawiają wielu liter — słowo "hvad" brzmi jak "ve"</li>
-  <li><strong>Miękkie samogłoski:</strong> Wiele dźwięków niejasnych dla Polaków</li>
+  <li><strong>Stød (zwarcie krtaniowe):</strong> Subtelne zwarcie w krtani, które zmienia znaczenie słowa. W większości języków nie ma odpowiednika. Da się go usłyszeć, ale nauczenie się jego wymowy zajmuje miesiące.</li>
+  <li><strong>Połykane sylaby:</strong> W naturalnej mowie Duńczycy gubią końcówki wielu słów. "Hvad hedder du?" dla niewprawnego ucha brzmi mniej więcej jak "va hehh du?".</li>
+  <li><strong>Miękkie D (blødt D):</strong> Brzmi jak coś pomiędzy angielskim "l" a "th", podobnie jak dźwięk w słowie "the", ale z językiem cofniętym dalej. Zupełnie obce dla większości uczących się.</li>
+  <li><strong>Rozróżnienie samogłosek długich i krótkich:</strong> To samo słowo, zapisane z inną długością samogłoski, może znaczyć coś zupełnie innego.</li>
 </ul>
-<p><strong>Wskazówki praktyczne:</strong></p>
+<p><strong>Najszybsza droga do prawdziwej wymowy:</strong></p>
 <ul>
-  <li>Słuchaj duńskiego radia/podcastów — DR.dk ma darmowe treści</li>
-  <li>Ucz się całych fraz, nie pojedynczych słów</li>
-  <li>Podcast: Slow Danish — prawdziwy duński w wolnym tempie. Dostępne transkrypcje</li>
-  <li>Rozmawiaj z Duńczykami po duńsku — delikatnie poprawią i pomogą</li>
-  <li>Śpiewaj duńskie piosenki — rytm utrwala wzorce wymowy</li>
+  <li>Oglądaj duńską telewizję z duńskimi napisami (nie angielskimi): <strong>DR.dk</strong> i <strong>TV2 Play</strong> mają darmowe treści</li>
+  <li><strong>Podcast: Slow Danish</strong>, czyli prawdziwa mowa w tempie dostosowanym do uczących się</li>
+  <li>Rozmawiaj z Duńczykami po duńsku: delikatnie Cię poprawią i pomogą</li>
+  <li>Śpiewaj razem z duńskimi piosenkami: rytm utrwala wzorce wymowy</li>
 </ul>`,
 ur:`<p>ڈینش زبان نے اپنی مشکل کی شہرت جائز طور پر کمائی ہے۔ یہاں ہے جو اسے واقعی مشکل بناتا ہے:</p>
 <ul>
@@ -6651,7 +7275,20 @@ ur:`<p>ڈینش زبان نے اپنی مشکل کی شہرت جائز طور پ
   <li>ڈینش میں ڈینش لوگوں سے بات کریں — وہ آپ کو شائستگی سے درست کریں گے</li>
   <li>ڈینش گانوں کے ساتھ گائیں — تال تلفظ کے نمونے ذہن میں بٹھاتی ہے</li>
 </ul>`,
-          fa:`<p>زبان دانمارکی شهرت دشواری خود را به‌حق کسب کرده است. اینجاست که واقعاً سخت می‌شود:</p>` }
+          fa:`<p>زبان دانمارکی شهرت خود به دشواری را به‌حق به دست آورده است. این‌ها عواملی هستند که آن را واقعاً سخت می‌کنند:</p>
+<ul>
+  <li><strong>Stød (انسداد چاکنایی):</strong> گرفتگی ظریفی در گلو که معنای واژه را تغییر می‌دهد. در بیشتر زبان‌ها معادلی ندارد. می‌توانید آن را بشنوید، اما ادا کردنش ماه‌ها طول می‌کشد.</li>
+  <li><strong>هجاهای بلعیده‌شده:</strong> دانمارکی‌ها در گفتار طبیعی پایان بسیاری از واژه‌ها را نمی‌گویند. جمله‌ی «Hvad hedder du?» به گوش ناآشنا تقریباً شبیه «va hehh du?» شنیده می‌شود.</li>
+  <li><strong>D نرم (blødt D):</strong> صدایی میان «l» و «th» در انگلیسی، شبیه صدای واژه‌ی «the»، اما با زبانی که بیشتر به عقب برده شده است. برای بیشتر زبان‌آموزان کاملاً ناآشناست.</li>
+  <li><strong>تمایز مصوت‌های کشیده و کوتاه:</strong> واژه‌هایی که تنها در کشش مصوت با هم فرق دارند، می‌توانند معناهای کاملاً متفاوتی داشته باشند.</li>
+</ul>
+<p><strong>سریع‌ترین راه برای رسیدن به تلفظ واقعی:</strong></p>
+<ul>
+  <li>تلویزیون دانمارکی را با زیرنویس دانمارکی (نه انگلیسی) تماشا کنید: <strong>DR.dk</strong> و <strong>TV2 Play</strong> محتوای رایگان دارند</li>
+  <li><strong>پادکست: Slow Danish</strong>، گفتار واقعی با سرعتی مناسب زبان‌آموزان</li>
+  <li>با دانمارکی‌ها به زبان دانمارکی صحبت کنید: با ملایمت اشتباهتان را اصلاح می‌کنند و کمکتان می‌کنند</li>
+  <li>همراه با آهنگ‌های دانمارکی بخوانید: ریتم آهنگ‌ها الگوهای تلفظ را در ذهن تثبیت می‌کند</li>
+</ul>` }
       },
       {
         icon: "📱",
@@ -6702,7 +7339,7 @@ de:`<div class="app-grid">
   <div class="app-card"><div class="app-card-icon">🦉</div><div class="app-card-name">Duolingo</div><div class="app-card-desc">Gut für Anfängervokabular und Gewohnheitsbildung. Alleine nicht ausreichend.</div><div class="app-card-lang">Kostenlos/Kostenpflichtig</div></div>
   <div class="app-card"><div class="app-card-icon">📖</div><div class="app-card-name">Ordbogen</div><div class="app-card-desc">Beste dänische Wörterbuch-App. Enthält auch Phrasen und Grammatikerklärungen.</div><div class="app-card-lang">Kostenlos</div></div>
   <div class="app-card"><div class="app-card-icon">🎬</div><div class="app-card-name">DR.dk</div><div class="app-card-desc">Kostenloses dänisches TV mit dänischen Untertiteln. Nachrichten und Serien schauen.</div><div class="app-card-lang">Kostenlos</div></div>
-  <div class="app-card"><div class="app-card-icon">🎙️</div><div class="app-card-name">Slow Danish Podcast</div><div class="app-card-desc">Echtes Dänisch verlangsamt. Mit Transkripten. Ideal für Fortgeschrittene Anfänger.</div><div class="app-card-lang">Kostenlos</div></div>
+  <div class="app-card"><div class="app-card-icon">🎙️</div><div class="app-card-name">Slow Danish Podcast</div><div class="app-card-desc">Echtes Dänisch verlangsamt. Mit Transkripten. Ideal für fortgeschrittene Anfänger.</div><div class="app-card-lang">Kostenlos</div></div>
 </div>`,
           uk:`<div class="app-grid">
   <div class="app-card"><div class="app-card-icon">🎧</div><div class="app-card-name">Glossika</div><div class="app-card-desc">Найкращий для вимови і мовних структур. Метод інтервального повторення. Вартий оплати.</div><div class="app-card-lang">Платний</div></div>
@@ -6713,12 +7350,12 @@ de:`<div class="app-grid">
   <div class="app-card"><div class="app-card-icon">🎙️</div><div class="app-card-name">Slow Danish Podcast</div><div class="app-card-desc">Справжня данська у повільному темпі. Включаються транскрипти. Ідеально для середнього рівня.</div><div class="app-card-lang">Безкоштовний</div></div>
 </div>`,
                pl:`<div class="app-grid">
-  <div class="app-card"><strong>Duolingo</strong><p>Podstawy gamifikacji — idealne na start. Bezpłatny.</p></div>
-  <div class="app-card"><strong>Babbel</strong><p>Ustrukturyzowane lekcje z wymową. Ok. 70 DKK/mies.</p></div>
-  <div class="app-card"><strong>Clozemaster</strong><p>Nauka przez kontekst dla zaawansowanych. Bezpłatny/premium.</p></div>
-  <div class="app-card"><strong>Ling</strong><p>Aplikacja z naciskiem na mówienie i wymowę duńską.</p></div>
-  <div class="app-card"><strong>DR Sprogprøve</strong><p>Oficjalne ćwiczenia z testem językowym DR — bezpłatne.</p></div>
-  <div class="app-card"><strong>Speechling</strong><p>Korekta wymowy przez native speakerów — polecane dla duńskiego.</p></div>
+  <div class="app-card"><div class="app-card-icon">🎧</div><div class="app-card-name">Glossika</div><div class="app-card-desc">Najlepsza do ćwiczenia wymowy i schematów zdań. Powtórki rozłożone w czasie. Warto za nią zapłacić.</div><div class="app-card-lang">Płatna</div></div>
+  <div class="app-card"><div class="app-card-icon">📱</div><div class="app-card-name">Babbel</div><div class="app-card-desc">Uporządkowane lekcje, które lepiej niż Duolingo zgłębiają duńską gramatykę.</div><div class="app-card-lang">Płatna</div></div>
+  <div class="app-card"><div class="app-card-icon">🦉</div><div class="app-card-name">Duolingo</div><div class="app-card-desc">Dobra do nauki podstawowego słownictwa i budowania nawyku. Sama nie wystarczy.</div><div class="app-card-lang">Bezpłatna/płatna</div></div>
+  <div class="app-card"><div class="app-card-icon">📖</div><div class="app-card-name">Ordbogen</div><div class="app-card-desc">Najlepsza aplikacja ze słownikiem duńskim. Zawiera też zwroty i objaśnienia gramatyczne.</div><div class="app-card-lang">Bezpłatna</div></div>
+  <div class="app-card"><div class="app-card-icon">🎬</div><div class="app-card-name">DR.dk</div><div class="app-card-desc">Bezpłatna duńska telewizja z duńskimi napisami. Oglądaj wiadomości, oglądaj seriale.</div><div class="app-card-lang">Bezpłatna</div></div>
+  <div class="app-card"><div class="app-card-icon">🎙️</div><div class="app-card-name">Slow Danish Podcast</div><div class="app-card-desc">Prawdziwy duński w zwolnionym tempie. Transkrypcje w zestawie. Idealny dla osób na poziomie średnio zaawansowanym.</div><div class="app-card-lang">Bezpłatny</div></div>
 </div>`,
 ur:`<div class="app-grid">
   <div class="app-card"><div class="app-card-icon">🎧</div><div class="app-card-name">Glossika</div><div class="app-card-desc">تلفظ اور جملے کے نمونوں کے لیے بہترین۔ اسپیسڈ ریپٹیشن۔ قیمت کے قابل۔</div><div class="app-card-lang">ادائیگی</div></div>
@@ -6868,33 +7505,54 @@ de:`<p><strong>Hygge</strong> (ausgesprochen ungefähr "hoo-ga") ist ein dänisc
 </ul>
 <p class="callout-info"><strong>Для новоприбулих:</strong> Найшвидший спосіб зрозуміти hygge — отримати запрошення на вечерю до данської родини: прийдіть вчасно, відкладіть телефон і залишайтеся, поки господар не дасть зрозуміти, що вечір закінчується. Ви відчуєте це.</p>
 <p>Данія стабільно входить до найщасливіших країн світу (World Happiness Report). Дослідники частково пояснюють це сильним культурним акцентом на якісному соціальному часі — hygge є інфраструктурою для добробуту.</p>`,
-               pl:`<p><strong>Hygge</strong> (wymawiane: "hue-ga") to duńska koncepcja przytulności, komfortu i dobrego samopoczucia w towarzystwie — lub w samotności.</p>
-<p><strong>Co to jest hygge w praktyce:</strong></p>
+               pl:`<p><strong>Hygge</strong> (wymawiane mniej więcej "hu-ga") to duńskie pojęcie, które nie ma bezpośredniego odpowiednika w języku angielskim. Opisuje szczególną jakość obecności: przytulną, serdeczną atmosferę, w której ludzie czują się bezpiecznie, swobodnie i blisko siebie. Słowo działa zarówno jako rzeczownik, jak i przymiotnik: możesz mieć hygge albo coś może być hyggeligt.</p>
+<p><strong>Jak hygge wygląda w praktyce:</strong></p>
 <ul>
-  <li>Świeczki (Duńczycy używają więcej świec per capita niż ktokolwiek na świecie)</li>
-  <li>Ciepła kawa/herbata i ciasto z bliskimi</li>
-  <li>Spotkania towarzyskie bez telefonów — pełna obecność</li>
-  <li>Wygodne ubranie, koce, ciche rozmowy</li>
-  <li>Dziękowanie za miłe chwile (tak jak Polacy mówią "dziękuję za gościnność")</li>
+  <li>Kolacja w gronie znajomych, podczas której telefony są wyciszone, a nikt nie spieszy się do wyjścia</li>
+  <li>Piątkowe popołudnie w biurze przy cieście i kawie (fredagskage)</li>
+  <li>Deszczowa niedziela w grubych skarpetach, przy zapalonych świecach, bez żadnych planów</li>
+  <li>Gra w planszówki z sąsiadami, których znasz od trzech lat</li>
 </ul>
-<p><strong>Janteloven</strong> to zbiór niepisanych zasad społecznych: nie wywyższaj się, nie uważaj się za lepszego od innych. Ma to wpływ na sposób, w jaki Duńczycy rozmawiają o sukcesie i statusie.</p>
-<p>Hygge nie jest marketingową koncepcją — to rzeczywista praktyka społeczna. Duńczycy inwestują czas w jakościowe chwile towarzyskie — hygge jest infrastrukturą dobrostanu.</p>`,
-ur:`<p><strong>Hygge</strong> (تلفظ: "ہوگا") ایک ڈینش تصور ہے جس کا کوئی براہ راست اردو ترجمہ نہیں۔ یہ موجودگی کی ایک خاصیت بیان کرتا ہے — ایک آرام دہ، خوشگوار ماحول جہاں لوگ محفوظ، پرسکون اور جڑے ہوئے محسوس کرتے ہیں۔</p>
-<p><strong>عملی زندگی میں hygge کیسا نظر آتا ہے:</strong></p>
+<p><strong>Czym hygge nie jest:</strong></p>
 <ul>
-  <li>ایک ڈنر پارٹی جہاں فون خاموش رہیں اور کوئی جلدی نہ جائے</li>
-  <li>جمعہ کی دوپہر دفتر میں کیک اور کافی کے ساتھ (fredagskage)</li>
-  <li>بارش والا اتوار موٹے جرابوں، موم بتیوں اور کوئی کام نہ ہونے کے ساتھ</li>
-  <li>ان پڑوسیوں کے ساتھ بورڈ گیمز جنہیں آپ تین سال سے جانتے ہیں</li>
+  <li>Nie jest na pokaz. Duńczycy od razu zauważą, jeśli za bardzo się starasz, by stworzyć hygge.</li>
+  <li>Nie jest drogie. Najwięcej hygge w życiu mają często ci Duńczycy, którzy robią najprostsze rzeczy.</li>
+  <li>Nie jest bierne: wymaga obecności i prawdziwego zaangażowania w relacje z ludźmi wokół Ciebie.</li>
+</ul>
+<p class="callout-info"><strong>Dla nowo przybyłych:</strong> Najszybciej zrozumiesz hygge, gdy ktoś zaprosi Cię na kolację do duńskiego domu, a Ty przyjdziesz punktualnie, odłożysz telefon i zostaniesz, dopóki gospodarz nie da znać, że wieczór dobiega końca. Wtedy je poczujesz.</p>
+<p>Dania niezmiennie plasuje się wśród najszczęśliwszych krajów świata (World Happiness Report). Badacze przypisują ten wynik częściowo silnemu naciskowi, jaki duńska kultura kładzie na wartościowy czas spędzany z innymi: hygge jest infrastrukturą dobrostanu.</p>`,
+ur:`<p><strong>Hygge</strong> (تلفظ تقریباً "ہُو-گا") ایک ڈینش تصور ہے جس کا انگریزی میں کوئی براہ راست ترجمہ نہیں۔ یہ موجودگی کی ایک کیفیت بیان کرتا ہے: ایک آرام دہ اور خوشگوار میل جول کا ماحول جہاں لوگ خود کو محفوظ، پرسکون اور ایک دوسرے سے جڑا ہوا محسوس کرتے ہیں۔ یہ اسم بھی ہے اور صفت بھی: آپ کے پاس hygge ہو سکتا ہے، یا کوئی چیز hyggeligt ہو سکتی ہے۔</p>
+<p><strong>عملی زندگی میں hygge کیسا دکھائی دیتا ہے:</strong></p>
+<ul>
+  <li>ایک ڈنر پارٹی جہاں فون خاموش رہتے ہیں اور کسی کو جانے کی جلدی نہیں ہوتی</li>
+  <li>جمعہ کی سہ پہر دفتر میں کیک اور کافی (fredagskage)</li>
+  <li>بارش والا اتوار: موٹے موزے، جلتی موم بتیاں، اور کہیں جانے کی ضرورت نہیں</li>
+  <li>ان پڑوسیوں کے ساتھ بورڈ گیمز کھیلنا جنہیں آپ تین سال سے جانتے ہیں</li>
 </ul>
 <p><strong>Hygge کیا نہیں ہے:</strong></p>
 <ul>
-  <li>یہ تصنعی نہیں ہے۔ اگر آپ اسے بہت زیادہ بنانے کی کوشش کریں تو ڈینش لوگ فوراً بھانپ لیں گے۔</li>
-  <li>یہ مہنگا نہیں ہے۔ سادہ کام کرنے والے اکثر سب سے زیادہ hygge رکھتے ہیں۔</li>
-  <li>یہ غیر فعال نہیں — اس کے لیے موجودگی اور لوگوں کے ساتھ حقیقی مشغولیت ضروری ہے۔</li>
+  <li>یہ دکھاوا نہیں ہے۔ اگر آپ اسے پیدا کرنے کی حد سے زیادہ کوشش کریں گے تو ڈینش لوگ فوراً بھانپ لیں گے۔</li>
+  <li>یہ مہنگا نہیں ہے۔ جن ڈینش لوگوں کی زندگی میں سب سے زیادہ hygge ہوتا ہے، وہ اکثر سب سے سادہ کام کرنے والے ہوتے ہیں۔</li>
+  <li>یہ غیر فعال نہیں ہے، اس کے لیے موجودگی اور اپنے اردگرد کے لوگوں کے ساتھ سچی شمولیت ضروری ہے۔</li>
 </ul>
-<p>ڈنمارک مستقل طور پر دنیا کے خوش ترین ممالک میں شمار ہوتا ہے۔ hygge فلاح کی بنیادی ڈھانچہ ہے۔</p>`,
-          fa:`<p><strong>هیگه (Hygge)</strong> (مفهوم دانمارکی آرامش و صمیمیت) (تلفظ: "هوگا") مفهومی دانمارکی است که هیچ معادل مستقیم فارسی ندارد. یک کیفیت حضور را توصیف می‌کند — فضایی آرام و دلپذیر که در آن افراد احساس امنیت، آرامش و پیوند می‌کنند.</p>` }
+<p class="callout-info"><strong>نئے آنے والوں کے لیے:</strong> hygge کو سمجھنے کا سب سے تیز طریقہ یہ ہے کہ آپ کو کسی ڈینش گھر میں کھانے پر بلایا جائے، اور آپ وقت پر پہنچیں، اپنا فون ایک طرف رکھ دیں، اور اس وقت تک رکیں جب تک میزبان یہ اشارہ نہ دے کہ شام ختم ہو رہی ہے۔ آپ اسے محسوس کریں گے۔</p>
+<p>ڈنمارک مسلسل دنیا کے خوش ترین ممالک میں شمار ہوتا ہے (World Happiness Report)۔ محققین اس کی ایک وجہ معیاری سماجی وقت پر مضبوط ثقافتی زور کو قرار دیتے ہیں: hygge فلاح و بہبود کا بنیادی ڈھانچہ ہے۔</p>`,
+          fa:`<p><strong>Hygge</strong> (تلفظ تقریبی: «هو-گا») مفهومی دانمارکی است که معادل مستقیمی در زبان انگلیسی ندارد. این واژه کیفیتی از حضور را توصیف می‌کند: فضایی گرم و صمیمی که در آن افراد احساس امنیت، آرامش و پیوند با یکدیگر دارند. هم اسم است و هم صفت: می‌توانید hygge داشته باشید، یا چیزی می‌تواند hyggeligt باشد.</p>
+<p><strong>نمونه‌هایی از hygge در عمل:</strong></p>
+<ul>
+  <li>مهمانی شامی که در آن گوشی‌ها بی‌صدا می‌مانند و هیچ‌کس برای رفتن عجله نمی‌کند</li>
+  <li>بعدازظهر جمعه در محل کار، با کیک و قهوه (fredagskage)</li>
+  <li>یک یکشنبه‌ی بارانی با جوراب‌های ضخیم و شمع‌های روشن، بی‌آنکه لازم باشد جایی بروید</li>
+  <li>بازی‌های رومیزی با همسایه‌هایی که سه سال است آن‌ها را می‌شناسید</li>
+</ul>
+<p><strong>آنچه hygge نیست:</strong></p>
+<ul>
+  <li>نمایشی نیست. اگر برای ایجاد آن بیش از حد تلاش کنید، دانمارکی‌ها فوراً متوجه می‌شوند.</li>
+  <li>گران نیست. دانمارکی‌هایی که بیشترین hygge را در زندگی خود دارند، اغلب همان‌هایی هستند که ساده‌ترین کارها را انجام می‌دهند.</li>
+  <li>منفعلانه نیست؛ به حضور و ارتباط واقعی با افراد اطرافتان نیاز دارد.</li>
+</ul>
+<p class="callout-info"><strong>برای تازه‌واردان:</strong> سریع‌ترین راه برای درک hygge این است که برای شام به خانه‌ی یک دانمارکی دعوت شوید، سر وقت برسید، گوشی خود را کنار بگذارید و تا وقتی بمانید که میزبان نشان دهد شب رو به پایان است. آن را حس خواهید کرد.</p>
+<p>دانمارک همواره در میان شادترین کشورهای جهان قرار می‌گیرد (World Happiness Report). پژوهشگران بخشی از این موضوع را به تأکید فرهنگی قوی بر وقت‌گذرانی اجتماعی باکیفیت نسبت می‌دهند؛ hygge زیرساختی برای بهزیستی است.</p>` }
       },
       {
         icon: "⚖️",
@@ -7032,7 +7690,7 @@ de:`<p><strong>Janteloven</strong> (das Gesetz von Jante) ist ein kulturelles Ko
 <ul>
   <li>Mit Gehalt, Auto oder Leistungen zu prahlen gilt als sehr schlechter Stil</li>
   <li>Dänen stellen sich selten mit Titeln vor ("Ich bin Arzt / Direktor / Professor")</li>
-  <li>Statussignale (Luxusgüter, Namedropping) werden mit stiller sozialer Missbilligung begegnet</li>
+  <li>Statussignalen (Luxusgütern, Namedropping) wird mit stiller sozialer Missbilligung begegnet</li>
   <li>Das ist auch der Grund, warum Dänen beim ersten Kennenlernen reserviert wirken können — effusive Selbstvermarktung ist kulturell unangenehm</li>
 </ul>
 <p class="callout-info"><strong>Für Neuankömmlinge:</strong> Verwechseln Sie Janteloven nicht mit mangelndem Selbstbewusstsein. Dänen sind durchsetzungsfähig, direkt und stolz — sie drücken es nur kollektiv statt individuell aus. Zeigen Sie Neugier für andere, nicht Ihren eigenen Lebenslauf.</p>
@@ -7060,25 +7718,75 @@ de:`<p><strong>Janteloven</strong> (das Gesetz von Jante) ist ein kulturelles Ko
 </ul>
 <p class="callout-info"><strong>Для новоприбулих:</strong> Не плутайте Janteloven з браком впевненості. Датчани наполегливі, прямолінійні та горді — вони просто виражають це колективно, а не індивідуально. Виявляйте цікавість до інших, а не демонструйте своє резюме.</p>
 <p>Молодші датчани дедалі частіше обговорюють роль Janteloven у формуванні амбіцій та підприємництва. Його вплив значно відрізняється залежно від вікової групи та галузі.</p>`,
-               pl:`<p><strong>Janteloven</strong> ("prawo Jante") to zestaw niepisanych norm egalitarnych. Pochodzi z powieści Aksela Sandemosego z 1933 r. Kluczowa zasada: nie uważaj się za lepszego od innych.</p>
-<p><strong>Jak Janteloven wpływa na codzienne życie:</strong></p>
+               pl:`<p><strong>Janteloven</strong> (prawo Jante) to pojęcie kulturowe opisane przez duńsko-norweskiego pisarza Aksela Sandemosego w powieści z 1933 roku. Oznacza zbiór niepisanych norm społecznych, które stawiają zbiorową równość ponad indywidualne osiągnięcia.</p>
+<p><strong>Dziesięć zasad Janteloven (w skrócie):</strong></p>
+<ol>
+  <li>Nie myśl, że jesteś kimś wyjątkowym.</li>
+  <li>Nie myśl, że jesteś tak dobry jak my.</li>
+  <li>Nie myśl, że jesteś mądrzejszy od nas.</li>
+  <li>Nie wmawiaj sobie, że jesteś lepszy od nas.</li>
+  <li>Nie myśl, że wiesz więcej niż my.</li>
+  <li>Nie myśl, że jesteś większy od nas.</li>
+  <li>Nie myśl, że do czegokolwiek się nadajesz.</li>
+  <li>Nie śmiej się z nas.</li>
+  <li>Nie myśl, że ktokolwiek się Tobą przejmuje.</li>
+  <li>Nie myśl, że możesz nas czegokolwiek nauczyć.</li>
+</ol>
+<p><strong>W praktyce oznacza to:</strong></p>
 <ul>
-  <li>Unikanie chwalenia się osiągnięciami i bogactwem</li>
-  <li>Skromność w rozmowach o własnym sukcesie</li>
-  <li>Równość płci głęboko zakorzeniona w kulturze</li>
-  <li>Szef nie jest "ważniejszy" — wszyscy są traktowani jak równi</li>
+  <li>Chwalenie się pensją, samochodem czy osiągnięciami uważa się za przejaw bardzo złego gustu</li>
+  <li>Przedstawianie się tytułem ("jestem lekarzem / dyrektorem / profesorem") zdarza się rzadko</li>
+  <li>Okazywanie statusu (dobra luksusowe, chwalenie się znajomościami) spotyka się z cichą społeczną dezaprobatą</li>
+  <li>Z tego też powodu pierwsze spotkania mogą wydawać się powściągliwe: wylewna autopromocja jest w tej kulturze krępująca</li>
 </ul>
-<p><strong>Efekt dla migrantów:</strong> Możesz zinterpretować duński brak entuzjazmu jako odrzucenie — ale to norma kulturowa. Duńczycy są powściągliwi, lecz szczerzy. Jednak wpływ Janteloven znacznie różni się w zależności od grupy wiekowej i branży.</p>`,
-ur:`<p><strong>Janteloven</strong> (یانتے لوون) غیر تحریری مساواتی اصولوں کا مجموعہ ہے۔ یہ 1933 میں Aksel Sandemose کے ناول سے آتا ہے۔ بنیادی اصول: اپنے آپ کو دوسروں سے بہتر نہ سمجھیں۔</p>
-<p><strong>Janteloven روزمرہ زندگی کو کیسے متاثر کرتا ہے:</strong></p>
+<p class="callout-info"><strong>Dla nowo przybyłych:</strong> Nie myl Janteloven z niską pewnością siebie. Pewność siebie jak najbardziej istnieje, tyle że wyraża się zbiorowo, a nie indywidualnie. Zaczynaj od ciekawości wobec innych, a nie od własnego CV.</p>
+<p>Młodsze pokolenia coraz częściej dyskutują o tym, jak Janteloven kształtuje ambicje i przedsiębiorczość. Jego wpływ znacznie różni się w zależności od grupy wiekowej i branży.</p>`,
+ur:`<p><strong>Janteloven</strong> (Jante کا قانون) ایک ثقافتی تصور ہے جسے ڈینش نارویجن مصنف Aksel Sandemose نے اپنے 1933 کے ناول میں بیان کیا۔ یہ غیر تحریری سماجی اصولوں کے ایک مجموعے کو بیان کرتا ہے جو انفرادی کامیابی کے بجائے اجتماعی برابری پر زور دیتے ہیں۔</p>
+<p><strong>Janteloven کے دس اصول (خلاصہ):</strong></p>
+<ol>
+  <li>آپ یہ نہ سمجھیں کہ آپ کچھ خاص ہیں۔</li>
+  <li>آپ یہ نہ سمجھیں کہ آپ ہم جتنے اچھے ہیں۔</li>
+  <li>آپ یہ نہ سمجھیں کہ آپ ہم سے زیادہ ذہین ہیں۔</li>
+  <li>آپ خود کو یہ یقین نہ دلائیں کہ آپ ہم سے بہتر ہیں۔</li>
+  <li>آپ یہ نہ سمجھیں کہ آپ ہم سے زیادہ جانتے ہیں۔</li>
+  <li>آپ یہ نہ سمجھیں کہ آپ ہم سے برتر ہیں۔</li>
+  <li>آپ یہ نہ سمجھیں کہ آپ کسی کام کے ہیں۔</li>
+  <li>آپ ہم پر نہ ہنسیں۔</li>
+  <li>آپ یہ نہ سمجھیں کہ کسی کو آپ کی پروا ہے۔</li>
+  <li>آپ یہ نہ سمجھیں کہ آپ ہمیں کچھ سکھا سکتے ہیں۔</li>
+</ol>
+<p><strong>عملی طور پر اس کا مطلب ہے:</strong></p>
 <ul>
-  <li>کامیابیوں اور دولت پر فخر کرنے سے گریز</li>
-  <li>اپنی کامیابی کے بارے میں گفتگو میں عاجزی</li>
-  <li>صنفی مساوات ثقافت میں گہری جڑی ہوئی ہے</li>
-  <li>باس "زیادہ اہم" نہیں — سب کے ساتھ برابر سلوک کیا جاتا ہے</li>
+  <li>اپنی تنخواہ، کار یا کامیابیوں پر شیخی بگھارنا بہت بد ذوقی سمجھا جاتا ہے</li>
+  <li>اپنے عہدے کے ساتھ اپنا تعارف کروانا ("میں ڈاکٹر / ڈائریکٹر / پروفیسر ہوں") کم ہی دیکھنے میں آتا ہے</li>
+  <li>حیثیت کی نمائش (مہنگی اشیاء، بڑے ناموں کا حوالہ دینا) پر خاموش سماجی ناپسندیدگی ظاہر کی جاتی ہے</li>
+  <li>اسی وجہ سے پہلی ملاقاتیں محتاط محسوس ہو سکتی ہیں، کیونکہ کھل کر اپنی تعریف کرنا ثقافتی طور پر بے آرامی کا باعث بنتا ہے</li>
 </ul>
-<p><strong>تارکین وطن کے لیے اثر:</strong> آپ ڈینش جوش کی کمی کو رد کے طور پر سمجھ سکتے ہیں — لیکن یہ ثقافتی معمول ہے۔ ڈینش لوگ محتاط لیکن سچے ہیں۔</p>`,
-          fa:`<p><strong>Janteloven</strong> (قانون یانته — اصل فرهنگی برابری) مجموعه‌ای از اصول برابری‌طلبانه نانوشته است. از رمان Aksel Sandemose در سال ۱۹۳۳ ریشه می‌گیرد. اصل اساسی: خود را بهتر از دیگران ندانید.</p>` }
+<p class="callout-info"><strong>نئے آنے والوں کے لیے:</strong> Janteloven کو خود اعتمادی کی کمی نہ سمجھیں۔ خود اعتمادی حقیقی ہے اور موجود ہے، بس اس کا اظہار انفرادی کے بجائے اجتماعی طور پر ہوتا ہے۔ اپنی سی وی کے بجائے دوسروں کے بارے میں تجسس سے بات شروع کریں۔</p>
+<p>نوجوان نسلیں اب پہلے سے زیادہ اس بات پر گفتگو کرتی ہیں کہ Janteloven عزائم اور کاروباری جذبے کو کس طرح متاثر کرتا ہے۔ اس کا اثر عمر کے گروپ اور صنعت کے لحاظ سے نمایاں طور پر مختلف ہوتا ہے۔</p>`,
+          fa:`<p><strong>Janteloven</strong> (قانون یانته) مفهومی فرهنگی است که Aksel Sandemose، نویسنده‌ی دانمارکی-نروژی، در رمان سال ۱۹۳۳ خود به آن پرداخته است. این مفهوم مجموعه‌ای از هنجارهای اجتماعی نانوشته را بیان می‌کند که برابری جمعی را بر دستاورد فردی مقدم می‌دانند.</p>
+<p><strong>ده قاعده‌ی Janteloven (به‌طور خلاصه):</strong></p>
+<ol>
+  <li>نباید فکر کنید که آدم خاصی هستید.</li>
+  <li>نباید فکر کنید که به اندازه‌ی ما خوب هستید.</li>
+  <li>نباید فکر کنید که از ما باهوش‌ترید.</li>
+  <li>نباید خودتان را متقاعد کنید که از ما بهترید.</li>
+  <li>نباید فکر کنید که بیش از ما می‌دانید.</li>
+  <li>نباید فکر کنید که از ما والاترید.</li>
+  <li>نباید فکر کنید که به درد کاری می‌خورید.</li>
+  <li>نباید به ما بخندید.</li>
+  <li>نباید فکر کنید که کسی به شما اهمیت می‌دهد.</li>
+  <li>نباید فکر کنید که می‌توانید چیزی به ما یاد بدهید.</li>
+</ol>
+<p><strong>در عمل، این یعنی:</strong></p>
+<ul>
+  <li>لاف زدن درباره‌ی حقوق، خودرو یا دستاوردهایتان بسیار ناپسند به شمار می‌رود</li>
+  <li>معرفی خود با عنوان شغلی («من پزشک / مدیر / استاد هستم») رایج نیست</li>
+  <li>به رخ کشیدن جایگاه اجتماعی (کالاهای لوکس، نام بردن از آشنایان سرشناس) با ناخرسندی آرام و بی‌صدای جمع روبه‌رو می‌شود</li>
+  <li>به همین دلیل است که نخستین دیدارها ممکن است خوددارانه به نظر برسند؛ تعریف پرشور از خود از نظر فرهنگی ناخوشایند است</li>
+</ul>
+<p class="callout-info"><strong>برای تازه‌واردان:</strong> Janteloven را با اعتمادبه‌نفس پایین اشتباه نگیرید. اعتمادبه‌نفس واقعی است و وجود دارد؛ فقط به‌جای شکل فردی، به شکل جمعی بیان می‌شود. با کنجکاوی درباره‌ی دیگران شروع کنید، نه با رزومه‌ی خودتان.</p>
+<p>نسل‌های جوان‌تر روزبه‌روز بیشتر درباره‌ی نقش Janteloven در شکل دادن به جاه‌طلبی و کارآفرینی بحث می‌کنند. میزان تأثیر آن بسته به گروه سنی و صنعت، تفاوت چشمگیری دارد.</p>` }
       },
       {
         icon: "🏡",
@@ -7163,7 +7871,7 @@ es:`<p>Muchos expatriados en Dinamarca describen a los daneses como amigables pe
   <li><strong>Lleva comida al lugar de trabajo.</strong> Llevar dulces caseros o comida de tu cultura para compartir en el trabajo es uno de los atajos sociales más rápidos en la cultura de oficina danesa.</li>
 </ul>
 <p class="callout-info"><strong>Internations.org y meetup.com</strong> tienen comunidades activas de expatriados en Copenhague, Aarhus y Odense. Son excelentes para la conexión social inmediata mientras tus amistades danesas se desarrollan.</p>`,
-de:`<p>Viele Expats in Dänemark beschreiben Dänen als freundlich, aber schwer zu befreunden. Das stimmt — und es hat nichts mit Ihnen persönlich zu tun.</p>
+de:`<p>Viele Expats in Dänemark beschreiben Dänen als freundlich, finden es aber schwierig, sich mit ihnen anzufreunden. Das stimmt — und es hat nichts mit Ihnen persönlich zu tun.</p>
 <p><strong>Die Dynamik dänischer Freundschaften verstehen:</strong></p>
 <ul>
   <li><strong>Dänen haben bereits ihre Freunde.</strong> Die meisten Dänen kennen ihre engsten Freunde seit der Schule oder dem Studium. Ihr sozialer Kalender ist oft voll. Das ist keine Ausgrenzung — es ist einfach eine andere Sozialstruktur.</li>
@@ -7195,30 +7903,54 @@ de:`<p>Viele Expats in Dänemark beschreiben Dänen als freundlich, aber schwer 
   <li><strong>Приносьте їжу на роботу.</strong> Принести домашню випічку або страву зі своєї культури, щоб поділитися з колегами — один із найшвидших соціальних ярликів у данській офісній культурі.</li>
 </ul>
 <p class="callout-info"><strong>Internations.org і meetup.com</strong> мають активні громади іноземців у Копенгагені, Орхусі та Оденсе. Вони чудово підходять для негайного соціального контакту, поки розвиваються ваші данські дружби.</p>`,
-               pl:`<p>Zaprzyjaźnianie się z Duńczykami zajmuje czas. Ale jest możliwe. Strategie:</p>
+               pl:`<p>Budowanie bliskich przyjaźni z Duńczykami wymaga czasu. Wynika to ze wzorca kulturowego, a nie z osobistego odrzucenia. Przyjaźnie, które się zawiążą, trwają przez dziesięciolecia.</p>
+<p><strong>Jak działają duńskie przyjaźnie:</strong></p>
 <ul>
-  <li><strong>Dołącz do stowarzyszenia (forening):</strong> Duńczycy organizują się w stowarzyszeniach — sport, muzyka, hobby, wolontariat. To najlepszy sposób na poznanie ludzi.</li>
-  <li><strong>Idź na kursy językowe:</strong> Szkoła językowa to miejsce pełne podobnie myślących imigrantów i czasem Duńczyków.</li>
-  <li><strong>Bądź proaktywny w pracy:</strong> Zaproś współpracowników na kawę lub "fredagsbar" (piątkowy drink po pracy).</li>
-  <li><strong>Meetup.com:</strong> Liczne grupy angielskojęzyczne w Kopenhadze.</li>
+  <li><strong>Duńczycy mają już swoich przyjaciół.</strong> Większość Duńczyków zna swoich najbliższych przyjaciół jeszcze ze szkoły lub studiów. Ich kalendarz towarzyski jest często pełny. Nie chodzi o wykluczenie, tylko o inną strukturę społeczną.</li>
+  <li><strong>Duńczycy otwierają się powoli, ale głęboko.</strong> Duńska przyjaźń, która potrzebuje roku, by się zawiązać, przetrwa dziesięciolecia. Powierzchowne znajomości ich nie interesują.</li>
+  <li><strong>Wspólne działanie otwiera drzwi.</strong> Duńczykom łatwiej zaprzyjaźnić się z kimś przy wspólnym robieniu czegoś (sport, wolontariat, nauka na kursie) niż przy samym spotykaniu się towarzysko.</li>
 </ul>
-<p><strong>Ekspat-społeczności</strong> jako natychmiastowy kontakt społeczny, dopóki rozwijają się Twoje duńskie przyjaźnie.</p>`,
-ur:`<p>ڈنمارک میں بہت سے تارکین وطن کہتے ہیں کہ ڈینش لوگ دوستانہ ہیں لیکن دوستی کرنا مشکل ہے۔ یہ درست ہے — اور اس کا آپ سے ذاتی طور پر کوئی تعلق نہیں۔</p>
-<p><strong>ڈینش دوستی کی حرکیات کو سمجھنا:</strong></p>
+<p><strong>Sprawdzone sposoby na zbudowanie życia towarzyskiego w Danii:</strong></p>
 <ul>
-  <li><strong>ڈینش لوگوں کے پاس پہلے سے دوست ہیں۔</strong> زیادہ تر ڈینش لوگ اپنے قریبی دوستوں کو اسکول یا یونیورسٹی سے جانتے ہیں۔</li>
-  <li><strong>ڈینش آہستہ گرم ہوتے ہیں، لیکن گہرائی سے۔</strong> ایک ڈینش دوستی جو بننے میں ایک سال لیتی ہے دہائیوں تک رہے گی۔</li>
-  <li><strong>مشترکہ سرگرمی داخلے کا نقطہ ہے۔</strong> کھیل، رضاکاری، کورسز کے ذریعے دوستی ہوتی ہے۔</li>
+  <li><strong>Dołącz do forening (stowarzyszenia).</strong> W Danii działa około 100 000 stowarzyszeń dobrowolnych: kluby sportowe, zespoły muzyczne, koła dyskusyjne, kluby ogrodnicze. Jest to najskuteczniejszy sposób, by poznać Duńczyków na równej stopie. Kluby znajdziesz na <a href="https://www.dgi.dk" target="_blank" rel="noopener">dgi.dk</a> lub na stronie internetowej swojej gminy.</li>
+  <li><strong>Korzystaj z bezpłatnych lekcji duńskiego.</strong> Poznasz innych nowo przybyłych, a przy tym zaczniesz rozmawiać z Duńczykami na ich własnych warunkach.</li>
+  <li><strong>Chodź na frivillighedsmesser (targi wolontariatu).</strong> Wolontariat jest w duńskiej kulturze wysoko ceniony. Gdy przychodzisz pomagać jako wolontariusz, stajesz z innymi na równej stopie towarzyskiej.</li>
+  <li><strong>Przez pierwszy rok przyjmuj każde zaproszenie.</strong> Duńczycy zapraszają rzadko, ale szczerze. Przez pierwsze 12 miesięcy mów "tak" na wszystko, nawet jeśli brzmi nudno.</li>
+  <li><strong>Przynoś jedzenie do pracy.</strong> Domowe wypieki albo potrawy z Twojej kultury, którymi dzielisz się w pracy, są jednym z najszybszych skrótów do relacji towarzyskich w duńskiej kulturze biurowej.</li>
 </ul>
-<p><strong>ڈنمارک میں سماجی زندگی بنانے کی حکمت عملیاں:</strong></p>
+<p class="callout-info"><strong>Internations.org i meetup.com</strong> mają aktywne społeczności ekspatów w Kopenhadze, Aarhus i Odense. Świetnie się sprawdzają, gdy chcesz od razu nawiązać kontakty, zanim rozwiną się Twoje duńskie przyjaźnie.</p>`,
+ur:`<p>ڈینش لوگوں کے ساتھ گہری دوستی بنانے میں وقت لگتا ہے۔ یہ ایک ثقافتی انداز ہے، آپ کو ذاتی طور پر رد کرنا نہیں، اور جو دوستیاں بنتی ہیں وہ دہائیوں تک قائم رہتی ہیں۔</p>
+<p><strong>ڈینش دوستی کے انداز کو سمجھنا:</strong></p>
 <ul>
-  <li><strong>ایک forening (اجتمائیت) میں شامل ہوں</strong> — یہ سب سے مؤثر طریقہ ہے</li>
-  <li><strong>مفت ڈینش کلاسز لیں</strong></li>
-  <li><strong>رضاکاری کریں</strong></li>
-  <li><strong>پہلے سال ہر دعوت قبول کریں</strong></li>
-  <li><strong>Internations.org اور meetup.com</strong> پر فعال expat کمیونٹیز ہیں</li>
-</ul>`,
-          fa:`<p>دوستی نزدیک با دانمارکی‌ها زمان می‌برد. این یک الگوی فرهنگی است، نه یک رد شخصی — و دوستی‌هایی که اینجا شکل می‌گیرند معمولاً برای دهه‌ها پایدار می‌مانند.</p>` }
+  <li><strong>ڈینش لوگوں کے پہلے سے دوست ہوتے ہیں۔</strong> زیادہ تر ڈینش اپنے قریبی ترین دوستوں کو اسکول یا یونیورسٹی کے زمانے سے جانتے ہیں۔ ان کا سماجی کیلنڈر اکثر بھرا ہوتا ہے۔ یہ آپ کو الگ رکھنا نہیں، بس ایک مختلف سماجی ڈھانچہ ہے۔</li>
+  <li><strong>ڈینش آہستہ کھلتے ہیں، لیکن گہرائی سے۔</strong> جو ڈینش دوستی بننے میں ایک سال لیتی ہے وہ دہائیوں تک رہے گی۔ انہیں سطحی تعلقات میں دلچسپی نہیں ہوتی۔</li>
+  <li><strong>مشترکہ سرگرمی ہی داخلے کا راستہ ہے۔</strong> ڈینش لوگوں کے لیے محض میل جول کے بجائے مل کر کچھ کرنے کے ذریعے دوستی کرنا زیادہ آسان ہوتا ہے: کھیل، رضاکارانہ کام، کورس کا کام۔</li>
+</ul>
+<p><strong>ڈنمارک میں سماجی زندگی بنانے کی آزمودہ حکمت عملیاں:</strong></p>
+<ul>
+  <li><strong>کسی forening (انجمن) میں شامل ہوں۔</strong> ڈنمارک میں تقریباً 100,000 رضاکارانہ انجمنیں ہیں: کھیلوں کے کلب، موسیقی کے گروپ، مباحثہ سوسائٹیاں، باغبانی کے کلب۔ ڈینش لوگوں سے برابری کی بنیاد پر ملنے کا یہ واحد سب سے مؤثر طریقہ ہے۔ کلب <a href="https://www.dgi.dk" target="_blank" rel="noopener">dgi.dk</a> یا اپنی میونسپلٹی کی ویب سائٹ پر تلاش کریں۔</li>
+  <li><strong>مفت ڈینش کلاسز لیں۔</strong> آپ دوسرے نئے آنے والوں سے ملیں گے اور ساتھ ہی ڈینش لوگوں سے ان کی اپنی شرائط پر بات چیت کرنے کے قابل ہونے لگیں گے۔</li>
+  <li><strong>frivillighedsmesser (رضاکاری کے میلوں) میں جائیں۔</strong> ڈینش ثقافت میں رضاکارانہ کام کی بہت قدر کی جاتی ہے۔ رضاکاری کے لیے آگے آنا آپ کو سماجی طور پر برابری کی سطح پر لا کھڑا کرتا ہے۔</li>
+  <li><strong>پہلے سال ہر دعوت قبول کریں۔</strong> ڈینش لوگ کم ہی دعوت دیتے ہیں لیکن خلوص سے دیتے ہیں۔ پہلے 12 ماہ میں ہر چیز کے لیے ہاں کہیں، چاہے وہ بور ہی کیوں نہ لگے۔</li>
+  <li><strong>کام کی جگہ پر کھانا لے کر جائیں۔</strong> گھر میں بنی بیکری کی چیزیں یا اپنی ثقافت کا کھانا دفتر میں سب کے ساتھ بانٹنے کے لیے لانا ڈینش دفتری ثقافت میں سماجی تعلقات بنانے کے تیز ترین طریقوں میں سے ایک ہے۔</li>
+</ul>
+<p class="callout-info"><strong>Internations.org اور meetup.com</strong> پر کوپن ہیگن، Aarhus اور Odense میں غیر ملکیوں کی فعال کمیونٹیز موجود ہیں۔ جب تک آپ کی ڈینش دوستیاں پروان چڑھتی ہیں، فوری سماجی روابط کے لیے یہ بہترین ہیں۔</p>`,
+          fa:`<p>ساختن دوستی‌های نزدیک با دانمارکی‌ها زمان می‌برد. این یک الگوی فرهنگی است، نه طرد شخصی شما، و دوستی‌هایی که شکل می‌گیرند دهه‌ها دوام می‌آورند.</p>
+<p><strong>شناخت پویایی دوستی در دانمارک:</strong></p>
+<ul>
+  <li><strong>دانمارکی‌ها از قبل دوستان خود را دارند.</strong> بیشتر دانمارکی‌ها نزدیک‌ترین دوستانشان را از دوران مدرسه یا دانشگاه می‌شناسند. برنامه‌ی اجتماعی‌شان اغلب پر است. این طرد کردن نیست؛ فقط ساختار اجتماعی متفاوتی است.</li>
+  <li><strong>دانمارکی‌ها به‌تدریج صمیمی می‌شوند، اما صمیمیتشان عمیق است.</strong> دوستی دانمارکی‌ای که یک سال طول می‌کشد تا شکل بگیرد، دهه‌ها دوام می‌آورد. آن‌ها به رابطه‌های سطحی علاقه‌ای ندارند.</li>
+  <li><strong>فعالیت مشترک راه ورود است.</strong> برای دانمارکی‌ها دوست شدن از طریق انجام کارهای مشترک (ورزش، کار داوطلبانه، دوره‌های آموزشی) آسان‌تر از معاشرت صرف است.</li>
+</ul>
+<p><strong>راهکارهای آزموده برای ساختن زندگی اجتماعی در دانمارک:</strong></p>
+<ul>
+  <li><strong>به یک forening (انجمن) بپیوندید.</strong> دانمارک حدود ۱۰۰٬۰۰۰ انجمن داوطلبانه دارد: باشگاه‌های ورزشی، گروه‌های موسیقی، انجمن‌های مناظره، باشگاه‌های باغبانی. این مؤثرترین راه برای آشنایی با دانمارکی‌ها در جایگاهی برابر است. باشگاه‌ها را در <a href="https://www.dgi.dk" target="_blank" rel="noopener">dgi.dk</a> یا وب‌سایت شهرداری خود پیدا کنید.</li>
+  <li><strong>در کلاس‌های رایگان زبان دانمارکی شرکت کنید.</strong> هم با تازه‌واردان دیگر آشنا می‌شوید و هم کم‌کم می‌توانید با دانمارکی‌ها به زبان و شیوه‌ی خودشان ارتباط برقرار کنید.</li>
+  <li><strong>در frivillighedsmesser (نمایشگاه‌های کار داوطلبانه) شرکت کنید.</strong> کار داوطلبانه در فرهنگ دانمارک ارزش زیادی دارد. حضور به‌عنوان داوطلب، شما را از نظر اجتماعی در جایگاهی برابر قرار می‌دهد.</li>
+  <li><strong>در سال اول هر دعوتی را بپذیرید.</strong> دانمارکی‌ها کم دعوت می‌کنند، اما صادقانه. در ۱۲ ماه اول به همه چیز «بله» بگویید، حتی اگر کسل‌کننده به نظر برسد.</li>
+  <li><strong>برای محل کار خوراکی ببرید.</strong> بردن کیک و شیرینی خانگی یا غذایی از فرهنگ خودتان برای تقسیم با همکاران، یکی از سریع‌ترین میان‌برهای اجتماعی در فرهنگ اداری دانمارک است.</li>
+</ul>
+<p class="callout-info"><strong>Internations.org و meetup.com</strong> جامعه‌های فعالی از خارجی‌های مقیم در کپنهاگ، آرهوس و اودنسه دارند. این‌ها برای ارتباط اجتماعی فوری، تا زمانی که دوستی‌های دانمارکی‌تان شکل می‌گیرد، عالی هستند.</p>` }
       },
       {
         icon: "🎪",
@@ -7293,26 +8025,36 @@ de:`<p>Dänemark hat rund <strong>100.000 freiwillige Vereine (Foreninger)</stro
   <li><strong>Frivilligforeninger</strong> — волонтерські організації. Червоний Хрест Данії (<a href="https://www.rodekors.dk" target="_blank" rel="noopener">rodekors.dk</a>) та багато місцевих організацій завжди потребують волонтерів.</li>
 </ul>
 <p><strong>ForeningsPortalen:</strong> У вашому муніципалітеті, ймовірно, є портал зі списком усіх місцевих об'єднань. Знайдіть його за запитом "[назва муніципалітету] foreningsportal".</p>`,
-               pl:`<p><strong>Foreningsliv</strong> (życie stowarzyszeniowe) jest rdzeniem duńskiej kultury obywatelskiej. Dania ma ok. 100 000 zarejestrowanych stowarzyszeń — na 6 milionów mieszkańców.</p>
-<p><strong>Rodzaje stowarzyszeń:</strong></p>
+               pl:`<p>W Danii działa około <strong>100 000 stowarzyszeń dobrowolnych (foreninger)</strong>, więcej na mieszkańca niż w niemal każdym innym kraju na świecie. Kluby sportowe, chóry, partie polityczne, stowarzyszenia rodziców, kluby modelarstwa kolejowego, towarzystwa szachowe. Jeśli coś da się w Danii robić wspólnie, niemal na pewno istnieje do tego stowarzyszenie.</p>
+<p><strong>Dlaczego ma to dla Ciebie znaczenie:</strong> Forening jest sposobem, w jaki duńskie społeczeństwo organizuje życie wspólnoty. Jest też główną drogą do życia towarzyskiego dla nowo przybyłych: przystąpienie do stowarzyszenia od razu daje Ci stały, uporządkowany powód, by regularnie widywać tych samych ludzi, a na tym opiera się duńska przyjaźń.</p>
+<p><strong>Rodzaje foreninger, które warto znać:</strong></p>
 <ul>
-  <li>Sportowe: piłka nożna, badminton, wioślarstwo, triathlon — dla wszystkich poziomów</li>
-  <li>Kulturalne: chóry, orkiestry, teatry amatorskie</li>
-  <li>Polityczne i obywatelskie</li>
-  <li>Hobbystyczne: ogrodnictwo, gry planszowe, gotowanie</li>
-  <li>Wolontariackie: Røde Kors (Czerwony Krzyż), Kirkens Korshær itp.</li>
+  <li><strong>Idrætsforeninger</strong>: kluby sportowe. Piłka nożna, piłka ręczna, pływanie, bieganie, kolarstwo, badminton. Większość jest przyjazna rodzinom i niedroga (członkostwo 500–2 000 DKK/rok). <a href="https://www.dgi.dk" target="_blank" rel="noopener">Znajdź kluby przez DGI</a></li>
+  <li><strong>Musikforeninger / Kor</strong>: chóry i zespoły muzyczne. Bardzo popularne. Wspólne śpiewanie jest jedną z wielkich duńskich tradycji towarzyskich.</li>
+  <li><strong>Grundejerforeninger / Beboerforeninger</strong>: stowarzyszenia właścicieli domów i lokatorów. Jeśli mieszkasz na danym osiedlu, możesz automatycznie być członkiem i mieć głos w lokalnych decyzjach.</li>
+  <li><strong>Frivilligforeninger</strong>: organizacje wolontariackie. Duński Czerwony Krzyż (<a href="https://www.rodekors.dk" target="_blank" rel="noopener">rodekors.dk</a>) i wiele lokalnych organizacji zawsze potrzebuje wolontariuszy.</li>
 </ul>
-<p>Znajdź stowarzyszenia przez wyszukiwanie "[nazwa gminy] foreningsportal".</p>`,
-ur:`<p><strong>Foreningsliv</strong> (اجتمائی زندگی) ڈینش شہری ثقافت کے مرکز میں ہے۔ ڈنمارک میں 6 ملین باشندوں کے لیے تقریباً 100,000 رجسٹرڈ اجتمائیتیں ہیں۔</p>
-<p><strong>اجتمائیتوں کی اقسام:</strong></p>
+<p><strong>ForeningsPortalen:</strong> Twoja gmina prawdopodobnie ma portal z listą wszystkich lokalnych stowarzyszeń. Wyszukaj "[nazwa gminy] foreningsportal", aby znaleźć swój.</p>`,
+ur:`<p>ڈنمارک میں تقریباً <strong>100,000 رضاکارانہ انجمنیں (foreninger)</strong> ہیں، جو آبادی کے تناسب سے دنیا کے تقریباً کسی بھی ملک سے زیادہ ہیں۔ کھیلوں کے کلب، کوائر، سیاسی جماعتیں، والدین کی انجمنیں، ماڈل ٹرین کلب، شطرنج سوسائٹیاں۔ اگر ڈنمارک میں کوئی کام مل کر کیا جا سکتا ہے تو تقریباً یقینی طور پر اس کے لیے کوئی انجمن موجود ہے۔</p>
+<p><strong>یہ آپ کے لیے کیوں اہم ہے:</strong> forening ہی وہ طریقہ ہے جس سے ڈینش معاشرہ اپنی اجتماعی زندگی منظم کرتا ہے۔ یہ نئے آنے والوں کے لیے سماجی زندگی میں آگے بڑھنے کی سب سے بنیادی سیڑھی بھی ہے: کسی ایک انجمن میں شامل ہوتے ہی آپ کو انہی لوگوں سے باقاعدگی سے ملنے کی ایک منظم وجہ مل جاتی ہے، اور یہی ڈینش دوستی کی بنیاد ہے۔</p>
+<p><strong>foreninger کی وہ اقسام جن کے بارے میں جاننا مفید ہے:</strong></p>
 <ul>
-  <li>کھیل: فٹ بال، بیڈمنٹن، تیراکی، سائیکلنگ — تمام سطحوں کے لیے</li>
-  <li>ثقافتی: کوئر، آرکسٹرا، ڈراما گروپس</li>
-  <li>رضاکاری: Røde Kors (ریڈ کراس)، Kirkens Korshær وغیرہ</li>
-  <li>شوق: باغبانی، بورڈ گیمز، کھانا پکانا</li>
+  <li><strong>Idrætsforeninger</strong>: کھیلوں کے کلب۔ فٹ بال، ہینڈ بال، تیراکی، دوڑ، سائیکلنگ، بیڈمنٹن۔ زیادہ تر خاندانوں کے لیے موزوں اور سستے ہیں (رکنیت 500–2,000 DKK/سال)۔ <a href="https://www.dgi.dk" target="_blank" rel="noopener">DGI کے ذریعے کلب تلاش کریں</a></li>
+  <li><strong>Musikforeninger / Kor</strong>: کوائر اور موسیقی کے گروپ۔ بہت عام ہیں۔ مل کر گانا ڈنمارک کی عظیم سماجی روایات میں سے ایک ہے۔</li>
+  <li><strong>Grundejerforeninger / Beboerforeninger</strong>: مکان مالکان اور کرایہ داروں کی انجمنیں۔ اگر آپ کسی محلے میں رہتے ہیں تو ہو سکتا ہے آپ خودبخود اس کے رکن ہوں اور مقامی فیصلوں میں آپ کی بھی رائے ہو۔</li>
+  <li><strong>Frivilligforeninger</strong>: رضاکار تنظیمیں۔ Red Cross Denmark (<a href="https://www.rodekors.dk" target="_blank" rel="noopener">rodekors.dk</a>) اور بہت سی مقامی تنظیموں کو ہمیشہ رضاکاروں کی ضرورت رہتی ہے۔</li>
 </ul>
-<p>"[میونسپلٹی نام] foreningsportal" تلاش کر کے اجتمائیتیں تلاش کریں۔</p>`,
-          fa:`<p><strong>Foreningsliv</strong> (زندگی انجمنی) در مرکز فرهنگ مدنی دانمارکی قرار دارد. دانمارک حدود ۱۰۰٬۰۰۰ انجمن ثبت‌شده برای ۶ میلیون ساکن دارد.</p>` }
+<p><strong>ForeningsPortalen:</strong> غالباً آپ کی میونسپلٹی کا ایک پورٹل ہے جس میں تمام مقامی انجمنوں کی فہرست موجود ہے۔ اپنا پورٹل تلاش کرنے کے لیے "[میونسپلٹی کا نام] foreningsportal" سرچ کریں۔</p>`,
+          fa:`<p>دانمارک حدود <strong>۱۰۰٬۰۰۰ انجمن داوطلبانه (foreninger)</strong> دارد؛ نسبت به جمعیت، بیشتر از تقریباً هر کشور دیگری در جهان. باشگاه‌های ورزشی، گروه‌های کر، احزاب سیاسی، انجمن‌های والدین، باشگاه‌های قطار مدل، انجمن‌های شطرنج. اگر کاری را بتوان در دانمارک به‌صورت جمعی انجام داد، تقریباً به‌طور قطع انجمنی برای آن وجود دارد.</p>
+<p><strong>چرا این برای شما مهم است:</strong> انجمن (forening) شیوه‌ای است که جامعه‌ی دانمارک با آن زندگی جمعی را سازمان می‌دهد. همچنین اصلی‌ترین نردبان اجتماعی برای تازه‌واردان است: پیوستن به یک انجمن بلافاصله دلیلی منظم به شما می‌دهد تا افراد ثابتی را به‌طور مرتب ببینید، و این پایه‌ی دوستی در دانمارک است.</p>
+<p><strong>انواع foreninger که خوب است بشناسید:</strong></p>
+<ul>
+  <li><strong>Idrætsforeninger</strong>: باشگاه‌های ورزشی. فوتبال، هندبال، شنا، دویدن، دوچرخه‌سواری، بدمینتون. بیشترشان مناسب خانواده‌ها و مقرون‌به‌صرفه‌اند (حق عضویت ۵۰۰ تا ۲٬۰۰۰ DKK در سال). <a href="https://www.dgi.dk" target="_blank" rel="noopener">پیدا کردن باشگاه‌ها از طریق DGI</a></li>
+  <li><strong>Musikforeninger / Kor</strong>: گروه‌های کر و گروه‌های موسیقی. بسیار رایج‌اند. آواز خواندن دسته‌جمعی یکی از سنت‌های بزرگ اجتماعی دانمارک است.</li>
+  <li><strong>Grundejerforeninger / Beboerforeninger</strong>: انجمن‌های صاحبان خانه و مستأجران. اگر در یک محله زندگی می‌کنید، ممکن است خودبه‌خود عضو باشید و در تصمیم‌های محلی حق اظهار نظر داشته باشید.</li>
+  <li><strong>Frivilligforeninger</strong>: سازمان‌های داوطلبانه. Red Cross Denmark (<a href="https://www.rodekors.dk" target="_blank" rel="noopener">rodekors.dk</a>) و بسیاری از سازمان‌های محلی همیشه به داوطلب نیاز دارند.</li>
+</ul>
+<p><strong>ForeningsPortalen:</strong> شهرداری شما احتمالاً پورتالی دارد که همه‌ی انجمن‌های محلی را فهرست می‌کند. برای پیدا کردن آن، عبارت «[نام شهرداری] foreningsportal» را جست‌وجو کنید.</p>` }
       },
       {
         icon: "🎉",
@@ -7415,26 +8157,48 @@ de:`<p>Die dänischen Kulturmomente zu kennen hilft Ihnen dabei, teilzunehmen �
   <tr><td><strong>Грудень</strong></td><td>Jul (Різдво)</td><td>Відзначається 24 грудня (Juleaften), а не 25-го. Сім'ї беруться за руки і ходять навколо різдвяної ялинки. Æbleskiver, gløgg, risalamande з прихованим мигдалем.</td></tr>
 </table>
 <p><strong>Офіційні свята (helligdage), коли все закрите:</strong> Новий рік, Великий четвер, Страсна п'ятниця, Великодній понеділок, Вознесіння, Духів понеділок, Grundlovsdag (5 червня, частково), Святвечір 24 грудня (рання закривалка), 25 і 26 грудня. Примітка: <strong>Store Bededag (Великий день молитви) скасовано 1 січня 2024 року</strong> — він більше не є вихідним днем. Працівники отримали невелике щорічне підвищення зарплати як компенсацію.</p>`,
-               pl:`<p>Duńskie święta i ważne daty kulturalne:</p>
-<ul>
-  <li><strong>Fastelavn</strong> (luty): karnawał dla dzieci — przebieranki i słodycze</li>
-  <li><strong>Påske (Wielkanoc)</strong>: ważne święto rodzinne; wiele sklepów zamkniętych przez tydzień</li>
-  <li><strong>Store Bededag</strong>: zniesione jako dzień wolny w 2023 r. (kontrowersyjne — pracownicy dostali małą podwyżkę jako kompensatę)</li>
-  <li><strong>Grundlovsdag (5 czerwca)</strong>: Dzień Konstytucji — dzień wolny</li>
-  <li><strong>Sankthansaften (23 czerwca)</strong>: noc świętojańska — ogniska i piosenki</li>
-  <li><strong>Jul (Boże Narodzenie)</strong>: centralne święto — julefrokost (świąteczne lunche) w pracy od listopada</li>
-  <li><strong>Nytårsaften (31 grudnia)</strong>: sylwester z fajerwerkami</li>
-</ul>`,
-ur:`<p>ڈنمارک کی ثقافتی تعطیلات اور اہم تاریخیں:</p>
-<ul>
-  <li><strong>Fastelavn</strong> (فروری): بچوں کا کارنوال — لباس اور مٹھائیاں</li>
-  <li><strong>Påske (عید الفصح):</strong> اہم خاندانی تہوار؛ بہت سی دکانیں ہفتے بھر بند</li>
-  <li><strong>Grundlovsdag (5 جون):</strong> آئین کا دن — عام تعطیل</li>
-  <li><strong>Sankthansaften (23 جون):</strong> سنت یوحنا کی رات — آگ اور گانے</li>
-  <li><strong>Jul (کرسمس):</strong> مرکزی تہوار — کام پر julefrokost (تہوار کے لنچ) نومبر سے</li>
-  <li><strong>Nytårsaften (31 دسمبر):</strong> آتش بازی کے ساتھ نیا سال</li>
-</ul>`,
-          fa:`<p>تعطیلات و تاریخ‌های مهم فرهنگی دانمارک:</p>` }
+               pl:`<p>Znajomość ważnych momentów duńskiej kultury pomoże Ci w nich uczestniczyć i nie zostać kolegą z pracy, który umówił spotkanie na ważne święto.</p>
+<table class="info-table">
+  <tr><th>Data / okres</th><th>Święto / tradycja</th><th>Co się właściwie dzieje</th></tr>
+  <tr><td><strong>Styczeń</strong></td><td>Nytårsforsæt</td><td>Postanowienia noworoczne traktowane poważnie. Siłownie przeżywają oblężenie.</td></tr>
+  <tr><td><strong>Luty/marzec</strong></td><td>Fastelavn</td><td>Duński karnawał. Dzieci przebierają się i biją w beczkę (slå katten af tønden). Wszędzie bułeczki zapustne (fastelavnsboller).</td></tr>
+  <tr><td><strong>Kwiecień</strong></td><td>Påske (Wielkanoc)</td><td>4-dniowy weekend (od czwartku do poniedziałku). Duńczycy wyjeżdżają do domków letniskowych. Czekoladowe jajka, żonkile, żółte dekoracje.</td></tr>
+  <tr><td><strong>4–5 maja</strong></td><td>Dzień Wyzwolenia</td><td>Świece w oknach o 10 wieczorem 4 maja, na pamiątkę końca okupacji w czasie II wojny światowej w 1945 roku. Ma dla Duńczyków głębokie znaczenie.</td></tr>
+  <tr><td><strong>5 czerwca</strong></td><td>Grundlovsdag</td><td>Duński Dzień Konstytucji, święto państwowe. Przemówienia polityczne w parkach.</td></tr>
+  <tr><td><strong>23 czerwca</strong></td><td>Sankt Hans Aften</td><td>Noc świętojańska. Ogniska na plażach w całej Danii. Pali się kukłę czarownicy (czarownica odlatuje na Bloksbjerg). Jedna z najpiękniejszych duńskich tradycji.</td></tr>
+  <tr><td><strong>Lipiec i sierpień</strong></td><td>Sommerferie</td><td>Dania praktycznie się zatrzymuje. Biura pustoszeją. Duńczycy wyjeżdżają do swojego sommerhus (domku letniskowego). Nie planuj w lipcu żadnych ważnych spotkań.</td></tr>
+  <tr><td><strong>Listopad</strong></td><td>Mortensaften (10 listopada)</td><td>Święto św. Marcina. Duńczycy jedzą pieczoną kaczkę. Jedno z najbardziej lubianych w Danii nieoficjalnych świąt kulinarnych.</td></tr>
+  <tr><td><strong>Grudzień</strong></td><td>Jul (Boże Narodzenie)</td><td>Obchodzone 24 grudnia (Juleaften), nie 25. Rodziny trzymają się za ręce i chodzą wokół choinki. Æbleskiver, gløgg, risalamande z ukrytym migdałem.</td></tr>
+</table>
+<p><strong>Dni ustawowo wolne (helligdage), gdy wszystko jest zamknięte:</strong> Nowy Rok, Wielki Czwartek, Wielki Piątek, Poniedziałek Wielkanocny, Wniebowstąpienie, Poniedziałek Zielonoświątkowy, Dzień Konstytucji (5 czerwca, częściowo), Boże Narodzenie: 24 grudnia (wcześniejsze zamknięcie), 25 grudnia i 26 grudnia. Uwaga: <strong>Store Bededag (Wielki Dzień Modlitwy) zniesiono 1 stycznia 2024 r.</strong> i nie jest już dniem wolnym. W ramach rekompensaty pracownicy otrzymali niewielką roczną podwyżkę wynagrodzenia.</p>`,
+ur:`<p>ڈنمارک کے ثقافتی مواقع کو سمجھنا آپ کو ان میں شریک ہونے میں مدد دے گا، اور آپ اس ساتھی بننے سے بچ جائیں گے جس نے کسی بڑی تعطیل کے دن میٹنگ رکھ دی ہو۔</p>
+<table class="info-table">
+  <tr><th>تاریخ / مدت</th><th>تعطیل / روایت</th><th>اصل میں کیا ہوتا ہے</th></tr>
+  <tr><td><strong>جنوری</strong></td><td>Nytårsforsæt</td><td>نئے سال کے عہد سنجیدگی سے لیے جاتے ہیں۔ جم سب سے زیادہ بھرے ہوتے ہیں۔</td></tr>
+  <tr><td><strong>فروری/مارچ</strong></td><td>Fastelavn</td><td>ڈینش کارنیوال۔ بچے بھیس بدل کر تیار ہوتے ہیں اور ایک پیپے پر ضربیں لگاتے ہیں (slå katten af tønden)۔ ہر جگہ Fastelavn کے بن (fastelavnsboller) ملتے ہیں۔</td></tr>
+  <tr><td><strong>اپریل</strong></td><td>Påske (ایسٹر)</td><td>4 دن کا ویک اینڈ (جمعرات تا پیر)۔ ڈینش لوگ اپنے سمر ہاؤسز میں چلے جاتے ہیں۔ چاکلیٹ کے انڈے، نرگس کے پھول، پیلی سجاوٹ۔</td></tr>
+  <tr><td><strong>4–5 مئی</strong></td><td>یومِ آزادی</td><td>4 مئی کو رات 10 بجے کھڑکیوں میں موم بتیاں جلائی جاتی ہیں، 1945 میں دوسری جنگ عظیم کے دوران قبضے کے خاتمے کی یاد میں۔ ڈینش لوگوں کے لیے اس کی گہری اہمیت ہے۔</td></tr>
+  <tr><td><strong>5 جون</strong></td><td>Grundlovsdag</td><td>ڈنمارک کا یومِ آئین، عام تعطیل۔ پارکوں میں سیاسی تقاریر۔</td></tr>
+  <tr><td><strong>23 جون</strong></td><td>Sankt Hans Aften</td><td>وسطِ گرما کا تہوار۔ پورے ڈنمارک میں ساحلوں پر الاؤ جلائے جاتے ہیں۔ ایک چڑیل کا پتلا جلایا جاتا ہے (چڑیل Bloksbjerg کو روانہ ہو جاتی ہے)۔ ڈنمارک کی سب سے خوبصورت روایات میں سے ایک۔</td></tr>
+  <tr><td><strong>جولائی تا اگست</strong></td><td>Sommerferie</td><td>ڈنمارک عملاً رک جاتا ہے۔ دفاتر خالی ہو جاتے ہیں۔ ڈینش لوگ اپنے sommerhus (سمر ہاؤس) چلے جاتے ہیں۔ جولائی میں کوئی اہم میٹنگ نہ رکھیں۔</td></tr>
+  <tr><td><strong>نومبر</strong></td><td>Mortensaften (10 نومبر)</td><td>سینٹ مارٹن کا تہوار۔ ڈینش لوگ بھنی ہوئی بطخ کھاتے ہیں۔ ڈنمارک میں کھانے سے جڑی سب سے پسندیدہ غیر سرکاری تعطیلات میں سے ایک۔</td></tr>
+  <tr><td><strong>دسمبر</strong></td><td>Jul (کرسمس)</td><td>24 دسمبر (Juleaften) کو منایا جاتا ہے، 25 کو نہیں۔ خاندان کے افراد ہاتھ پکڑ کر کرسمس ٹری کے گرد چکر لگاتے ہیں۔ Æbleskiver، gløgg، اور risalamande جس میں ایک بادام چھپا ہوتا ہے۔</td></tr>
+</table>
+<p><strong>عام تعطیلات (helligdage) جن میں سب کچھ بند ہوتا ہے:</strong> نئے سال کا دن، مقدس جمعرات، گڈ فرائیڈے، ایسٹر کا پیر، عیدِ صعود، پینتکوست کا پیر، یومِ آئین (5 جون، جزوی)، کرسمس 24 دسمبر (جلد بندش)، 25 دسمبر اور 26 دسمبر۔ نوٹ: <strong>Store Bededag (دعا کا عظیم دن) 1 جنوری 2024 کو ختم کر دیا گیا</strong>، اب یہ عام تعطیل نہیں ہے۔ اس کے معاوضے کے طور پر کارکنوں کی سالانہ تنخواہ میں معمولی اضافہ کیا گیا۔</p>`,
+          fa:`<p>شناخت مناسبت‌های فرهنگی دانمارک به شما کمک می‌کند در آن‌ها شرکت کنید و آن همکاری نباشید که در یک تعطیلی مهم جلسه گذاشته است.</p>
+<table class="info-table">
+  <tr><th>تاریخ / دوره</th><th>تعطیلی / سنت</th><th>آنچه واقعاً اتفاق می‌افتد</th></tr>
+  <tr><td><strong>ژانویه</strong></td><td>Nytårsforsæt</td><td>تصمیم‌های سال نو جدی گرفته می‌شوند. باشگاه‌های بدنسازی در اوج شلوغی‌اند.</td></tr>
+  <tr><td><strong>فوریه/مارس</strong></td><td>Fastelavn</td><td>کارناوال دانمارکی. کودکان لباس مبدل می‌پوشند و به یک بشکه ضربه می‌زنند (slå katten af tønden). نان‌های شیرین Fastelavn (fastelavnsboller) همه‌جا پیدا می‌شود.</td></tr>
+  <tr><td><strong>آوریل</strong></td><td>Påske (عید پاک)</td><td>تعطیلی آخر هفته‌ی ۴ روزه (پنجشنبه تا دوشنبه). دانمارکی‌ها به خانه‌های تابستانی می‌روند. تخم‌مرغ‌های شکلاتی، گل نرگس، تزئینات زرد.</td></tr>
+  <tr><td><strong>۴ و ۵ مه</strong></td><td>روز آزادی</td><td>روشن کردن شمع در پنجره‌ها ساعت ۱۰ شب در ۴ مه، به یاد پایان اشغال در جنگ جهانی دوم در سال ۱۹۴۵. برای دانمارکی‌ها بسیار پرمعناست.</td></tr>
+  <tr><td><strong>۵ ژوئن</strong></td><td>Grundlovsdag</td><td>روز قانون اساسی دانمارک، تعطیل رسمی. سخنرانی‌های سیاسی در پارک‌ها.</td></tr>
+  <tr><td><strong>۲۳ ژوئن</strong></td><td>Sankt Hans Aften</td><td>نیمه‌ی تابستان. آتش‌های بزرگ در ساحل‌های سراسر دانمارک. پیکره‌ی یک جادوگر را می‌سوزانند (جادوگر به Bloksbjerg می‌رود). یکی از زیباترین سنت‌های دانمارکی.</td></tr>
+  <tr><td><strong>ژوئیه تا اوت</strong></td><td>Sommerferie</td><td>دانمارک عملاً از حرکت می‌ایستد. دفترها خالی می‌شوند. دانمارکی‌ها به sommerhus (خانه‌ی تابستانی) خود می‌روند. در ماه ژوئیه هیچ جلسه‌ی مهمی برنامه‌ریزی نکنید.</td></tr>
+  <tr><td><strong>نوامبر</strong></td><td>Mortensaften (۱۰ نوامبر)</td><td>جشن قدیس مارتین. دانمارکی‌ها اردک بریان می‌خورند. یکی از محبوب‌ترین مناسبت‌های غذایی غیررسمی دانمارک.</td></tr>
+  <tr><td><strong>دسامبر</strong></td><td>Jul (کریسمس)</td><td>در ۲۴ دسامبر (Juleaften) جشن گرفته می‌شود، نه ۲۵ دسامبر. اعضای خانواده دست یکدیگر را می‌گیرند و دور درخت کریسمس راه می‌روند. Æbleskiver، gløgg و risalamande با بادام پنهان.</td></tr>
+</table>
+<p><strong>تعطیلات رسمی (helligdage) که در آن‌ها همه‌جا تعطیل است:</strong> روز سال نو، پنجشنبه‌ی مقدس، جمعه‌ی نیک، دوشنبه‌ی عید پاک، روز عروج، دوشنبه‌ی پنطیکاست، روز قانون اساسی (۵ ژوئن، تعطیلی جزئی)، کریسمس ۲۴ دسامبر (تعطیلی زودهنگام)، ۲۵ دسامبر و ۲۶ دسامبر. توجه: <strong>Store Bededag (روز بزرگ دعا) در ۱ ژانویه ۲۰۲۴ لغو شد</strong> و دیگر تعطیل رسمی نیست. کارکنان به‌عنوان جبران، افزایش سالانه‌ی اندکی در حقوق دریافت کردند.</p>` }
       },
       {
         icon: "🍞",
@@ -7519,7 +8283,7 @@ es:`<p>La cultura gastronómica danesa ha experimentado una revolución desde qu
   <li><strong>Wienerbrød</strong> — lo que el resto del mundo llama "Danish pastry". Cómpralo en una panadería local, no en un supermercado.</li>
 </ul>
 <p><strong>Supermercados:</strong> Netto y Rema 1000 son los más baratos. Lidl y Aldi también ofrecen muy buena relación calidad-precio. Meny es de gama media con productos de mejor calidad. (Nota: Irma, la histórica cadena premium, fue clausurada por Coop en 2024 — sus tiendas fueron rebautizadas principalmente como Brugsen.) <strong>Consejo de ahorro:</strong> Usa la app <strong>Too Good To Go</strong> (muy utilizada en Dinamarca) para comprar comida sobrante de panaderías y restaurantes con un 60–70% de descuento.</p>`,
-de:`<p>Die dänische Esskultur hat seit Noma Kopenhagen auf die globale kulinarische Landkarte gebracht eine Revolution erlebt. Der dänische Essalltag unterscheidet sich jedoch deutlich von der Spitzengastronomie.</p>
+de:`<p>Die dänische Esskultur hat, seit Noma Kopenhagen auf die globale kulinarische Landkarte gebracht hat, eine Revolution erlebt. Der dänische Essalltag unterscheidet sich jedoch deutlich von der Spitzengastronomie.</p>
 <p><strong>Der tägliche Mahlzeiten-Rhythmus:</strong></p>
 <ul>
   <li><strong>Morgenmad (Frühstück):</strong> Typischerweise leicht — Rugbrød (dunkles Roggenbrot) mit Käse oder Leverpostej (Leberpastete), oder Joghurt mit Müsli. Dänen frühstücken zu Hause, selten im Café.</li>
@@ -7551,31 +8315,54 @@ de:`<p>Die dänische Esskultur hat seit Noma Kopenhagen auf die globale kulinari
   <li><strong>Wienerbrød</strong> — те, що решта світу називає "Danish pastry" (данська випічка). Купуйте у місцевого пекаря, а не в супермаркеті.</li>
 </ul>
 <p><strong>Супермаркети:</strong> Netto і Rema 1000 найдешевші. Lidl і Aldi також дуже вигідні. Meny — середнього класу з кращою якістю продуктів. (Примітка: Irma, історична преміум-мережа, була закрита Coop у 2024 році — більшість магазинів перейменовані на Brugsen.) <strong>Порада для економії:</strong> Використовуйте додаток <strong>Too Good To Go</strong> (широко вживаний у Данії), щоб купувати залишкову їжу з пекарень і ресторанів зі знижкою 60–70%.</p>`,
-               pl:`<p>Duńska kuchnia jest skromna, ale smaczna. Kluczowe elementy:</p>
+               pl:`<p>Duńska kultura jedzenia przeszła rewolucję, odkąd Noma umieściła Kopenhagę na światowej mapie kulinarnej. Jednak codzienne jedzenie Duńczyków wyraźnie różni się od wykwintnej kuchni restauracyjnej.</p>
+<p><strong>Codzienny rytm posiłków:</strong></p>
 <ul>
-  <li><strong>Smørrebrød</strong>: kanapka na razowym chlebie (rugbrød) z różnymi dodatkami — codzienne duńskie danie</li>
-  <li><strong>Rugbrød</strong>: ciemny chleb żytni na zakwasie — podstawa diety</li>
-  <li><strong>Frikadeller</strong>: kotlety mielone podawane z ziemniakami i sosem</li>
-  <li><strong>Wieprzowina</strong>: Dania jest jednym z największych producentów wieprzowiny na świecie</li>
-  <li><strong>Nowe duńskie gotowanie</strong>: Noma zrewolucjonizowała gastronomię — restauracje z gwiazdkami Michelin rozsiane po Kopenhadze</li>
+  <li><strong>Morgenmad (śniadanie):</strong> Zwykle lekkie: rugbrød (ciemny chleb żytni) z serem lub leverpostej (pasztetem z wątróbki) albo jogurt z musli. Duńczycy jedzą śniadanie w domu, rzadko w kawiarniach.</li>
+  <li><strong>Frokost (lunch):</strong> Główny posiłek dnia pracy. Często smørrebrød, czyli otwarte kanapki na chlebie żytnim z dodatkami (sild/śledź, pieczeń wołowa, jajko, krewetki). W wielu miejscach pracy działa wspólny system lunchowy (kantineordning).</li>
+  <li><strong>Aftensmad (kolacja):</strong> Zwykle między 6 a 7 wieczorem. Główny ciepły posiłek. Często z ziemniakami (kartofler): Duńczycy jedzą więcej ziemniaków na mieszkańca niż mieszkańcy niemal każdego innego kraju UE.</li>
 </ul>
-<p>Użyj aplikacji <strong>Too Good To Go</strong> (popularna w Danii), by kupować niesprzedaną żywność z piekarni i restauracji ze zniżką 60–70%.</p>`,
-ur:`<p>ڈینش کھانے کی ثقافت نے ایک انقلاب دیکھا ہے۔ روزمرہ ڈینش کھانا یہ ہے:</p>
-<p><strong>روزانہ کھانے کی تال:</strong></p>
+<p><strong>Czego spróbować:</strong></p>
 <ul>
-  <li><strong>Morgenmad (ناشتہ):</strong> عموماً ہلکا — rugbrød (سیاہ رائی روٹی) پنیر یا leverpostej کے ساتھ</li>
-  <li><strong>Frokost (دوپہر کا کھانا):</strong> اکثر smørrebrød — کھلی رائی روٹی مختلف ٹاپنگز کے ساتھ</li>
-  <li><strong>Aftensmad (رات کا کھانا):</strong> عموماً 6–7 بجے۔ گرم اہم کھانا۔</li>
+  <li><strong>Smørrebrød</strong>: otwarta kanapka. Podstawowe doświadczenie duńskiej kultury.</li>
+  <li><strong>Rugbrød</strong>: zbity, ciemny, kwaśny chleb żytni. Zaskakująco sycący i pożywny.</li>
+  <li><strong>Flæskesteg</strong>: pieczeń wieprzowa z chrupiącą skórką. Danie narodowe.</li>
+  <li><strong>Æbleskiver</strong>: małe kuliste placuszki jedzone z cukrem pudrem i dżemem w okresie świątecznym.</li>
+  <li><strong>Wienerbrød</strong>: to, co reszta świata nazywa "duńskim ciastkiem". Kup je w lokalnej piekarni, nie w supermarkecie.</li>
+</ul>
+<p><strong>Supermarkety:</strong> Netto i Rema 1000 są najtańsze. Lidl i Aldi również oferują bardzo dobre ceny. Meny to średnia półka cenowa z lepszej jakości świeżymi produktami. (Uwaga: Irma, historyczna sieć premium, została zlikwidowana przez Coop w 2024 r., a jej sklepy w większości zmieniły szyld na Brugsen.) <strong>Sposób na oszczędności:</strong> Korzystaj z aplikacji <strong>Too Good To Go</strong> (powszechnie używanej w Danii), aby kupować nadwyżki jedzenia z piekarni i restauracji ze zniżką 60–70%.</p>`,
+ur:`<p>جب سے Noma نے کوپن ہیگن کو کھانوں کے عالمی نقشے پر نمایاں کیا ہے، ڈینش کھانے کی ثقافت میں ایک انقلاب آ چکا ہے۔ لیکن ڈنمارک میں روزمرہ کا کھانا پینا اعلیٰ درجے کے ریستورانوں سے بالکل مختلف ہے۔</p>
+<p><strong>روزانہ کھانے کا معمول:</strong></p>
+<ul>
+  <li><strong>Morgenmad (ناشتہ):</strong> عموماً ہلکا ہوتا ہے: rugbrød (گہرے رنگ کی رائی کی روٹی) پنیر یا leverpostej (کلیجی کا پیسٹ) کے ساتھ، یا دہی کے ساتھ میوسلی۔ ڈینش لوگ ناشتہ گھر پر کرتے ہیں، کیفے میں شاذ و نادر ہی۔</li>
+  <li><strong>Frokost (دوپہر کا کھانا):</strong> کام کے دن کا اہم کھانا۔ اکثر smørrebrød، یعنی رائی کی روٹی کا کھلا سینڈوچ جس پر مختلف چیزیں رکھی جاتی ہیں (sild/ہیرنگ مچھلی، روسٹ بیف، انڈا، جھینگے)۔ بہت سی کام کی جگہوں پر مشترکہ لنچ کا انتظام (kantineordning) ہوتا ہے۔</li>
+  <li><strong>Aftensmad (رات کا کھانا):</strong> عموماً شام 6–7 بجے۔ دن کا اہم گرم کھانا۔ اس میں اکثر آلو (kartofler) شامل ہوتے ہیں، ڈینش لوگ فی کس تقریباً کسی بھی EU ملک سے زیادہ آلو کھاتے ہیں۔</li>
 </ul>
 <p><strong>آزمانے کی چیزیں:</strong></p>
 <ul>
-  <li><strong>Smørrebrød</strong> — کھلا سینڈوچ۔ لازمی ڈینش ثقافتی تجربہ۔</li>
-  <li><strong>Rugbrød</strong> — گھنی، سیاہ، کھٹی رائی روٹی</li>
-  <li><strong>Flæskesteg</strong> — کرکرے کے ساتھ بھنا سور — قومی ڈش</li>
-  <li><strong>Wienerbrød</strong> — جو باقی دنیا "Danish pastry" کہتی ہے</li>
+  <li><strong>Smørrebrød</strong>: کھلا سینڈوچ۔ ڈینش ثقافت کا لازمی تجربہ۔</li>
+  <li><strong>Rugbrød</strong>: گھنی، گہرے رنگ کی، کھٹی رائی کی روٹی۔ حیرت انگیز طور پر پیٹ بھرنے والی اور غذائیت سے بھرپور۔</li>
+  <li><strong>Flæskesteg</strong>: کرکری کھال کے ساتھ بھنا ہوا سور کا گوشت۔ قومی ڈش۔</li>
+  <li><strong>Æbleskiver</strong>: چھوٹے گول پین کیک کے گولے جو پسی ہوئی چینی اور جیم کے ساتھ کھائے جاتے ہیں، کرسمس کے موسم میں۔</li>
+  <li><strong>Wienerbrød</strong>: جسے باقی دنیا "Danish pastry" کہتی ہے۔ اسے سپر مارکیٹ کے بجائے کسی مقامی بیکری سے لیں۔</li>
 </ul>
-<p><strong>Too Good To Go</strong> ایپ استعمال کریں (ڈنمارک میں مقبول) بیکریوں اور ریستورانوں سے 60–70% ڈسکاؤنٹ پر اضافی کھانا خریدنے کے لیے۔</p>`,
-          fa:`<p>فرهنگ غذایی دانمارکی دستخوش انقلابی شده است. غذای روزمره دانمارکی:</p>` }
+<p><strong>سپر مارکیٹس:</strong> Netto اور Rema 1000 سب سے سستے ہیں۔ Lidl اور Aldi بھی قیمت کے لحاظ سے بہت اچھے ہیں۔ Meny درمیانے درجے کی ہے اور وہاں تازہ پیداوار کا معیار بہتر ہے۔ (نوٹ: Irma، جو ایک تاریخی پریمیم چین تھی، Coop نے 2024 میں بند کر دی، اور اس کی دکانیں زیادہ تر Brugsen کے نام سے بدل دی گئیں۔) <strong>رعایت کا مشورہ:</strong> <strong>Too Good To Go</strong> ایپ (جو ڈنمارک میں بڑے پیمانے پر استعمال ہوتی ہے) کے ذریعے بیکریوں اور ریستورانوں کا بچا ہوا کھانا 60–70% رعایت پر خریدیں۔</p>`,
+          fa:`<p>فرهنگ غذایی دانمارک از زمانی که Noma کپنهاگ را روی نقشه‌ی جهانی آشپزی قرار داد، دگرگونی بزرگی را از سر گذرانده است. اما زندگی غذایی روزمره‌ی دانمارکی‌ها با غذای رستوران‌های مجلل فرق دارد.</p>
+<p><strong>ریتم غذایی روزانه:</strong></p>
+<ul>
+  <li><strong>Morgenmad (صبحانه):</strong> معمولاً سبک است: rugbrød (نان چاودار تیره) با پنیر یا leverpostej (پاته‌ی جگر)، یا ماست با موسلی. دانمارکی‌ها صبحانه را در خانه می‌خورند و به‌ندرت در کافه.</li>
+  <li><strong>Frokost (ناهار):</strong> وعده‌ی اصلی روزهای کاری. اغلب smørrebrød است، یعنی برش نان چاودار که روی آن مواد گوناگون می‌چینند (sild/شاه‌ماهی، رست‌بیف، تخم‌مرغ، میگو). بسیاری از محل‌های کار ترتیبی برای ناهار مشترک دارند (kantineordning).</li>
+  <li><strong>Aftensmad (شام):</strong> معمولاً ساعت ۶ تا ۷ عصر. وعده‌ی گرم اصلی روز. اغلب سیب‌زمینی (kartofler) دارد؛ مصرف سرانه‌ی سیب‌زمینی در دانمارک از تقریباً همه‌ی کشورهای اتحادیه اروپا بیشتر است.</li>
+</ul>
+<p><strong>چیزهایی که باید امتحان کنید:</strong></p>
+<ul>
+  <li><strong>Smørrebrød</strong>: ساندویچ روباز. تجربه‌ای ضروری از فرهنگ دانمارکی.</li>
+  <li><strong>Rugbrød</strong>: نان چاودار متراکم، تیره و ترش. به‌طرز شگفت‌انگیزی سیرکننده و مغذی.</li>
+  <li><strong>Flæskesteg</strong>: گوشت خوک بریان با پوسته‌ی ترد. غذای ملی.</li>
+  <li><strong>Æbleskiver</strong>: گلوله‌های کوچک و کروی پنکیک که با پودر قند و مربا خورده می‌شوند، در فصل کریسمس.</li>
+  <li><strong>Wienerbrød</strong>: همان چیزی که بقیه‌ی دنیا «Danish pastry» می‌نامد. آن را از یک نانوایی محلی بخرید، نه از سوپرمارکت.</li>
+</ul>
+<p><strong>سوپرمارکت‌ها:</strong> Netto و Rema 1000 ارزان‌ترین‌ها هستند. Lidl و Aldi هم ارزش خرید بسیار خوبی دارند. Meny در رده‌ی متوسط است و میوه و سبزی باکیفیت‌تری دارد. (توجه: Irma، فروشگاه زنجیره‌ای قدیمی و لوکس، در سال ۲۰۲۴ توسط Coop تعطیل شد و بیشتر فروشگاه‌هایش به Brugsen تغییر نام دادند.) <strong>نکته برای صرفه‌جویی:</strong> از اپلیکیشن <strong>Too Good To Go</strong> (که در دانمارک بسیار رایج است) استفاده کنید تا غذای مازاد نانوایی‌ها و رستوران‌ها را با ۶۰ تا ۷۰٪ تخفیف بخرید.</p>` }
       }
     ],
     checklist: [
@@ -7689,7 +8476,7 @@ de:`<p>Dating in Dänemark funktioniert nach Normen, die sich deutlich von den m
 </ul>
 <p><strong>Wo Dänen tatsächlich Menschen treffen:</strong></p>
 <ul>
-  <li>Durch bestehende soziale Kreise (Freunde von Freunden ist die häufigste Route)</li>
+  <li>Durch bestehende soziale Kreise (Freunde von Freunden sind die häufigste Route)</li>
   <li>Bei der Arbeit — Arbeitsplatzromanzen sind in Dänemark akzeptierter als in vielen Ländern</li>
   <li>Apps: <strong>Tinder</strong> und <strong>Bumble</strong> sind die dominanten Apps in Dänemark. Dating.dk ist eine beliebte dänischsprachige Plattform.</li>
   <li>In Sportvereinen, Musikveranstaltungen und Freiwilligenaktivitäten</li>
@@ -7710,23 +8497,54 @@ de:`<p>Dating in Dänemark funktioniert nach Normen, die sich deutlich von den m
   <li>Застосунки: <strong>Tinder</strong> і <strong>Bumble</strong> є домінуючими застосунками в Данії. Dating.dk — популярна платформа данською мовою.</li>
   <li>У спортивних клубах, на музичних заходах та у волонтерській діяльності</li>
 </ul>`,
-               pl:`<p>Randkowanie w Danii jest bezpośrednie i egalitarne. Kluczowe cechy:</p>
+               pl:`<p>Randkowanie w Danii rządzi się normami wyraźnie innymi niż w większości kultur. Ich zrozumienie oszczędzi Ci sporo zamieszania.</p>
+<p><strong>Najważniejsze różnice:</strong></p>
 <ul>
-  <li><strong>Bezpośredniość:</strong> Jeśli ktoś jest zainteresowany, powie wprost. Nie ma zawoalowanych aluzji.</li>
-  <li><strong>Równość płci:</strong> Dzielenie rachunków jest normalą. Żadna płeć nie oczekuje, że druga zawsze płaci.</li>
-  <li><strong>Wolniejsze tempo:</strong> Tempo bywa wolniejsze, a przyjaźń przechodzi w romantykę stopniowo.</li>
-  <li><strong>Aplikacje randkowe:</strong> Tinder, Bumble i Hinge są popularne w Kopenhadze.</li>
-  <li><strong>Spotkania przez aktywności:</strong> W klubach sportowych, na wydarzeniach muzycznych i wolontariacie</li>
-</ul>`,
-ur:`<p>ڈنمارک میں ڈیٹنگ براہ راست اور مساواتی ہے۔ اہم خصوصیات:</p>
+  <li><strong>Radykalna równość.</strong> Duńskie randkowanie jest naprawdę egalitarne. Każdy może zaprosić każdego na randkę. Nikt nie oczekuje, że zapłacisz za drugą osobę: dzielenie rachunku jest standardem już od pierwszej randki. Nie doszukuj się niczego w tym, kto płaci, bo jest to sprawa neutralna.</li>
+  <li><strong>Bezpośredniość zamiast gierek.</strong> Randki są tu zwykle bezpośrednie. Jeśli ktoś jest zainteresowany, zazwyczaj powie o tym dość szybko. Jeśli nie jest, również to powie albo po prostu przestanie odpisywać, co też rozumie się jako "nie".</li>
+  <li><strong>Alkohol jako sposób na przełamanie lodów.</strong> Wielu Duńczykom łatwiej zrobić pierwszy krok po kilku drinkach. Duńskie bary są prawdziwym miejscem randkowania, zwłaszcza w wieczory od czwartku do soboty.</li>
+  <li><strong>Powolne dochodzenie do wyłączności.</strong> W Danii często nie ma formalnego momentu "określenia związku". Możesz spotykać się z kimś przez kilka miesięcy, zanim któreś z Was poruszy temat wyłączności. Nie odbieraj powolnego zaangażowania jako braku zainteresowania.</li>
+  <li><strong>Role płciowe są bardzo wyrównane.</strong> Założenia o tym, kto prowadzi samochód, kto planuje, kto zarabia więcej, nie mają tu żadnego znaczenia. Spodziewaj się pełnej równości w tym, jak randki są organizowane, opłacane i planowane.</li>
+</ul>
+<p><strong>Gdzie Duńczycy naprawdę poznają ludzi:</strong></p>
 <ul>
-  <li><strong>براہ راستی:</strong> اگر کوئی دلچسپی رکھتا ہے تو واضح کہے گا۔ کوئی چھپا ہوا اشارہ نہیں۔</li>
-  <li><strong>صنفی مساوات:</strong> بل تقسیم کرنا معمول ہے۔ کوئی بھی صنف نہیں سمجھتی کہ دوسرا ہمیشہ ادا کرے گا۔</li>
-  <li><strong>آہستہ رفتار:</strong> رشتے عموماً بتدریج آگے بڑھتے ہیں۔</li>
-  <li><strong>ڈیٹنگ ایپس:</strong> Tinder، Bumble اور Hinge کوپن ہیگن میں مقبول ہیں۔</li>
-  <li><strong>سرگرمیوں کے ذریعے ملاقات:</strong> کھیل کلبوں، موسیقی کے پروگراموں اور رضاکاری میں</li>
+  <li>Przez istniejące kręgi towarzyskie (przyjaciele przyjaciół są najczęstszą drogą)</li>
+  <li>W pracy: romanse w miejscu pracy są w Danii bardziej akceptowane niż w wielu innych krajach</li>
+  <li>W aplikacjach: <strong>Tinder</strong> i <strong>Bumble</strong> dominują w Danii. Dating.dk jest popularną platformą w języku duńskim.</li>
+  <li>W klubach sportowych, na wydarzeniach muzycznych i podczas wolontariatu</li>
 </ul>`,
-          fa:`<p>قرار ملاقات در دانمارک مستقیم و برابری‌طلب است. ویژگی‌های اصلی:</p>` }
+ur:`<p>ڈنمارک میں ڈیٹنگ ایسے اصولوں پر چلتی ہے جو زیادہ تر دوسری ثقافتوں سے واضح طور پر مختلف ہیں۔ انہیں سمجھ لینا آپ کو کافی الجھن سے بچا لے گا۔</p>
+<p><strong>بڑے فرق:</strong></p>
+<ul>
+  <li><strong>مکمل برابری۔</strong> ڈینش ڈیٹنگ حقیقی معنوں میں مساوات پر مبنی ہے۔ کوئی بھی کسی کو بھی ڈیٹ پر چلنے کو کہہ سکتا ہے۔ دوسرے شخص کا خرچ اٹھانے کی توقع نہیں کی جاتی، پہلی ڈیٹ سے ہی بل آدھا آدھا کرنا معمول ہے۔ کون ادائیگی کرتا ہے، اس سے کوئی مطلب نہ نکالیں، یہ ایک غیر جانبدار معاملہ ہے۔</li>
+  <li><strong>چالوں کے بجائے صاف گوئی۔</strong> یہاں ڈیٹنگ عموماً سیدھی اور صاف ہوتی ہے۔ اگر کسی کو دلچسپی ہو تو وہ عموماً نسبتاً جلد بتا دے گا۔ اگر دلچسپی نہ ہو تو وہ یہ بھی بتا دے گا، یا بس جواب دینا بند کر دے گا، جس کا مطلب بھی انکار ہی سمجھا جاتا ہے۔</li>
+  <li><strong>الکحل بطور سماجی جھجک دور کرنے کا ذریعہ۔</strong> بہت سے ڈینش لوگوں کو چند ڈرنکس کے بعد پہلا قدم اٹھانا آسان لگتا ہے۔ ڈینش بار کلچر ڈیٹنگ کا ایک حقیقی ماحول ہے، خاص طور پر جمعرات سے ہفتہ تک کی شاموں میں۔</li>
+  <li><strong>آہستہ آہستہ خصوصی رشتے کی طرف۔</strong> ڈنمارک میں اکثر "رشتے کی وضاحت" کا کوئی باقاعدہ لمحہ نہیں ہوتا۔ ہو سکتا ہے آپ کئی ماہ تک کسی کے ساتھ ڈیٹ کریں اور اس کے بعد ہی دونوں میں سے کوئی خصوصی رشتے کی بات چھیڑے۔ آہستہ وابستگی کو عدم دلچسپی نہ سمجھیں۔</li>
+  <li><strong>صنفی کرداروں میں بہت کم فرق ہے۔</strong> کون گاڑی چلائے گا، کون منصوبہ بنائے گا، کون زیادہ کماتا ہے، ان کے بارے میں مفروضے بالکل غیر متعلق ہیں۔ توقع رکھیں کہ ڈیٹس کو منظم کرنے، ان کی ادائیگی اور منصوبہ بندی میں مکمل برابری ہوگی۔</li>
+</ul>
+<p><strong>ڈینش لوگ اصل میں لوگوں سے کہاں ملتے ہیں:</strong></p>
+<ul>
+  <li>موجودہ سماجی حلقوں کے ذریعے (دوستوں کے دوست سب سے عام راستہ ہے)</li>
+  <li>کام پر: ڈنمارک میں دفتری رومانس کو بہت سے ممالک کے مقابلے میں زیادہ قبول کیا جاتا ہے</li>
+  <li>ایپس: ڈنمارک میں <strong>Tinder</strong> اور <strong>Bumble</strong> سب سے زیادہ استعمال ہونے والی ایپس ہیں۔ Dating.dk ڈینش زبان کا ایک مقبول پلیٹ فارم ہے۔</li>
+  <li>کھیلوں کے کلبوں، موسیقی کے پروگراموں اور رضاکارانہ سرگرمیوں میں</li>
+</ul>`,
+          fa:`<p>قرار ملاقات عاشقانه در دانمارک بر پایه‌ی هنجارهایی پیش می‌رود که به‌وضوح با بیشتر فرهنگ‌های دیگر تفاوت دارد. شناخت این هنجارها شما را از سردرگمی زیادی نجات می‌دهد.</p>
+<p><strong>تفاوت‌های بزرگ:</strong></p>
+<ul>
+  <li><strong>برابری بنیادین.</strong> قرار ملاقات در دانمارک واقعاً برابری‌طلبانه است. هر کسی می‌تواند از هر کسی برای بیرون رفتن دعوت کند. کسی انتظار ندارد هزینه‌ی طرف مقابل را بپردازید؛ تقسیم صورت‌حساب از همان قرار اول امری عادی است. از این‌که چه کسی پول می‌دهد برداشت خاصی نکنید؛ این موضوعی خنثی است.</li>
+  <li><strong>صراحت به جای بازی.</strong> قرار ملاقات در اینجا معمولاً صریح است. اگر کسی علاقه‌مند باشد، معمولاً نسبتاً زود آن را می‌گوید. اگر علاقه‌ای نداشته باشد، این را هم می‌گوید، یا به‌سادگی دیگر پاسخ نمی‌دهد، که آن هم به معنای «نه» فهمیده می‌شود.</li>
+  <li><strong>الکل به‌عنوان تسهیل‌کننده‌ی اجتماعی.</strong> بسیاری از دانمارکی‌ها پس از چند نوشیدنی راحت‌تر قدم اول را برمی‌دارند. فرهنگ بار در دانمارک محیطی واقعی برای آشنایی و قرار ملاقات است، به‌ویژه عصرهای پنجشنبه تا شنبه.</li>
+  <li><strong>حرکت آهسته به سوی رابطه‌ی انحصاری.</strong> در دانمارک اغلب لحظه‌ی رسمی برای «مشخص کردن رابطه» وجود ندارد. ممکن است چند ماه با کسی قرار بگذارید پیش از آن‌که یکی از شما موضوع انحصاری بودن رابطه را مطرح کند. تعهد آهسته را به معنای بی‌علاقگی تفسیر نکنید.</li>
+  <li><strong>نقش‌های جنسیتی بسیار کم‌رنگ‌اند.</strong> پیش‌فرض‌ها درباره‌ی این‌که چه کسی رانندگی می‌کند، چه کسی برنامه‌ریزی می‌کند و چه کسی درآمد بیشتری دارد، همه بی‌ربط‌اند. در شیوه‌ی سازمان‌دهی، پرداخت و برنامه‌ریزی قرارها انتظار برابری کامل داشته باشید.</li>
+</ul>
+<p><strong>دانمارکی‌ها در واقع کجا با دیگران آشنا می‌شوند:</strong></p>
+<ul>
+  <li>از طریق حلقه‌های اجتماعی موجود (دوستانِ دوستان رایج‌ترین راه است)</li>
+  <li>در محل کار: روابط عاشقانه در محیط کار در دانمارک بیش از بسیاری از کشورها پذیرفته است</li>
+  <li>اپلیکیشن‌ها: <strong>Tinder</strong> و <strong>Bumble</strong> اپلیکیشن‌های غالب در دانمارک هستند. Dating.dk یک پلتفرم محبوب به زبان دانمارکی است.</li>
+  <li>در باشگاه‌های ورزشی، رویدادهای موسیقی و فعالیت‌های داوطلبانه</li>
+</ul>` }
       },
       {
         icon: "🏛️",
@@ -7808,26 +8626,39 @@ de:`<p>Wenn Sie in Dänemark sind und einen ausländischen Partner oder Ehepartn
 <p><strong>Громадяни ЄС/ЄЕЗ:</strong> Якщо ви є громадянином ЄС і реалізуєте договірні права в Данії (працюєте, навчаєтеся або займаєтеся підприємницькою діяльністю), ви маєте право привезти партнера за правилами вільного пересування ЄС. Процес простіший — зверніться за документом про проживання в ЄС на <a href="https://www.nyidanmark.dk" target="_blank" rel="noopener">nyidanmark.dk</a>.</p>
 <p><strong>Термін розгляду:</strong> Зазвичай 6–12 місяців від подачі заявки. Ваш партнер може подати заявку на дозвіл на роботу під час розгляду заявки.</p>
 <a href="https://www.nyidanmark.dk/en-GB/You-want-to-apply/Family/Family-reunification/Spouse-or-cohabiting-partner" target="_blank" rel="noopener">→ Посібник з возз'єднання сім'ї (nyidanmark.dk, англійська)</a>`,
-               pl:`<p>Łączenie rodzin w Danii możliwe jest dla małżonków i partnerów zarejestrowanych. Wymagania:</p>
+               pl:`<p>Jeśli jesteś w Danii i chcesz sprowadzić partnera lub małżonka z zagranicy, procedura nazywa się <strong>familiesammenføring</strong> (łączenie rodzin). Zasady składają się z kilku elementów i warto je poznać jak najwcześniej.</p>
+<p><strong>Najważniejsze wymagania (2026):</strong></p>
 <ul>
-  <li>Wnioskodawca w Danii musi być obywatelem duńskim lub mieć stały pobyt / pobyt unijny</li>
-  <li>Para musi mieć co najmniej 24 lata</li>
-  <li>Wnioskodawca musi spełniać kryteria samodzielności (własne mieszkanie, stabilne dochody, brak zasiłków itp.)</li>
-  <li>Wymagana kaucja integracyjna (integrationsgaranti) lub spełnienie kryteriów wyjątku</li>
+  <li><strong>Musisz mieć co najmniej 24 lata</strong> (dotyczy zarówno Ciebie, jak i Twojego partnera)</li>
+  <li><strong>Musisz być w stanie utrzymać partnera finansowo</strong>: konkretnie, przez 3 lata przed złożeniem wniosku nie możesz pobierać określonych świadczeń socjalnych</li>
+  <li><strong>Musisz mieć mieszkanie</strong> o powierzchni co najmniej 20 m² na każdą osobę w nim mieszkającą</li>
+  <li><strong>Musisz wpłacić zabezpieczenie finansowe (sikkerhedsstillelse)</strong> w wysokości ok. 61 700 DKK (2026), obniżone o połowę reformą z lipca 2024 r. z wcześniejszych ok. 113 000 DKK. Zabezpieczenie jest zwalniane etapami, jeśli Twój partner nie korzysta z określonych świadczeń publicznych. <a href="https://www.nyidanmark.dk/en-GB/Words-and-concepts/US/Familie/Collateral-guarantee---Reduction-and-release" target="_blank" rel="noopener">Źródło: nyidanmark.dk →</a></li>
 </ul>
-<p>Czas rozpatrzenia: 3–12 miesięcy. Aplikuj przez <a href="https://www.nyidanmark.dk" target="_blank" rel="noopener">nyidanmark.dk</a>.</p>
-<a href="https://www.nyidanmark.dk/en-GB/You-want-to-apply/Family/Family-reunification/Spouse-or-cohabiting-partner" target="_blank" rel="noopener">→ Przewodnik po łączeniu rodzin (nyidanmark.dk, angielski)</a>`,
-ur:`<p>اگر آپ ڈنمارک میں ہیں اور کسی غیر ملکی پارٹنر کو لانا چاہتے ہیں، تو یہ عمل <strong>familiesammenføring</strong> (خاندان کا اتحاد) کہلاتا ہے۔ قوانین کے کئی اجزاء ہیں اور انہیں جلد سمجھ لینا چاہیے۔</p>
+<p><strong>Obywatele UE/EOG:</strong> Jeśli jesteś obywatelem UE korzystającym w Danii z praw traktatowych (pracujesz, studiujesz lub prowadzisz własną działalność), masz prawo sprowadzić partnera na podstawie unijnych zasad swobodnego przepływu osób. Procedura jest prostsza: złóż wniosek o unijny dokument pobytowy na <a href="https://www.nyidanmark.dk" target="_blank" rel="noopener">nyidanmark.dk</a>.</p>
+<p><strong>Czas rozpatrzenia:</strong> Zwykle 6–12 miesięcy od złożenia wniosku. W czasie rozpatrywania wniosku Twój partner może ubiegać się o pozwolenie na pracę.</p>
+<a href="https://www.nyidanmark.dk/en-GB/You-want-to-apply/Family/Family-reunification/Spouse-or-cohabiting-partner" target="_blank" rel="noopener">→ Przewodnik po łączeniu rodzin (nyidanmark.dk, po angielsku)</a>`,
+ur:`<p>اگر آپ ڈنمارک میں ہیں اور کسی غیر ملکی پارٹنر یا شریکِ حیات کو یہاں لانا چاہتے ہیں تو اس عمل کو <strong>familiesammenføring</strong> (خاندانی الحاق) کہتے ہیں۔ اس کے قواعد کے کئی اجزاء ہیں اور انہیں جلد سمجھ لینا چاہیے۔</p>
 <p><strong>اہم تقاضے (2026):</strong></p>
 <ul>
-  <li><strong>آپ کی عمر کم از کم 24 سال ہونی چاہیے</strong> (آپ اور آپ کا پارٹنر دونوں)</li>
-  <li><strong>آپ اپنے پارٹنر کی مالی کفالت کر سکتے ہوں</strong></li>
-  <li><strong>رہائش</strong> فی فرد کم از کم 20m² ہو</li>
-  <li><strong>مالی ضمانت (sikkerhedsstillelse):</strong> ~61,700 DKK (2026)</li>
+  <li><strong>آپ کی عمر کم از کم 24 سال ہونی چاہیے</strong> (آپ اور آپ کے پارٹنر دونوں کی)</li>
+  <li><strong>آپ کو اپنے پارٹنر کی مالی کفالت کے قابل ہونا چاہیے</strong>: خاص طور پر، درخواست سے پہلے کے 3 سالوں میں آپ نے کچھ مخصوص سماجی فوائد وصول نہ کیے ہوں</li>
+  <li><strong>آپ کے پاس رہائش ہونی چاہیے</strong> جس میں وہاں رہنے والے ہر فرد کے لیے کم از کم 20m² جگہ ہو</li>
+  <li><strong>آپ کو مالی ضمانت (sikkerhedsstillelse) جمع کرانی ہوگی</strong> جو تقریباً 61,700 DKK (2026) ہے، اور جولائی 2024 کی اصلاحات کے ذریعے پچھلی تقریباً 113,000 DKK سے آدھی کر دی گئی ہے۔ اگر آپ کا پارٹنر کچھ مخصوص سرکاری فوائد حاصل نہ کرے تو یہ رقم مرحلہ وار واپس کر دی جاتی ہے۔ <a href="https://www.nyidanmark.dk/en-GB/Words-and-concepts/US/Familie/Collateral-guarantee---Reduction-and-release" target="_blank" rel="noopener">ماخذ: nyidanmark.dk →</a></li>
 </ul>
-<p><strong>EU/EEA شہری:</strong> اگر آپ ڈنمارک میں EU معاہدے کے حقوق استعمال کر رہے ہیں تو یہ عمل آسان ہے۔</p>
-<a href="https://www.nyidanmark.dk/en-GB/You-want-to-apply/Family/Family-reunification/Spouse-or-cohabiting-partner" target="_blank" rel="noopener">→ خاندانی اتحاد گائیڈ (nyidanmark.dk، انگریزی)</a>`,
-          fa:`<p>اگر در دانمارک هستید و می‌خواهید شریک زندگی خارجی خود را بیاورید، این فرآیند <strong>familiesammenføring</strong> (اجتماع خانوادگی) نامیده می‌شود. قوانین چندین مؤلفه دارند و باید زود فهمیده شوند.</p>` }
+<p><strong>EU/EEA شہری:</strong> اگر آپ EU شہری ہیں اور ڈنمارک میں EU معاہدوں کے تحت اپنے حقوق استعمال کر رہے ہیں (کام، تعلیم یا خود روزگار کے ذریعے)، تو آپ کو EU کے آزادانہ نقل و حرکت کے قواعد کے تحت اپنے پارٹنر کو لانے کا حق حاصل ہے۔ یہ عمل آسان ہے: <a href="https://www.nyidanmark.dk" target="_blank" rel="noopener">nyidanmark.dk</a> پر EU رہائشی دستاویز کے لیے درخواست دیں۔</p>
+<p><strong>کارروائی کا وقت:</strong> درخواست دینے سے عموماً 6–12 ماہ۔ درخواست پر کارروائی کے دوران آپ کا پارٹنر کام کی اجازت کے لیے درخواست دے سکتا ہے۔</p>
+<a href="https://www.nyidanmark.dk/en-GB/You-want-to-apply/Family/Family-reunification/Spouse-or-cohabiting-partner" target="_blank" rel="noopener">→ خاندانی الحاق کی گائیڈ (nyidanmark.dk، انگریزی)</a>`,
+          fa:`<p>اگر در دانمارک هستید و می‌خواهید شریک زندگی یا همسر خارجی خود را به دانمارک بیاورید، این فرآیند <strong>familiesammenføring</strong> (پیوستن خانواده) نامیده می‌شود. این قوانین چند بخش مختلف دارند و بهتر است از همان ابتدا آن‌ها را بشناسید.</p>
+<p><strong>شرایط اصلی (۲۰۲۶):</strong></p>
+<ul>
+  <li><strong>باید دست‌کم ۲۴ سال سن داشته باشید</strong> (هم شما و هم شریک زندگی‌تان)</li>
+  <li><strong>باید بتوانید از نظر مالی از شریک زندگی خود حمایت کنید</strong>؛ به‌طور مشخص، نباید در ۳ سال پیش از درخواست، برخی کمک‌هزینه‌های اجتماعی را دریافت کرده باشید</li>
+  <li><strong>باید مسکن داشته باشید</strong> که برای هر نفر ساکن در آن دست‌کم ۲۰ متر مربع فضا داشته باشد</li>
+  <li><strong>باید ضمانت مالی (sikkerhedsstillelse) بسپارید</strong> به مبلغ حدود ۶۱٬۷۰۰ DKK (۲۰۲۶) که با اصلاحیه‌ی ژوئیه‌ی ۲۰۲۴ نسبت به مبلغ قبلی (حدود ۱۱۳٬۰۰۰ DKK) نصف شده است. اگر شریک زندگی شما از برخی کمک‌هزینه‌های دولتی استفاده نکند، این ضمانت در چند مرحله آزاد می‌شود. <a href="https://www.nyidanmark.dk/en-GB/Words-and-concepts/US/Familie/Collateral-guarantee---Reduction-and-release" target="_blank" rel="noopener">منبع: nyidanmark.dk →</a></li>
+</ul>
+<p><strong>شهروندان اتحادیه‌ی اروپا/EEA:</strong> اگر شهروند اتحادیه‌ی اروپا هستید و در دانمارک از حقوق خود بر پایه‌ی معاهدات اتحادیه استفاده می‌کنید (کار، تحصیل یا خوداشتغالی)، حق دارید شریک زندگی خود را طبق قوانین آزادی تردد اتحادیه‌ی اروپا به دانمارک بیاورید. این فرآیند ساده‌تر است: برای سند اقامت اتحادیه‌ی اروپا از طریق <a href="https://www.nyidanmark.dk" target="_blank" rel="noopener">nyidanmark.dk</a> درخواست بدهید.</p>
+<p><strong>مدت رسیدگی:</strong> معمولاً ۶ تا ۱۲ ماه از زمان ارائه‌ی درخواست. شریک زندگی شما می‌تواند در مدتی که درخواست در حال بررسی است، برای اجازه‌ی کار درخواست بدهد.</p>
+<a href="https://www.nyidanmark.dk/en-GB/You-want-to-apply/Family/Family-reunification/Spouse-or-cohabiting-partner" target="_blank" rel="noopener">→ راهنمای پیوستن خانواده (nyidanmark.dk، به انگلیسی)</a>` }
       },
       {
         icon: "🌈",
@@ -7944,25 +8775,54 @@ de:`<p>Dänemark war 1989 das erste Land der Welt, das gleichgeschlechtliche Par
   <li>Простори ЛГБТК+-спільноти сконцентровані в районах Вестербро і Нерребро Копенгагена, але загалом рівень прийняття у всій країні є високим</li>
 </ul>
 <p class="callout-info">Правова база Данії захищає всіх однаково і є однією з найміцніших у світі. Індивідуальний досвід може різнитися.</p>`,
-               pl:`<p>Dania jest jednym z najbardziej przyjaznych LGBTQ+ krajów na świecie. Małżeństwa jednopłciowe legalne od 2012 r. — pierwsze na świecie (1989 r. — związki partnerskie).</p>
-<p><strong>Praw gwarancje:</strong></p>
+               pl:`<p>W 1989 roku Dania jako pierwszy kraj na świecie prawnie uznała związki partnerskie osób tej samej płci. Małżeństwa osób tej samej płci są legalne od 2012 roku. Dania niezmiennie plasuje się wśród 3 czołowych krajów świata pod względem równości prawnej i akceptacji społecznej osób LGBTQ+.</p>
+<p><strong>Ochrona prawna:</strong></p>
 <ul>
-  <li>Małżeństwa jednopłciowe: pełne prawa od 2012 r.</li>
-  <li>Adopcja: dozwolona dla par tej samej płci</li>
-  <li>Zmiana płci prawnej: uproszczona (wymaga tylko oświadczenia — od 2014 r.)</li>
-  <li>Ochrona przed dyskryminacją: silna, egzekwowana</li>
+  <li>Małżeństwa osób tej samej płci są pod każdym względem prawnym w pełni równe małżeństwom heteroseksualnym</li>
+  <li>Pary tej samej płci mają pełne prawo do adopcji</li>
+  <li>Prawna zmiana płci odbywa się na podstawie własnej deklaracji w przypadku osób dorosłych w wieku 18 lat i więcej (od 2014 r.), bez wymogów chirurgicznych czy psychiatrycznych. W 2017 r. Dania jako pierwszy kraj na świecie przestała klasyfikować transpłciowość jako chorobę psychiczną.</li>
+  <li>Dyskryminacja ze względu na orientację seksualną lub tożsamość płciową jest nielegalna w zatrudnieniu, mieszkalnictwie i usługach</li>
+  <li>Przestępstwa z nienawiści motywowane orientacją seksualną podlegają zaostrzonym karom</li>
 </ul>
-<p>Kopenhaga ma tętniące życiem środowisko LGBTQ+, szczególnie w Vesterbro i Nørrebro. Copenhagen Pride odbywa się w sierpniu. Mniejsze miasta mogą być bardziej konserwatywne, ale ramy prawne należą do najsilniejszych na świecie.</p>`,
-ur:`<p>ڈنمارک LGBTQ+ کے لیے دنیا کے سب سے دوستانہ ممالک میں سے ایک ہے۔ ہم جنس شادی 2012 سے قانونی ہے — دنیا میں پہلی (1989 — شراکت داری)۔</p>
-<p><strong>قانونی ضمانتیں:</strong></p>
+<p><strong>Krajobraz społeczny:</strong></p>
 <ul>
-  <li>ہم جنس شادیاں: 2012 سے مکمل حقوق</li>
-  <li>گود لینا: ہم جنس جوڑوں کے لیے جائز</li>
-  <li>قانونی صنف کی تبدیلی: آسان (صرف اعلان سے — 2014 سے)</li>
-  <li>امتیازی سلوک کے خلاف تحفظ: مضبوط، نافذ</li>
+  <li><strong>Copenhagen Pride</strong> odbywa się co roku w sierpniu i przyciąga około 300 000 uczestników</li>
+  <li><strong>LGBT+ Danmark</strong> (<a href="https://www.lgbt.dk" target="_blank" rel="noopener">lgbt.dk</a>) jest główną organizacją krajową i cennym źródłem wsparcia dla nowo przybyłych</li>
+  <li>Miejsca społeczności LGBT+ skupiają się w kopenhaskich dzielnicach Vesterbro i Nørrebro, ale akceptacja jest generalnie wysoka w całym kraju</li>
 </ul>
-<p>کوپن ہیگن میں Vesterbro اور Nørrebro علاقوں میں بھرپور LGBTQ+ ماحول ہے۔ Copenhagen Pride اگست میں ہوتا ہے۔</p>`,
-          fa:`<p>دانمارک یکی از دوست‌دارترین کشورهای جهان برای LGBTQ+ است. ازدواج همجنس از سال ۲۰۱۲ قانونی است — اولین در جهان (۱۹۸۹ — مشارکت).</p>` }
+<p class="callout-info">Duńskie ramy prawne chronią wszystkich jednakowo i należą do najsilniejszych na świecie. Indywidualne doświadczenia mogą się różnić.</p>`,
+ur:`<p>ڈنمارک 1989 میں ہم جنس شراکت داریوں کو قانونی طور پر تسلیم کرنے والا دنیا کا پہلا ملک تھا۔ ہم جنس شادی 2012 سے قانونی ہے۔ LGBTQ+ افراد کی قانونی مساوات اور سماجی قبولیت کے لحاظ سے ڈنمارک مسلسل دنیا کے سرفہرست 3 ممالک میں شمار ہوتا ہے۔</p>
+<p><strong>قانونی تحفظات:</strong></p>
+<ul>
+  <li>ہم جنس شادی تمام قانونی پہلوؤں سے مرد اور عورت کی شادی کے مکمل طور پر برابر ہے</li>
+  <li>ہم جنس جوڑوں کو بچے گود لینے کے مکمل حقوق حاصل ہیں</li>
+  <li>18 سال یا اس سے زیادہ عمر کے بالغ افراد صرف اپنے اعلان کی بنیاد پر اپنی قانونی صنف تبدیل کر سکتے ہیں (2014 سے)، اور اس کے لیے کسی سرجری یا نفسیاتی جانچ کی شرط نہیں۔ 2017 میں ڈنمارک دنیا کا پہلا ملک بنا جس نے ٹرانس جینڈر ہونے کو ذہنی بیماری کے طور پر درجہ بند کرنا بند کر دیا۔</li>
+  <li>روزگار، رہائش اور خدمات میں جنسی رجحان یا صنفی شناخت کی بنیاد پر امتیازی سلوک غیر قانونی ہے</li>
+  <li>جنسی رجحان کی بنیاد پر نفرت انگیز جرائم پر زیادہ سخت سزائیں دی جاتی ہیں</li>
+</ul>
+<p><strong>سماجی ماحول:</strong></p>
+<ul>
+  <li><strong>Copenhagen Pride</strong> ہر سال اگست میں منعقد ہوتا ہے اور اس میں تقریباً 300,000 افراد شرکت کرتے ہیں</li>
+  <li><strong>LGBT+ Danmark</strong> (<a href="https://www.lgbt.dk" target="_blank" rel="noopener">lgbt.dk</a>) مرکزی قومی تنظیم ہے اور نئے آنے والوں کے لیے معلومات اور مدد کا ایک قیمتی ذریعہ ہے</li>
+  <li>LGBT+ کمیونٹی کے مقامات زیادہ تر کوپن ہیگن کے Vesterbro اور Nørrebro محلوں میں ہیں، لیکن پورے ملک میں قبولیت عام طور پر زیادہ ہے</li>
+</ul>
+<p class="callout-info">ڈنمارک کا قانونی ڈھانچہ ہر شخص کو یکساں تحفظ دیتا ہے اور دنیا کے مضبوط ترین قانونی ڈھانچوں میں شامل ہے۔ انفرادی تجربات مختلف ہو سکتے ہیں۔</p>`,
+          fa:`<p>دانمارک نخستین کشور جهان بود که در سال ۱۹۸۹ شراکت زندگی زوج‌های همجنس را به‌طور قانونی به رسمیت شناخت. ازدواج همجنس‌ها از سال ۲۰۱۲ قانونی است. دانمارک همواره در میان ۳ کشور برتر جهان از نظر برابری قانونی و پذیرش اجتماعی LGBTQ+ قرار دارد.</p>
+<p><strong>حمایت‌های قانونی:</strong></p>
+<ul>
+  <li>ازدواج همجنس‌ها از همه‌ی جنبه‌های قانونی کاملاً با ازدواج دگرجنس‌گرایان برابر است</li>
+  <li>زوج‌های همجنس حق کامل فرزندخواندگی دارند</li>
+  <li>تغییر جنسیت قانونی برای بزرگسالان ۱۸ ساله و بالاتر (از سال ۲۰۱۴) با اظهار شخصی انجام می‌شود و نیازی به جراحی یا ارزیابی روان‌پزشکی ندارد. در سال ۲۰۱۷، دانمارک نخستین کشور جهان شد که دیگر ترنس‌جندر بودن را بیماری روانی طبقه‌بندی نکرد.</li>
+  <li>تبعیض بر اساس گرایش جنسی یا هویت جنسیتی در استخدام، مسکن و خدمات غیرقانونی است</li>
+  <li>جرائم ناشی از نفرت بر اساس گرایش جنسی مشمول مجازات‌های سنگین‌تر است</li>
+</ul>
+<p><strong>فضای اجتماعی:</strong></p>
+<ul>
+  <li><strong>Copenhagen Pride</strong> هر سال در ماه اوت برگزار می‌شود و حدود ۳۰۰٬۰۰۰ شرکت‌کننده را جذب می‌کند</li>
+  <li><strong>LGBT+ Danmark</strong> (<a href="https://www.lgbt.dk" target="_blank" rel="noopener">lgbt.dk</a>) سازمان ملی اصلی و منبعی ارزشمند برای تازه‌واردان است</li>
+  <li>فضاهای جامعه‌ی LGBT+ در محله‌های Vesterbro و Nørrebro کپنهاگ متمرکز است، اما پذیرش در سراسر کشور عموماً بالاست</li>
+</ul>
+<p class="callout-info">چارچوب قانونی دانمارک از همه به‌طور برابر محافظت می‌کند و از قوی‌ترین چارچوب‌ها در جهان است. تجربه‌های فردی ممکن است متفاوت باشد.</p>` }
       },
       {
         icon: "📋",
@@ -8072,25 +8932,51 @@ de:`<p>Zusammenziehen in Dänemark hat rechtliche Implikationen, die es wert sin
 </ul>
 <p><strong>Зареєстроване партнерство проти шлюбу:</strong> Зареєстроване партнерство (registreret partnerskab) було довесільним еквівалентом шлюбу для одностатевих пар до 2012 року. Нові реєстрації зараз рідкісні — шлюб повністю відкритий і рівний для всіх пар.</p>
 <p><strong>Діти в незареєстрованих стосунках:</strong> Батько повинен визнати батьківство (faderskabserklæring) — це відбувається автоматично в лікарні під час пологів, якщо обидва батьки присутні. Обидва батьки мають повні батьківські права (forældremyndighed) незалежно від сімейного стану.</p>`,
-               pl:`<p>Dania ma silne prawa dla rodziców niebędących w związku małżeńskim:</p>
+               pl:`<p>Wspólne zamieszkanie w Danii ma skutki prawne, które warto zrozumieć, zwłaszcza w przypadku par niebędących małżeństwem.</p>
+<p><strong>Status samlevende (wspólne pożycie):</strong></p>
 <ul>
-  <li><strong>Samotni rodzice:</strong> Pełna ochrona prawna. Alimenty regulowane przez Familieretshuset.</li>
-  <li><strong>Wspólna władza rodzicielska (forældremyndighed):</strong> Domyślna dla par; samotne matki mają wyłączną władzę chyba że ojciec uzna dziecko</li>
-  <li><strong>Prawo do kontaktów:</strong> Sąd może wyznaczyć warunki wizyt</li>
-  <li><strong>Alimenty (børnebidrag):</strong> Ustalane przez Familieretshuset lub sąd</li>
-  <li><strong>Świadczenia na dzieci:</strong> Przysługują niezależnie od stanu cywilnego</li>
+  <li>W Danii związki osób mieszkających razem nie są automatycznie uznawane prawnie, w przeciwieństwie do małżeństwa lub zarejestrowanego związku partnerskiego</li>
+  <li>Oznacza to, że jeśli jeden z partnerów umrze bez testamentu, drugi <strong>nie ma automatycznego prawa do dziedziczenia</strong> według prawa duńskiego</li>
+  <li>Oznacza to również, że w razie rozstania podział wspólnie kupionego majątku może wymagać interwencji prawnej</li>
 </ul>
-<p>Oboje rodziców zachowuje pełne prawa rodzicielskie (forældremyndighed) niezależnie od stanu cywilnego.</p>`,
-ur:`<p>ڈنمارک میں غیر شادی شدہ والدین کے لیے مضبوط حقوق ہیں:</p>
+<p><strong>Jak się chronić jako para bez ślubu:</strong></p>
 <ul>
-  <li><strong>اکیلے والدین:</strong> مکمل قانونی تحفظ۔ Familieretshuset گزارہ بھتہ کنٹرول کرتا ہے۔</li>
-  <li><strong>مشترکہ والدینی حق (forældremyndighed):</strong> جوڑوں کے لیے پہلے سے طے شدہ</li>
-  <li><strong>ملنے کا حق:</strong> عدالت حالات طے کر سکتی ہے</li>
-  <li><strong>بچے کا گزارہ بھتہ (børnebidrag):</strong> Familieretshuset یا عدالت سے طے ہوتا ہے</li>
-  <li><strong>بچوں کے فوائد:</strong> ازدواجی حیثیت سے قطع نظر ملتے ہیں</li>
+  <li><strong>Samlevende-erklæring (umowa o wspólnym pożyciu):</strong> Poświadczony notarialnie dokument stwierdzający, że jesteście partnerami życiowymi. W określonych obszarach daje pewne korzyści podatkowe i prawa podobne do praw małżonków.</li>
+  <li><strong>Testament:</strong> Niezbędny, jeśli chcesz, by Twój partner dziedziczył. Bez niego Twój majątek przypadnie krewnym.</li>
+  <li><strong>Udvidet samlevendepension:</strong> Poproś swojego dostawcę emerytury o dopisanie partnera; większość pracowniczych programów emerytalnych na to pozwala za niewielką opłatą.</li>
 </ul>
-<p>دونوں والدین ازدواجی حیثیت سے قطع نظر مکمل والدینی حقوق رکھتے ہیں۔</p>`,
-          fa:`<p>در دانمارک حقوق قوی برای والدین غیرمتأهل وجود دارد:</p>` }
+<p><strong>Zarejestrowany związek partnerski a małżeństwo:</strong> Zarejestrowany związek partnerski (registreret partnerskab) był przed 2012 r. odpowiednikiem małżeństwa dla par tej samej płci. Nowe rejestracje są dziś rzadkością, bo małżeństwo jest w pełni otwarte i równe dla wszystkich par.</p>
+<p><strong>Dzieci w związkach bez ślubu:</strong> Ojciec musi uznać ojcostwo (faderskabserklæring); dzieje się to automatycznie w szpitalu przy porodzie, jeśli oboje rodzice są obecni. Oboje rodzice mają pełną władzę rodzicielską (forældremyndighed) niezależnie od stanu cywilnego.</p>`,
+ur:`<p>ڈنمارک میں ایک ساتھ رہنا شروع کرنے کے کچھ قانونی نتائج ہوتے ہیں جنہیں سمجھنا ضروری ہے، خاص طور پر غیر شادی شدہ جوڑوں کے لیے۔</p>
+<p><strong>Samlevende (ساتھ رہنے والے جوڑے) کی حیثیت:</strong></p>
+<ul>
+  <li>ڈنمارک میں ساتھ رہنے والے تعلقات کو خودبخود کوئی قانونی حیثیت حاصل نہیں ہوتی، جبکہ شادی یا رجسٹرڈ شراکت داری کو یہ حیثیت حاصل ہوتی ہے</li>
+  <li>اس کا مطلب ہے کہ اگر ایک ساتھی وصیت کے بغیر فوت ہو جائے تو ڈینش قانون کے تحت دوسرے ساتھی کو <strong>وراثت کا کوئی خودکار حق حاصل نہیں</strong> ہوتا</li>
+  <li>اس کا یہ مطلب بھی ہے کہ اگر آپ الگ ہو جائیں تو مشترکہ طور پر خریدی گئی جائیداد کی تقسیم کے لیے قانونی مداخلت کی ضرورت پڑ سکتی ہے</li>
+</ul>
+<p><strong>غیر شادی شدہ جوڑے کے طور پر اپنا تحفظ کیسے کریں:</strong></p>
+<ul>
+  <li><strong>Samlevende-erklæring (ساتھ رہنے کا معاہدہ):</strong> نوٹری سے تصدیق شدہ ایک دستاویز جس میں لکھا ہوتا ہے کہ آپ دونوں جیون ساتھی ہیں۔ یہ بعض ٹیکس فوائد اور مخصوص شعبوں میں شادی شدہ جوڑوں جیسے حقوق حاصل کرنے کی سہولت دے سکتی ہے۔</li>
+  <li><strong>Testament (وصیت):</strong> اگر آپ چاہتے ہیں کہ آپ کا ساتھی آپ کا وارث بنے تو یہ لازمی ہے۔ وصیت کے بغیر آپ کا ترکہ آپ کے خونی رشتہ داروں کو ملتا ہے۔</li>
+  <li><strong>Udvidet samlevendepension:</strong> اپنے پنشن فراہم کنندہ سے کہیں کہ وہ آپ کے ساتھی کو شامل کرے۔ کام کی جگہ کی زیادہ تر پنشن اسکیمیں معمولی فیس کے عوض اس کی اجازت دیتی ہیں۔</li>
+</ul>
+<p><strong>رجسٹرڈ شراکت داری بمقابلہ شادی:</strong> رجسٹرڈ شراکت داری (registreret partnerskab) 2012 سے پہلے ہم جنس جوڑوں کے لیے شادی کے مساوی تھی۔ اب نئی رجسٹریشن شاذ و نادر ہی ہوتی ہے، کیونکہ شادی تمام جوڑوں کے لیے مکمل طور پر کھلی اور برابر ہے۔</p>
+<p><strong>غیر شادی شدہ تعلقات میں بچے:</strong> والد کو باقاعدہ طور پر ولدیت تسلیم کرنی ہوتی ہے (faderskabserklæring)۔ اگر پیدائش کے وقت دونوں والدین ہسپتال میں موجود ہوں تو یہ وہیں خودبخود ہو جاتا ہے۔ ازدواجی حیثیت سے قطع نظر دونوں والدین کو مکمل والدینی اختیار (forældremyndighed) حاصل ہوتا ہے۔</p>`,
+          fa:`<p>زندگی مشترک زیر یک سقف در دانمارک پیامدهای حقوقی دارد که ارزش دانستن دارند، به‌ویژه برای زوج‌های ازدواج‌نکرده.</p>
+<p><strong>وضعیت Samlevende (هم‌خانگی):</strong></p>
+<ul>
+  <li>در دانمارک، برخلاف ازدواج یا شراکت ثبت‌شده، رابطه‌ی هم‌خانگی به‌طور خودکار از نظر قانونی به رسمیت شناخته نمی‌شود</li>
+  <li>یعنی: اگر یکی از شریک‌ها بدون وصیت‌نامه فوت کند، دیگری طبق قانون دانمارک <strong>هیچ حق ارث خودکاری ندارد</strong></li>
+  <li>همچنین یعنی: اگر از هم جدا شوید، تقسیم دارایی‌ای که مشترکاً خریده‌اید ممکن است به مداخله‌ی حقوقی نیاز داشته باشد</li>
+</ul>
+<p><strong>چگونه به‌عنوان زوج ازدواج‌نکرده از خود محافظت کنید:</strong></p>
+<ul>
+  <li><strong>Samlevende-erklæring (توافق‌نامه‌ی هم‌خانگی):</strong> سندی رسمی و محضری که اعلام می‌کند شما شریک زندگی یکدیگر هستید. در حوزه‌های مشخصی، برخی مزایای مالیاتی و حقوقی مشابه زوج‌های متأهل را فراهم می‌کند.</li>
+  <li><strong>Testament (وصیت‌نامه):</strong> اگر می‌خواهید شریکتان از شما ارث ببرد، ضروری است. بدون آن، ماترک شما به خویشاوندان خونی می‌رسد.</li>
+  <li><strong>Udvidet samlevendepension:</strong> از شرکت ارائه‌دهنده‌ی مستمری خود بخواهید شریکتان را اضافه کند؛ بیشتر طرح‌های مستمری محل کار این کار را با هزینه‌ای اندک امکان‌پذیر می‌کنند.</li>
+</ul>
+<p><strong>شراکت ثبت‌شده در برابر ازدواج:</strong> شراکت ثبت‌شده (registreret partnerskab) پیش از سال ۲۰۱۲ معادل ازدواج برای زوج‌های همجنس بود. اکنون ثبت‌های جدید به‌ندرت انجام می‌شود؛ ازدواج برای همه‌ی زوج‌ها کاملاً آزاد و برابر است.</p>
+<p><strong>فرزندان در رابطه‌های بدون ازدواج:</strong> پدر باید پدری خود را به رسمیت بشناسد (faderskabserklæring)؛ اگر هر دو والد حاضر باشند، این کار هنگام تولد به‌طور خودکار در بیمارستان انجام می‌شود. هر دو والد، صرف‌نظر از وضعیت تأهل، حقوق کامل والدینی (forældremyndighed) دارند.</p>` }
       },
       {
         icon: "🏠",
@@ -8165,27 +9051,36 @@ de:`<p>Dänemark hat eines der einfachsten und zivilisiertesten Scheidungsverfah
 </ul>
 <p><strong>Familieretshuset</strong> — данське Агентство з сімейного права, яке займається розлученнями, роздільним проживанням, опікою та аліментами. На їхньому сайті є інструкції англійською мовою.</p>
 <a href="https://familieretshuset.dk/familieretshuset/en/" target="_blank" rel="noopener">→ Familieretshuset (англійська)</a>`,
-               pl:`<p><strong>Familieretshuset</strong> to duńska agencja rządowa zajmująca się sprawami rodzinnymi — rozwodem, alimentami, prawem do kontaktów z dziećmi i opieką rodzicielską.</p>
-<p><strong>Co robią:</strong></p>
+               pl:`<p>Dania ma jedną z najprostszych i najbardziej cywilizowanych procedur rozwodowych na świecie.</p>
+<p><strong>Jak to przebiega:</strong></p>
 <ul>
-  <li>Mediacja w sporach rodzinnych</li>
-  <li>Ustalanie alimentów (børnebidrag)</li>
-  <li>Rejestracja i rozwiązywanie związków partnerskich</li>
-  <li>Doradztwo w sprawach rodzicielstwa po rozstaniu</li>
+  <li><strong>Natychmiastowy rozwód (øjeblikkelig skilsmisse):</strong> Jeśli oboje małżonkowie się zgadzają i nie macie dzieci poniżej 18 lat, możesz złożyć wniosek o natychmiastowy rozwód online na <a href="https://www.familieretshuset.dk" target="_blank" rel="noopener">familieretshuset.dk</a>. Rozpatrzenie wniosku trwa kilka tygodni.</li>
+  <li><strong>Najpierw separacja:</strong> Jeśli masz dzieci albo nie możecie porozumieć się co do warunków, zwykle najpierw przechodzicie separację (separation), która trwa 6 miesięcy, i dopiero potem orzekany jest rozwód.</li>
+  <li><strong>Majątek:</strong> W Danii domyślnie obowiązuje wspólność majątkowa (formuefællesskab). Majątek nabyty w trakcie małżeństwa dzieli się po równo, chyba że zawarliście intercyzę (ægtepagt) albo chodzi o darowizny lub spadki.</li>
+  <li><strong>Dzieci:</strong> Dania stawia na pierwszym miejscu wspólną władzę rodzicielską (fælles forældremyndighed). Domyślnie opieka nad dziećmi jest wspólna.</li>
 </ul>
-<p>Pierwszym krokiem przy problemach rodzinnych jest zazwyczaj kontakt z Familieretshuset — nie sądem.</p>
-<a href="https://familieretshuset.dk/familieretshuset/en/" target="_blank" rel="noopener">→ Familieretshuset (angielski)</a>`,
-ur:`<p><strong>Familieretshuset</strong> ڈنمارک کی سرکاری ایجنسی ہے جو خاندانی معاملات سنبھالتی ہے — طلاق، گزارہ بھتہ، بچوں سے ملنے کا حق اور والدینی نگہداشت۔</p>
-<p><strong>وہ کیا کرتے ہیں:</strong></p>
+<p><strong>Familieretshuset</strong> to duńska Agencja Prawa Rodzinnego: zajmuje się rozwodami, separacjami, opieką nad dziećmi i alimentami. Na jej stronie znajdziesz informacje po angielsku.</p>
+<a href="https://familieretshuset.dk/familieretshuset/en/" target="_blank" rel="noopener">→ Familieretshuset (po angielsku)</a>`,
+ur:`<p>ڈنمارک میں طلاق کا طریقہ کار دنیا کے سب سے آسان اور مہذب طریقوں میں سے ایک ہے۔</p>
+<p><strong>طریقہ کار:</strong></p>
 <ul>
-  <li>خاندانی تنازعات میں ثالثی</li>
-  <li>بچوں کا گزارہ بھتہ (børnebidrag) طے کرنا</li>
-  <li>شراکت داری کی رجسٹریشن اور تحلیل</li>
-  <li>علیحدگی کے بعد والدینی مشاورت</li>
+  <li><strong>فوری طلاق (øjeblikkelig skilsmisse):</strong> اگر میاں بیوی دونوں متفق ہوں اور 18 سال سے کم عمر کے بچے نہ ہوں تو آپ <a href="https://www.familieretshuset.dk" target="_blank" rel="noopener">familieretshuset.dk</a> پر آن لائن فوری طلاق کی درخواست دے سکتے ہیں۔ کارروائی میں چند ہفتے لگتے ہیں۔</li>
+  <li><strong>پہلے علیحدگی:</strong> اگر آپ کے بچے ہیں یا آپ شرائط پر متفق نہیں ہو پاتے تو عام طور پر طلاق منظور ہونے سے پہلے آپ کو 6 ماہ کی علیحدگی (separation) اختیار کرنی ہوتی ہے۔</li>
+  <li><strong>جائیداد:</strong> ڈنمارک میں بطور معمول مشترکہ ملکیت کا نظام (formuefællesskab) لاگو ہوتا ہے۔ شادی کے دوران حاصل کیے گئے اثاثے برابر تقسیم ہوتے ہیں، الا یہ کہ آپ کے درمیان شادی سے پہلے کا معاہدہ (ægtepagt) ہو یا اثاثے تحفے یا وراثت میں ملے ہوں۔</li>
+  <li><strong>بچے:</strong> ڈنمارک مشترکہ والدینی اختیار (fælles forældremyndighed) کو ترجیح دیتا ہے۔ معمول کے مطابق بچوں کی تحویل مشترکہ ہوتی ہے۔</li>
 </ul>
-<p>خاندانی مسائل پر عام طور پر پہلا قدم Familieretshuset سے رابطہ ہے — عدالت نہیں۔</p>
+<p><strong>Familieretshuset</strong> ڈنمارک کی فیملی لا ایجنسی ہے، جو طلاق، علیحدگی، بچوں کی تحویل اور بچوں کے گزارہ خرچ کے معاملات نمٹاتی ہے۔ اس کی ویب سائٹ پر انگریزی میں رہنمائی موجود ہے۔</p>
 <a href="https://familieretshuset.dk/familieretshuset/en/" target="_blank" rel="noopener">→ Familieretshuset (انگریزی)</a>`,
-          fa:`<p><strong>Familieretshuset</strong> آژانس دولتی دانمارکی است که امور خانوادگی را مدیریت می‌کند — طلاق، نفقه، حق ملاقات با فرزند و حضانت.</p>` }
+          fa:`<p>دانمارک یکی از ساده‌ترین و متمدنانه‌ترین روندهای طلاق در جهان را دارد.</p>
+<p><strong>روند کار:</strong></p>
+<ul>
+  <li><strong>طلاق فوری (øjeblikkelig skilsmisse):</strong> اگر هر دو همسر موافق باشند و فرزند زیر ۱۸ سال نداشته باشید، می‌توانید درخواست طلاق فوری را به‌صورت آنلاین در <a href="https://www.familieretshuset.dk" target="_blank" rel="noopener">familieretshuset.dk</a> ثبت کنید. رسیدگی چند هفته طول می‌کشد.</li>
+  <li><strong>ابتدا جدایی:</strong> اگر فرزند دارید یا نمی‌توانید بر سر شرایط به توافق برسید، معمولاً ابتدا ۶ ماه جدایی (separation) را می‌گذرانید و سپس حکم طلاق صادر می‌شود.</li>
+  <li><strong>دارایی:</strong> در دانمارک به‌طور پیش‌فرض نظام اموال مشترک (formuefællesskab) برقرار است. دارایی‌هایی که در طول ازدواج به دست آمده‌اند به‌طور مساوی تقسیم می‌شوند، مگر این‌که پیمان پیش از ازدواج (ægtepagt) داشته باشید یا هدیه یا ارثی در کار باشد.</li>
+  <li><strong>فرزندان:</strong> دانمارک اختیار مشترک والدین (fælles forældremyndighed) را در اولویت قرار می‌دهد. حالت پیش‌فرض، حضانت مشترک است.</li>
+</ul>
+<p><strong>Familieretshuset</strong> اداره‌ی حقوق خانواده‌ی دانمارک است و به امور طلاق، جدایی، حضانت و نفقه‌ی فرزند رسیدگی می‌کند. وب‌سایت آن راهنمایی به زبان انگلیسی دارد.</p>
+<a href="https://familieretshuset.dk/familieretshuset/en/" target="_blank" rel="noopener">→ Familieretshuset (انگلیسی)</a>` }
       }
     ],
     checklist: [
@@ -8260,7 +9155,7 @@ de:`<p>Einwanderung wird als Abenteuer, Chance und Neuanfang verkauft. All das s
 <p><strong>Die Phasen, die die meisten Einwanderer durchlaufen:</strong></p>
 <ul>
   <li><strong>Die Honeymoon-Phase (0–3 Monate):</strong> Alles ist neu und aufregend. Dänemark ist charmant, die Menschen wirken freundlich, Sie fühlen sich energiegeladen. Diese Phase kann zugrundeliegenden Stress maskieren.</li>
-  <li><strong>Kulturschock (3–12 Monate):</strong> Die Neuheit verfliegt. Sie merken, dass Sie die sozialen Regeln nicht verstehen. Sie sind einsam. Einfache Aufgaben fühlen sich erschöpfend an. Sie vermissen zu Hause auf unerwartete Weise — nicht nur Menschen, sondern Geräusche, Gerüche, das Gefühl, ohne Anstrengung verstanden zu werden.</li>
+  <li><strong>Kulturschock (3–12 Monate):</strong> Die Neuheit verfliegt. Sie merken, dass Sie die sozialen Regeln nicht verstehen. Sie sind einsam. Einfache Aufgaben fühlen sich erschöpfend an. Sie vermissen Ihr Zuhause auf unerwartete Weise — nicht nur Menschen, sondern Geräusche, Gerüche, das Gefühl, ohne Anstrengung verstanden zu werden.</li>
   <li><strong>Anpassung (1–2 Jahre):</strong> Sie beginnen, Routinen, Freundschaften und Sprachkompetenz zu entwickeln. Das Leben fühlt sich wieder normal an.</li>
   <li><strong>Integration (2+ Jahre):</strong> Sie beginnen, sich wirklich wohl zu fühlen — aber fühlen sich manchmal auch zwischen zwei Kulturen gefangen, ohne vollständig irgendwo dazuzugehören.</li>
 </ul>
@@ -8276,27 +9171,36 @@ de:`<p>Einwanderung wird als Abenteuer, Chance und Neuanfang verkauft. All das s
 </ul>
 <p class="callout-info"><strong>Це нормально.</strong> Дослідники називають це U-кривою адаптації. Провал у середині є очікуваним і не означає, що ви прийняли хибне рішення. Це означає, що ви робите щось важке.</p>
 <p><strong>Ознаки того, що вам може знадобитися більше, ніж просто нормалізація:</strong> Постійні проблеми зі сном, втрата апетиту, нездатність отримувати задоволення від раніше улюблених речей, часті сльози, думки про самоушкодження. Це сигнали звернутися за професійною підтримкою — яку Данія робить справді доступною.</p>`,
-               pl:`<p>Zdrowie psychiczne jest poważnie traktowane w Danii. Stres adaptacyjny po przeprowadzce jest normalny — szukanie pomocy to oznaka siły, nie słabości.</p>
-<p><strong>Typowe wyzwania migracji:</strong></p>
+               pl:`<p>Emigrację przedstawia się jako przygodę, szansę i nowy początek. Wszystko to prawda. Ale jest to też, niezmiennie, jedno z najbardziej wymagających psychicznie doświadczeń, przez jakie może przejść człowiek, a o tej stronie rzadko się mówi.</p>
+<p><strong>Etapy, przez które przechodzi wielu nowo przybyłych:</strong></p>
 <ul>
-  <li>Szok kulturowy i dezorientacja (pierwsze 3–6 miesięcy)</li>
-  <li>Samotność i brak sieci wsparcia</li>
-  <li>Presja zawodowa w nowym środowisku</li>
-  <li>Tęsknota za domem i rodziną</li>
-  <li>Niepewność statusu pobytowego</li>
+  <li><strong>Faza miodowego miesiąca (0–3 miesiące):</strong> Wszystko jest nowe i ekscytujące. Dania jest urocza, ludzie wydają się życzliwi, masz mnóstwo energii. Ta faza może maskować ukryty stres.</li>
+  <li><strong>Szok kulturowy (3–12 miesięcy):</strong> Nowość mija. Uświadamiasz sobie, że nie rozumiesz reguł społecznych. Czujesz się samotny. Proste sprawy wyczerpują. Tęsknisz za domem w sposób, którego się nie spodziewałeś: nie tylko za ludźmi, ale też za dźwiękami, zapachami i poczuciem, że inni rozumieją Cię bez wysiłku.</li>
+  <li><strong>Adaptacja (1–2 lata):</strong> Zaczynasz wypracowywać codzienną rutynę, nawiązywać przyjaźnie i nabierać biegłości w języku. Życie znów zaczyna wydawać się normalne.</li>
+  <li><strong>Integracja (2 lata i dłużej):</strong> Zaczynasz czuć się naprawdę swobodnie, ale czasem też rozdarty między dwiema kulturami, jakbyś nigdzie w pełni nie przynależał.</li>
 </ul>
-<p>Wiele z tych uczuć ustępuje po 6–12 miesiącach. Jeśli się nasilają — zwróć się po profesjonalne wsparcie, które Dania czyni naprawdę dostępnym.</p>`,
-ur:`<p>ڈنمارک میں ذہنی صحت کو سنجیدگی سے لیا جاتا ہے۔ منتقلی کے بعد موافقت کا تناؤ معمول ہے — مدد مانگنا کمزوری نہیں بلکہ طاقت کی علامت ہے۔</p>
-<p><strong>نقل مکانی کے عام چیلنجز:</strong></p>
+<p class="callout-info"><strong>To normalne.</strong> Badacze nazywają ten przebieg krzywą adaptacji w kształcie litery U. Spadek w środku jest spodziewany i nie oznacza, że podjąłeś złą decyzję. Oznacza, że robisz coś trudnego.</p>
+<p><strong>Sygnały, że potrzebujesz czegoś więcej niż zapewnienia, że to normalne:</strong> Utrzymujące się problemy ze snem, utrata apetytu, brak radości z rzeczy, które dawniej sprawiały Ci przyjemność, częsty płacz, myśli o samookaleczeniu. Te sygnały oznaczają, że czas sięgnąć po profesjonalne wsparcie, a Dania sprawia, że jest ono naprawdę dostępne.</p>`,
+ur:`<p>نقل مکانی کو مہم جوئی، مواقع اور نئی شروعات کے طور پر پیش کیا جاتا ہے۔ یہ سب باتیں سچ ہیں۔ لیکن یہ ہمیشہ ان تجربات میں سے بھی ایک ہوتی ہے جو کسی انسان کے لیے نفسیاتی طور پر سب سے زیادہ کٹھن ہوتے ہیں، اور اس پہلو کو شاذ و نادر ہی تسلیم کیا جاتا ہے۔</p>
+<p><strong>وہ مراحل جن سے بہت سے نئے آنے والے گزرتے ہیں:</strong></p>
 <ul>
-  <li>ثقافتی جھٹکا اور اجنبیت (پہلے 3–6 ماہ)</li>
-  <li>تنہائی اور سپورٹ نیٹ ورک کی کمی</li>
-  <li>نئے ماحول میں پیشہ ورانہ دباؤ</li>
-  <li>گھر اور خاندان کی یاد</li>
-  <li>رہائشی حیثیت کی غیر یقینیت</li>
+  <li><strong>ہنی مون کا مرحلہ (0–3 ماہ):</strong> ہر چیز نئی اور دلچسپ لگتی ہے۔ ڈنمارک دلکش لگتا ہے، لوگ دوستانہ معلوم ہوتے ہیں اور آپ خود کو توانائی سے بھرپور محسوس کرتے ہیں۔ یہ مرحلہ اندر چھپے تناؤ پر پردہ ڈال سکتا ہے۔</li>
+  <li><strong>ثقافتی جھٹکا (3–12 ماہ):</strong> نیا پن ختم ہو جاتا ہے۔ آپ کو احساس ہوتا ہے کہ آپ یہاں کے سماجی اصول نہیں سمجھتے۔ آپ تنہائی محسوس کرتے ہیں۔ سادہ کام بھی تھکا دینے والے لگتے ہیں۔ آپ کو گھر کی یاد ایسے انداز میں آتی ہے جس کی آپ کو توقع نہیں تھی: صرف لوگوں کی ہی نہیں، بلکہ وہاں کی آوازوں، خوشبوؤں اور بغیر کسی کوشش کے سمجھے جانے کے احساس کی بھی۔</li>
+  <li><strong>موافقت (1–2 سال):</strong> آپ کے معمولات اور دوستیاں بننے لگتی ہیں اور زبان پر آپ کی گرفت مضبوط ہونے لگتی ہے۔ زندگی دوبارہ معمول کی محسوس ہونے لگتی ہے۔</li>
+  <li><strong>انضمام (2+ سال):</strong> آپ حقیقی معنوں میں سکون محسوس کرنے لگتے ہیں، لیکن کبھی کبھی خود کو دو ثقافتوں کے درمیان پھنسا ہوا بھی پاتے ہیں، جیسے آپ پوری طرح کہیں کے بھی نہیں ہیں۔</li>
 </ul>
-<p>یہ احساسات اکثر 6–12 ماہ کے بعد کم ہو جاتے ہیں۔ اگر بڑھتے جائیں تو پیشہ ورانہ مدد لیں جو ڈنمارک واقعی دستیاب بناتا ہے۔</p>`,
-          fa:`<p>در دانمارک سلامت روان جدی گرفته می‌شود. استرس انطباق پس از نقل مکان طبیعی است — کمک خواستن نشانه ضعف نیست، بلکه نشانه قدرت است.</p>` }
+<p class="callout-info"><strong>یہ معمول کی بات ہے۔</strong> محققین اسے موافقت کا U-curve کہتے ہیں۔ درمیان میں آنے والی گراوٹ متوقع ہے اور اس کا مطلب یہ نہیں کہ آپ نے غلط فیصلہ کیا۔ اس کا مطلب یہ ہے کہ آپ ایک مشکل کام کر رہے ہیں۔</p>
+<p><strong>ایسی علامات جن کا مطلب ہے کہ آپ کو صرف تسلی سے بڑھ کر مدد کی ضرورت ہو سکتی ہے:</strong> نیند کے مستقل مسائل، بھوک ختم ہو جانا، ان چیزوں میں خوشی محسوس نہ کر پانا جن سے آپ پہلے لطف اٹھاتے تھے، بار بار رونا، خود کو نقصان پہنچانے کے خیالات۔ یہ اشارے ہیں کہ آپ پیشہ ورانہ مدد کے لیے رابطہ کریں، اور ڈنمارک میں یہ مدد واقعی آسانی سے دستیاب ہے۔</p>`,
+          fa:`<p>مهاجرت را معمولاً به‌عنوان ماجراجویی، فرصت و آغازی تازه معرفی می‌کنند. همه‌ی این‌ها درست است. اما مهاجرت، بی‌استثنا، یکی از دشوارترین تجربه‌هایی است که یک انسان از نظر روانی می‌تواند از سر بگذراند، و این جنبه به‌ندرت به رسمیت شناخته می‌شود.</p>
+<p><strong>مراحلی که بسیاری از تازه‌واردان تجربه می‌کنند:</strong></p>
+<ul>
+  <li><strong>مرحله‌ی ماه عسل (۰ تا ۳ ماه):</strong> همه‌چیز تازه و هیجان‌انگیز است. دانمارک دلنشین است، مردم مهربان به نظر می‌رسند و پرانرژی هستید. این مرحله می‌تواند استرسی را که در زیر سطح وجود دارد پنهان کند.</li>
+  <li><strong>شوک فرهنگی (۳ تا ۱۲ ماه):</strong> تازگی‌ها رنگ می‌بازد. متوجه می‌شوید که قواعد اجتماعی را درک نمی‌کنید. احساس تنهایی می‌کنید. کارهای ساده طاقت‌فرسا به نظر می‌رسند. دلتان برای وطن به شکل‌هایی تنگ می‌شود که انتظارش را نداشتید: نه فقط برای آدم‌ها، بلکه برای صداها، بوها و این احساس که بی‌هیچ زحمتی درکتان می‌کنند.</li>
+  <li><strong>سازگاری (۱ تا ۲ سال):</strong> کم‌کم برنامه‌ی روزمره، دوستی‌ها و مهارت در زبان را به دست می‌آورید. زندگی دوباره عادی به نظر می‌رسد.</li>
+  <li><strong>ادغام (۲ سال به بعد):</strong> کم‌کم واقعاً احساس راحتی می‌کنید، اما گاهی هم خود را میان دو فرهنگ گرفتار می‌بینید و احساس می‌کنید به‌طور کامل به هیچ‌جا تعلق ندارید.</li>
+</ul>
+<p class="callout-info"><strong>این طبیعی است.</strong> پژوهشگران به آن «منحنی U سازگاری» می‌گویند. افت در میانه‌ی مسیر قابل انتظار است و به این معنا نیست که تصمیم اشتباهی گرفته‌اید. معنایش این است که کار سختی انجام می‌دهید.</p>
+<p><strong>نشانه‌هایی که شاید به حمایتی فراتر از طبیعی دانستن این وضعیت نیاز داشته باشید:</strong> مشکلات خواب مداوم، از دست دادن اشتها، ناتوانی در لذت بردن از چیزهایی که قبلاً از آن‌ها لذت می‌بردید، گریه‌ی مکرر، افکار آسیب زدن به خود. این‌ها نشانه‌هایی هستند که باید برای دریافت حمایت تخصصی اقدام کنید؛ حمایتی که دانمارک واقعاً آن را در دسترس قرار داده است.</p>` }
       },
       {
         icon: "☀️",
@@ -8356,8 +9260,8 @@ es:`<p>El invierno danés es un desafío psicológico genuino para la mayoría d
   <li><strong>Suplementación de Vitamina D:</strong> La latitud de Dinamarca significa que la mayoría de las personas se vuelven deficientes en Vitamina D para octubre. La Autoridad Sanitaria Danesa recomienda suplementos de Vitamina D (10 microgramos/día) para todos los daneses de octubre a abril. Disponible ampliamente en farmacias y supermercados.</li>
 </ul>
 <p class="callout-info"><strong>Consejo práctico:</strong> Compra una lámpara de luz diurna en septiembre antes de sentir que la necesitas. Cuando llegan los síntomas del TAE, la investigación muestra que ya has estado expuesto durante semanas a luz insuficiente.</p>`,
-de:`<p>Dänemarks Winter ist für die meisten Menschen, die aus sonnenreicheren Klimaten kommen, eine echte psychologische Herausforderung. Kopenhagen erhält am Wintersonnenwende nur <strong>etwa 7 Stunden Tageslicht</strong> — im Vergleich zu 17+ Stunden im Sommer. Im November wird es bereits um 16 Uhr dunkel.</p>
-<p><strong>Saisonale Affektive Störung (SAD):</strong></p>
+de:`<p>Dänemarks Winter ist für die meisten Menschen, die aus sonnenreicheren Klimaten kommen, eine echte psychologische Herausforderung. Kopenhagen erhält zur Wintersonnenwende nur <strong>etwa 7 Stunden Tageslicht</strong> — im Vergleich zu 17+ Stunden im Sommer. Im November wird es bereits um 16 Uhr dunkel.</p>
+<p><strong>Saisonale affektive Störung (SAD):</strong></p>
 <p>SAD ist eine Form der Depression, die durch reduzierte Lichtexposition ausgelöst wird. Sie betrifft klinisch schätzungsweise 3–6 % der dänischen Bevölkerung; viele weitere erleben ein subklinisches "Wintertief". Symptome sind geringe Energie, erhöhter Schlafbedarf, Kohlenhydratheißhunger, Konzentrationsschwäche und gedrückte Stimmung von Oktober bis März.</p>
 <p><strong>Wie Dänen damit umgehen (evidenzbasierte Strategien):</strong></p>
 <ul>
@@ -8378,33 +9282,39 @@ de:`<p>Dänemarks Winter ist für die meisten Menschen, die aus sonnenreicheren 
   <li><strong>Добавки вітаміну D:</strong> Широта Данії означає, що більшість людей стає дефіцитними за вітаміном D до жовтня. Датський орган охорони здоров'я рекомендує добавки вітаміну D (10 мкг/день) для всіх данців з жовтня по квітень. Широко доступні в аптеках і супермаркетах.</li>
 </ul>
 <p class="callout-info"><strong>Практична порада:</strong> Купіть лампу денного світла у вересні — до того, як відчуєте потребу в ній. На момент появи симптомів SAD дослідження показують, що ви вже тижнями отримували недостатньо світла.</p>`,
-               pl:`<p>Dania leży daleko na północy — zimą dzień trwa zaledwie 7 godzin w Kopenhadze. To wpływa na nastrój i energię wielu mieszkańców.</p>
-<p><strong>Sezonowe zaburzenia afektywne (SAD):</strong></p>
+               pl:`<p>Duńska zima jest prawdziwym wyzwaniem psychicznym dla większości osób przyjeżdżających z bardziej słonecznych klimatów. W dniu przesilenia zimowego Kopenhaga ma tylko <strong>około 7 godzin światła dziennego</strong>, podczas gdy latem ponad 17 godzin. W listopadzie ciemno robi się już o 4 po południu.</p>
+<p><strong>Sezonowe zaburzenie afektywne (SAD):</strong></p>
+<p>SAD to postać depresji wywołana ograniczonym dostępem do światła. Według szacunków klinicznie dotyka 3–6% duńskiej populacji, a znacznie więcej osób przechodzi subkliniczną „zimową chandrę”. Objawy to brak energii, wydłużony sen, ochota na węglowodany, trudności z koncentracją i obniżony nastrój od października do marca.</p>
+<p><strong>Jak radzą sobie Duńczycy (strategie poparte badaniami):</strong></p>
 <ul>
-  <li>Dotykają szacunkowo 10–20% populacji w Skandynawii</li>
-  <li>Objawy: zmęczenie, obniżony nastrój, zwiększony apetyt, trudności ze wstawaniem</li>
-  <li>Zaczynają się zazwyczaj w październiku/listopadzie</li>
+  <li><strong>Fototerapia (lysterapi):</strong> Lampa o jasnym świetle (lysbehandlingslampe) o natężeniu 10 000 luksów, używana przez 20–30 minut każdego ranka, ma klinicznie potwierdzone działanie łagodzące objawy SAD. Kupisz ją w aptekach (apotek) i w internecie za 500–1 500 DKK. To naprawdę jedna z najskuteczniejszych dostępnych metod.</li>
+  <li><strong>Hygge jako narzędzie zdrowia psychicznego:</strong> Duński nacisk na przytulne spotkania towarzyskie jest po części kulturowym przystosowaniem do ciemnych zim. Świadome tworzenie ciepłej atmosfery wśród ludzi przeciwdziała izolacji.</li>
+  <li><strong>Ruch na świeżym powietrzu bez względu na pogodę:</strong> Duńczycy jeżdżą na rowerze i spacerują w deszczu i zimnie. To nie upór, lecz strategia dbania o zdrowie psychiczne. Nawet 20 minut naturalnego światła na zewnątrz w ciągu dnia poprawia nastrój.</li>
+  <li><strong>Suplementacja witaminy D:</strong> Ze względu na szerokość geograficzną Danii u większości ludzi do października rozwija się niedobór witaminy D. Duński Urząd Zdrowia zaleca wszystkim Duńczykom przyjmowanie witaminy D (10 mikrogramów dziennie) od października do kwietnia. Suplementy są łatwo dostępne w aptekach i supermarketach.</li>
 </ul>
-<p><strong>Co pomaga:</strong></p>
+<p class="callout-info"><strong>Praktyczna rada:</strong> Kup lampę imitującą światło dzienne we wrześniu, zanim poczujesz, że jej potrzebujesz. Badania pokazują, że kiedy pojawiają się objawy SAD, od tygodni dostajesz już za mało światła.</p>`,
+ur:`<p>زیادہ دھوپ والے علاقوں سے آنے والے زیادہ تر لوگوں کے لیے ڈنمارک کا موسم سرما ایک حقیقی نفسیاتی چیلنج ہوتا ہے۔ کوپن ہیگن میں <strong>سال کے سب سے چھوٹے دن (winter solstice) صرف تقریباً 7 گھنٹے دن کی روشنی ہوتی ہے</strong>، جبکہ گرمیوں میں یہ 17+ گھنٹے ہوتی ہے۔ نومبر تک شام 4 بجے اندھیرا ہو جاتا ہے۔</p>
+<p><strong>موسمی افسردگی (Seasonal Affective Disorder، SAD):</strong></p>
+<p>SAD ڈپریشن کی ایک قسم ہے جو روشنی کم ملنے سے پیدا ہوتی ہے۔ اندازہ ہے کہ یہ طبی سطح پر ڈنمارک کی 3–6% آبادی کو متاثر کرتی ہے، جبکہ اس سے کہیں زیادہ لوگ ہلکی "سرمائی اداسی" (winter blues) محسوس کرتے ہیں جو طبی تشخیص کی حد تک نہیں پہنچتی۔ اکتوبر سے مارچ تک اس کی علامات میں توانائی کی کمی، معمول سے زیادہ سونا، کاربوہائیڈریٹ والی غذاؤں کی شدید طلب، توجہ مرکوز کرنے میں دشواری اور اداس مزاج شامل ہیں۔</p>
+<p><strong>ڈینش لوگ کیسے نمٹتے ہیں (تحقیق سے ثابت حکمت عملیاں):</strong></p>
 <ul>
-  <li><strong>Lampy do fototerapii (lysterapilampe)</strong>: 10 000 luksów przez 20–30 min rano — klinicznie udowodnione</li>
-  <li>Regularne ćwiczenia na zewnątrz — nawet przy zachmurzeniu</li>
-  <li>Witamina D: badania pokazują, że już po tygodniach brakuje Ci odpowiedniej ilości światła</li>
-</ul>`,
-ur:`<p>ڈنمارک شمال میں واقع ہے — سردیوں میں کوپن ہیگن میں صرف 7 گھنٹے روشنی ہوتی ہے۔ یہ بہت سے باشندوں کے مزاج اور توانائی پر اثر ڈالتا ہے۔</p>
-<p><strong>موسمی افسردگی (SAD):</strong></p>
-<ul>
-  <li>اسکینڈینیویا میں تقریباً 10–20% آبادی کو متاثر کرتا ہے</li>
-  <li>علامات: تھکاوٹ، کم مزاج، بھوک میں اضافہ، صبح اٹھنے میں دشواری</li>
-  <li>عام طور پر اکتوبر/نومبر میں شروع ہوتا ہے</li>
+  <li><strong>لائٹ تھراپی (lysterapi):</strong> 10,000 lux کا تیز روشنی والا لیمپ (lysbehandlingslampe) ہر صبح 20–30 منٹ استعمال کرنا SAD کی علامات کم کرنے میں طبی طور پر ثابت شدہ ہے۔ یہ فارمیسیوں (apotek) اور آن لائن DKK 500–1,500 میں دستیاب ہے۔ یہ واقعی دستیاب سب سے مؤثر طریقوں میں سے ایک ہے۔</li>
+  <li><strong>ذہنی صحت کے ذریعے کے طور پر Hygge:</strong> آرام دہ اور پرسکون سماجی میل ملاپ پر ڈینش زور جزوی طور پر تاریک سردیوں کے ساتھ ایک ثقافتی مطابقت ہے۔ سوچ سمجھ کر گرم جوش سماجی ماحول بنانا تنہائی کا مقابلہ کرتا ہے۔</li>
+  <li><strong>موسم جیسا بھی ہو، باہر ورزش کریں:</strong> ڈینش لوگ بارش اور سردی میں بھی سائیکل چلاتے اور پیدل چلتے ہیں۔ یہ ضد نہیں، بلکہ ذہنی صحت کی ایک حکمت عملی ہے۔ دن کی روشنی کے اوقات میں باہر صرف 20 منٹ گزارنا بھی مزاج کو بہتر کرتا ہے۔</li>
+  <li><strong>وٹامن D کے سپلیمنٹ:</strong> ڈنمارک کے عرض البلد کی وجہ سے اکتوبر تک زیادہ تر لوگوں میں وٹامن D کی کمی ہو جاتی ہے۔ ڈینش ہیلتھ اتھارٹی سب کو اکتوبر سے اپریل تک وٹامن D سپلیمنٹ (روزانہ 10 مائیکروگرام) لینے کی سفارش کرتی ہے۔ یہ فارمیسیوں اور سپر مارکیٹوں میں عام دستیاب ہیں۔</li>
 </ul>
-<p><strong>کیا مدد کرتا ہے:</strong></p>
+<p class="callout-info"><strong>عملی مشورہ:</strong> ستمبر میں ہی ڈے لائٹ لیمپ خرید لیں، اس سے پہلے کہ آپ کو اس کی ضرورت محسوس ہو۔ تحقیق بتاتی ہے کہ جب تک SAD کی علامات ظاہر ہوتی ہیں، آپ پہلے ہی کئی ہفتوں تک ناکافی روشنی میں رہ چکے ہوتے ہیں۔</p>`,
+          fa:`<p>زمستان دانمارک برای بیشتر کسانی که از مناطق آفتابی‌تر می‌آیند یک چالش روانی واقعی است. کپنهاگ فقط <strong>حدود ۷ ساعت روشنایی روز در انقلاب زمستانی</strong> دارد، در مقایسه با بیش از ۱۷ ساعت در تابستان. در ماه نوامبر، ساعت ۴ بعدازظهر هوا دیگر تاریک است.</p>
+<p><strong>اختلال عاطفی فصلی (SAD):</strong></p>
+<p>SAD نوعی افسردگی است که کاهش قرار گرفتن در معرض نور آن را برمی‌انگیزد. تخمین زده می‌شود که ۳ تا ۶٪ از جمعیت دانمارک در سطح بالینی به آن دچار باشند و افراد بسیار بیشتری نوع خفیف‌تر و زیربالینی آن، یعنی «غم زمستانی»، را تجربه کنند. علائم آن از اکتبر تا مارس شامل کمبود انرژی، خواب بیشتر، میل شدید به کربوهیدرات، دشواری در تمرکز و خلق پایین است.</p>
+<p><strong>دانمارکی‌ها چگونه با آن کنار می‌آیند (راهکارهای مبتنی بر شواهد):</strong></p>
 <ul>
-  <li><strong>لائٹ تھیراپی لیمپ (lysterapilampe):</strong> صبح 20–30 منٹ 10,000 لکس — طبی طور پر ثابت</li>
-  <li>باہر باقاعدہ ورزش — ابر آلود موسم میں بھی</li>
-  <li>وٹامن D سپلیمنٹ: اکتوبر سے اپریل تک تجویز کردہ</li>
-</ul>`,
-          fa:`<p>دانمارک در شمال قرار دارد — در زمستان روز در کپنهاگ فقط ۷ ساعت است. این روی خلق‌وخو و انرژی بسیاری از ساکنان تأثیر می‌گذارد.</p>` }
+  <li><strong>نوردرمانی (lysterapi):</strong> اثربخشی یک لامپ نور قوی (lysbehandlingslampe) با شدت ۱۰٬۰۰۰ لوکس، اگر هر صبح ۲۰ تا ۳۰ دقیقه استفاده شود، در کاهش علائم SAD از نظر بالینی ثابت شده است. این لامپ‌ها در داروخانه‌ها (apotek) و به‌صورت آنلاین با قیمت ۵۰۰ تا ۱٬۵۰۰ DKK در دسترس‌اند. این واقعاً یکی از مؤثرترین روش‌های موجود است.</li>
+  <li><strong>Hygge به‌عنوان ابزاری برای سلامت روان:</strong> تأکید دانمارکی‌ها بر دورهمی‌های گرم و دنج تا حدی نوعی سازگاری فرهنگی با زمستان‌های تاریک است. ایجاد آگاهانه‌ی فضاهای اجتماعی گرم با انزوا مقابله می‌کند.</li>
+  <li><strong>ورزش در فضای باز، در هر هوایی:</strong> دانمارکی‌ها در باران و سرما دوچرخه‌سواری و پیاده‌روی می‌کنند. این لجبازی نیست، بلکه راهکاری برای سلامت روان است. حتی ۲۰ دقیقه بودن در نور بیرون در ساعات روشن روز خلق‌وخو را بهتر می‌کند.</li>
+  <li><strong>مصرف مکمل ویتامین D:</strong> عرض جغرافیایی دانمارک باعث می‌شود بیشتر مردم تا ماه اکتبر دچار کمبود ویتامین D شوند. اداره‌ی بهداشت دانمارک مصرف مکمل ویتامین D (۱۰ میکروگرم در روز) را برای همه‌ی دانمارکی‌ها از اکتبر تا آوریل توصیه می‌کند. این مکمل‌ها در داروخانه‌ها و سوپرمارکت‌ها به‌وفور یافت می‌شوند.</li>
+</ul>
+<p class="callout-info"><strong>نکته‌ی کاربردی:</strong> لامپ نور روز را در ماه سپتامبر بخرید، پیش از آنکه احساس کنید به آن نیاز دارید. طبق پژوهش‌ها، تا زمانی که علائم SAD ظاهر می‌شوند، شما چند هفته است که در معرض نور ناکافی بوده‌اید.</p>` }
       },
       {
         icon: "🏥",
@@ -8591,35 +9501,84 @@ de:`<p>Das dänische Gesundheitssystem umfasst umfangreiche Unterstützung für 
   <li>Платформи онлайн-терапії (BetterHelp, Nuna) доступні та широко використовуються</li>
 </ul>
 <a href="https://www.livslinjen.dk" target="_blank" rel="noopener">→ Livslinjen — кризова підтримка</a>`,
-               pl:`<p>Jeśli przeżywasz kryzys emocjonalny, dostępna jest natychmiastowa pomoc:</p>
+               pl:`<p>Duński system opieki zdrowotnej obejmuje szerokie wsparcie w zakresie zdrowia psychicznego, w dużej części bezpłatne lub mocno dofinansowane.</p>
+<p><strong>Punktem wyjścia jest Twój lekarz rodzinny (praktiserende læge):</strong></p>
+<p>Z większością problemów ze zdrowiem psychicznym zaczynasz od lekarza rodzinnego. Może:</p>
 <ul>
-  <li><strong>Livslinjen: 70 201 201</strong> — 24/7, po duńsku. Linia kryzysowa i prewencji samobójstw</li>
-  <li><strong>Kirkens Korshær: 45 45 45 46</strong> — wsparcie dla osób samotnych i w trudnej sytuacji</li>
-  <li><strong>BørneTelefonen (dla dzieci/młodzieży): 116 111</strong></li>
-  <li><strong>112</strong> — w bezpośrednim zagrożeniu życia</li>
+  <li>Przepisać leki na depresję, zaburzenia lękowe i inne schorzenia</li>
+  <li>Skierować Cię do psychologa, wystawiając niebieskie skierowanie (<strong>psykologhenvisning</strong>), które uprawnia do dofinansowanych sesji</li>
+  <li>Skierować Cię do psychiatrycznej opieki ambulatoryjnej (psykiatrisk ambulatorium), jeśli Twoje potrzeby są bardziej złożone</li>
 </ul>
-<p><strong>Zasoby po angielsku:</strong></p>
+<p><strong>Jeśli masz 18–24 lata: bezpłatne sesje u psychologa (bez dopłaty).</strong></p>
+<p>Od 1 lipca 2021 r. wszyscy Duńczycy i mieszkańcy Danii <strong>w wieku 18–24 lat</strong> mogą otrzymać do <strong>12 bezpłatnych sesji u psychologa na jedno skierowanie</strong> przy łagodnych lub umiarkowanych zaburzeniach lękowych albo depresji, bez żadnych kosztów własnych. Weź skierowanie od lekarza rodzinnego, a potem umów się u dowolnego psychologa (psykolog) z ydernummer. To jeden z najlepszych bezpłatnych programów zdrowia psychicznego w Europie, a wielu młodych nowo przybyłych nawet nie wie, że istnieje.</p>
+<p><strong>Jeśli masz 25 lat lub więcej: dofinansowane sesje u psychologa (ydernummer):</strong></p>
+<p>Ze skierowaniem od lekarza rodzinnego płacisz około <strong>385–530 DKK za sesję</strong> (pokrywasz ok. 50% pełnej opłaty, resztę pokrywa państwo). Dotyczy to ograniczonej listy schorzeń, m.in. łagodnej lub umiarkowanej depresji, zaburzeń lękowych, stresu pourazowego i zaburzeń adaptacyjnych, co obejmuje większość problemów psychicznych związanych z emigracją.</p>
+<p><strong>Realia czasu oczekiwania:</strong> na publiczną opiekę psychiatryczną czeka się czasem 6–18 miesięcy. W pilnych sytuacjach prywatne (płatne) sesje przez Mindler, Kry lub u psychologów dostępnych w Doctolib są zazwyczaj możliwe w ciągu kilku dni.</p>
+<p><strong>Telefony kryzysowe (czynne 24/7):</strong></p>
 <ul>
-  <li><a href="https://www.expatcounseling.dk" target="_blank" rel="noopener">expatcounseling.dk</a> — psychologowie mówiący po angielsku</li>
-  <li><a href="https://mindhelper.dk/" target="_blank" rel="noopener">mindhelper.dk</a> — zasoby po angielsku i duńsku</li>
+  <li><strong>Livslinjen:</strong> 70 201 201, duńskojęzyczna linia wsparcia kryzysowego, anonimowa i bezpłatna</li>
+  <li><strong>Snak om det:</strong> 0045 9042 6555, duński czat o zdrowiu psychicznym</li>
+  <li><strong>Nagły wypadek:</strong> 112 (nagłe zagrożenie zdrowia) albo udaj się na najbliższy akutmodtagelse (szpitalny oddział ratunkowy), jeśli jesteś w ostrym kryzysie</li>
 </ul>
-<a href="https://www.livslinjen.dk" target="_blank" rel="noopener">→ Livslinjen — wsparcie kryzysowe</a>`,
-ur:`<p>اگر آپ جذباتی بحران میں ہیں، فوری مدد دستیاب ہے:</p>
+<p><strong>Terapia po angielsku:</strong></p>
 <ul>
-  <li><strong>Livslinjen: 70 201 201</strong> — 24/7، ڈینش میں۔ بحران اور خودکشی سے بچاؤ کی لائن</li>
-  <li><strong>Kirkens Korshær: 45 45 45 46</strong> — تنہاؤں اور مشکل میں لوگوں کے لیے مدد</li>
-  <li><strong>BørneTelefonen (بچوں/نوجوانوں کے لیے): 116 111</strong></li>
-  <li><strong>112</strong> — جان کو فوری خطرے میں</li>
+  <li>Wielu prywatnych psychologów w Kopenhadze i innych większych miastach prowadzi sesje po angielsku</li>
+  <li><strong>Expat Mental Health Denmark</strong>: specjalistyczne wsparcie dla mieszkańców z zagranicy</li>
+  <li>Platformy terapii online (BetterHelp, Nuna) są dostępne i powszechnie używane</li>
 </ul>
-<p><strong>ڈنمارک کی صحت کی نظام میں ذہنی صحت مدد:</strong></p>
+<a href="https://www.livslinjen.dk" target="_blank" rel="noopener">→ Livslinjen: wsparcie w kryzysie</a>`,
+ur:`<p>ڈنمارک کے صحت کے نظام میں ذہنی صحت کی خاطر خواہ مدد شامل ہے، جس کا بڑا حصہ مفت ہے یا اس پر بھاری سبسڈی دی جاتی ہے۔</p>
+<p><strong>آپ کا GP (praktiserende læge) پہلا دروازہ ہے:</strong></p>
+<p>ذہنی صحت کے زیادہ تر مسائل کے لیے آپ اپنے GP سے شروع کرتے ہیں۔ وہ یہ کر سکتے ہیں:</p>
 <ul>
-  <li>اپنے GP سے شروع کریں (praktiserende læge)</li>
-  <li>18–24 سال: مفت نفسیاتی سیشن (12 سیشن فی ریفرل)</li>
-  <li>25 سال یا زیادہ: سبسڈی شدہ سیشن ~385–530 DKK</li>
-  <li><a href="https://www.expatcounseling.dk" target="_blank" rel="noopener">expatcounseling.dk</a> — انگریزی بولنے والے ماہر نفسیات</li>
+  <li>ڈپریشن، اضطراب اور دیگر کیفیات کے لیے دوا تجویز کرنا</li>
+  <li>نیلے ریفرل کارڈ (<strong>psykologhenvisning</strong>) کے ذریعے آپ کو ماہر نفسیات کے پاس بھیجنا، جس سے آپ سبسڈی والے سیشنز کے حق دار ہو جاتے ہیں</li>
+  <li>زیادہ پیچیدہ ضروریات کے لیے آپ کو نفسیاتی بیرونی مریضوں کے شعبے (psykiatrisk ambulatorium) میں بھیجنا</li>
 </ul>
-<a href="https://www.livslinjen.dk" target="_blank" rel="noopener">→ Livslinjen — بحران مدد</a>`,
-          fa:`<p>اگر در بحران عاطفی هستید، کمک فوری در دسترس است:</p>` }
+<p><strong>اگر آپ کی عمر 18–24 سال ہے: ماہر نفسیات کے مفت سیشنز (آپ کو اپنی طرف سے کچھ ادا نہیں کرنا پڑتا)۔</strong></p>
+<p>1 جولائی 2021 سے <strong>18–24 سال کی عمر</strong> کے تمام ڈینش شہری اور رہائشی ہلکے سے درمیانے درجے کے اضطراب یا ڈپریشن کے لیے <strong>ہر ریفرل پر ماہر نفسیات کے 12 تک مفت سیشنز</strong> حاصل کر سکتے ہیں، اور انہیں اپنی جیب سے کچھ خرچ نہیں کرنا پڑتا۔ GP سے ریفرل لیں، پھر کسی بھی ایسے psykolog کے پاس بکنگ کریں جس کے پاس ydernummer ہو۔ یہ یورپ میں ذہنی صحت کے بہترین مفت پروگراموں میں سے ایک ہے، لیکن بہت سے نوجوان نئے آنے والوں کو اس کے وجود کا علم ہی نہیں ہوتا۔</p>
+<p><strong>اگر آپ کی عمر 25 سال یا اس سے زیادہ ہے: ماہر نفسیات کے سبسڈی والے سیشنز (ydernummer):</strong></p>
+<p>GP کے ریفرل کے ساتھ آپ تقریباً <strong>DKK 385–530 فی سیشن</strong> ادا کرتے ہیں (آپ پوری فیس کا تقریباً 50% ادا کرتے ہیں اور باقی ریاست ادا کرتی ہے)۔ یہ سہولت چند مخصوص کیفیات کے لیے ہے، جن میں ہلکا سے درمیانے درجے کا ڈپریشن، اضطراب، صدمے کے بعد کا تناؤ (post-traumatic stress) اور موافقت کے عوارض شامل ہیں، اور نقل مکانی سے جڑے ذہنی صحت کے زیادہ تر مسائل انہی میں آ جاتے ہیں۔</p>
+<p><strong>انتظار کے اوقات کی حقیقت:</strong> سرکاری نفسیاتی علاج کے لیے 6–18 ماہ تک انتظار کرنا پڑ سکتا ہے۔ فوری ضرورت کی صورت میں Mindler، Kry یا Doctolib پر درج ماہرین نفسیات کے نجی (ادائیگی والے) سیشنز عام طور پر چند دنوں میں مل جاتے ہیں۔</p>
+<p><strong>بحران کی ہیلپ لائنز (24/7 دستیاب):</strong></p>
+<ul>
+  <li><strong>Livslinjen:</strong> 70 201 201، ڈینش زبان میں بحران کی مدد کی لائن، گمنام اور مفت</li>
+  <li><strong>Snak om det:</strong> 0045 9042 6555، ذہنی صحت کے بارے میں ڈینش زبان کی چیٹ</li>
+  <li><strong>ہنگامی صورت میں:</strong> 112 (طبی ایمرجنسی) پر کال کریں، یا فوری بحران کی حالت میں قریبی akutmodtagelse (ایمرجنسی شعبہ) جائیں</li>
+</ul>
+<p><strong>انگریزی زبان میں تھراپی:</strong></p>
+<ul>
+  <li>کوپن ہیگن اور دیگر بڑے شہروں میں بہت سے نجی ماہرین نفسیات انگریزی میں سیشنز پیش کرتے ہیں</li>
+  <li><strong>Expat Mental Health Denmark</strong>: بین الاقوامی رہائشیوں کے لیے ماہرانہ مدد</li>
+  <li>آن لائن تھراپی پلیٹ فارمز (BetterHelp، Nuna) دستیاب ہیں اور بڑے پیمانے پر استعمال ہوتے ہیں</li>
+</ul>
+<a href="https://www.livslinjen.dk" target="_blank" rel="noopener">→ Livslinjen: بحران میں مدد</a>`,
+          fa:`<p>نظام سلامت دانمارک حمایت قابل‌توجهی در زمینه‌ی سلامت روان ارائه می‌دهد که بخش زیادی از آن رایگان است یا یارانه‌ی زیادی به آن تعلق می‌گیرد.</p>
+<p><strong>نقطه‌ی شروع، پزشک عمومی شما (praktiserende læge) است:</strong></p>
+<p>برای بیشتر نگرانی‌های مربوط به سلامت روان، ابتدا به پزشک عمومی خود مراجعه می‌کنید. پزشک عمومی می‌تواند:</p>
+<ul>
+  <li>برای افسردگی، اضطراب و سایر بیماری‌ها دارو تجویز کند</li>
+  <li>شما را با یک برگه‌ی ارجاع آبی (<strong>psykologhenvisning</strong>) به روان‌شناس ارجاع دهد که به شما حق استفاده از جلسات یارانه‌ای را می‌دهد</li>
+  <li>برای نیازهای پیچیده‌تر، شما را به نظام درمان سرپایی روان‌پزشکی (psykiatrisk ambulatorium) ارجاع دهد</li>
+</ul>
+<p><strong>اگر ۱۸ تا ۲۴ ساله هستید: جلسات رایگان روان‌شناس (بدون پرداخت سهم بیمار).</strong></p>
+<p>از ۱ ژوئیه ۲۰۲۱، همه‌ی دانمارکی‌ها و ساکنان <strong>۱۸ تا ۲۴ ساله</strong> می‌توانند برای اضطراب یا افسردگی خفیف تا متوسط تا <strong>۱۲ جلسه‌ی رایگان روان‌شناس برای هر ارجاع</strong> دریافت کنند، بدون اینکه هزینه‌ای از جیب خود بپردازند. از پزشک عمومی ارجاع بگیرید، سپس نزد هر روان‌شناس (psykolog) دارای ydernummer وقت بگیرید. این یکی از بهترین برنامه‌های رایگان سلامت روان در اروپاست؛ بسیاری از تازه‌واردان جوان از وجود آن خبر ندارند.</p>
+<p><strong>اگر ۲۵ ساله یا بزرگ‌تر هستید: جلسات یارانه‌ای روان‌شناس (ydernummer):</strong></p>
+<p>با ارجاع پزشک عمومی، تقریباً <strong>۳۸۵ تا ۵۳۰ DKK برای هر جلسه</strong> می‌پردازید (حدود ۵۰٪ از هزینه‌ی کامل را شما می‌پردازید و دولت بقیه را تأمین می‌کند). این امکان فقط برای مجموعه‌ی محدودی از بیماری‌ها وجود دارد، از جمله افسردگی خفیف تا متوسط، اضطراب، استرس پس از سانحه و اختلالات سازگاری، که بیشتر چالش‌های سلامت روان مرتبط با مهاجرت را در بر می‌گیرد.</p>
+<p><strong>واقعیت درباره‌ی زمان انتظار:</strong> در خدمات روان‌پزشکی دولتی ممکن است ۶ تا ۱۸ ماه منتظر بمانید. برای نیازهای فوری، جلسات خصوصی (پولی) از طریق Mindler، Kry یا روان‌شناسانی که در Doctolib فهرست شده‌اند معمولاً ظرف چند روز در دسترس است.</p>
+<p><strong>خطوط بحران (در دسترس ۲۴ ساعت شبانه‌روز، ۷ روز هفته):</strong></p>
+<ul>
+  <li><strong>Livslinjen:</strong> ۷۰ ۲۰۱ ۲۰۱، خط پشتیبانی بحران به زبان دانمارکی، ناشناس و رایگان</li>
+  <li><strong>Snak om det:</strong> ۰۰۴۵ ۹۰۴۲ ۶۵۵۵، چت سلامت روان به زبان دانمارکی</li>
+  <li><strong>اورژانس:</strong> ۱۱۲ (برای فوریت پزشکی)، یا اگر در بحران فوری هستید به نزدیک‌ترین akutmodtagelse (بخش اورژانس) بروید</li>
+</ul>
+<p><strong>درمان به زبان انگلیسی:</strong></p>
+<ul>
+  <li>بسیاری از روان‌شناسان خصوصی در کپنهاگ و دیگر شهرهای بزرگ‌تر جلسات به زبان انگلیسی برگزار می‌کنند</li>
+  <li><strong>Expat Mental Health Denmark</strong>: حمایت تخصصی برای ساکنان بین‌المللی</li>
+  <li>پلتفرم‌های درمان آنلاین (BetterHelp، Nuna) در دسترس‌اند و به‌طور گسترده استفاده می‌شوند</li>
+</ul>
+<a href="https://www.livslinjen.dk" target="_blank" rel="noopener">→ Livslinjen (پشتیبانی در بحران)</a>` }
       },
       {
         icon: "🤝",
@@ -8701,27 +9660,39 @@ de:`<p>Einsamkeit ist eine der häufigsten psychischen Herausforderungen für Ne
 </ul>
 <p><strong>Волонтерство як засіб від самотності:</strong> Волонтерство створює структуровані контакти з одними й тими самими людьми протягом часу — саме та формула, яка веде до дружби. Червоний Хрест (<a href="https://www.rodekors.dk/bliv-frivillig" target="_blank" rel="noopener">rodekors.dk</a>) і FrivilligDanmark (<a href="https://www.frivilligdanmark.dk" target="_blank" rel="noopener">frivilligdanmark.dk</a>) мають служби розміщення волонтерів.</p>
 <p class="callout-info"><strong>Встановіть собі горизонт у 12 місяців.</strong> Дослідження соціальної інтеграції іммігрантів показують, що зазвичай потрібно 12–18 місяців, щоб побудувати справжню соціальну мережу в новій країні. Якщо ви на 3-му місяці й досі самотні — це не невдача, це розклад.</p>`,
-               pl:`<p>Samotność to jeden z największych wyzwań dla nowo przybyłych w Danii. Duńczycy mają już ustalone kręgi towarzyskie od szkoły i rzadko aktywnie poszukują nowych przyjaźni.</p>
-<p><strong>Strategie walki z samotnością:</strong></p>
+               pl:`<p>Samotność to jedno z najczęstszych wyzwań dla zdrowia psychicznego wśród nowo przybyłych do Danii. Nie jest to Twoja osobista porażka, lecz strukturalna konsekwencja tego, że zostawiasz za sobą dotychczasową sieć znajomych i wchodzisz do społeczeństwa, w którym życie towarzyskie toczy się według innego kalendarza.</p>
+<p><strong>Aktywne strategie, które działają:</strong></p>
 <ul>
-  <li>Dołącz do stowarzyszenia (forening) w swojej dziedzinie zainteresowań</li>
-  <li>Zapisz się na kurs duńskiego — naturalnie tworzą się grupy</li>
-  <li>Aktywnie szukaj meetupów angielskojęzycznych (meetup.com)</li>
-  <li>Bądź proaktywny — Duńczycy są mili, ale nie będą sami inicjować kontaktu</li>
-  <li>Nie porównuj pierwszych miesięcy z dojrzałymi przyjaźniami w domu</li>
+  <li><strong>International House Copenhagen</strong> (<a href="https://ihcph.kk.dk" target="_blank" rel="noopener">ihcph.kk.dk</a>) organizuje bezpłatne wydarzenia towarzyskie, poradnictwo i networking specjalnie dla nowo przybyłych. Jeśli mieszkasz w Kopenhadze, odwiedź je w pierwszym miesiącu.</li>
+  <li><strong>InterNations</strong> (<a href="https://www.internations.org/denmark-expats" target="_blank" rel="noopener">internations.org</a>) ma aktywne społeczności w Kopenhadze, Aarhus i Odense. Płatne członkostwo daje dostęp do wszystkich wydarzeń, ale z części z nich można korzystać bezpłatnie.</li>
+  <li>Na <strong>Meetup.com</strong> działają aktywne grupy: piesze wędrówki, wymiana językowa, gry planszowe, technologie i wiele więcej.</li>
+  <li><strong>Reddit r/Denmark i r/Copenhagen</strong> to zaskakująco pomocne społeczności, zwłaszcza przy pytaniach w rodzaju „czy to normalne?” o duńską kulturę.</li>
+  <li><strong>Grupy na Facebooku:</strong> „Expats in Copenhagen”, „Foreigners in Aarhus” i podobne grupy w innych miastach są aktywne i przyjazne.</li>
 </ul>
-<p>Jeśli po 3 miesiącach wciąż czujesz się samotny — to nie jest porażka, to harmonogram.</p>`,
-ur:`<p>تنہائی ڈنمارک میں نئے آنے والوں کے لیے سب سے بڑے چیلنجز میں سے ایک ہے۔ ڈینش لوگوں کے پاس پہلے سے اسکول سے قائم سماجی حلقے ہیں۔</p>
-<p><strong>تنہائی سے لڑنے کی حکمت عملیاں:</strong></p>
+<p><strong>Wolontariat jako sposób na samotność:</strong> Wolontariat zapewnia regularny kontakt z tymi samymi osobami przez dłuższy czas, a to dokładnie przepis na powstawanie przyjaźni. Czerwony Krzyż (<a href="https://www.rodekors.dk/bliv-frivillig" target="_blank" rel="noopener">rodekors.dk</a>) i FrivilligDanmark (<a href="https://www.frivilligdanmark.dk" target="_blank" rel="noopener">frivilligdanmark.dk</a>) prowadzą serwisy, które pomagają znaleźć miejsce do wolontariatu.</p>
+<p class="callout-info"><strong>Nastaw się na 12 miesięcy.</strong> Badania nad integracją społeczną imigrantów sugerują, że zbudowanie prawdziwej sieci znajomych w nowym kraju trwa zwykle 12–18 miesięcy. Jeśli jesteś w 3. miesiącu i wciąż czujesz się samotny, to nie porażka, tylko normalny harmonogram.</p>`,
+ur:`<p>تنہائی ڈنمارک میں نئے آنے والوں کے لیے ذہنی صحت کے سب سے عام مسائل میں سے ایک ہے۔ یہ کوئی ذاتی ناکامی نہیں، بلکہ اپنا پرانا سماجی حلقہ پیچھے چھوڑ کر ایک مختلف سماجی معمولات والے معاشرے میں داخل ہونے کا ایک ساختی نتیجہ ہے۔</p>
+<p><strong>فعال حکمت عملیاں جو کارگر ہیں:</strong></p>
 <ul>
-  <li>اپنی دلچسپی کے شعبے میں forening میں شامل ہوں</li>
-  <li>ڈینش کورس میں داخل ہوں — قدرتی طور پر گروپ بنتے ہیں</li>
-  <li>انگریزی بولنے والے meetup.com گروپس فعال طور پر تلاش کریں</li>
-  <li>ڈینش لوگ اچھے ہیں لیکن خود رابطہ شروع نہیں کریں گے — آپ کو سرگرم رہنا ہوگا</li>
-  <li>گھر کی دوستیوں سے پہلے مہینوں کا موازنہ نہ کریں</li>
+  <li><strong>International House Copenhagen</strong> (<a href="https://ihcph.kk.dk" target="_blank" rel="noopener">ihcph.kk.dk</a>) خاص طور پر نئے آنے والوں کے لیے مفت سماجی تقریبات، مشاورت اور نیٹ ورکنگ کا اہتمام کرتا ہے۔ اگر آپ کوپن ہیگن میں ہیں تو اپنے پہلے مہینے میں ہی وہاں جائیں۔</li>
+  <li><strong>InterNations</strong> (<a href="https://www.internations.org/denmark-expats" target="_blank" rel="noopener">internations.org</a>) کی کوپن ہیگن، Aarhus اور Odense میں فعال کمیونٹیز ہیں۔ ادائیگی والی رکنیت سے تمام تقریبات تک رسائی ملتی ہے، لیکن کچھ تقریبات تک مفت رسائی بھی دستیاب ہے۔</li>
+  <li><strong>Meetup.com</strong> پر ہائیکنگ، زبان کے تبادلے، بورڈ گیمز، ٹیکنالوجی اور دیگر موضوعات کے فعال گروپس موجود ہیں۔</li>
+  <li><strong>Reddit r/Denmark اور r/Copenhagen</strong> حیرت انگیز حد تک مددگار کمیونٹیز ہیں، خاص طور پر ڈینش ثقافت کے بارے میں "کیا یہ معمول کی بات ہے؟" جیسے سوالات کے لیے۔</li>
+  <li><strong>Facebook گروپس:</strong> "Expats in Copenhagen"، "Foreigners in Aarhus" اور دوسرے شہروں کے اسی طرح کے گروپس فعال ہیں اور نئے لوگوں کو خوش دلی سے قبول کرتے ہیں۔</li>
 </ul>
-<p>اگر 3 ماہ کے بعد بھی تنہا محسوس ہو — یہ ناکامی نہیں، یہ شیڈول ہے۔</p>`,
-          fa:`<p>تنهایی یکی از بزرگ‌ترین چالش‌ها برای تازه‌واردان به دانمارک است. دانمارکی‌ها دایره‌های اجتماعی از دوران مدرسه دارند.</p>` }
+<p><strong>تنہائی کے حل کے طور پر رضاکارانہ کام:</strong> رضاکارانہ کام سے وقت کے ساتھ انہی لوگوں سے باقاعدہ اور منظم رابطہ رہتا ہے، اور دوستی بننے کا یہی اصل نسخہ ہے۔ Red Cross (<a href="https://www.rodekors.dk/bliv-frivillig" target="_blank" rel="noopener">rodekors.dk</a>) اور FrivilligDanmark (<a href="https://www.frivilligdanmark.dk" target="_blank" rel="noopener">frivilligdanmark.dk</a>) رضاکاروں کو موزوں جگہ دلانے کی خدمات فراہم کرتے ہیں۔</p>
+<p class="callout-info"><strong>12 ماہ کی توقع رکھیں۔</strong> تارکین وطن کے سماجی انضمام پر تحقیق بتاتی ہے کہ کسی نئے ملک میں حقیقی سماجی حلقہ بنانے میں عام طور پر 12–18 ماہ لگتے ہیں۔ اگر آپ کو آئے ہوئے 3 مہینے ہوئے ہیں اور آپ اب بھی تنہا ہیں تو یہ ناکامی نہیں، یہ بالکل معمول کے مطابق ہے۔</p>`,
+          fa:`<p>تنهایی یکی از رایج‌ترین چالش‌های سلامت روان برای تازه‌واردان به دانمارک است. این یک شکست شخصی نیست، بلکه پیامد ساختاری پشت سر گذاشتن شبکه‌ی اجتماعی‌ای است که داشتید و ورود به جامعه‌ای با تقویم اجتماعی متفاوت.</p>
+<p><strong>راهکارهای فعالی که جواب می‌دهند:</strong></p>
+<ul>
+  <li><strong>International House Copenhagen</strong> (<a href="https://ihcph.kk.dk" target="_blank" rel="noopener">ihcph.kk.dk</a>) رویدادهای اجتماعی رایگان، مشاوره و فرصت‌های شبکه‌سازی را به‌طور ویژه برای تازه‌واردان برگزار می‌کند. اگر در کپنهاگ هستید، در ماه اول به آنجا سر بزنید.</li>
+  <li><strong>InterNations</strong> (<a href="https://www.internations.org/denmark-expats" target="_blank" rel="noopener">internations.org</a>) گروه‌های فعالی در کپنهاگ، آرهوس و اودنسه دارد. عضویت پولی دسترسی به همه‌ی رویدادها را فراهم می‌کند، اما امکان شرکت رایگان در برخی از آن‌ها نیز وجود دارد.</li>
+  <li><strong>Meetup.com</strong> گروه‌های فعالی برای پیاده‌روی در طبیعت، تبادل زبان، بازی‌های رومیزی، فناوری و موارد دیگر دارد.</li>
+  <li><strong>Reddit r/Denmark و r/Copenhagen</strong> جامعه‌هایی به‌طرز شگفت‌انگیزی مفیدند، به‌ویژه برای پرسش‌هایی از نوع «آیا این طبیعی است؟» درباره‌ی فرهنگ دانمارکی.</li>
+  <li><strong>گروه‌های Facebook:</strong> «Expats in Copenhagen»، «Foreigners in Aarhus» و گروه‌های مشابه در شهرهای دیگر فعال و پذیرا هستند.</li>
+</ul>
+<p><strong>کار داوطلبانه به‌عنوان راه‌حلی برای تنهایی:</strong> کار داوطلبانه در طول زمان ارتباطی منظم با افرادی ثابت ایجاد می‌کند، که دقیقاً همان فرمول شکل‌گیری دوستی است. صلیب سرخ (<a href="https://www.rodekors.dk/bliv-frivillig" target="_blank" rel="noopener">rodekors.dk</a>) و FrivilligDanmark (<a href="https://www.frivilligdanmark.dk" target="_blank" rel="noopener">frivilligdanmark.dk</a>) خدمات معرفی و جایابی داوطلبان دارند.</p>
+<p class="callout-info"><strong>برای خودتان افقی ۱۲ ماهه در نظر بگیرید.</strong> پژوهش‌ها درباره‌ی ادغام اجتماعی مهاجران نشان می‌دهد که ساختن یک شبکه‌ی اجتماعی واقعی در کشوری جدید معمولاً ۱۲ تا ۱۸ ماه طول می‌کشد. اگر ۳ ماه گذشته است و هنوز احساس تنهایی می‌کنید، این شکست نیست، بلکه همان زمان‌بندی معمول است.</p>` }
       },
       {
         icon: "💼",
@@ -8789,22 +9760,33 @@ de:`<p>Die dänische Arbeitskultur ist darauf ausgelegt, das Wohlbefinden zu sch
 </ul>
 <p><strong>Вигорання медично визнане в Данії:</strong> На відміну від деяких країн, данські лікарі серйозно ставляться до захворювань, пов'язаних зі стресом. Діагноз вигорання зазвичай призводить до структурованого плану лікарняного, поступової програми повернення до роботи та направлення до психолога. Вас за це не осудять.</p>
 <p><strong>Якщо ви маєте труднощі на роботі:</strong> Ваша профспілка (якщо ви є членом) надає безкоштовну юридичну та соціальну підтримку. Jobcenter вашої місцевої муніципальної ради може підтримати вас у періоди нездатності до роботи.</p>`,
-               pl:`<p>Dania ma rozbudowaną sieć usług społecznych dla osób w trudnej sytuacji:</p>
+               pl:`<p>Duńska kultura pracy ma chronić dobrostan pracowników, ale wypalenie zawodowe wciąż jest poważnym problemem, zwłaszcza wśród ambitnych imigrantów, którzy próbują udowodnić swoją wartość.</p>
+<p><strong>Twoje prawa, gdy praca odbija się na Twoim zdrowiu:</strong></p>
 <ul>
-  <li><strong>Socialrådgiver (pracownik socjalny):</strong> Dostępny przez gminę — bezpłatne doradztwo w sprawach socjalnych, finansowych i rodzinnych</li>
-  <li><strong>Sygedagpenge (zasiłek chorobowy):</strong> Jeśli jesteś niezdolny do pracy, gmina może wypłacać zasiłek chorobowy po zakończeniu płatności przez pracodawcę</li>
-  <li><strong>Psykolog przez podstawową opiekę:</strong> Skierowanie od lekarza pierwszego kontaktu do psychologa z częściową refundacją</li>
-  <li><strong>Rådgivning (poradnictwo):</strong> Wiele organizacji wolontariackich oferuje bezpłatne porady — Red Barnet, Røde Kors itp.</li>
+  <li><strong>Zwolnienie chorobowe (sygedagpenge):</strong> Jeśli stres w pracy sprawia, że jesteś klinicznie chory, możesz pójść na zwolnienie lekarskie. Przez pierwsze 30 dni pracodawca wypłaca Ci pełne wynagrodzenie. Potem państwo (za pośrednictwem Twojej gminy) wypłaca sygedagpenge (do 5 085 DKK tygodniowo, 2026 r.).</li>
+  <li><strong>Arbejdstilsynet (duński Urząd ds. Środowiska Pracy):</strong> Jeśli w Twoim miejscu pracy panują niezdrowe warunki (nadmierna presja, nękanie, brak przerw), możesz złożyć skargę. Przyjmowane są także zgłoszenia anonimowe. Urząd przeprowadza kontrole i ma prawo nakładać kary na pracodawców. <a href="https://at.dk" target="_blank" rel="noopener">at.dk</a></li>
+  <li><strong>Wsparcie psychologiczne w miejscu pracy:</strong> Niektórzy więksi pracodawcy mają program pomocy pracownikom (EAP) z bezpłatnymi sesjami poradnictwa. Zapytaj w dziale HR.</li>
 </ul>
-<p>Gminna rada społeczna (socialudvalg) może wspierać Cię w okresach niezdolności do pracy.</p>`,
-ur:`<p>ڈنمارک کی کام کی ثقافت بہبود کی حفاظت کے لیے ڈیزائن کی گئی ہے — لیکن برن آؤٹ پھر بھی ایک اہم مسئلہ ہے۔</p>
-<p><strong>آپ کے حقوق جب کام صحت کو متاثر کرے:</strong></p>
+<p><strong>Wypalenie jest w Danii uznawane medycznie:</strong> W przeciwieństwie do niektórych krajów duńscy lekarze rodzinni poważnie traktują choroby związane ze stresem. Diagnoza wypalenia zwykle prowadzi do zaplanowanego zwolnienia lekarskiego, programu stopniowego powrotu do pracy i skierowania do psychologa. Nikt nie będzie Cię za to oceniał.</p>
+<p><strong>Jeśli zmagasz się z problemami w pracy:</strong> Twój związek zawodowy (jeśli do niego należysz) zapewnia bezpłatną pomoc prawną i socjalną. Twoja gmina ma „jobcenter”, który może Cię wspierać w okresach, gdy nie jesteś w stanie pracować.</p>`,
+ur:`<p>ڈنمارک کی کام کی ثقافت بہبود کے تحفظ کے لیے بنائی گئی ہے، لیکن برن آؤٹ اب بھی ایک بڑا مسئلہ ہے، خاص طور پر ان تارکین وطن میں جو اعلیٰ کارکردگی کے ذریعے خود کو ثابت کرنے کی کوشش کر رہے ہوتے ہیں۔</p>
+<p><strong>جب کام آپ کی صحت کو متاثر کرے تو آپ کے حقوق:</strong></p>
 <ul>
-  <li><strong>بیمار رخصت (sygedagpenge):</strong> اگر کام کا تناؤ آپ کو بیمار کرے تو چھٹی لے سکتے ہیں۔ آجر پہلے 30 دنوں میں پوری تنخواہ ادا کرتا ہے</li>
-  <li><strong>Arbejdstilsynet:</strong> اگر کام کی جگہ غیر صحت مند ماحول بنائے تو شکایت کریں۔ گمنام رپورٹیں قبول کی جاتی ہیں</li>
+  <li><strong>بیماری کی چھٹی (sygedagpenge):</strong> اگر کام کا تناؤ آپ کو طبی طور پر بیمار کر دے تو آپ بیماری کی چھٹی لے سکتے ہیں۔ پہلے 30 دن آپ کا آجر پوری تنخواہ ادا کرتا ہے۔ اس کے بعد ریاست (آپ کی بلدیہ کے ذریعے) sygedagpenge ادا کرتی ہے (زیادہ سے زیادہ DKK 5,085 فی ہفتہ، 2026)۔</li>
+  <li><strong>Arbejdstilsynet (ڈینش ورکنگ انوائرنمنٹ اتھارٹی):</strong> اگر آپ کی کام کی جگہ کا ماحول غیر صحت مند ہو، جیسے حد سے زیادہ دباؤ، ہراسانی یا وقفوں کی کمی، تو آپ شکایت درج کر سکتے ہیں۔ گمنام رپورٹیں بھی قبول کی جاتی ہیں۔ یہ ادارہ معائنے کرتا ہے اور آجروں پر جرمانہ عائد کرنے کا اختیار رکھتا ہے۔ <a href="https://at.dk" target="_blank" rel="noopener">at.dk</a></li>
+  <li><strong>پیشہ ورانہ نفسیاتی مدد:</strong> کچھ بڑے آجروں کے پاس ملازمین کی معاونت کا پروگرام (EAP) ہوتا ہے جس میں مفت مشاورتی سیشنز شامل ہوتے ہیں۔ اپنے HR شعبے سے معلوم کریں۔</li>
 </ul>
-<p><strong>برن آؤٹ ڈنمارک میں طبی طور پر تسلیم کیا گیا ہے:</strong> ڈینش GPs تناؤ سے متعلق بیماری کو سنجیدگی سے لیتے ہیں۔</p>`,
-          fa:`<p>فرهنگ کاری دانمارک برای حفاظت از رفاه طراحی شده است — اما فرسودگی شغلی همچنان یک مسئله مهم است.</p>` }
+<p><strong>ڈنمارک میں برن آؤٹ کو طبی طور پر تسلیم کیا جاتا ہے:</strong> کچھ ممالک کے برعکس، ڈینش GPs تناؤ سے متعلق بیماری کو سنجیدگی سے لیتے ہیں۔ برن آؤٹ کی تشخیص کے بعد عام طور پر بیماری کی چھٹی کا ایک منظم منصوبہ، کام پر بتدریج واپسی کا پروگرام اور ماہر نفسیات کے پاس ریفرل دیا جاتا ہے۔ اس کی وجہ سے آپ کے بارے میں کوئی منفی رائے قائم نہیں کی جائے گی۔</p>
+<p><strong>اگر آپ کو کام کے حوالے سے مشکل پیش آ رہی ہے:</strong> آپ کی یونین (اگر آپ رکن ہیں) مفت قانونی اور فلاحی مدد فراہم کرتی ہے۔ آپ کی مقامی بلدیہ میں ایک "jobcenter" ہوتا ہے جو ان ادوار میں آپ کی مدد کر سکتا ہے جب آپ کام کرنے کے قابل نہ ہوں۔</p>`,
+          fa:`<p>فرهنگ کاری دانمارک برای حفاظت از رفاه طراحی شده است، اما فرسودگی شغلی همچنان مشکلی جدی است، به‌ویژه در میان مهاجران پرتلاش و موفقی که می‌کوشند خود را ثابت کنند.</p>
+<p><strong>حقوق شما وقتی کار بر سلامتتان اثر می‌گذارد:</strong></p>
+<ul>
+  <li><strong>مرخصی استعلاجی (sygedagpenge):</strong> اگر استرس کاری شما را از نظر بالینی بیمار کند، می‌توانید مرخصی استعلاجی بگیرید. کارفرمای شما در ۳۰ روز اول حقوق کامل را می‌پردازد. پس از آن، دولت (از طریق شهرداری محل سکونت شما) sygedagpenge را پرداخت می‌کند (حداکثر ۵٬۰۸۵ DKK در هفته، ۲۰۲۶).</li>
+  <li><strong>Arbejdstilsynet (اداره‌ی محیط کار دانمارک):</strong> اگر محل کار شما محیطی ناسالم ایجاد کند (فشار بیش از حد، آزار و اذیت، نبود زمان استراحت)، می‌توانید شکایت کنید. گزارش‌های ناشناس هم پذیرفته می‌شود. این اداره بازرسی انجام می‌دهد و اختیار دارد کارفرمایان را جریمه کند. <a href="https://at.dk" target="_blank" rel="noopener">at.dk</a></li>
+  <li><strong>حمایت روان‌شناسی شغلی:</strong> برخی کارفرمایان بزرگ‌تر یک برنامه‌ی کمک به کارکنان (EAP) با جلسات مشاوره‌ی رایگان دارند. این موضوع را از واحد منابع انسانی خود بپرسید.</li>
+</ul>
+<p><strong>فرسودگی شغلی در دانمارک از نظر پزشکی به رسمیت شناخته می‌شود:</strong> برخلاف برخی کشورها، پزشکان عمومی دانمارکی بیماری‌های ناشی از استرس را جدی می‌گیرند. تشخیص فرسودگی شغلی معمولاً به یک برنامه‌ی منظم مرخصی استعلاجی، یک برنامه‌ی بازگشت تدریجی به کار و ارجاع به روان‌شناس منجر می‌شود. به خاطر این موضوع کسی درباره‌ی شما قضاوت نمی‌کند.</p>
+<p><strong>اگر در کار با مشکل روبه‌رو هستید:</strong> اتحادیه‌ی شما (اگر عضو آن باشید) پشتیبانی حقوقی و رفاهی رایگان ارائه می‌دهد. شهرداری محل سکونت شما یک «jobcenter» دارد که می‌تواند در دوره‌هایی که قادر به کار نیستید از شما حمایت کند.</p>` }
       }
     ],
     checklist: [
@@ -8938,35 +9920,54 @@ de:`<p>Dänemark verfügt über mehrere einander ergänzende Gesetze, die Diskri
   <li><strong>Зверніться до юридичної консультації (retshjælp)</strong> за порадою перед подальшими діями</li>
 </ol>
 <a href="https://www.ligebehandlingsnaevnet.dk/english" target="_blank" rel="noopener">→ Ligebehandlingsnævnet — Рада з рівного поводження (англійська)</a>`,
-               pl:`<p>Dania ma silną ochronę przed dyskryminacją. Kluczowe prawa:</p>
-<ul>
-  <li>Zakaz dyskryminacji w pracy ze względu na narodowość, płeć, religię, wiek, niepełnosprawność, orientację seksualną</li>
-  <li>Zakaz dyskryminacji przy dostępie do towarów i usług</li>
-  <li><strong>Ligebehandlingsnævnet</strong> (Rada Równego Traktowania): bezpłatny organ rozpatrujący skargi na dyskryminację</li>
-</ul>
-<p><strong>Jeśli doświadczasz dyskryminacji:</strong></p>
+               pl:`<p>W Danii obowiązuje kilka nakładających się ustaw zakazujących dyskryminacji. Razem obejmują większość sytuacji, z jakimi może się zetknąć nowo przybyły.</p>
+<table class="info-table">
+  <tr><th>Ustawa</th><th>Czego dotyczy</th><th>Chronione cechy</th></tr>
+  <tr><td><strong>Ligebehandlingsloven</strong><br>(ustawa o równym traktowaniu)</td><td>Zatrudnienie</td><td>Rasa, pochodzenie etniczne, religia, światopogląd, niepełnosprawność, wiek, orientacja seksualna</td></tr>
+  <tr><td><strong>Forskelsbehandlingsloven</strong><br>(ustawa antydyskryminacyjna)</td><td>Zatrudnienie (szerszy zakres)</td><td>Rasa, kolor skóry, religia, poglądy polityczne, orientacja seksualna, wiek, niepełnosprawność, pochodzenie narodowe lub społeczne</td></tr>
+  <tr><td><strong>Straffeloven § 266b</strong><br>(kodeks karny)</td><td>Wypowiedzi publiczne</td><td>Penalizuje publiczne nawoływanie do nienawiści ze względu na rasę, kolor skóry, pochodzenie narodowe, religię, orientację seksualną</td></tr>
+  <tr><td><strong>Lov om etnisk ligebehandling</strong></td><td>Towary, usługi, mieszkalnictwo, ochrona socjalna</td><td>Rasa i pochodzenie etniczne</td></tr>
+</table>
+<p><strong>Jeśli spotyka Cię dyskryminacja:</strong></p>
 <ol>
-  <li>Dokumentuj wszystkie incydenty (daty, świadkowie, komunikacja)</li>
-  <li>Skontaktuj się ze związkiem zawodowym (jeśli jesteś członkiem)</li>
-  <li>Złóż skargę do Ligebehandlingsnævnet (bezpłatne, online)</li>
-  <li>Rozważ pomoc prawną — organizacje migranckie i retshjælpskontorer mogą pomóc</li>
+  <li><strong>Dokumentuj wszystko</strong>: zachowuj wiadomości i e-maile, rób notatki z datami i nazwiskami świadków</li>
+  <li><strong>Skontaktuj się z Ligebehandlingsnævnet</strong> (Radą Równego Traktowania), bezpłatnym i niezależnym organem rozpatrującym skargi. Skargę możesz złożyć w ciągu 1 roku od zdarzenia.</li>
+  <li><strong>Skontaktuj się ze swoim związkiem zawodowym</strong>, jeśli dyskryminacja dotyczy pracy</li>
+  <li><strong>Skontaktuj się z biurem pomocy prawnej (retshjælp)</strong>, aby uzyskać poradę przed podjęciem dalszych kroków</li>
 </ol>
-<a href="https://www.ligebehandlingsnaevnet.dk/en" target="_blank" rel="noopener">→ Ligebehandlingsnævnet — Rada Równego Traktowania (angielski)</a>`,
-               ur:`<p>ڈنمارک میں امتیازی سلوک کے خلاف مضبوط قانونی تحفظ ہے۔ اہم حقوق:</p>
-<ul>
-  <li>کام پر قومیت، جنس، مذہب، عمر، معذوری یا جنسی رجحان کی بنیاد پر امتیاز ممنوع ہے</li>
-  <li>اشیاء اور خدمات تک رسائی میں امتیازی سلوک ممنوع ہے</li>
-  <li><strong>Ligebehandlingsnævnet</strong> (مساوی سلوک کونسل): امتیاز کی شکایات کے لیے مفت ادارہ</li>
-</ul>
-<p><strong>اگر آپ امتیازی سلوک کا سامنا کریں:</strong></p>
+<a href="https://www.ligebehandlingsnaevnet.dk/english" target="_blank" rel="noopener">→ Ligebehandlingsnævnet: Rada Równego Traktowania (po angielsku)</a>`,
+               ur:`<p>ڈنمارک میں امتیازی سلوک کی ممانعت کرنے والے کئی قوانین ہیں جو ایک دوسرے سے جزوی طور پر ملتے ہیں۔ مل کر یہ ان زیادہ تر حالات کا احاطہ کرتے ہیں جن کا سامنا کسی نئے آنے والے کو ہو سکتا ہے۔</p>
+<table class="info-table">
+  <tr><th>قانون</th><th>یہ کن شعبوں پر لاگو ہوتا ہے</th><th>محفوظ خصوصیات</th></tr>
+  <tr><td><strong>Ligebehandlingsloven</strong><br>(مساوی سلوک کا قانون)</td><td>روزگار</td><td>نسل، نسلی پس منظر، مذہب، عقیدہ، معذوری، عمر، جنسی رجحان</td></tr>
+  <tr><td><strong>Forskelsbehandlingsloven</strong><br>(امتیازی سلوک کے خلاف قانون)</td><td>روزگار (زیادہ وسیع)</td><td>نسل، رنگ، مذہب، سیاسی رائے، جنسی رجحان، عمر، معذوری، قومی یا سماجی پس منظر</td></tr>
+  <tr><td><strong>Straffeloven § 266b</strong><br>(مجموعہ تعزیرات)</td><td>عوامی بیانات</td><td>نسل، رنگ، قومی پس منظر، مذہب یا جنسی رجحان کی بنیاد پر نفرت پر عوامی طور پر اکسانے کو جرم قرار دیتا ہے</td></tr>
+  <tr><td><strong>Lov om etnisk ligebehandling</strong></td><td>اشیاء، خدمات، رہائش، سماجی تحفظ</td><td>نسل اور نسلی پس منظر</td></tr>
+</table>
+<p><strong>اگر آپ کو امتیازی سلوک کا سامنا ہو:</strong></p>
 <ol>
-  <li>تمام واقعات دستاویز کریں (تاریخیں، گواہ، بات چیت)</li>
-  <li>اگر رکن ہیں تو اپنی ٹریڈ یونین سے رابطہ کریں</li>
-  <li>Ligebehandlingsnævnet میں شکایت درج کروائیں (مفت، آن لائن)</li>
-  <li>قانونی مدد پر غور کریں — تارکین وطن کی تنظیمیں اور retshjælpskontorer مدد کر سکتے ہیں</li>
+  <li><strong>ہر چیز کا ریکارڈ رکھیں</strong>: پیغامات اور ای میلز محفوظ کریں، اور تاریخوں اور گواہوں کے ساتھ نوٹس لکھیں</li>
+  <li><strong>Ligebehandlingsnævnet سے رابطہ کریں</strong> (مساوی سلوک بورڈ): یہ ایک مفت اور آزاد شکایتی ادارہ ہے۔ آپ واقعے کے 1 سال کے اندر شکایت درج کر سکتے ہیں۔</li>
+  <li><strong>اپنی یونین سے رابطہ کریں</strong> اگر امتیازی سلوک روزگار سے متعلق ہو</li>
+  <li><strong>کسی قانونی امداد کے دفتر (retshjælp) سے رابطہ کریں</strong> تاکہ مزید کارروائی سے پہلے مشورہ لے سکیں</li>
 </ol>
-<a href="https://www.ligebehandlingsnaevnet.dk/en" target="_blank" rel="noopener">→ Ligebehandlingsnævnet — مساوی سلوک کونسل (انگریزی)</a>`,
-          fa:`<p>در دانمارک حمایت قانونی قوی در برابر تبعیض وجود دارد. حقوق اصلی:</p>` }
+<a href="https://www.ligebehandlingsnaevnet.dk/english" target="_blank" rel="noopener">→ Ligebehandlingsnævnet: مساوی سلوک بورڈ (انگریزی)</a>`,
+          fa:`<p>دانمارک چند قانون دارد که با هم هم‌پوشانی دارند و تبعیض را ممنوع می‌کنند. این قوانین روی هم رفته بیشتر موقعیت‌هایی را که یک تازه‌وارد ممکن است با آن روبه‌رو شود پوشش می‌دهند.</p>
+<table class="info-table">
+  <tr><th>قانون</th><th>حوزه‌ی شمول</th><th>ویژگی‌های حمایت‌شده</th></tr>
+  <tr><td><strong>Ligebehandlingsloven</strong><br>(قانون رفتار برابر)</td><td>اشتغال</td><td>نژاد، قومیت، دین، عقیده، معلولیت، سن، گرایش جنسی</td></tr>
+  <tr><td><strong>Forskelsbehandlingsloven</strong><br>(قانون منع تبعیض)</td><td>اشتغال (گسترده‌تر)</td><td>نژاد، رنگ پوست، دین، عقیده‌ی سیاسی، گرایش جنسی، سن، معلولیت، خاستگاه ملی یا اجتماعی</td></tr>
+  <tr><td><strong>Straffeloven § 266b</strong><br>(قانون مجازات)</td><td>اظهارات عمومی</td><td>تحریک علنی به نفرت بر اساس نژاد، رنگ پوست، خاستگاه ملی، دین یا گرایش جنسی را جرم‌انگاری می‌کند</td></tr>
+  <tr><td><strong>Lov om etnisk ligebehandling</strong></td><td>کالاها، خدمات، مسکن، حمایت اجتماعی</td><td>نژاد و خاستگاه قومی</td></tr>
+</table>
+<p><strong>اگر با تبعیض روبه‌رو شدید:</strong></p>
+<ol>
+  <li><strong>همه‌چیز را مستند کنید</strong>: پیام‌ها و ایمیل‌ها را نگه دارید و یادداشت‌هایی با ذکر تاریخ و شاهدان بردارید</li>
+  <li><strong>با Ligebehandlingsnævnet تماس بگیرید</strong> (هیئت رفتار برابر): نهادی مستقل و رایگان برای رسیدگی به شکایات. می‌توانید تا ۱ سال پس از رویداد شکایت کنید.</li>
+  <li><strong>با اتحادیه‌ی خود تماس بگیرید</strong>، اگر تبعیض به اشتغال مربوط است</li>
+  <li><strong>با یک دفتر کمک حقوقی (retshjælp) تماس بگیرید</strong> تا پیش از هر اقدام بعدی مشاوره بگیرید</li>
+</ol>
+<a href="https://www.ligebehandlingsnaevnet.dk/english" target="_blank" rel="noopener">→ Ligebehandlingsnævnet، هیئت رفتار برابر (به انگلیسی)</a>` }
       },
       {
         icon: "🏠",
@@ -9076,23 +10077,51 @@ de:`<p>Dänemark verfügt über einige der stärksten Mieterschutzgesetze Europa
   <li>Зверніться до <strong>Lejerbo</strong> або <strong>Lejernes Landsorganisation (LLO)</strong> — національних організацій орендарів, що надають юридичні консультації та представництво.</li>
 </ul>
 <a href="https://www.lejernet.dk" target="_blank" rel="noopener">→ Lejernes Landsorganisation — консультації орендарів (данська)</a>`,
-               pl:`<p>Prawa najemców w Danii są silnie chronione. Kluczowe zasady przypomniane:</p>
+               pl:`<p>Dania ma jedne z najsilniejszych w Europie przepisów chroniących najemców. Znajomość tych przepisów może zaoszczędzić Ci sporo pieniędzy i stresu.</p>
+<p><strong>Najważniejsze prawa najemcy:</strong></p>
 <ul>
-  <li><strong>Huslejenævnet</strong>: bezpłatny trybunał czynszowy w każdej gminie — rozpatruje spory o czynsz, kaucję, stan lokalu</li>
-  <li><strong>Lejernes Landsorganisation (LL)</strong>: ogólnokrajowa organizacja najemców — porady prawne za składkę</li>
-  <li>Właściciel ma obowiązek zwrócić kaucję w rozsądnym terminie (zazwyczaj 6 tygodni po protokole zdawczym)</li>
-  <li>Podwyżka czynszu musi być uzasadniona i przestrzegać przepisów Lejeloven</li>
+  <li><strong>Kontrola czynszów:</strong> W większości starszych budynków (zbudowanych przed 1992 r.) podwyżki czynszu są regulowane i muszą zostać zatwierdzone przez lokalny trybunał czynszowy (huslejenævn). Wynajmujący nie może po prostu podnieść czynszu, kiedy tylko zechce.</li>
+  <li><strong>Okresy wypowiedzenia:</strong> W przypadku mieszkań nieumeblowanych (typowa umowa najmu) wynajmujący musi wypowiedzieć Ci najem z co najmniej 1-rocznym wyprzedzeniem, zgodnie z Lejeloven §175. Twój własny okres wypowiedzenia przy wyprowadzce wynosi zazwyczaj 3 miesiące. Zawsze sprawdź swoją umowę najmu, bo może ona przewidywać inne warunki.</li>
+  <li><strong>Limity kaucji (depositum):</strong> Wynajmujący może pobrać jako kaucję maksymalnie równowartość 3 miesięcy czynszu oraz maksymalnie 3 miesiące czynszu z góry. Łącznie nie może to przekroczyć równowartości 6 miesięcy czynszu.</li>
+  <li><strong>Stan lokalu przy wprowadzeniu się:</strong> Wynajmujący musi przekazać Ci protokół zdawczo-odbiorczy (indflytningsrapport) w ciągu 2 tygodni od Twojego wprowadzenia się. Jeśli tego nie zrobi, nie może obciążyć Cię kosztami szkód przy wyprowadzce.</li>
+  <li><strong>Konserwacja:</strong> Wynajmujący odpowiada za większe prace konserwacyjne. Ty odpowiadasz za utrzymanie wnętrza (malowanie, drobne naprawy), chyba że umowa stanowi inaczej.</li>
 </ul>
-<a href="https://www.lejerne.dk" target="_blank" rel="noopener">→ Lejernes Landsorganisation — porady dla najemców (duński)</a>`,
-               ur:`<p>ڈنمارک میں کرایہ داروں کے حقوق کا مضبوط تحفظ ہے۔ اہم اصول:</p>
+<p><strong>Jeśli masz spór z wynajmującym:</strong></p>
 <ul>
-  <li><strong>Huslejenævnet</strong>: ہر کمیونٹی میں مفت کرایہ ٹریبیونل — کرایہ، ضمانت اور رہائش کی حالت کے تنازعات حل کرتا ہے</li>
-  <li><strong>Lejernes Landsorganisation (LLO)</strong>: قومی کرایہ داروں کی تنظیم — رکنیت کے عوض قانونی مشورہ</li>
-  <li>مکان مالک کو پروٹوکول کے بعد معقول وقت میں (عموماً 6 ہفتے) ضمانت واپس کرنی ہوگی</li>
-  <li>کرایہ میں اضافہ جائز ہونا چاہیے اور Lejeloven کے قوانین کی پیروی کرنی چاہیے</li>
+  <li>Skontaktuj się z <strong>Huslejenævnet</strong> (trybunałem czynszowym) w swojej gminie: korzystanie z niego jest bezpłatne, a jego decyzje są prawnie wiążące. To pierwszy krok w każdym sporze o czynsz.</li>
+  <li>Skontaktuj się z <strong>Lejerbo</strong> lub <strong>Lejernes Landsorganisation (LLO)</strong>, ogólnokrajowymi organizacjami najemców, które udzielają porad prawnych i reprezentują najemców.</li>
 </ul>
-<a href="https://www.lejerne.dk" target="_blank" rel="noopener">→ Lejernes Landsorganisation — کرایہ داروں کے لیے مشورہ (ڈینش)</a>`,
-          fa:`<p>در دانمارک حمایت قوی از حقوق مستأجران وجود دارد. اصول اصلی:</p>` }
+<a href="https://www.lejernet.dk" target="_blank" rel="noopener">→ Lejernes Landsorganisation: porady dla najemców (po duńsku)</a>`,
+               ur:`<p>ڈنمارک میں کرایہ داروں کو یورپ کے مضبوط ترین تحفظات میں سے کچھ حاصل ہیں۔ انہیں سمجھ کر آپ کافی رقم اور پریشانی سے بچ سکتے ہیں۔</p>
+<p><strong>کرایہ دار کے طور پر اہم حقوق:</strong></p>
+<ul>
+  <li><strong>کرایے پر کنٹرول:</strong> زیادہ تر پرانی عمارتوں میں (جو 1992 سے پہلے بنی ہوں) کرایے میں اضافہ ضابطے کے تحت ہوتا ہے اور اس کے لیے مقامی کرایہ ٹریبیونل (huslejenævn) کی منظوری ضروری ہے۔ آپ کا مالک مکان جب چاہے کرایہ نہیں بڑھا سکتا۔</li>
+  <li><strong>نوٹس کی مدت:</strong> بغیر فرنیچر کی رہائش (عام کرایہ نامہ) میں Lejeloven §175 کے تحت مالک مکان کو کرایہ داری ختم کرنے کے لیے آپ کو کم از کم 1 سال کا نوٹس دینا ہوگا۔ مکان چھوڑنے کے لیے آپ کا اپنا نوٹس عام طور پر 3 ماہ کا ہوتا ہے۔ ہمیشہ اپنا کرایہ نامہ ضرور دیکھیں، کیونکہ آپ کے معاہدے میں مختلف شرائط ہو سکتی ہیں۔</li>
+  <li><strong>ضمانتی رقم (depositum) کی حدود:</strong> مالک مکان زیادہ سے زیادہ 3 ماہ کا کرایہ بطور ضمانت اور زیادہ سے زیادہ 3 ماہ کا پیشگی کرایہ لے سکتا ہے۔ دونوں کی مجموعی رقم 6 ماہ کے کرایے سے زیادہ نہیں ہو سکتی۔</li>
+  <li><strong>منتقلی کے وقت مکان کی حالت:</strong> مالک مکان کو آپ کے منتقل ہونے کے 2 ہفتوں کے اندر منتقلی کی رپورٹ (indflytningsrapport) فراہم کرنی ہوگی۔ اگر وہ ایسا نہ کرے تو آپ کے مکان چھوڑنے پر وہ آپ سے نقصانات کی رقم نہیں لے سکتا۔</li>
+  <li><strong>دیکھ بھال:</strong> بڑی مرمت اور دیکھ بھال مالک مکان کی ذمہ داری ہے۔ اندرونی دیکھ بھال (رنگ روغن، چھوٹی موٹی مرمت) آپ کی ذمہ داری ہے، الا یہ کہ آپ کے معاہدے میں کچھ اور لکھا ہو۔</li>
+</ul>
+<p><strong>اگر مالک مکان کے ساتھ آپ کا تنازع ہو:</strong></p>
+<ul>
+  <li>اپنی بلدیہ میں <strong>Huslejenævnet</strong> (کرایہ ٹریبیونل) سے رابطہ کریں، جس کا استعمال مفت ہے اور جس کے فیصلے قانونی طور پر لازم ہوتے ہیں۔ کرایے کے کسی بھی تنازع میں یہ پہلا قدم ہے۔</li>
+  <li><strong>Lejerbo</strong> یا <strong>Lejernes Landsorganisation (LLO)</strong> سے رابطہ کریں، جو کرایہ داروں کی قومی تنظیمیں ہیں اور قانونی مشورہ اور نمائندگی فراہم کرتی ہیں۔</li>
+</ul>
+<a href="https://www.lejernet.dk" target="_blank" rel="noopener">→ Lejernes Landsorganisation: کرایہ داروں کے لیے مشورہ (ڈینش)</a>`,
+          fa:`<p>دانمارک برخی از قوی‌ترین حمایت‌های قانونی از مستأجران را در اروپا دارد. آشنایی با آن‌ها می‌تواند شما را از هزینه و استرس زیادی نجات دهد.</p>
+<p><strong>حقوق اصلی شما به‌عنوان مستأجر:</strong></p>
+<ul>
+  <li><strong>کنترل اجاره‌بها:</strong> در بیشتر ساختمان‌های قدیمی‌تر (ساخته‌شده پیش از ۱۹۹۲)، افزایش اجاره‌بها تابع مقررات است و باید به تأیید هیئت محلی اجاره‌بها (huslejenævn) برسد. موجر نمی‌تواند هر وقت خواست اجاره‌بها را بالا ببرد.</li>
+  <li><strong>مهلت اطلاع قبلی:</strong> در مسکن بدون مبلمان (قرارداد اجاره‌ی معمول)، موجر طبق Lejeloven §۱۷۵ باید دست‌کم ۱ سال پیش‌تر پایان اجاره را به شما اطلاع دهد. مهلت اطلاع قبلی خود شما برای تخلیه معمولاً ۳ ماه است. همیشه قرارداد اجاره‌ی خود را بررسی کنید، چون ممکن است در آن شرایط متفاوتی تعیین شده باشد.</li>
+  <li><strong>سقف ودیعه (depositum):</strong> موجر می‌تواند حداکثر معادل ۳ ماه اجاره را به‌عنوان ودیعه و حداکثر ۳ ماه اجاره را به‌صورت پیش‌پرداخت دریافت کند. مجموع این دو نمی‌تواند از ۶ ماه اجاره بیشتر شود.</li>
+  <li><strong>وضعیت ملک هنگام ورود:</strong> موجر باید ظرف ۲ هفته پس از نقل مکان شما یک گزارش تحویل (indflytningsrapport) ارائه دهد. اگر این کار را نکند، نمی‌تواند هنگام تخلیه بابت خسارت‌ها از شما هزینه بگیرد.</li>
+  <li><strong>نگهداری:</strong> تعمیرات و نگهداری اساسی بر عهده‌ی موجر است. نگهداری داخلی (رنگ‌آمیزی، تعمیرات جزئی) بر عهده‌ی شماست، مگر اینکه در قرارداد طور دیگری آمده باشد.</li>
+</ul>
+<p><strong>اگر با موجر خود اختلاف دارید:</strong></p>
+<ul>
+  <li>با <strong>Huslejenævnet</strong> (هیئت اجاره‌بها) در شهرداری خود تماس بگیرید: استفاده از آن رایگان است و تصمیم‌هایش از نظر قانونی الزام‌آور است. این نخستین گام در هر اختلاف مربوط به اجاره‌بها است.</li>
+  <li>با <strong>Lejerbo</strong> یا <strong>Lejernes Landsorganisation (LLO)</strong> تماس بگیرید: سازمان‌های سراسری مستأجران که مشاوره‌ی حقوقی ارائه می‌دهند و نمایندگی مستأجران را بر عهده می‌گیرند.</li>
+</ul>
+<a href="https://www.lejernet.dk" target="_blank" rel="noopener">→ Lejernes Landsorganisation، مشاوره برای مستأجران (به دانمارکی)</a>` }
       },
       {
         icon: "👮",
@@ -9167,31 +10196,36 @@ de:`<p>Die dänische Polizei (Politiet) hat generell einen guten Ruf für Profes
   <li><strong>Якщо ви не розмовляєте датською:</strong> Ви маєте право на перекладача. Вимагайте його.</li>
 </ul>
 <p><strong>Скарги на поліцію:</strong> Подайте до <strong>Den Uafhængige Politiklagemyndighed (DUP)</strong> — незалежного органу з розгляду скарг на поліцію. Він справді незалежний і розслідує всі скарги. <a href="https://www.politiklagemyndigheden.dk/english" target="_blank" rel="noopener">politiklagemyndigheden.dk</a></p>`,
-               pl:`<p>W Danii istnieje niezależny organ ds. skarg na policję:</p>
+               pl:`<p>Duńska policja (Politiet) cieszy się na ogół dobrą opinią, jeśli chodzi o profesjonalizm i powściągliwość. Mimo to warto znać swoje prawa.</p>
+<p><strong>Jeśli policja zatrzyma Cię do kontroli:</strong></p>
 <ul>
-  <li><strong>Den Uafhængige Politiklagemyndighed</strong> (Niezależny Organ ds. Skarg na Policję): rozpatruje skargi na zachowanie funkcjonariuszy policji</li>
-  <li>Możesz złożyć skargę, jeśli uważasz, że policja naruszyła Twoje prawa — niezależnie od statusu pobytowego</li>
-  <li>Możliwość złożenia skargi online na <a href="https://www.politiklagemyndigheden.dk/english" target="_blank" rel="noopener">politiklagemyndigheden.dk</a></li>
+  <li><strong>Musisz podać swoją tożsamość</strong>: zgodnie z prawem masz obowiązek podać imię i nazwisko oraz adres, gdy policja o to poprosi. Noś przy sobie dokument tożsamości lub zezwolenie na pobyt.</li>
+  <li><strong>Masz prawo do milczenia</strong> poza podaniem swoich danych: nie musisz odpowiadać na żadne inne pytania.</li>
+  <li><strong>Policja może Cię przeszukać</strong> bez konkretnego powodu w wyznaczonych „strefach przeszukań” (visitationszoner), ustanowionych na podstawie ustawy o policji (politiloven §6). Funkcjonariusze muszą przy tym zachowywać się uprzejmie i nie mogą nikogo dyskryminować.</li>
+  <li><strong>Jeśli zostaniesz zatrzymany:</strong> Masz prawo do obecności adwokata w ciągu 24 godzin. Masz prawo powiadomić swoją ambasadę lub członka rodziny. Wyraźnie poproś o jedno i drugie.</li>
+  <li><strong>Jeśli nie mówisz po duńsku:</strong> Masz prawo do tłumacza. Poproś o niego.</li>
 </ul>
-<p><strong>Prawa podczas kontroli policyjnej:</strong></p>
+<p><strong>Skargi na policję:</strong> Złóż skargę do <strong>Den Uafhængige Politiklagemyndighed (DUP)</strong>, czyli niezależnego Organu ds. Skarg na Policję. Ten organ jest naprawdę niezależny i rozpatruje wszystkie skargi. <a href="https://www.politiklagemyndigheden.dk/english" target="_blank" rel="noopener">politiklagemyndigheden.dk</a></p>`,
+               ur:`<p>ڈنمارک کی پولیس (Politiet) عام طور پر پیشہ ورانہ رویے اور تحمل کے لیے اچھی شہرت رکھتی ہے۔ اس کے باوجود اپنے حقوق جاننا اہم ہے۔</p>
+<p><strong>اگر پولیس آپ کو روکے:</strong></p>
 <ul>
-  <li>Masz prawo wiedzieć, dlaczego jesteś zatrzymany</li>
-  <li>Masz prawo do tłumacza</li>
-  <li>Masz prawo do adwokata — w przypadku zatrzymania</li>
-</ul>`,
-               ur:`<p>ڈنمارک میں پولیس کی شکایات کے لیے ایک آزاد ادارہ ہے:</p>
-<ul>
-  <li><strong>Den Uafhængige Politiklagemyndighed</strong> (آزاد پولیس شکایت اتھارٹی): پولیس افسران کے رویے کی شکایات کی تحقیق کرتا ہے</li>
-  <li>اگر آپ سمجھتے ہیں کہ پولیس نے آپ کے حقوق کی خلاف ورزی کی ہے تو آپ شکایت درج کروا سکتے ہیں — رہائشی حیثیت سے قطع نظر</li>
-  <li><a href="https://www.politiklagemyndigheden.dk/english" target="_blank" rel="noopener">politiklagemyndigheden.dk</a> پر آن لائن شکایت کا امکان</li>
+  <li><strong>آپ کو اپنی شناخت کرانی ہوگی</strong>: پولیس کے پوچھنے پر اپنا نام اور پتہ بتانا قانونی طور پر لازم ہے۔ اپنا شناختی کارڈ یا رہائشی اجازت نامہ ساتھ رکھیں۔</li>
+  <li><strong>شناخت کے علاوہ آپ کو خاموش رہنے کا حق ہے</strong>: آپ پر کسی اور سوال کا جواب دینا لازم نہیں۔</li>
+  <li><strong>پولیس آپ کی تلاشی لے سکتی ہے</strong>، کسی مخصوص وجہ کے بغیر بھی، ان مقررہ "تلاشی کے علاقوں" (visitationszoner) میں جو پولیس ایکٹ (politiloven §6) کے تحت قائم کیے گئے ہوں۔ ایسا کرتے ہوئے پولیس کو شائستہ رہنا ہوگا اور کسی کے ساتھ امتیازی سلوک نہیں کرنا ہوگا۔</li>
+  <li><strong>اگر آپ کو گرفتار کیا جائے:</strong> آپ کو 24 گھنٹوں کے اندر وکیل کی موجودگی کا حق ہے۔ آپ کو اپنے سفارت خانے یا خاندان کے کسی فرد کو اطلاع دینے کا حق ہے۔ ان دونوں کا واضح طور پر مطالبہ کریں۔</li>
+  <li><strong>اگر آپ ڈینش نہیں بولتے:</strong> آپ کو ترجمان کا حق ہے۔ اس کی درخواست کریں۔</li>
 </ul>
-<p><strong>پولیس جانچ کے دوران آپ کے حقوق:</strong></p>
+<p><strong>پولیس کے خلاف شکایات:</strong> <strong>Den Uafhængige Politiklagemyndighed (DUP)</strong> میں شکایت درج کریں، جو پولیس کے خلاف شکایات کی آزاد اتھارٹی ہے۔ یہ حقیقی معنوں میں آزاد ہے اور تمام شکایات کی تحقیقات کرتی ہے۔ <a href="https://www.politiklagemyndigheden.dk/english" target="_blank" rel="noopener">politiklagemyndigheden.dk</a></p>`,
+          fa:`<p>پلیس دانمارک (Politiet) عموماً به حرفه‌ای‌گری و خویشتن‌داری شناخته می‌شود. با این حال، دانستن حقوقتان در هر صورت اهمیت دارد.</p>
+<p><strong>اگر پلیس شما را متوقف کرد:</strong></p>
 <ul>
-  <li>آپ کو جاننے کا حق ہے کہ آپ کو کیوں روکا گیا</li>
-  <li>آپ کو ترجمان کا حق ہے</li>
-  <li>گرفتاری کی صورت میں آپ کو وکیل کا حق ہے</li>
-</ul>`,
-          fa:`<p>در دانمارک یک نهاد مستقل برای شکایات از پلیس وجود دارد:</p>` }
+  <li><strong>باید هویت خود را اعلام کنید</strong>: طبق قانون موظفید هنگامی که پلیس درخواست می‌کند، نام و نشانی خود را بگویید. کارت شناسایی یا مجوز اقامت خود را همراه داشته باشید.</li>
+  <li><strong>حق دارید سکوت کنید</strong>، به جز اعلام هویت؛ مجبور نیستید به هیچ پرسش دیگری پاسخ دهید.</li>
+  <li><strong>پلیس می‌تواند شما را بازرسی بدنی کند</strong>، بدون دلیل مشخص، در «مناطق بازرسی» تعیین‌شده (visitationszoner) که طبق قانون پلیس (politiloven §۶) ایجاد می‌شوند. پلیس در این کار باید مؤدب باشد و تبعیض قائل نشود.</li>
+  <li><strong>اگر بازداشت شدید:</strong> حق دارید ظرف ۲۴ ساعت وکیلی در کنار خود داشته باشید. حق دارید سفارت کشورتان یا یکی از اعضای خانواده را مطلع کنید. هر دو را صریحاً درخواست کنید.</li>
+  <li><strong>اگر دانمارکی صحبت نمی‌کنید:</strong> حق دارید مترجم شفاهی داشته باشید. آن را درخواست کنید.</li>
+</ul>
+<p><strong>شکایت از پلیس:</strong> شکایت خود را به <strong>Den Uafhængige Politiklagemyndighed (DUP)</strong>، یعنی مرجع مستقل رسیدگی به شکایات از پلیس، ارائه دهید. این نهاد واقعاً مستقل است و به همه‌ی شکایت‌ها رسیدگی می‌کند. <a href="https://www.politiklagemyndigheden.dk/english" target="_blank" rel="noopener">politiklagemyndigheden.dk</a></p>` }
       },
       {
         icon: "📜",
@@ -9301,23 +10335,51 @@ de:`<p>Der <strong>Folketingets Ombudsmand</strong> (Parlamentarischer Ombudsman
   <li>Омбудсман проводить незалежне розслідування і може рекомендувати органу переглянути рішення</li>
 </ol>
 <p class="callout-info">Омбудсман не може скасовувати рішення — але органи на практиці майже завжди виконують рекомендації омбудсмана, оскільки невиконання публічно повідомляється до Парламенту.</p>`,
-               pl:`<p><strong>Ombudsmanden</strong> (Rzecznik Praw Obywatelskich) nadzoruje, czy organy publiczne działają zgodnie z prawem i sprawiedliwością.</p>
-<p><strong>Kiedy skontaktować się z Ombudsmanem:</strong></p>
+               pl:`<p><strong>Folketingets Ombudsmand</strong> (parlamentarny Rzecznik Praw Obywatelskich) to niezależna instytucja, która rozpatruje skargi na duńskie organy publiczne, w tym urzędy imigracyjne, gminy, szpitale i policję.</p>
+<p><strong>Kiedy zwrócić się do Ombudsmana:</strong></p>
 <ul>
-  <li>Uważasz, że organ publiczny (urząd, szkoła, szpital) naruszył Twoje prawa</li>
-  <li>Decyzja administracyjna wydaje Ci się niesprawiedliwa lub niezgodna z prawem</li>
-  <li>Nie uzyskałeś odpowiedzi od organu w rozsądnym terminie</li>
+  <li>Organ państwowy potraktował Cię niesprawiedliwie lub niezgodnie z prawem</li>
+  <li>Decyzję wydano bez zachowania właściwej procedury</li>
+  <li>Nie otrzymałeś odpowiedzi w rozsądnym terminie</li>
+  <li>Uważasz, że pracownik instytucji publicznej zachował się niewłaściwie</li>
 </ul>
-<p>Skarga jest bezpłatna. Musisz najpierw wyczerpać inne środki odwoławcze (np. odwołanie wewnętrzne). Organy publiczne na ogół stosują się do zaleceń Ombudsmana — bo niewykonanie jest publicznie zgłaszane do Parlamentu.</p>`,
-               ur:`<p><strong>Ombudsmanden</strong> (پارلیمانی محتسب) نگرانی کرتا ہے کہ سرکاری ادارے قانون اور انصاف کے مطابق کام کریں۔</p>
-<p><strong>Ombudsmanden سے کب رابطہ کریں:</strong></p>
+<p><strong>Jak to przebiega:</strong></p>
+<ol>
+  <li>Najpierw musisz wyczerpać wszystkie wewnętrzne ścieżki odwoławcze (złożyć skargę do samego organu, a potem do każdego organu wyższego stopnia)</li>
+  <li>Złóż skargę na <a href="https://www.ombudsmanden.dk" target="_blank" rel="noopener">ombudsmanden.dk</a>, gdzie jest sekcja po angielsku</li>
+  <li>Ombudsman prowadzi niezależne postępowanie i może zalecić organowi ponowne rozpatrzenie decyzji</li>
+</ol>
+<p class="callout-info">Ombudsman nie może uchylać decyzji, ale w praktyce organy niemal zawsze stosują się do jego zaleceń, ponieważ ich niewykonanie jest publicznie zgłaszane parlamentowi.</p>`,
+               ur:`<p><strong>Folketingets Ombudsmand</strong> (پارلیمانی محتسب) ایک آزاد ادارہ ہے جو ڈنمارک کے سرکاری اداروں کے بارے میں شکایات کی تحقیقات کرتا ہے، جن میں امیگریشن حکام، بلدیات، ہسپتال اور پولیس شامل ہیں۔</p>
+<p><strong>محتسب سے کب رابطہ کریں:</strong></p>
 <ul>
-  <li>آپ سمجھتے ہیں کہ کسی سرکاری ادارے (دفتر، اسکول، اسپتال) نے آپ کے حقوق کی خلاف ورزی کی</li>
-  <li>انتظامی فیصلہ ناانصافانہ یا غیر قانونی لگتا ہے</li>
-  <li>آپ کو ادارے سے معقول وقت میں جواب نہیں ملا</li>
+  <li>کسی سرکاری ادارے نے آپ کے ساتھ ناانصافی یا غیر قانونی سلوک کیا ہو</li>
+  <li>کوئی فیصلہ مناسب طریقہ کار اختیار کیے بغیر کیا گیا ہو</li>
+  <li>آپ کو مناسب وقت کے اندر جواب نہ ملا ہو</li>
+  <li>آپ سمجھتے ہوں کہ کسی سرکاری ملازم کا رویہ نامناسب تھا</li>
 </ul>
-<p>شکایت مفت ہے۔ آپ کو پہلے دیگر اپیل کے راستے ختم کرنے ہوں گے (جیسے اندرونی اپیل)۔ سرکاری ادارے عموماً محتسب کی سفارشات پر عمل کرتے ہیں — کیونکہ نہ ماننا پارلیمنٹ میں عوامی طور پر رپورٹ ہوتا ہے۔</p>`,
-          fa:`<p><strong>Ombudsmanden</strong> (بازرس پارلمانی) نظارت می‌کند که آیا نهادهای دولتی مطابق قانون و عدالت عمل می‌کنند.</p>` }
+<p><strong>طریقہ کار:</strong></p>
+<ol>
+  <li>ضروری ہے کہ آپ پہلے شکایت کے تمام اندرونی طریقے استعمال کر چکے ہوں (پہلے خود اس ادارے سے شکایت کی ہو، پھر اگر کوئی بالاتر ادارہ ہو تو اس سے)</li>
+  <li>اپنی شکایت <a href="https://www.ombudsmanden.dk" target="_blank" rel="noopener">ombudsmanden.dk</a> پر جمع کرائیں، وہاں انگریزی کا ایک حصہ بھی موجود ہے</li>
+  <li>محتسب آزادانہ تحقیقات کرتا ہے اور ادارے کو اپنے فیصلے پر نظرثانی کی سفارش کر سکتا ہے</li>
+</ol>
+<p class="callout-info">محتسب فیصلوں کو منسوخ نہیں کر سکتا، لیکن عملی طور پر ادارے تقریباً ہمیشہ محتسب کی سفارشات پر عمل کرتے ہیں، کیونکہ عمل نہ کرنے کی صورت میں اس کی رپورٹ پارلیمنٹ کو عوامی طور پر دی جاتی ہے۔</p>`,
+          fa:`<p><strong>Folketingets Ombudsmand</strong> (آمبودزمان پارلمان) نهادی مستقل است که به شکایات مربوط به نهادهای دولتی دانمارک رسیدگی می‌کند، از جمله مقامات مهاجرت، شهرداری‌ها، بیمارستان‌ها و پلیس.</p>
+<p><strong>چه زمانی با آمبودزمان تماس بگیرید:</strong></p>
+<ul>
+  <li>یک نهاد دولتی با شما رفتاری ناعادلانه یا غیرقانونی داشته است</li>
+  <li>تصمیمی بدون طی روال درست گرفته شده است</li>
+  <li>در مدت زمان معقولی پاسخی دریافت نکرده‌اید</li>
+  <li>معتقدید یک کارمند دولت رفتار نادرستی داشته است</li>
+</ul>
+<p><strong>روند کار:</strong></p>
+<ol>
+  <li>ابتدا باید همه‌ی راه‌های داخلی شکایت را طی کرده باشید (یعنی به خود آن نهاد و سپس به هر مرجع بالاتر شکایت کرده باشید)</li>
+  <li>شکایت خود را در <a href="https://www.ombudsmanden.dk" target="_blank" rel="noopener">ombudsmanden.dk</a> ثبت کنید؛ این وب‌سایت بخش انگلیسی هم دارد</li>
+  <li>آمبودزمان به‌طور مستقل بررسی می‌کند و می‌تواند به نهاد مربوط توصیه کند که در تصمیم خود تجدیدنظر کند</li>
+</ol>
+<p class="callout-info">آمبودزمان نمی‌تواند تصمیم‌ها را لغو کند، اما در عمل نهادهای دولتی تقریباً همیشه از توصیه‌های آمبودزمان پیروی می‌کنند، زیرا عدم پیروی به‌طور علنی به پارلمان گزارش می‌شود.</p>` }
       },
       {
         icon: "⚖️",
@@ -9448,39 +10510,60 @@ de:`<p>Rechtliche Hilfe ist in Dänemark auch bei begrenztem Einkommen auf versc
   <li><strong>Advokatsamfundet (Данська адвокатська палата):</strong> <a href="https://www.advokatsamfundet.dk" target="_blank" rel="noopener">advokatsamfundet.dk</a> — каталог безкоштовних юридичних консультацій (retshjælp) по всій країні</li>
 </ul>
 <a href="https://www.advokatsamfundet.dk/find-advokat/fri-proces-og-retshjælp" target="_blank" rel="noopener">→ Знайдіть безкоштовну юридичну допомогу (Advokatsamfundet)</a>`,
-               pl:`<p>Pomoc prawna w Danii jest dostępna nawet przy ograniczonych dochodach.</p>
+               pl:`<p>Pomoc prawna w Danii jest dostępna na kilka sposobów, nawet jeśli masz ograniczone dochody.</p>
 <p><strong>Retshjælp (cywilna pomoc prawna):</strong></p>
 <ul>
-  <li>Sieć niekomercyjnych biur pomocy prawnej (retshjælpskontorer) — bezpłatne lub tanie porady dla osób o niskich dochodach</li>
-  <li>Większość doradza w sprawach najmu, zatrudnienia, prawa rodzinnego i imigracji</li>
-  <li>Znajdź najbliższe biuro na <a href="https://www.advokatsamfundet.dk" target="_blank" rel="noopener">advokatsamfundet.dk</a></li>
+  <li>W Danii działa sieć niekomercyjnych biur pomocy prawnej (retshjælpskontorer), które udzielają bezpłatnych lub tanich porad prawnych osobom o niskich dochodach</li>
+  <li>Większość z nich doradza w sprawach najmu, zatrudnienia, prawa rodzinnego i imigracji</li>
+  <li>Najbliższe biuro znajdziesz na <a href="https://www.advokatsamfundet.dk" target="_blank" rel="noopener">advokatsamfundet.dk</a> (Duńska Izba Adwokacka)</li>
 </ul>
-<p><strong>Advokatvagt (dyżur adwokacki):</strong> Wiele gmin i bibliotek organizuje bezpłatne sesje "adwokata dyżurnego" — 30–60 minut bezpłatnej porady od wykwalifikowanego adwokata. Szukaj "[twoja gmina] advokatvagt".</p>
-<p><strong>Obrońca z urzędu (beskikket forsvarsadvokat):</strong> Jeśli postawiono Ci zarzuty karne i nie stać Cię na adwokata, sąd go wyznaczy na koszt państwa. To prawo konstytucyjne.</p>
-<p><strong>Organizacje:</strong></p>
+<p><strong>Bezpłatne porady adwokatów (advokatvagt):</strong></p>
+<p>Wiele gmin i bibliotek organizuje bezpłatne dyżury adwokackie (advokatvagt), podczas których możesz otrzymać 30–60 minut bezpłatnej porady od wykwalifikowanego adwokata. Wpisz w wyszukiwarkę „[Twoja gmina] advokatvagt”, aby znaleźć harmonogram dyżurów.</p>
+<p><strong>Obrońca z urzędu (beskikket forsvarsadvokat):</strong></p>
+<p>Jeśli postawiono Ci zarzut popełnienia przestępstwa i nie stać Cię na adwokata, sąd wyznaczy Ci obrońcę na koszt państwa. To prawo konstytucyjne.</p>
+<p><strong>Wyspecjalizowane organizacje:</strong></p>
 <ul>
-  <li><strong>Dansk Flygtningehjælp (Duńska Rada ds. Uchodźców):</strong> <a href="https://www.drc.ngo/denmark" target="_blank" rel="noopener">drc.ngo/denmark</a> — instytucja finansowana przez państwo udzielająca bezpłatnych porad prawnych w sprawach ochrony §7</li>
-  <li><strong>LOKK (Landsorganisation af Kvindekrisecentre):</strong> wsparcie prawne i schronisko dla kobiet doświadczających przemocy, niezależnie od pochodzenia</li>
-  <li><strong>Advokatsamfundet (Duńska Izba Adwokacka):</strong> <a href="https://www.advokatsamfundet.dk" target="_blank" rel="noopener">advokatsamfundet.dk</a> — katalog bezpłatnych biur pomocy prawnej (retshjælp) w całym kraju</li>
+  <li><strong>Dansk Flygtningehjælp (Duńska Rada ds. Uchodźców):</strong> <a href="https://www.drc.ngo/denmark" target="_blank" rel="noopener">drc.ngo/denmark</a>, instytucja finansowana przez państwo, która udziela bezpłatnych porad prawnych w sprawach o ochronę na podstawie §7</li>
+  <li><strong>LOKK (Landsorganisation af Kvindekrisecentre):</strong> wsparcie prawne i schronienie dla kobiet doświadczających przemocy, niezależnie od ich pochodzenia</li>
+  <li><strong>Advokatsamfundet (Duńska Izba Adwokacka):</strong> <a href="https://www.advokatsamfundet.dk" target="_blank" rel="noopener">advokatsamfundet.dk</a>, ogólnokrajowy katalog bezpłatnych biur pomocy prawnej retshjælp</li>
 </ul>
 <a href="https://www.advokatsamfundet.dk/find-advokat/fri-proces-og-retshjælp" target="_blank" rel="noopener">→ Znajdź bezpłatną pomoc prawną (Advokatsamfundet)</a>`,
-               ur:`<p>ڈنمارک میں قانونی مدد محدود آمدنی کے باوجود بھی کئی طریقوں سے دستیاب ہے۔</p>
+               ur:`<p>ڈنمارک میں محدود آمدنی کے باوجود کئی راستوں سے قانونی مدد حاصل کی جا سکتی ہے۔</p>
 <p><strong>Retshjælp (دیوانی قانونی امداد):</strong></p>
 <ul>
-  <li>غیر منافع بخش قانونی امداد دفاتر (retshjælpskontorer) کا نیٹ ورک — کم آمدنی والوں کے لیے مفت یا کم قیمت مشورہ</li>
-  <li>زیادہ تر کرایہ، روزگار، خاندانی قانون اور امیگریشن میں مشورہ دیتے ہیں</li>
-  <li>قریبی دفتر <a href="https://www.advokatsamfundet.dk" target="_blank" rel="noopener">advokatsamfundet.dk</a> پر تلاش کریں</li>
+  <li>ڈنمارک میں غیر منافع بخش قانونی امداد کے دفاتر (retshjælpskontorer) کا ایک نیٹ ورک ہے جو کم آمدنی والے افراد کو مفت یا کم خرچ قانونی مشورہ دیتا ہے</li>
+  <li>زیادہ تر دفاتر کرایہ داری، روزگار، خاندانی قانون اور امیگریشن کے بارے میں مشورہ دیتے ہیں</li>
+  <li>اپنا قریبی دفتر <a href="https://www.advokatsamfundet.dk" target="_blank" rel="noopener">advokatsamfundet.dk</a> (ڈینش بار ایسوسی ایشن) پر تلاش کریں</li>
 </ul>
-<p><strong>Advokatvagt (وکیل ڈیوٹی):</strong> بہت سی کمیونٹیز اور لائبریریاں مفت "ڈیوٹی وکیل" سیشن منعقد کرتی ہیں — ایک قابل وکیل سے 30–60 منٹ کا مفت مشورہ۔ "[آپ کی کمیونٹی] advokatvagt" تلاش کریں۔</p>
-<p><strong>عدالت کا مقرر وکیل (beskikket forsvarsadvokat):</strong> اگر آپ پر جرم کا الزام ہو اور آپ وکیل کا خرچ نہ اٹھا سکیں، عدالت ریاستی خرچے پر ایک مقرر کرے گی۔ یہ آئینی حق ہے۔</p>
+<p><strong>وکلاء سے مفت قانونی مشورہ (advokatvagt):</strong></p>
+<p>بہت سی بلدیات اور لائبریریاں مفت "ڈیوٹی پر موجود وکیل" سیشنز (advokatvagt) منعقد کرتی ہیں جہاں آپ کسی مستند وکیل سے 30–60 منٹ کا مفت قانونی مشورہ حاصل کر سکتے ہیں۔ اوقات جاننے کے لیے "[آپ کی بلدیہ] advokatvagt" تلاش کریں۔</p>
+<p><strong>عدالت کا مقرر کردہ وکیل (beskikket forsvarsadvokat):</strong></p>
+<p>اگر آپ پر کسی جرم کا الزام ہو اور آپ وکیل کا خرچ برداشت نہ کر سکیں تو عدالت ریاستی خرچ پر آپ کے لیے وکیل مقرر کرے گی۔ یہ ایک آئینی حق ہے۔</p>
 <p><strong>مخصوص تنظیمیں:</strong></p>
 <ul>
-  <li><strong>Dansk Flygtningehjælp (ڈینش ریفیوجی کونسل):</strong> <a href="https://www.drc.ngo/denmark" target="_blank" rel="noopener">drc.ngo/denmark</a> — ریاستی فنڈ یافتہ ادارہ جو §7 تحفظ کے کیسز میں مفت قانونی مشاورت فراہم کرتا ہے</li>
-  <li><strong>LOKK (Landsorganisation af Kvindekrisecentre):</strong> تشدد کا شکار خواتین کے لیے قانونی اور پناہ گاہ کی مدد، پس منظر سے قطع نظر</li>
-  <li><strong>Advokatsamfundet (ڈینش بار ایسوسی ایشن):</strong> <a href="https://www.advokatsamfundet.dk" target="_blank" rel="noopener">advokatsamfundet.dk</a> — ملک بھر میں مفت قانونی امداد (retshjælp) دفاتر کی فہرست</li>
+  <li><strong>Dansk Flygtningehjælp (ڈینش ریفیوجی کونسل):</strong> <a href="https://www.drc.ngo/denmark" target="_blank" rel="noopener">drc.ngo/denmark</a>، ریاستی فنڈ سے چلنے والا ادارہ جو §7 تحفظ کے کیسز میں مفت قانونی مشاورت فراہم کرتا ہے</li>
+  <li><strong>LOKK (Landsorganisation af Kvindekrisecentre):</strong> تشدد کا سامنا کرنے والی خواتین کے لیے قانونی مدد اور پناہ گاہ کی سہولت، ان کے پس منظر سے قطع نظر</li>
+  <li><strong>Advokatsamfundet (ڈینش بار ایسوسی ایشن):</strong> <a href="https://www.advokatsamfundet.dk" target="_blank" rel="noopener">advokatsamfundet.dk</a>، ملک بھر میں مفت retshjælp قانونی امداد کے دفاتر کی فہرست</li>
 </ul>
 <a href="https://www.advokatsamfundet.dk/find-advokat/fri-proces-og-retshjælp" target="_blank" rel="noopener">→ مفت قانونی امداد تلاش کریں (Advokatsamfundet)</a>`,
-          fa:`<p>در دانمارک کمک حقوقی حتی با درآمد محدود هم در دسترس است.</p>` }
+          fa:`<p>در دانمارک حتی اگر درآمد محدودی دارید، از چند راه می‌توانید به کمک حقوقی دسترسی داشته باشید.</p>
+<p><strong>Retshjælp (کمک حقوقی در امور مدنی):</strong></p>
+<ul>
+  <li>دانمارک شبکه‌ای از دفاتر غیرانتفاعی کمک حقوقی (retshjælpskontorer) دارد که به افراد کم‌درآمد مشاوره‌ی حقوقی رایگان یا کم‌هزینه ارائه می‌دهند</li>
+  <li>بیشتر آن‌ها در زمینه‌ی اجاره، اشتغال، حقوق خانواده و مهاجرت مشاوره می‌دهند</li>
+  <li>نزدیک‌ترین دفتر را در <a href="https://www.advokatsamfundet.dk" target="_blank" rel="noopener">advokatsamfundet.dk</a> (کانون وکلای دانمارک) پیدا کنید</li>
+</ul>
+<p><strong>مشاوره‌ی حقوقی رایگان از وکلا (advokatvagt):</strong></p>
+<p>بسیاری از شهرداری‌ها و کتابخانه‌ها جلسات رایگان «وکیل کشیک» (advokatvagt) برگزار می‌کنند که در آن می‌توانید ۳۰ تا ۶۰ دقیقه مشاوره‌ی حقوقی رایگان از یک وکیل واجد صلاحیت بگیرید. برای یافتن زمان‌بندی، عبارت «[نام شهرداری شما] advokatvagt» را جست‌وجو کنید.</p>
+<p><strong>وکیل تسخیری (beskikket forsvarsadvokat):</strong></p>
+<p>اگر به جرمی متهم شده‌اید و توان پرداخت هزینه‌ی وکیل را ندارید، دادگاه با هزینه‌ی دولت وکیلی برای شما تعیین می‌کند. این یک حق قانون اساسی است.</p>
+<p><strong>سازمان‌های تخصصی:</strong></p>
+<ul>
+  <li><strong>Dansk Flygtningehjælp (شورای پناهندگان دانمارک):</strong> <a href="https://www.drc.ngo/denmark" target="_blank" rel="noopener">drc.ngo/denmark</a>، نهادی با بودجه‌ی دولتی که در پرونده‌های حمایت طبق §۷ مشاوره‌ی حقوقی رایگان ارائه می‌دهد</li>
+  <li><strong>LOKK (Landsorganisation af Kvindekrisecentre):</strong> پشتیبانی حقوقی و سرپناه برای زنانی که خشونت را تجربه می‌کنند، فارغ از پیشینه‌ی آن‌ها</li>
+  <li><strong>Advokatsamfundet (کانون وکلای دانمارک):</strong> <a href="https://www.advokatsamfundet.dk" target="_blank" rel="noopener">advokatsamfundet.dk</a>، فهرست دفاتر رایگان کمک حقوقی retshjælp در سراسر کشور</li>
+</ul>
+<a href="https://www.advokatsamfundet.dk/find-advokat/fri-proces-og-retshjælp" target="_blank" rel="noopener">→ یافتن کمک حقوقی رایگان (Advokatsamfundet)</a>` }
       },
       {
         icon: "🌍",
@@ -9590,37 +10673,51 @@ de:`<p>Ihr Aufenthaltsrecht in Dänemark ist die Grundlage für alles andere. Es
 </ol>
 <p><strong>SIRI — Данське агентство з міжнародного рекрутингу та інтеграції:</strong> Ваш головний імміграційний орган з питань дозволів на роботу та сім'ю. На їхньому сайті є інструкції англійською. <a href="https://siri.dk/english/" target="_blank" rel="noopener">siri.dk/en</a></p>
 <p><strong>Udlændingenævnet — Апеляційна рада з питань імміграції:</strong> Незалежний орган з апеляцій щодо рішень з питань імміграції. <a href="https://www.udlaendingenaevnet.dk/en" target="_blank" rel="noopener">udlaendingenaevnet.dk/en</a></p>`,
-               pl:`<p>Twoje prawo do pobytu w Danii jest fundamentem wszystkiego. Chroń je proaktywnie.</p>
-<p><strong>Przedłużenie pozwolenia — kluczowe zasady:</strong></p>
+               pl:`<p>Twoje prawo do pobytu w Danii jest fundamentem wszystkiego innego. Kluczowe jest, aby chronić je z wyprzedzeniem.</p>
+<p><strong>Przedłużanie pozwoleń, najważniejsze zasady:</strong></p>
 <ul>
-  <li><strong>Aplikuj przed wygaśnięciem pozwolenia.</strong> Co najmniej 1 miesiąc wcześniej. Prawo pobytu zachowujesz w trakcie rozpatrywania, jeśli złożyłeś wniosek na czas.</li>
-  <li><strong>Zgłaszaj zmiany niezwłocznie.</strong> Zmiana pracodawcy, adresu lub stanu cywilnego wymaga powiadomienia SIRI w wymaganym terminie.</li>
-  <li><strong>Przechowuj całą dokumentację.</strong> Zeznania podatkowe, odcinki płac, umowy o pracę, umowy najmu — na wypadek ubiegania się o stały pobyt lub obywatelstwo.</li>
+  <li><strong>Złóż wniosek, zanim Twoje pozwolenie wygaśnie.</strong> Zrób to co najmniej 1 miesiąc przed upływem jego ważności. Jeśli wniosek został złożony na czas, zachowujesz prawo pobytu przez cały okres jego rozpatrywania. Jeśli przegapisz termin, formalnie naruszasz przepisy, a Twój pracodawca może być zmuszony przestać wypłacać Ci wynagrodzenie.</li>
+  <li><strong>Szybko zgłaszaj zmiany.</strong> Jeśli zmienisz pracodawcę, adres lub stan cywilny, powiadom organy imigracyjne (Styrelsen for International Rekruttering og Integration, SIRI) w wymaganym terminie. Zaniedbanie tego obowiązku może wywołać problemy z pozwoleniem.</li>
+  <li><strong>Przechowuj całą dokumentację.</strong> Zeznania podatkowe, odcinki wypłat, umowy o pracę, umowy najmu: trzymaj wszystko w uporządkowanych teczkach. Przy ubieganiu się o stały pobyt lub obywatelstwo może być konieczne udowodnienie nieprzerwanego legalnego pobytu.</li>
 </ul>
-<p><strong>W razie odrzucenia wniosku:</strong></p>
+<p><strong>Jeśli Twój wniosek zostanie odrzucony:</strong></p>
 <ol>
-  <li>Masz prawo do odwołania do Udlændingenævnet w podanym terminie</li>
-  <li>Możesz pozostawać w Danii podczas postępowania odwoławczego, jeśli złożyłeś wniosek przed wygaśnięciem</li>
-  <li>Natychmiast zasięgnij porady prawnej</li>
+  <li>Masz prawo odwołać się do Komisji Odwoławczej ds. Imigracji (Udlændingenævnet) w wyznaczonym terminie (zwykle podanym w piśmie z decyzją)</li>
+  <li>Możesz nadal przebywać w Danii w trakcie postępowania odwoławczego, jeśli wniosek został złożony przed wygaśnięciem Twojego pozwolenia</li>
+  <li>Natychmiast zasięgnij porady prawnej: punkty pomocy prawnej i Duńska Izba Adwokacka (Advokatsamfundet) mogą przeanalizować Twoją sprawę i wyjaśnić kolejne kroki. ANKOMMER nie prowadzi żadnych indywidualnych spraw, nie ocenia ich, nie doradza w nich ani nie ma na nie wpływu.</li>
 </ol>
-<p><strong>SIRI</strong> (<a href="https://siri.dk/english/" target="_blank" rel="noopener">siri.dk/en</a>): Twój główny organ imigracyjny dla pozwoleń na pracę i pobyt rodzinny.</p>
-<p><strong>Udlændingenævnet</strong>: Niezależny organ odwoławczy. <a href="https://www.udlaendingenaevnet.dk/en" target="_blank" rel="noopener">udlaendingenaevnet.dk/en</a></p>`,
-               ur:`<p>ڈنمارک میں آپ کا اقامت حق سب سے اہم چیز ہے۔ اسے فعال طور پر محفوظ رکھیں۔</p>
-<p><strong>اجازت نامہ تجدید — اہم قوانین:</strong></p>
+<p><strong>SIRI (Duńska Agencja ds. Rekrutacji Międzynarodowej i Integracji):</strong> Twój główny organ imigracyjny w sprawach pozwoleń na pracę i pozwoleń rodzinnych. Na stronie agencji znajdziesz informacje po angielsku. <a href="https://siri.dk/english/" target="_blank" rel="noopener">siri.dk/en</a></p>
+<p><strong>Udlændingenævnet (Komisja Odwoławcza ds. Imigracji):</strong> Niezależny organ rozpatrujący odwołania od decyzji imigracyjnych. <a href="https://www.udlaendingenaevnet.dk/en" target="_blank" rel="noopener">udlaendingenaevnet.dk/en</a></p>`,
+               ur:`<p>ڈنمارک میں رہنے کا آپ کا حق باقی ہر چیز کی بنیاد ہے۔ پیشگی اقدامات کر کے اس کا تحفظ کرنا انتہائی ضروری ہے۔</p>
+<p><strong>اجازت ناموں کی تجدید، اہم قواعد:</strong></p>
 <ul>
-  <li><strong>میعاد ختم ہونے سے پہلے درخواست دیں۔</strong> کم از کم 1 ماہ پہلے۔ بروقت درخواست پر کارروائی کے دوران آپ کا قیام جاری رہتا ہے۔</li>
-  <li><strong>تبدیلیاں فوری طور پر اطلاع دیں۔</strong> آجر، پتہ یا ازدواجی حیثیت بدلے تو SIRI کو مقررہ وقت میں اطلاع دیں۔</li>
-  <li><strong>تمام دستاویزات محفوظ رکھیں۔</strong> ٹیکس ریٹرن، تنخواہ کی رسیدیں، ملازمت کے معاہدے، کرایہ نامے — منظم فائلیں بنائیں۔</li>
+  <li><strong>اجازت نامے کی میعاد ختم ہونے سے پہلے درخواست دیں۔</strong> میعاد ختم ہونے سے کم از کم 1 ماہ پہلے درخواست جمع کروائیں۔ اگر آپ نے بروقت درخواست دی ہے تو کارروائی کے دوران آپ کا یہاں رہنے کا حق برقرار رہتا ہے۔ اگر آپ آخری تاریخ سے چوک گئے تو تکنیکی طور پر آپ قانون کی خلاف ورزی کر رہے ہوں گے، اور ممکن ہے آپ کے آجر کو آپ کی تنخواہ روکنی پڑے۔</li>
+  <li><strong>تبدیلیوں کی فوری اطلاع دیں۔</strong> اگر آپ کا آجر، پتہ یا ازدواجی حیثیت تبدیل ہو تو مقررہ مدت کے اندر امیگریشن حکام (Styrelsen for International Rekruttering og Integration، یعنی SIRI) کو اطلاع دیں۔ ایسا نہ کرنے سے اجازت نامے سے متعلق مسائل پیدا ہو سکتے ہیں۔</li>
+  <li><strong>تمام دستاویزات محفوظ رکھیں۔</strong> ٹیکس ریٹرنز، تنخواہ کی پرچیاں، ملازمت کے معاہدے، کرایہ داری کے معاہدے: ہر چیز کی منظم فائلیں رکھیں۔ مستقل رہائش یا شہریت کے لیے آپ کو مسلسل قانونی قیام ثابت کرنا پڑ سکتا ہے۔</li>
 </ul>
-<p><strong>اگر درخواست مسترد ہو:</strong></p>
+<p><strong>اگر آپ کی درخواست مسترد ہو جائے:</strong></p>
 <ol>
-  <li>آپ کو Udlændingenævnet میں مقررہ مدت کے اندر اپیل کا حق ہے</li>
-  <li>اگر میعاد سے پہلے درخواست دی تھی تو اپیل کے دوران ڈنمارک میں رہ سکتے ہیں</li>
-  <li>فوری قانونی مشورہ لیں — ڈینش ریفیوجی کونسل اور retshjælp دفاتر اپیل کی امکانات پر رہنمائی کر سکتے ہیں</li>
+  <li>آپ کو مقررہ مدت کے اندر (جو عموماً فیصلے کے خط میں درج ہوتی ہے) امیگریشن اپیل بورڈ (Udlændingenævnet) میں اپیل کرنے کا حق حاصل ہے</li>
+  <li>اگر آپ نے اجازت نامے کی میعاد ختم ہونے سے پہلے درخواست دی تھی تو اپیل کے عمل کے دوران آپ ڈنمارک میں رہ سکتے ہیں</li>
+  <li>فوری طور پر قانونی مشورہ حاصل کریں: قانونی امداد کے دفاتر اور ڈینش بار ایسوسی ایشن (Advokatsamfundet) آپ کے کیس کا جائزہ لے کر اگلے اقدامات سمجھا سکتے ہیں۔ ANKOMMER کسی انفرادی کیس کو نہ نمٹاتا ہے، نہ اس کا جائزہ لیتا ہے، نہ اس پر مشورہ دیتا ہے، اور نہ ہی اس پر کوئی اثر ڈالتا ہے۔</li>
 </ol>
-<p><strong>SIRI</strong> (<a href="https://siri.dk/english/" target="_blank" rel="noopener">siri.dk/en</a>): کام اور خاندانی اجازت ناموں کے لیے آپ کا مرکزی امیگریشن ادارہ۔</p>
-<p><strong>Udlændingenævnet</strong>: امیگریشن فیصلوں کی اپیل کے لیے آزاد ادارہ۔ <a href="https://www.udlaendingenaevnet.dk/en" target="_blank" rel="noopener">udlaendingenaevnet.dk/en</a></p>`,
-          fa:`<p>حق اقامت شما در دانمارک اساسی‌ترین چیز است. آن را به‌صورت فعالانه حفاظت کنید.</p>` }
+<p><strong>SIRI، ڈنمارک کی ایجنسی برائے بین الاقوامی بھرتی و انضمام:</strong> کام اور خاندانی اجازت ناموں کے لیے آپ کا مرکزی امیگریشن ادارہ۔ ان کی ویب سائٹ پر انگریزی میں رہنمائی موجود ہے۔ <a href="https://siri.dk/english/" target="_blank" rel="noopener">siri.dk/en</a></p>
+<p><strong>Udlændingenævnet، امیگریشن اپیل بورڈ:</strong> امیگریشن فیصلوں کے خلاف اپیلوں کے لیے ایک آزاد ادارہ۔ <a href="https://www.udlaendingenaevnet.dk/en" target="_blank" rel="noopener">udlaendingenaevnet.dk/en</a></p>`,
+          fa:`<p>حق اقامت شما در دانمارک پایه‌ی همه‌چیز است. حفاظت پیشگیرانه از آن ضروری است.</p>
+<p><strong>قواعد حیاتی برای تمدید مجوزها:</strong></p>
+<ul>
+  <li><strong>پیش از پایان اعتبار مجوز خود درخواست دهید.</strong> دست‌کم ۱ ماه پیش از تاریخ انقضا درخواست دهید. اگر به‌موقع درخواست داده باشید، حق اقامت شما در طول مدت بررسی حفظ می‌شود. اگر مهلت را از دست بدهید، از نظر فنی در وضعیت تخلف قرار می‌گیرید و ممکن است کارفرمایتان ناچار شود پرداخت حقوق شما را متوقف کند.</li>
+  <li><strong>تغییرات را سریع اطلاع دهید.</strong> اگر کارفرما، نشانی یا وضعیت تأهل خود را تغییر دهید، مقامات مهاجرت (Styrelsen for International Rekruttering og Integration، SIRI) را در مهلت مقرر مطلع کنید. انجام ندادن این کار می‌تواند برای مجوز شما مشکل ایجاد کند.</li>
+  <li><strong>همه‌ی مدارک را نگه دارید.</strong> اظهارنامه‌های مالیاتی، فیش‌های حقوقی، قراردادهای کار، قراردادهای اجاره: از همه‌چیز پرونده‌های منظم نگه دارید. ممکن است برای اقامت دائم یا تابعیت لازم باشد اقامت قانونی پیوسته‌ی خود را ثابت کنید.</li>
+</ul>
+<p><strong>اگر درخواست شما رد شد:</strong></p>
+<ol>
+  <li>حق دارید در مهلت تعیین‌شده (که معمولاً در نامه‌ی تصمیم ذکر شده است) به هیئت تجدیدنظر مهاجرت (Udlændingenævnet) اعتراض کنید</li>
+  <li>اگر پیش از پایان اعتبار مجوزتان درخواست داده باشید، می‌توانید در طول روند اعتراض در دانمارک بمانید</li>
+  <li>بی‌درنگ مشاوره‌ی حقوقی بگیرید: دفاتر کمک حقوقی و کانون وکلای دانمارک (Advokatsamfundet) می‌توانند پرونده‌ی شما را بررسی کنند و گام‌های بعدی را توضیح دهند. ANKOMMER به هیچ پرونده‌ی فردی رسیدگی نمی‌کند، آن را ارزیابی نمی‌کند، درباره‌ی آن مشاوره نمی‌دهد و بر آن اثری ندارد.</li>
+</ol>
+<p><strong>SIRI، آژانس دانمارکی استخدام بین‌المللی و ادغام:</strong> مرجع اصلی مهاجرت برای مجوزهای کار و خانواده. وب‌سایت آن راهنمایی‌هایی به زبان انگلیسی دارد. <a href="https://siri.dk/english/" target="_blank" rel="noopener">siri.dk/en</a></p>
+<p><strong>Udlændingenævnet، هیئت تجدیدنظر مهاجرت:</strong> نهادی مستقل برای رسیدگی به اعتراض‌ها به تصمیم‌های مهاجرتی. <a href="https://www.udlaendingenaevnet.dk/en" target="_blank" rel="noopener">udlaendingenaevnet.dk/en</a></p>` }
       }
     ],
     checklist: [
